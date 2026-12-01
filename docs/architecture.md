@@ -7,7 +7,7 @@
 
 | M2 Content tooling: outline, code exercises, review page, authoring skills, deployment | planned | `plans/M2-content-tooling.md` |
 | — Start worlds Python, Latin, History, AI basics (age 12), created via skills after M2 | open | `docs/inhalte-erstellen.md` |
-| M3 Pixel-art look + world map (whole UI, avatar and items as pixel art) | open | |
+| M3 Pixel-art look + world map (whole UI, avatar and items as pixel art) | planned | `plans/M3-pixel-map.md` |
 | M4 Practice & review (mistake pool, spaced repetition light) | open | |
 | M5 Rewards: currency (anti-farming), shop for cosmetics, achievements, level-up | open | |
 | M6 Media exercises (pixel illustrations, speech synthesis for listening) | open | |
