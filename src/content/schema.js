@@ -1,0 +1,104 @@
+// Content schemas shared by the app (runtime validation) and the
+// build scripts (AI generation + validation).
+import { z } from 'zod'
+
+const base = {
+  id: z.string().describe('Unique id within the lesson, e.g. "e1"'),
+  explanation: z.string().describe('Short explanation shown after answering'),
+}
+
+export const ChoiceExercise = z.object({
+  ...base,
+  type: z.literal('choice'),
+  prompt: z.string(),
+  options: z.array(z.string()).min(2).max(5),
+  answer: z.number().int().describe('Index of the correct option'),
+})
+
+export const MultiExercise = z.object({
+  ...base,
+  type: z.literal('multi'),
+  prompt: z.string(),
+  options: z.array(z.string()).min(3).max(6),
+  answers: z.array(z.number().int()).min(1).describe('Indices of all correct options'),
+})
+
+export const TrueFalseExercise = z.object({
+  ...base,
+  type: z.literal('truefalse'),
+  statement: z.string(),
+  answer: z.boolean(),
+})
+
+export const GapExercise = z.object({
+  ...base,
+  type: z.literal('gap'),
+  prompt: z.string(),
+  text: z.string().describe('Text with one or more "___" placeholders'),
+  answers: z.array(z.string()).min(1).describe('Correct word per placeholder, in order'),
+  distractors: z.array(z.string()).describe('Wrong words added to the word bank'),
+})
+
+export const OrderExercise = z.object({
+  ...base,
+  type: z.literal('order'),
+  prompt: z.string(),
+  items: z.array(z.string()).min(3).max(7).describe('Items in the CORRECT order'),
+})
+
+export const MatchExercise = z.object({
+  ...base,
+  type: z.literal('match'),
+  prompt: z.string(),
+  pairs: z.array(z.object({ left: z.string(), right: z.string() })).min(3).max(5),
+})
+
+export const InputExercise = z.object({
+  ...base,
+  type: z.literal('input'),
+  prompt: z.string(),
+  answers: z.array(z.string()).min(1).describe('Accepted answers (case-insensitive)'),
+})
+
+export const Exercise = z.discriminatedUnion('type', [
+  ChoiceExercise, MultiExercise, TrueFalseExercise, GapExercise,
+  OrderExercise, MatchExercise, InputExercise,
+])
+
+export const EXERCISE_TYPES = Exercise.options.map((o) => o.shape.type.value)
+
+export const Audience = z.object({
+  minAge: z.number().int(),
+  maxAge: z.number().int(),
+}).describe('Recommended age range; informational only, never a lock')
+
+export const Lesson = z.object({
+  id: z.string(),
+  title: z.string(),
+  intro: z.string().describe('1-3 sentences introducing the topic'),
+  audience: Audience.optional(),
+  exercises: z.array(Exercise).min(4),
+})
+
+export const World = z.object({
+  id: z.string(),
+  title: z.string(),
+  description: z.string(),
+  category: z.enum(['programming', 'school', 'language', 'ai', 'other']),
+  audience: Audience,
+  theme: z.object({
+    primary: z.string(),
+    accent: z.string(),
+    background: z.string(),
+    icon: z.string().describe('Emoji or inline SVG markup'),
+  }),
+  unlock: z.object({
+    minLevel: z.number().int().optional(),
+    afterWorld: z.string().optional(),
+  }).default({}),
+  units: z.array(z.object({
+    id: z.string(),
+    title: z.string(),
+    lessons: z.array(z.string()).describe('Lesson ids in path order'),
+  })),
+})

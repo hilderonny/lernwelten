@@ -1,0 +1,10 @@
+{
+  "id": "physics-mechanics",
+  "title": "Mechanik-Gebirge",
+  "description": "Kräfte, Hebel und Bewegung.",
+  "category": "school",
+  "audience": { "minAge": 12, "maxAge": 16 },
+  "theme": { "primary": "#1d4ed8", "accent": "#f97316", "background": "linear-gradient(160deg,#dbeafe,#e0e7ff)", "icon": "⛰️" },
+  "unlock": { "minLevel": 2 },
+  "units": [ { "id": "u1", "title": "Kräfte", "lessons": ["force-basics"] } ]
+}
