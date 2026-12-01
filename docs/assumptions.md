@@ -25,3 +25,6 @@ Numbered, append-only. Each row states what was assumed and why. Reference by nu
 | 19 | `format: "code"` also renders the `truefalse` statement and the `input` field in monospace (plan lists options, gap, order, match). | Consistent look when the whole exercise is about code. |
 | 20 | Checker fixtures: one consistent fixture world under `test/fixtures/ok/`; the failing cases are copies of it mutated in a temp dir by the test. | Less duplicated fixture JSON; each case changes exactly one thing. |
 | 21 | A lesson file may exist without being listed in `world.json` (e.g. mid-authoring); the review page marks it "nicht in world.json eingetragen". Listed lessons must have a file. | Plan only requires listed ⇒ file, not file ⇒ listed. |
+| 22 | Pixel art is stored as text sprites (character grid + fixed own palette) and written by sessions; no external art assets. | Owner decision (M3): consistent look, sessions can create art like content. |
+| 23 | No dark mode from M3 on; the game has one fixed look. | Owner decision: games usually have their own fixed style. |
+| 24 | World maps are generated deterministically from a biome tileset and the outline, not drawn by hand. | Owner decision: scales to many worlds. |
