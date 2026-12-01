@@ -23,6 +23,8 @@ npm run generate -- --world <worldId> --id <lessonId> --topic "<topic>" [--age 1
 - `docs/architecture.md` – modules, mechanisms, decisions, progress
 - `docs/assumptions.md` – numbered assumptions
 - `docs/content-guide.md` – rules for lesson content (also the generator's instructions)
+- `docs/inhalte-erstellen.md` – how to have worlds and lessons created (German)
+- `.claude/skills/` – authoring skills `/welt-gliedern`, `/lektionen-erstellen`
 - `plans/` – milestone plans (German), one fresh session per plan
 
 ## Structure

@@ -39,5 +39,5 @@ For the current state or how something works, read **`docs/architecture.md` firs
 Features are planned in discussion and written to `plans/Mx-<name>.md` (template: `plans/README.md`). A fresh session implements a plan with "Setze `plans/Mx-….md` um" without further questions. At the end of a milestone: tests + validate + build green, docs updated, status below and "Progress" in `docs/architecture.md` updated.
 
 ## Status / milestones
-M1 Scaffold ✔ · next: M2 content tooling (`plans/M2-inhalte.md`), then start worlds via skills (`plans/M2-inhalte.md`) (see `docs/architecture.md` → Progress for the roadmap).
+M1 Scaffold ✔ · next: M2 content tooling (`plans/M2-inhalte.md`), then start worlds via skills (see `docs/architecture.md` → Progress for the roadmap).
 Do not build: accounts/login, backend/cloud sync, payments/ads, push notifications, multiplayer, running real code in the browser (for now).
