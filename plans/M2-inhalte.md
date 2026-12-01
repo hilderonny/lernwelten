@@ -1,63 +1,58 @@
-# M2: Inhalts-Pipeline und Startwelten
+# M2: Inhalts-Werkzeuge und Startwelten-Vorbereitung
 
 > Anleitung: Neue Claude-Code-Sitzung starten, „Setze `plans/M2-inhalte.md` um“. Die Entscheidungen in Abschnitt 1 sind getroffen und werden nicht neu verhandelt. Fehlendes als Annahme in `docs/assumptions.md` festhalten.
 
 ## 0. Zuerst lesen
-1. `CLAUDE.md`, `docs/architecture.md`, `docs/assumptions.md` (nächste freie Nummer), `docs/content-guide.md`.
-2. `src/content/schema.js`, `src/content/index.js`, `src/components/exercises/ExerciseView.vue`, `src/lib/grade.js`, `scripts/generate-lesson.mjs`, `scripts/lib/check-content.mjs`, `test/*.test.js`.
-3. Ausgangslage: `git status` sauber, `npm test`, `npm run validate`, `npm run build` grün; Anzahl Tests notieren.
-4. Für echte Generierung wird `ANTHROPIC_API_KEY` gebraucht. Fehlt er, alles bauen und mit einem Mock testen, die Generierung selbst aber dem Owner überlassen (Befehle in der Abschlussmeldung nennen).
+1. `CLAUDE.md`, `docs/architecture.md`, `docs/assumptions.md` (nächste freie Nummer), `docs/content-guide.md`, `docs/inhalte-erstellen.md`.
+2. `.claude/skills/welt-gliedern/SKILL.md`, `.claude/skills/lektionen-erstellen/SKILL.md` (existieren bereits, siehe Schritt 6).
+3. `src/content/schema.js`, `src/content/index.js`, `src/components/exercises/ExerciseView.vue`, `src/lib/grade.js`, `scripts/lib/check-content.mjs`, `scripts/generate-lesson.mjs`, `test/*.test.js`.
+4. Ausgangslage: `git status` sauber, `npm test`, `npm run validate`, `npm run build` grün; Anzahl Tests notieren.
 
 ## 1. Entscheidungen (verbindlich)
 | Thema | Entscheidung |
 |---|---|
-| Startwelten | `python` (Programmieren), `latein` (Sprache), `geschichte` (Schule), `ki-grundlagen` (KI). Zielalter je 12 (Empfehlung 11–14). |
-| Umfang zunächst | Je Welt 2 Abschnitte à 4 Lektionen = 8 Lektionen, 6–10 Aufgaben je Lektion. |
-| Beispielwelten | `web-basics` und `physics-mechanics` werden entfernt, sobald die Startwelten da sind. |
-| Ablauf | Zweistufig: (1) **Gliederung** erzeugen → Owner prüft/ändert `outline.json` → (2) **Lektionen** aus der Gliederung erzeugen → Owner prüft in der Vorschau → Commit. |
-| Gliederung | Neue Datei `src/content/worlds/<id>/outline.json` (nicht in der App geladen): Abschnitte mit Lektionen `{ id, title, topic, goals[] }`. `world.json` wird daraus erzeugt bzw. aktualisiert (Units/Lektions-IDs), Theme und Texte bleiben bei erneutem Lauf erhalten. |
-| Kontext für Lektionen | Beim Erzeugen einer Lektion bekommt das Modell Gliederung der Welt, Titel/Ziele der vorherigen Lektionen und die Begriffe, die bereits eingeführt wurden (Lektions-`intro`s), damit nichts doppelt oder vorgreifend erklärt wird. |
-| Generierung | Sequenziell je Welt (Reihenfolge des Pfads), vorhandene Lektionen werden übersprungen (`--force` erzeugt neu). Modell `claude-opus-5-5`, Structured Output gegen das Zod-Schema, Fallback bei Ablehnung wie im bestehenden Skript. |
-| Code in Aufgaben | Jede Aufgabe bekommt optional `code` (String, wird als Codeblock unter der Frage gezeigt) und optional `format: 'text' \| 'code'` (Standard `text`; `code` = Antwortelemente wie Optionen, Lückentext, Reihenfolge-Elemente, Zuordnungen in Monospace). Keine Syntaxhervorhebung. |
-| Python | Python 3, nur Lesen/Verstehen/Vorhersagen von Code (keine Ausführung). Ausgaben in Aufgaben müssen exakt stimmen. Themen beginnen bei `print`, Variablen, Datentypen. |
-| Latein | Schullatein ab erstem Lernjahr, ohne Längenzeichen (Makronen). Vokabeln, Formen, kurze Übersetzungen; Übersetzungen in `input` mit mehreren zulässigen Varianten. |
-| Geschichte | Lehrplan Klasse 6/7: Abschnitt 1 Frühe Hochkulturen/Ägypten, Abschnitt 2 Antikes Griechenland. (Rom folgt später und passt zu Latein.) |
-| KI-Grundlagen | Was ist KI, wie lernen Modelle (anschaulich), was KI kann und nicht kann, verantwortungsvoller Umgang (Fakten prüfen, Datenschutz, Urheberrecht). Herstellerneutral. |
-| Prüf-Vorschau | Route `#/review` nur im Dev-Modus (`import.meta.env.DEV`), nicht im Produktions-Build: alle Welten → Lektionen → alle Aufgaben mit Lösung und Erklärung auf einer Seite, mit Prüfergebnissen von `checkExercise`. |
-| Deployment | GitHub Pages über GitHub Actions (`.github/workflows/deploy.yml`): bei Push auf `main` → `npm ci`, `npm test`, `npm run validate`, `npm run build`, Upload von `dist/`. Der Owner aktiviert Pages in den Repo-Einstellungen („Source: GitHub Actions“). |
-| Optik | Noch keine Pixel-Umgestaltung (kommt in M3). Neue UI-Elemente (Codeblock, Vorschau) schlicht und mit Design-Tokens, damit M3 sie leicht umstellen kann. |
+| Autor der Inhalte | **Claude-Code-Sitzungen schreiben Inhalte direkt** als JSON ins Repo, gesteuert über die Projekt-Skills `/welt-gliedern` und `/lektionen-erstellen`. Kein API-Key nötig. |
+| API-Skript | `scripts/generate-lesson.mjs` bleibt als optionales Werkzeug (Massenerzeugung später), wird aber nicht ausgebaut. Es liest künftig ebenfalls die Gliederung, falls vorhanden (nur Kontext im Prompt). |
+| Inhalte in M2 | M2 baut nur Werkzeuge. Die vier Startwelten (`python`, `latein`, `geschichte`, `ki-grundlagen`) werden **danach** in eigenen Sitzungen per Skill erstellt (siehe `docs/inhalte-erstellen.md`). |
+| Gliederung | Neue Datei `src/content/worlds/<id>/outline.json`, Schema `Outline` in `schema.js`: `{ worldId, units: [{ id, title, lessons: [{ id, title, topic, goals: string[] }] }] }`. Wird von der App **nicht** geladen. Units und Lektions-IDs in `world.json` müssen exakt der Gliederung entsprechen (gleiche IDs, gleiche Reihenfolge). Lektionsdateien dürfen fehlen (noch nicht erstellt), aber es darf keine Lektionsdatei ohne Gliederungseintrag geben. |
+| Fehlende Lektionen | Die App zeigt Gliederungs-Lektionen ohne Datei nicht an: `world.json` listet nur Lektionen, deren Datei existiert. (`check-content` prüft: jede in `world.json` gelistete Lektion hat eine Datei; Reihenfolge in `world.json` ist eine Teilfolge der Gliederung.) |
+| Code in Aufgaben | Jede Aufgabe bekommt optional `code` (String, als Codeblock unter der Frage) und optional `format: 'text' \| 'code'` (Standard `text`; `code` = Antwortelemente wie Optionen, Lückentext, Reihenfolge-Elemente, Zuordnungen in Monospace). Keine Syntaxhervorhebung. Codeblock scrollt intern horizontal, die Seite nie. |
+| Prüf-Vorschau | Route `#/review` nur im Dev-Modus (`import.meta.env.DEV`), fehlt im Produktions-Build. Zeigt Welten → Abschnitte → Lektionen (auch Gliederungs-Lektionen ohne Datei, als „fehlt noch“) → alle Aufgaben mit Lösung, Erklärung und Prüfhinweisen aus `checkExercise`. Filter nach Welt per Query (`#/review?world=python`). |
+| Fachregeln | Im Content-Guide je Fach ein Abschnitt: **Python** (Python 3, nur Lesen/Verstehen/Vorhersagen, Ausgaben exakt, Einstieg `print`, Variablen, Datentypen), **Latein** (Schullatein 1. Lernjahr, ohne Längenzeichen, Übersetzungen in `input` mit mehreren Varianten), **Geschichte** (Lehrplan Kl. 6/7, Start: Frühe Hochkulturen/Ägypten, Antikes Griechenland; Rom später), **KI-Grundlagen** (was ist KI, wie Modelle lernen, Grenzen, verantwortungsvoller Umgang, herstellerneutral). |
+| Deployment | GitHub Pages über `.github/workflows/deploy.yml`: bei Push auf `main` → `npm ci`, `npm test`, `npm run validate`, `npm run build`, Upload `dist/` (`actions/upload-pages-artifact`, `actions/deploy-pages`). Owner aktiviert Pages („Source: GitHub Actions“). |
+| Optik | Noch kein Pixel-Look (M3). Neue UI-Elemente nur mit Design-Tokens. |
+| Beispielwelten | `web-basics` und `physics-mechanics` bleiben, bis die erste Startwelt existiert; der Skill `/lektionen-erstellen` entfernt sie nicht. Entfernen erfolgt per Hand-Auftrag, wenn der Owner es sagt. |
 
 ## 2. Zielbild
-- `npm run outline -- --world python --title "Python-Insel" --category programming --age 11-14 --units 2 --lessons 4 --brief "Einstieg in Python für 12-Jährige"` erzeugt `world.json` (inkl. Theme-Farben, Emoji-Icon, Beschreibung) und `outline.json`.
-- `npm run generate:world -- --world python` erzeugt alle fehlenden Lektionen der Gliederung.
-- `npm run generate -- …` (Einzel-Lektion) bleibt erhalten und nutzt, falls vorhanden, die Gliederung für Kontext.
-- `npm run dev` → `#/review` zeigt alle Inhalte zum Prüfen.
-- Die vier Welten sind spielbar; Codeaufgaben werden lesbar in Monospace dargestellt.
+- Neue Sitzung: `/welt-gliedern python` → Sitzung fragt kurz nach Wünschen, legt `world.json` + `outline.json` an, zeigt die Gliederung, ändert nach Rückmeldung, committet.
+- Neue Sitzung: `/lektionen-erstellen python` → schreibt alle fehlenden Lektionen der Gliederung, prüft (`validate`, `test`), korrigiert, trägt sie in `world.json` ein, committet.
+- `npm run dev` → `#/review?world=python` zum Durchsehen.
+- Code-Aufgaben sind auf 390 px lesbar.
 
 ## 3. Schritte
-1. **Schema:** `code` und `format` in alle Aufgabentypen (`schema.js`). `Outline`-Schema ergänzen. `ExerciseView.vue` zeigt `code` als `<pre><code>` und rendert Antwortelemente bei `format: 'code'` in Monospace. Tests für beides.
-2. **Gemeinsame Generator-Bibliothek** `scripts/lib/claude.mjs`: Client, Aufruf mit Structured Output, Fehlerbehandlung (Ablehnung, `max_tokens`), Laden des Content-Guides. `generate-lesson.mjs` darauf umstellen.
-3. **`scripts/generate-outline.mjs`** + npm-Skript `outline`. Eigener Abschnitt „Gliederung“ im Content-Guide (Lernpfad, sinnvolle Progression, Lektionsgrößen).
-4. **`scripts/generate-world.mjs`** + npm-Skript `generate:world` (Kontext wie in Abschnitt 1, Fortschrittsausgabe, Abbruch bei erster ungültiger Lektion mit klarer Meldung).
-5. **`check-content.mjs`:** Gliederung und `world.json` konsistent (gleiche Lektions-IDs/Reihenfolge), Lektion ohne Gliederungseintrag = Fehler, sobald eine Gliederung existiert.
-6. **Content-Guide** um Fach-Abschnitte für Python, Latein, Geschichte, KI ergänzen (Regeln aus Abschnitt 1).
-7. **Prüf-Vorschau** `src/views/ReviewView.vue` (nur Dev-Route).
-8. **Startwelten erzeugen** (mit API-Schlüssel): Gliederungen erzeugen, dem Owner zeigen bzw. committen, dann Lektionen. Ohne Schlüssel: Schritt dokumentieren und auslassen. Beispielwelten erst entfernen, wenn mindestens eine Startwelt vorhanden ist.
-9. **Deployment-Workflow** anlegen.
+1. **Schema:** `code`/`format` in allen Aufgabentypen, `Outline`-Schema. `ExerciseView.vue`: Codeblock (`<pre><code>`) + Monospace bei `format: 'code'`. Beispielaufgabe mit Code in `web-basics` ergänzen.
+2. **`check-content.mjs`:** Gliederung validieren; Konsistenzregeln aus Abschnitt 1; Fixtures in `test/fixtures/` für positive und negative Fälle.
+3. **Content-Guide:** Fachabschnitte + Abschnitt „Gliederung“ (Lernpfad, Progression, 3–8 Lektionen je Abschnitt, Ziele als überprüfbare Aussagen „Du kannst …“).
+4. **Prüf-Vorschau** `src/views/ReviewView.vue` (Dev-Route). Gliederung im Dev-Modus per `import.meta.glob('./worlds/*/outline.json')` laden (nur in der Review-Ansicht).
+5. **`generate-lesson.mjs`:** Gliederung als zusätzlichen Kontext einbinden (falls vorhanden). Sonst unverändert.
+6. **Skills prüfen und anpassen:** `.claude/skills/welt-gliedern/SKILL.md` und `.claude/skills/lektionen-erstellen/SKILL.md` sind bereits geschrieben. Nach der Umsetzung mit Schema, Befehlen und Review-Route abgleichen und ggf. korrigieren. Ebenso `docs/inhalte-erstellen.md`.
+7. **Deployment-Workflow** anlegen.
+8. **Probelauf:** `/welt-gliedern` gedanklich mit einer Mini-Welt `test-probe` durchspielen (Dateien anlegen, validieren, Review ansehen), danach Probewelt wieder löschen.
 
 ## 4. Tests
-- Schema: `code`/`format` optional, Rendering-Abdeckung (bestehender Verdrahtungstest bleibt grün).
-- `check-content`: Gliederung ↔ Welt (positiv/negativ mit Fixtures in `test/fixtures/`).
-- Generator-Bibliothek mit gemocktem Client (keine echten API-Aufrufe in Tests): Ablehnung, `max_tokens`, ungültiges JSON → klare Fehler.
+- Schema/Rendering: `code`/`format` (Verdrahtungstest bleibt grün; neuer Test: `ExerciseView.vue` enthält Codeblock-Rendering).
+- `check-content`: Gliederung ↔ Welt (Fixtures: konsistent, falsche Reihenfolge, Lektion ohne Gliederungseintrag, gelistete Lektion ohne Datei).
+- Review-Route nicht im Produktions-Build (Test prüft, dass der Router-Eintrag an `import.meta.env.DEV` hängt, oder Build-Ausgabe enthält `ReviewView` nicht).
 
 ## 5. Doku
-`docs/architecture.md` (Content-Pipeline, Outline, Review-Route, Deployment, Fortschritt, Entscheidungen M2), `docs/content-guide.md`, `docs/assumptions.md`, `CLAUDE.md` (Befehle, Status), `README.md` (Befehle).
+`docs/architecture.md` (Content-Werkzeuge, Outline, Review-Route, Deployment, Fortschritt, Entscheidungen M2), `docs/content-guide.md`, `docs/inhalte-erstellen.md`, `docs/assumptions.md`, `CLAUDE.md` (Befehle, Skills, Status), `README.md`.
 
 ## 6. Abnahme
 - [ ] `npm test`, `npm run validate`, `npm run build` grün
 - [ ] Review-Route fehlt im Produktions-Build
-- [ ] Codeaufgabe auf 390 px Breite lesbar (kein horizontales Scrollen der Seite; Codeblock darf intern scrollen)
+- [ ] Codeaufgabe auf 390 px lesbar
+- [ ] Skills und Anleitung passen zur Umsetzung
 - [ ] Doku im selben Commit aktualisiert
 
 ## 7. Nicht bauen
-Pixel-Optik, Karte, Währung, Hör-/Bildaufgaben, Codeausführung, Laufzeit-KI.
+Pixel-Optik, Karte, Währung, Hör-/Bildaufgaben, Codeausführung, Laufzeit-KI, Inhalte der Startwelten (eigene Sitzungen).

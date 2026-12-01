@@ -1,0 +1,36 @@
+---
+name: lektionen-erstellen
+description: Write the missing lesson files of a Lernwelten world from its approved outline.json, validate them and add them to world.json. Use when the owner asks to create, fill or regenerate lessons. Arguments: world id, optionally lesson ids or a unit id (e.g. "python u2", "latein verbs-intro").
+---
+
+# Lektionen erstellen
+
+Goal: complete, correct, validated lesson JSON files for an approved outline.
+
+## 1. Read first
+- `CLAUDE.md`, `docs/content-guide.md` (all of it, incl. the subject section), `src/content/schema.js` (`Lesson`, exercise types incl. `code`/`format`).
+- The world's `world.json`, `outline.json` and **all existing lessons of that world** (to know which terms were already introduced and to keep style consistent).
+- If there is no `outline.json`: stop and tell the owner to run `/welt-gliedern <id>` first.
+
+## 2. Scope
+- Default: all outline lessons without a file, in path order.
+- With arguments: only the given unit or lesson ids. Overwrite an existing lesson only if the owner explicitly asked (lesson ids stay the same).
+- More than 8 lessons: do them in batches of up to 4, validating after each batch.
+
+## 3. Write each lesson
+`src/content/worlds/<world>/lessons/<lessonId>.json`, following the content guide exactly:
+- `id` = file name, `title` from the outline, `intro` teaches the core idea, `audience` from the world unless the outline says otherwise.
+- 6–10 exercises covering **all goals** of the outline entry, rising difficulty, at least 4 different types, never the same type more than twice in a row.
+- Only use concepts introduced in this lesson or earlier lessons.
+- Every exercise has a teaching `explanation`. Use `code`/`format: "code"` for any code.
+- Double-check every answer yourself: for code, trace the output exactly; for languages, check grammar and all accepted variants; for facts, only use well-established knowledge.
+
+## 4. Register and check
+- Add the new lesson ids to the matching unit in `world.json` in outline order (only lessons whose file exists).
+- `npm run validate` and `npm test` must be green. Fix and repeat.
+
+## 5. Report
+For each lesson: title, number and types of exercises, anything uncertain (facts you were not fully sure about, ambiguous answers). Point the owner to the review page: `npm run dev`, then `#/review?world=<world>`.
+
+## 6. Finish
+Commit (`content: <world> lessons <ids>`), push to the working branch. Apply review feedback in the same session if the owner gives it.
