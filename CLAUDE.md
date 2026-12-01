@@ -1,7 +1,7 @@
 # CLAUDE.md – Lernwelten
 
 ## Goal
-Gamified learning PWA (similar mechanics to Duolingo-style coding apps, but our own content and look). Themed **worlds** cover programming, school subjects, languages, AI literacy and more. One local profile per device, no server. Content is written by Claude Code sessions (project skills, no API key) and shipped as static JSON.
+Gamified learning PWA with our own content and look. Themed **worlds** cover programming, school subjects, languages, AI literacy and more. One local profile per device, no server. Content is written by Claude Code sessions (project skills, no API key) and shipped as static JSON.
 
 ## Tech stack
 Vue 3 (`<script setup>`) · Vite · Pinia · Vue Router (hash history) · vite-plugin-pwa · Zod · Vitest · `@anthropic-ai/sdk` (scripts only, never in `src/`). Node ≥ 22.
