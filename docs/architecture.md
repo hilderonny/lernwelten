@@ -25,7 +25,7 @@
 - States: `intro → play → done | failed`. Lesson JSON is lazy-loaded per world (code splitting via `import.meta.glob`).
 - Queue of exercises; a wrong answer is re-queued at the end. Lesson is done when the queue is empty.
 - Hearts: start 5, wrong −1, every 5 correct in a row +1 (max 5). At 0 → `failed`, restart immediately.
-- Result: XP and stars (0 mistakes = 3, ≤ 2 = 2, else 1); best stars are kept on replay.
+- Result: XP (first clear only) and stars (0 mistakes = 3, ≤ 2 = 2, else 1); best stars are kept on replay.
 - `ExerciseView` renders all types and emits `change(response | null)`; the player grades with `grade.js`.
 
 ### Exercise types (`schema.js`, `grade.js`)
@@ -40,7 +40,7 @@
 | `input` | string | matches any of `answers` (case/space-insensitive) |
 
 ### Progression (`progression.js`)
-- XP: 10 per correct answer, +20 for a lesson without mistakes. XP for replays is granted again (practice is never punished).
+- XP (`lessonXp`): only for the **first** successful completion of a lesson: 10 per exercise, +20 if flawless. Replays earn no XP (assumption 16); they can still improve stars.
 - Level from total XP: `xpForLevel(n) = 50·(n−1)·n` (L2 = 100, L3 = 300, L4 = 600 …).
 - Streak: counts learning days; a gap of one missed day keeps it; displayed as 0 once lapsed; `best` is kept.
 

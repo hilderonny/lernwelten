@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { xpForLevel, levelFromXp, levelProgress, updateStreak, activeStreak } from '../src/lib/progression.js'
+import { lessonXp, xpForLevel, levelFromXp, levelProgress, updateStreak, activeStreak } from '../src/lib/progression.js'
 
 describe('levels', () => {
   it('starts at level 1 with 0 XP', () => {
@@ -14,6 +14,14 @@ describe('levels', () => {
   it('reports progress within the level', () => {
     const p = levelProgress(xpForLevel(3) + 10)
     expect(p).toEqual({ level: 3, current: 10, needed: xpForLevel(4) - xpForLevel(3) })
+  })
+})
+
+describe('lesson XP', () => {
+  it('rewards only the first completion', () => {
+    expect(lessonXp({ exercises: 6, mistakes: 2, firstClear: true })).toBe(60)
+    expect(lessonXp({ exercises: 6, mistakes: 0, firstClear: true })).toBe(80)
+    expect(lessonXp({ exercises: 6, mistakes: 0, firstClear: false })).toBe(0)
   })
 })
 

@@ -1,7 +1,7 @@
 // Single-profile save game, persisted in localStorage with JSON export/import.
 import { defineStore } from 'pinia'
 import { z } from 'zod'
-import { levelFromXp, updateStreak, activeStreak } from '../lib/progression.js'
+import { levelFromXp, updateStreak, activeStreak, lessonXp } from '../lib/progression.js'
 import { items } from '../content/items.js'
 import { worlds } from '../content/index.js'
 
@@ -68,13 +68,16 @@ export const useGameStore = defineStore('game', {
     },
   },
   actions: {
-    finishLesson(worldId, lessonId, { xp, mistakes }) {
+    /** Records a finished lesson and returns the XP awarded. */
+    finishLesson(worldId, lessonId, { exercises, mistakes }) {
       const key = `${worldId}/${lessonId}`
+      const xp = lessonXp({ exercises, mistakes, firstClear: !this.completed[key] })
       const stars = mistakes === 0 ? 3 : mistakes <= 2 ? 2 : 1
       const prev = this.completed[key]?.stars ?? 0
       this.completed[key] = { stars: Math.max(prev, stars) }
       this.xp += xp
       this.streak = updateStreak(this.streak)
+      return xp
     },
     equip(slot, itemId) {
       this.avatar.equipped[slot] = itemId

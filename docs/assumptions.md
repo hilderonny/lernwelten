@@ -19,3 +19,4 @@ Numbered, append-only. Each row states what was assumed and why. Reference by nu
 | 13 | Start worlds: Python, Latin, History, AI basics, recommended age 12 (range 11–14). | Owner decision. |
 | 14 | There will be an in-game currency, earned only by learning, spent only on cosmetics. It must not be farmable by replaying the easiest content (diminishing returns). Rules are fixed in M5. | Owner decision; supersedes the "level only" part of #11 from M5 on. |
 | 15 | Hosting on GitHub Pages via GitHub Actions. | Owner decision. |
+| 16 | XP is awarded only for the first successful completion of a lesson; replays earn no XP. Supersedes #5 (stars still keep the best result). | Owner decision: levels must not be farmable. |

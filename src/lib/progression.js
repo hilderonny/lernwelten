@@ -6,6 +6,15 @@ export const MAX_HEARTS = 5
 export const HEART_REGEN_STREAK = 5 // correct answers in a row to regain a heart
 export const STREAK_GRACE_DAYS = 1 // missed days that do not break the streak
 
+/**
+ * XP for finishing a lesson. Only the first successful completion earns XP
+ * (replays earn none, so XP cannot be farmed): 10 per exercise, +20 if flawless.
+ */
+export function lessonXp({ exercises, mistakes, firstClear }) {
+  if (!firstClear) return 0
+  return exercises * XP_PER_CORRECT + (mistakes === 0 ? XP_PERFECT_BONUS : 0)
+}
+
 /** Total XP needed to reach `level` (level 1 = 0 XP). */
 export function xpForLevel(level) {
   return 50 * (level - 1) * level

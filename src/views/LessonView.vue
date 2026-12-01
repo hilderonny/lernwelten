@@ -6,7 +6,7 @@ import { useRouter } from 'vue-router'
 import { loadLesson, getWorld } from '../content/index.js'
 import { useGameStore } from '../stores/game.js'
 import { grade, solutionText } from '../lib/grade.js'
-import { MAX_HEARTS, HEART_REGEN_STREAK, XP_PER_CORRECT, XP_PERFECT_BONUS } from '../lib/progression.js'
+import { MAX_HEARTS, HEART_REGEN_STREAK } from '../lib/progression.js'
 import ExerciseView from '../components/exercises/ExerciseView.vue'
 
 const props = defineProps({ worldId: String, lessonId: String })
@@ -43,7 +43,6 @@ function check() {
   const correct = grade(ex, response.value)
   if (correct) {
     run.value++
-    xpGained.value += XP_PER_CORRECT
     if (run.value % HEART_REGEN_STREAK === 0 && hearts.value < MAX_HEARTS) hearts.value++
   } else {
     run.value = 0
@@ -61,8 +60,10 @@ function next() {
   response.value = null
   if (hearts.value <= 0) { state.value = 'failed'; return }
   if (!queue.value.length) {
-    if (mistakes.value === 0) xpGained.value += XP_PERFECT_BONUS
-    game.finishLesson(props.worldId, props.lessonId, { xp: xpGained.value, mistakes: mistakes.value })
+    xpGained.value = game.finishLesson(props.worldId, props.lessonId, {
+      exercises: lesson.value.exercises.length,
+      mistakes: mistakes.value,
+    })
     state.value = 'done'
   }
 }
@@ -103,7 +104,7 @@ onMounted(async () => { lesson.value = await loadLesson(props.worldId, props.les
 
     <section v-else-if="state === 'done'" class="card center">
       <h1>Geschafft! 🎉</h1>
-      <p>+{{ xpGained }} XP · {{ mistakes === 0 ? 'Fehlerfrei!' : `${mistakes} Fehler` }}</p>
+      <p>{{ xpGained ? `+${xpGained} XP` : 'Wiederholt – keine neuen XP' }} · {{ mistakes === 0 ? 'Fehlerfrei!' : `${mistakes} Fehler` }}</p>
       <button class="primary" @click="router.push(`/world/${worldId}`)">Zurück zur Karte</button>
     </section>
   </div>
