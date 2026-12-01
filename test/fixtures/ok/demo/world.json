@@ -1,0 +1,12 @@
+{
+  "id": "demo",
+  "title": "Demo",
+  "description": "Testwelt",
+  "category": "other",
+  "audience": { "minAge": 11, "maxAge": 14 },
+  "theme": { "primary": "#4f46e5", "accent": "#f59e0b", "background": "#eef2ff", "icon": "🧪" },
+  "units": [
+    { "id": "u1", "title": "Eins", "lessons": ["a", "c"] },
+    { "id": "u2", "title": "Zwei", "lessons": [] }
+  ]
+}

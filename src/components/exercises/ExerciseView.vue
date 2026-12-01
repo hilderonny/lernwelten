@@ -77,8 +77,9 @@ const usedRights = computed(() => new Set(Object.values(matchSel.value)))
 </script>
 
 <template>
-  <div class="exercise">
+  <div class="exercise" :class="{ 'fmt-code': ex.format === 'code' }">
     <p class="prompt">{{ ex.type === 'truefalse' ? 'Stimmt das?' : ex.prompt }}</p>
+    <pre v-if="ex.code" class="code-block"><code>{{ ex.code }}</code></pre>
 
     <template v-if="ex.type === 'choice'">
       <button v-for="(o, i) in ex.options" :key="i" class="option" :class="{ sel: picked === i }" @click="choose(i)">{{ o }}</button>

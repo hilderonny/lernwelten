@@ -13,7 +13,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises'
 import { existsSync } from 'node:fs'
 import { parseArgs } from 'node:util'
 import { join } from 'node:path'
-import { Lesson, EXERCISE_TYPES } from '../src/content/schema.js'
+import { Lesson, Outline, EXERCISE_TYPES } from '../src/content/schema.js'
 
 const { values: args } = parseArgs({
   options: {
@@ -47,12 +47,23 @@ Follow this content guide exactly:
 
 ${guide}`
 
+// Optional curriculum context: the whole outline plus this lesson's entry.
+const outlinePath = join(worldDir, 'outline.json')
+let outlineContext = ''
+if (existsSync(outlinePath)) {
+  const outline = Outline.parse(JSON.parse(await readFile(outlinePath, 'utf8')))
+  const entry = outline.units.flatMap((u) => u.lessons).find((l) => l.id === args.id)
+  outlineContext = `\n\nWorld outline (curriculum; only use concepts from this lesson or earlier ones):
+${JSON.stringify(outline, null, 2)}`
+  if (entry) outlineContext += `\n\nThis lesson's outline entry — cover all goals:\n${JSON.stringify(entry, null, 2)}`
+}
+
 const user = `World: "${world.title}" (${world.category}) — ${world.description}
 Lesson id: "${args.id}"
 Topic: ${args.topic}
 Target age: ${minAge}-${maxAge}
 Number of exercises: ${args.exercises}
-Set "audience" to {"minAge": ${minAge}, "maxAge": ${maxAge}}.`
+Set "audience" to {"minAge": ${minAge}, "maxAge": ${maxAge}}.${outlineContext}`
 
 const client = new Anthropic()
 const response = await client.beta.messages.parse({

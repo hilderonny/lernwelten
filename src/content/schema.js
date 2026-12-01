@@ -5,6 +5,8 @@ import { z } from 'zod'
 const base = {
   id: z.string().describe('Unique id within the lesson, e.g. "e1"'),
   explanation: z.string().describe('Short explanation shown after answering'),
+  code: z.string().optional().describe('Code snippet shown as a code block below the prompt'),
+  format: z.enum(['text', 'code']).optional().describe('"code" renders answer elements (options, gap text and chips, order and match items) in monospace; default "text"'),
 }
 
 export const ChoiceExercise = z.object({
@@ -101,4 +103,20 @@ export const World = z.object({
     title: z.string(),
     lessons: z.array(z.string()).describe('Lesson ids in path order'),
   })),
+})
+
+// Curriculum of a world (outline.json). Not loaded by the app at runtime,
+// only by the content checker, the generator and the dev review page.
+export const Outline = z.object({
+  worldId: z.string(),
+  units: z.array(z.object({
+    id: z.string(),
+    title: z.string(),
+    lessons: z.array(z.object({
+      id: z.string(),
+      title: z.string(),
+      topic: z.string().describe('One sentence: what the lesson covers'),
+      goals: z.array(z.string()).min(1).describe('Checkable "Du kannst …" statements'),
+    })),
+  })).min(1),
 })
