@@ -5,7 +5,13 @@
 |---|---|---|
 | M1 Scaffold: app shell, schemas, lesson player, avatar, save export/import, generator, tests | ✔ | (built before plans existed; decisions below) |
 
-Roadmap: to be agreed, see `plans/`.
+| M2 Content pipeline + start worlds (Python, Latin, History, AI basics; age 12) | planned | `plans/M2-inhalte.md` |
+| M3 Pixel-art look + world map (whole UI, avatar and items as pixel art) | open | |
+| M4 Practice & review (mistake pool, spaced repetition light) | open | |
+| M5 Rewards: currency (anti-farming), shop for cosmetics, achievements, level-up | open | |
+| M6 Media exercises (pixel illustrations, speech synthesis for listening) | open | |
+| M7 Release polish (install/update UX, a11y, save migrations) — deployed to GitHub Pages from M2 on | open | |
+| later | Run real code in the browser, runtime AI with own key, QR save transfer | |
 
 ## Modules
 

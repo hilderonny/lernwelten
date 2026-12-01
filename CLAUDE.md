@@ -27,6 +27,9 @@ npm run generate -- --world <id> --id <lessonId> --topic "<topic>" [--age 10-12]
 - **Content:** `src/content/worlds/<worldId>/world.json` + `lessons/<lessonId>.json`; folder/file name = id. Content rules in `docs/content-guide.md` (also the generator's instructions). Never ship an API key or call the Claude API from `src/`.
 - **Avatar:** layered SVG in a 100×100 viewBox (`src/components/AvatarFigure.vue`); items in `src/content/items.js`, unlocked by level/achievement only (cosmetic, never purchasable).
 - **Theming:** a world sets `--primary`/`--accent`/background via its `theme`; global tokens in `src/style.css` (light + dark). Status is never shown by colour alone (icon or text too).
+- **Look:** pixel art (from M3): pixel font, hard edges, no blur/gradients on game elements, sprites with `image-rendering: pixelated` / SVG `shape-rendering="crispEdges"`.
+- **Currency (from M5):** earned only by learning, spent only on cosmetics, never farmable by replaying easy content.
+- **Hosting:** GitHub Pages (static, hash routing, relative `base`).
 - **Accessibility/mobile:** works at 360 px width, touch targets ≥ 44 px, buttons have text or `aria-label`.
 
 ## Orientation
@@ -36,5 +39,5 @@ For the current state or how something works, read **`docs/architecture.md` firs
 Features are planned in discussion and written to `plans/Mx-<name>.md` (template: `plans/README.md`). A fresh session implements a plan with "Setze `plans/Mx-….md` um" without further questions. At the end of a milestone: tests + validate + build green, docs updated, status below and "Progress" in `docs/architecture.md` updated.
 
 ## Status / milestones
-M1 Scaffold ✔ (see `docs/architecture.md` → Progress for the roadmap).
+M1 Scaffold ✔ · next: M2 content pipeline + start worlds (`plans/M2-inhalte.md`) (see `docs/architecture.md` → Progress for the roadmap).
 Do not build: accounts/login, backend/cloud sync, payments/ads, push notifications, multiplayer, running real code in the browser (for now).

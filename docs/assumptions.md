@@ -15,3 +15,7 @@ Numbered, append-only. Each row states what was assumed and why. Reference by nu
 | 9 | UI uses informal "du". | Target groups include children; tone of a game. |
 | 10 | AI content is generated at build time and reviewed by a human before commit. | Quality and safety; no key in the app. |
 | 11 | Avatar items are unlocked by level only (no currency for now). | No shop mechanics; a currency would be a separate decision. |
+| 12 | Visual style is **pixel art** (UI, avatar, items, world maps). Introduced in M3; until then new UI uses design tokens only. | Owner decision. |
+| 13 | Start worlds: Python, Latin, History, AI basics, recommended age 12 (range 11–14). | Owner decision. |
+| 14 | There will be an in-game currency, earned only by learning, spent only on cosmetics. It must not be farmable by replaying the easiest content (diminishing returns). Rules are fixed in M5. | Owner decision; supersedes the "level only" part of #11 from M5 on. |
+| 15 | Hosting on GitHub Pages via GitHub Actions. | Owner decision. |
