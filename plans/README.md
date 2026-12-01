@@ -1,44 +1,44 @@
-# Pläne
+# Plans
 
-Jeder Meilenstein bekommt eine Datei `Mx-<kurzname>.md`. Sie entsteht aus einer Diskussion und ist so geschrieben, dass eine **neue Claude-Code-Sitzung** sie ohne Rückfragen umsetzen kann:
+Each milestone gets a file `Mx-<short-name>.md`. Plans come out of discussions with the owner and are written (in English) so that a **fresh Claude Code session** can implement them without follow-up questions. The owner starts it with:
 
-> „Setze `plans/Mx-<kurzname>.md` um.“
+> "Setze `plans/Mx-<short-name>.md` um."
 
-Entscheidungen im Plan sind verbindlich und werden bei der Umsetzung nicht neu verhandelt. Fehlt etwas, trifft die Sitzung eine Annahme und trägt sie in `docs/assumptions.md` ein.
+Decisions in a plan are binding and are not renegotiated during implementation. If something is missing, the session makes an assumption and records it in `docs/assumptions.md`.
 
-## Vorlage
+## Template
 
 ```markdown
-# Mx: <Titel>
+# Mx: <title>
 
-> Anleitung: Neue Sitzung starten, „Setze `plans/Mx-….md` um“. Entscheidungen in Abschnitt 1 sind getroffen.
+> How to run: fresh session, "Setze `plans/Mx-….md` um". Decisions in section 1 are final.
 
-## 0. Zuerst lesen
-1. `CLAUDE.md`, `docs/architecture.md`, `docs/assumptions.md` (nächste freie Nummer), `docs/content-guide.md` (bei Inhalten).
-2. Betroffene Dateien: …
-3. Ausgangslage: `git status` sauber, `npm test`, `npm run validate`, `npm run build` grün; Anzahl Tests notieren.
+## 0. Read first
+1. `CLAUDE.md`, `docs/architecture.md`, `docs/assumptions.md` (next free number), `docs/content-guide.md` (if content is involved).
+2. Affected files: …
+3. Baseline: `git status` clean; `npm test`, `npm run validate`, `npm run build` green; note the test count.
 
-## 1. Entscheidungen (verbindlich)
-| Thema | Entscheidung |
+## 1. Decisions (binding)
+| Topic | Decision |
 |---|---|
 
-## 2. Zielbild
-Was der Spieler danach sieht/kann. Datenformen (Schema-Änderungen), Regeln.
+## 2. Target state
+What the player sees/can do afterwards. Data shapes (schema changes), rules.
 
-## 3. Schritte
+## 3. Steps
 1. …
 
 ## 4. Tests
-Neue/angepasste Tests, Regel-Erinnerungen.
+New/changed tests, wiring guards.
 
-## 5. Doku
-`docs/architecture.md` (Module, Fortschritt, Entscheidungen Mx), `docs/assumptions.md`, `CLAUDE.md` (Konventionen, Status), ggf. `docs/content-guide.md`.
+## 5. Docs
+`docs/architecture.md` (modules, progress, decisions Mx), `docs/assumptions.md`, `CLAUDE.md` (conventions, status), `docs/content-guide.md` / `docs/inhalte-erstellen.md` if affected.
 
-## 6. Abnahme
-- [ ] `npm test`, `npm run validate`, `npm run build` grün
-- [ ] Im Browser auf Handybreite (390 px) geprüft
-- [ ] Doku im selben Commit aktualisiert
+## 6. Acceptance
+- [ ] `npm test`, `npm run validate`, `npm run build` green
+- [ ] Checked in the browser at phone width (390 px)
+- [ ] Docs updated in the same commit
 
-## 7. Nicht bauen
+## 7. Do not build
 …
 ```

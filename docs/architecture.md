@@ -5,7 +5,7 @@
 |---|---|---|
 | M1 Scaffold: app shell, schemas, lesson player, avatar, save export/import, generator, tests | ✔ | (built before plans existed; decisions below) |
 
-| M2 Content tooling: outline, code exercises, review page, authoring skills, deployment | planned | `plans/M2-inhalte.md` |
+| M2 Content tooling: outline, code exercises, review page, authoring skills, deployment | planned | `plans/M2-content-tooling.md` |
 | — Start worlds Python, Latin, History, AI basics (age 12), created via skills after M2 | open | `docs/inhalte-erstellen.md` |
 | M3 Pixel-art look + world map (whole UI, avatar and items as pixel art) | open | |
 | M4 Practice & review (mistake pool, spaced repetition light) | open | |
