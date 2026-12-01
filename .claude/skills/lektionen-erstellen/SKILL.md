@@ -19,9 +19,10 @@ Goal: complete, correct, validated lesson JSON files for an approved outline.
 
 ## 3. Write each lesson
 `src/content/worlds/<world>/lessons/<lessonId>.json`, following the content guide exactly:
-- `id` = file name, `title` from the outline, `intro` teaches the core idea, `audience` from the world unless the outline says otherwise.
-- 6–10 exercises covering **all goals** of the outline entry, rising difficulty, at least 4 different types, never the same type more than twice in a row.
-- Only use concepts introduced in this lesson or earlier lessons.
+- `id` = file name, `title` from the outline, `intro` = one sentence „Du lernst, …", `audience` from the world unless the outline says otherwise.
+- `steps`: **teach first, then test.** Start with a learn card (`type: "learn"`, ids `l1`, `l2`, …), follow each card with the 1–3 exercises that check it, then the next card. 3–5 learn cards, end with an exercise, never more than 4 exercises in a row (see "Learn cards" in the content guide).
+- 6–10 exercises (ids `e1`, `e2`, …) covering **all goals** of the outline entry, rising difficulty, at least 4 different types, never the same type more than twice in a row.
+- **Coverage check before saving:** for every exercise, name the learn card (this lesson) or earlier lesson that taught what it asks. If there is none, add it to a card or change the exercise. A learner who reads only the cards must be able to answer everything.
 - Every exercise has a teaching `explanation`. Put code snippets in `code` (`\n` line breaks, spaces for indentation) and set `format: "code"` whenever answers are code or program output (see "Code in exercises" in the content guide). In a code `gap`, the code with `___` goes into `text`.
 - Double-check every answer yourself: for code, trace the output exactly; for languages, check grammar and all accepted variants; for facts, only use well-established knowledge.
 
@@ -30,7 +31,7 @@ Goal: complete, correct, validated lesson JSON files for an approved outline.
 - `npm run validate` and `npm test` must be green. Fix and repeat.
 
 ## 5. Report
-For each lesson: title, number and types of exercises, anything uncertain (facts you were not fully sure about, ambiguous answers). Point the owner to the review page: `npm run dev`, then `http://localhost:5173/#/review?world=<world>` (dev server only; shows all exercises with solution, explanation and checker warnings).
+For each lesson: title, number of learn cards, number and types of exercises, anything uncertain (facts you were not fully sure about, ambiguous answers). Point the owner to the review page: `npm run dev`, then `http://localhost:5173/#/review?world=<world>` (dev server only; shows all exercises with solution, explanation and checker warnings).
 
 ## 6. Finish
 Commit (`content: <world> lessons <ids>`), push to the working branch. Apply review feedback in the same session if the owner gives it.

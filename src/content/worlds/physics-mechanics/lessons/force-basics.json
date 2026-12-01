@@ -1,11 +1,18 @@
 {
   "id": "force-basics",
   "title": "Was ist eine Kraft?",
-  "intro": "Eine Kraft kann einen Körper bewegen, bremsen oder verformen.",
-  "exercises": [
-    { "id": "e1", "type": "choice", "prompt": "In welcher Einheit misst man Kraft?", "options": ["Newton", "Joule", "Watt"], "answer": 0, "explanation": "Kraft wird in Newton (N) gemessen." },
-    { "id": "e2", "type": "truefalse", "statement": "Die Gewichtskraft zieht Körper zum Erdmittelpunkt.", "answer": true, "explanation": "Die Erde zieht alle Massen an." },
-    { "id": "e3", "type": "multi", "prompt": "Was kann eine Kraft bewirken?", "options": ["Bewegung ändern", "Körper verformen", "Farbe ändern"], "answers": [0, 1], "explanation": "Kräfte ändern Bewegung oder Form." },
-    { "id": "e4", "type": "input", "prompt": "Mit welchem Gerät misst man Kräfte? (Federkraft...)", "answers": ["Federkraftmesser", "Kraftmesser"], "explanation": "Ein Federkraftmesser zeigt die Kraft über die Dehnung einer Feder." }
+  "intro": "Du lernst, was Kräfte bewirken, wie man sie misst und was die Gewichtskraft ist.",
+  "steps": [
+    { "id": "l1", "type": "learn", "title": "Was Kräfte bewirken", "text": "Kräfte kannst du nicht sehen, aber ihre Wirkung. Eine Kraft kann einen Körper in Bewegung setzen, ihn bremsen, seine Richtung ändern oder ihn verformen.\n\nBeispiel: Ein Fußball fliegt los, wenn du ihn trittst. Eine Knetkugel wird platt, wenn du darauf drückst.", "tip": "Kräfte ändern die Bewegung oder die Form eines Körpers." },
+    { "id": "e5", "type": "choice", "prompt": "Ein rollender Ball wird mit dem Fuß gestoppt. Was hat die Kraft des Fußes bewirkt?", "options": ["Sie hat den Ball gebremst.", "Sie hat den Ball leichter gemacht.", "Sie hat den Ball wärmer gemacht."], "answer": 0, "explanation": "Der Ball wird langsamer, bis er stillsteht: Die Kraft hat seine Bewegung geändert." },
+    { "id": "e3", "type": "multi", "prompt": "Was kann eine Kraft bewirken? Mehrere Antworten sind richtig.", "options": ["Bewegung ändern", "Körper verformen", "Farbe ändern", "Richtung ändern"], "answers": [0, 1, 3], "explanation": "Kräfte ändern die Bewegung (auch ihre Richtung) oder die Form eines Körpers, aber nicht seine Farbe." },
+    { "id": "l2", "type": "learn", "title": "Die Einheit Newton", "text": "Kräfte kann man messen. Die Einheit der Kraft heißt Newton, abgekürzt N. Sie ist nach dem Physiker Isaac Newton benannt.\n\nZum Vergleich: Eine Tafel Schokolade mit 100 g wird von der Erde mit ungefähr 1 N angezogen.", "tip": "Kraft misst man in Newton (N)." },
+    { "id": "e1", "type": "choice", "prompt": "In welcher Einheit misst man Kraft?", "options": ["Newton", "Joule", "Watt"], "answer": 0, "explanation": "Kraft wird in Newton (N) gemessen. Joule und Watt sind Einheiten für Energie und Leistung." },
+    { "id": "l3", "type": "learn", "title": "Die Gewichtskraft", "text": "Die Erde zieht alle Körper an. Diese Kraft heißt Gewichtskraft. Sie zeigt immer nach unten, also zum Erdmittelpunkt.\n\nDeshalb fällt ein Apfel vom Baum nach unten und nicht zur Seite.", "tip": "Die Gewichtskraft zieht Körper zum Erdmittelpunkt." },
+    { "id": "e2", "type": "truefalse", "statement": "Die Gewichtskraft zieht Körper zum Erdmittelpunkt.", "answer": true, "explanation": "Die Erde zieht alle Körper an, deshalb fallen Dinge nach unten." },
+    { "id": "e6", "type": "input", "prompt": "Wie heißt die Kraft, mit der die Erde einen Körper anzieht? (ein Wort)", "answers": ["Gewichtskraft", "Schwerkraft"], "explanation": "Die Anziehung der Erde auf einen Körper nennt man Gewichtskraft." },
+    { "id": "l4", "type": "learn", "title": "Kräfte messen", "text": "Mit einem Federkraftmesser misst du Kräfte. Darin steckt eine Feder: Je größer die Kraft, desto weiter wird die Feder gedehnt. An einer Skala liest du die Kraft in Newton ab.", "tip": "Federkraftmesser: größere Kraft = längere Feder." },
+    { "id": "e4", "type": "input", "prompt": "Mit welchem Gerät misst man Kräfte? (ein Wort)", "answers": ["Federkraftmesser", "Kraftmesser"], "explanation": "Ein Federkraftmesser zeigt die Kraft über die Dehnung einer Feder." },
+    { "id": "e7", "type": "truefalse", "statement": "Je größer die Kraft, desto weniger wird die Feder im Kraftmesser gedehnt.", "answer": false, "explanation": "Umgekehrt: Eine größere Kraft dehnt die Feder weiter." }
   ]
 }

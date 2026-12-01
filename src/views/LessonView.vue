@@ -1,13 +1,16 @@
-<!-- Plays a lesson: hearts are lesson-local, wrong answers are re-queued,
-     a run of correct answers restores a heart. No timers, no paywalls. -->
+<!-- Plays a lesson: learn cards teach, exercises test. Hearts are lesson-local,
+     wrong answers are re-queued, a run of correct answers restores a heart.
+     No timers, no paywalls. -->
 <script setup>
 import { ref, computed, onMounted } from 'vue'
 import { useRouter } from 'vue-router'
 import { loadLesson, getWorld } from '../content/index.js'
+import { exercisesOf } from '../content/schema.js'
 import { useGameStore } from '../stores/game.js'
 import { grade, solutionText } from '../lib/grade.js'
 import { MAX_HEARTS, HEART_REGEN_STREAK } from '../lib/progression.js'
 import ExerciseView from '../components/exercises/ExerciseView.vue'
+import LearnCard from '../components/LearnCard.vue'
 
 const props = defineProps({ worldId: String, lessonId: String })
 const router = useRouter()
@@ -31,7 +34,7 @@ const progress = computed(() => (total.value ? solved.value / total.value : 0))
 
 async function start() {
   lesson.value ??= await loadLesson(props.worldId, props.lessonId)
-  queue.value = [...lesson.value.exercises]
+  queue.value = [...lesson.value.steps]
   total.value = queue.value.length
   solved.value = 0; hearts.value = MAX_HEARTS; run.value = 0; mistakes.value = 0
   xpGained.value = 0; feedback.value = null; response.value = null
@@ -52,6 +55,21 @@ function check() {
   feedback.value = { correct, solution: solutionText(ex), explanation: ex.explanation }
 }
 
+// Learn cards are passed once; they are never re-queued and cost nothing.
+function advance() {
+  queue.value.shift()
+  solved.value++
+  if (!queue.value.length) finish()
+}
+
+function finish() {
+  xpGained.value = game.finishLesson(props.worldId, props.lessonId, {
+    exercises: exercisesOf(lesson.value).length,
+    mistakes: mistakes.value,
+  })
+  state.value = 'done'
+}
+
 function next() {
   const ex = queue.value.shift()
   if (feedback.value.correct) solved.value++
@@ -59,13 +77,7 @@ function next() {
   feedback.value = null
   response.value = null
   if (hearts.value <= 0) { state.value = 'failed'; return }
-  if (!queue.value.length) {
-    xpGained.value = game.finishLesson(props.worldId, props.lessonId, {
-      exercises: lesson.value.exercises.length,
-      mistakes: mistakes.value,
-    })
-    state.value = 'done'
-  }
+  if (!queue.value.length) finish()
 }
 
 onMounted(async () => { lesson.value = await loadLesson(props.worldId, props.lessonId) })
@@ -83,6 +95,11 @@ onMounted(async () => { lesson.value = await loadLesson(props.worldId, props.les
       <h1>{{ lesson.title }}</h1>
       <p>{{ lesson.intro }}</p>
       <button class="primary" @click="start">Los geht's</button>
+    </section>
+
+    <section v-else-if="state === 'play' && current?.type === 'learn'" class="card">
+      <LearnCard :step="current" />
+      <button class="primary" @click="advance">Verstanden</button>
     </section>
 
     <section v-else-if="state === 'play' && current" class="card">

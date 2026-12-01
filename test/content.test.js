@@ -59,6 +59,21 @@ describe('code in exercises', () => {
   })
 })
 
+describe('learn cards', () => {
+  it('are played by LessonView and shown by the review page', () => {
+    expect(src('src/views/LessonView.vue')).toContain("current?.type === 'learn'")
+    expect(src('src/views/LessonView.vue')).toContain('<LearnCard')
+    expect(src('src/views/ReviewView.vue')).toContain('<LearnCard')
+  })
+  it('are not counted as exercises', async () => {
+    const { exercisesOf } = await import('../src/content/schema.js')
+    expect(exercisesOf({ steps: [{ type: 'learn' }, { type: 'choice' }] })).toHaveLength(1)
+  })
+  it('LearnCard renders content without v-html', () => {
+    expect(src('src/components/LearnCard.vue')).not.toContain('v-html')
+  })
+})
+
 describe('review page', () => {
   it('route is registered only on the dev server', () => {
     const main = src('src/main.js')

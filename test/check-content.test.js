@@ -52,3 +52,33 @@ describe('checkContent with outline', () => {
     expect((await problemsOf(root)).length).toBeGreaterThan(0)
   })
 })
+
+describe('checkContent lesson steps', () => {
+  const steps = (fn) => variant(({ edit }) => edit('lessons/a.json', (l) => fn(l.steps)))
+
+  it('rejects a lesson that does not start with a learn card', async () => {
+    const root = steps((s) => s.push(s.shift()))
+    expect((await problemsOf(root)).join()).toMatch(/first step must be a learn card/)
+  })
+
+  it('rejects a lesson with fewer than 2 learn cards', async () => {
+    const root = steps((s) => s.splice(s.findIndex((x) => x.id === 'l2'), 1))
+    expect((await problemsOf(root)).join()).toMatch(/at least 2 learn cards/)
+  })
+
+  it('rejects too many exercises without a learn card', async () => {
+    const root = steps((s) => {
+      s.splice(s.findIndex((x) => x.id === 'l2'), 1)
+      s.push({ id: 'l2', type: 'learn', text: 'x' }, { id: 'e9', type: 'truefalse', statement: 's', answer: true, explanation: 'x' })
+      s.splice(4, 0, { id: 'e8', type: 'truefalse', statement: 's', answer: true, explanation: 'x' })
+    })
+    expect((await problemsOf(root)).join()).toMatch(/more than 4 exercises without a learn card/)
+  })
+
+  it('rejects a lesson ending with a learn card and duplicate step ids', async () => {
+    const root = steps((s) => s.push({ id: 'l1', type: 'learn', text: 'x' }))
+    const p = (await problemsOf(root)).join()
+    expect(p).toMatch(/last step must be an exercise/)
+    expect(p).toMatch(/duplicate step ids/)
+  })
+})

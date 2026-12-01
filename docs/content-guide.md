@@ -9,6 +9,7 @@ so changes here directly change generated content. Change deliberately.
 - Friendly, encouraging, never condescending. No sarcasm, no pressure ("schnell!", "nur noch heute").
 - Match vocabulary and sentence length to the target age. Under 12: short sentences, everyday examples.
 - Technical terms are introduced before they are tested.
+- **Teach before you test:** every fact, term or rule an exercise asks for must have been taught on a learn card of this lesson or in an earlier lesson. Explanations after answering only deepen; they never introduce what is tested.
 
 ## Accuracy
 - Only well-established facts. No contested claims, no edge cases presented as rules.
@@ -17,10 +18,17 @@ so changes here directly change generated content. Change deliberately.
 - Programming content: code snippets must be valid for the stated language/version.
 
 ## Lesson structure
-- One lesson = one focused topic, 6–10 exercises, playable in about 3–5 minutes.
-- `intro`: 1–3 sentences that teach the core idea before the first exercise.
+- One lesson = one focused topic, 3–5 learn cards and 6–10 exercises, playable in about 5–8 minutes.
+- `intro`: one sentence on the start screen saying what the learner will learn („Du lernst, …"). It teaches nothing; teaching happens on learn cards.
+- `steps` interleave **learn cards** and exercises: teach one idea on a card, then test it with 1–3 exercises, then the next card. The lesson starts with a learn card and ends with an exercise; at most 4 exercises in a row.
 - Difficulty rises gradually: recognise → recall → apply.
 - Mix at least 4 different exercise types per lesson. Don't use the same type more than twice in a row.
+
+### Learn cards (`type: "learn"`)
+- `title`: short heading. `text`: 2–5 short sentences (max. 600 characters) explaining **one** idea with an everyday example; a blank line (`\n\n`) starts a new paragraph, `` `backticks` `` mark inline code.
+- `code` (optional): an example snippet shown below the text — show what you explain.
+- `tip` (optional): the one key fact as a „Merke"-sentence; this is what the following exercises check.
+- Cards are read once, are not graded and cost no hearts. Write them for someone who has never heard of the topic.
 - Every exercise has an `explanation` (1–2 sentences) that teaches *why*, not just repeats the answer.
 
 ## Exercise type rules

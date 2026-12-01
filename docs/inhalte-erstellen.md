@@ -50,7 +50,7 @@ Varianten:
 | `/lektionen-erstellen python print-basics variables` | nur diese Lektionen |
 | `/lektionen-erstellen python variables – bitte neu schreiben, zu schwer` | vorhandene Lektion überschreiben |
 
-Die Sitzung schreibt die Dateien, prüft sie automatisch (`npm run validate`, `npm test`), korrigiert Fehler und nennt dir am Ende Stellen, bei denen sie unsicher war.
+Jede Lektion wechselt zwischen **Lernkarten** (erklären eine Idee, oft mit Beispiel und „Merke“-Satz) und Aufgaben, die genau das abfragen. Die Sitzung schreibt die Dateien, prüft sie automatisch (`npm run validate`, `npm test`), korrigiert Fehler und nennt dir am Ende Stellen, bei denen sie unsicher war.
 
 ## 3. Prüfen
 
@@ -62,7 +62,7 @@ npm install
 npm run dev
 ```
 
-Dann im Browser `http://localhost:5173/#/review?world=python` öffnen: Gliederung, alle Aufgaben mit Lösung und Erklärung auf einer Seite. Lektionen ohne Datei stehen dort als „fehlt noch“, Prüfwarnungen mit ⚠. Ohne `?world=…` siehst du alle Welten. Die Prüfseite gibt es nur im Entwicklungsserver, nicht in der veröffentlichten App. Zum Ausprobieren wie ein Spieler einfach die Welt normal öffnen.
+Dann im Browser `http://localhost:5173/#/review?world=python` öffnen: Gliederung, alle Lernkarten und Aufgaben mit Lösung und Erklärung auf einer Seite. Lektionen ohne Datei stehen dort als „fehlt noch“, Prüfwarnungen mit ⚠. Achte besonders darauf, dass jede Aufgabe vorher auf einer Lernkarte erklärt wurde. Ohne `?world=…` siehst du alle Welten. Die Prüfseite gibt es nur im Entwicklungsserver, nicht in der veröffentlichten App. Zum Ausprobieren wie ein Spieler einfach die Welt normal öffnen.
 
 Rückmeldungen gibst du in derselben Sitzung (oder einer neuen) ganz normal: „In `variables` ist Aufgabe e4 mehrdeutig“, „Lektion `loops` braucht mehr Beispiele“.
 

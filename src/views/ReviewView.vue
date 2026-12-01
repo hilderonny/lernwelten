@@ -1,11 +1,12 @@
-<!-- Dev-only content review: worlds → units → lessons → exercises with
+<!-- Dev-only content review: worlds → units → lessons → learn cards and exercises with
      solution, explanation and checker warnings. Filter: #/review?world=<id> -->
 <script setup>
 import { ref, computed, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import { worlds, hasLesson, lessonFileIds, loadLesson } from '../content/index.js'
 import { outlines } from '../content/outlines.dev.js'
-import { checkExercise, checkOutline } from '../content/checks.js'
+import { checkLesson, checkOutline } from '../content/checks.js'
+import LearnCard from '../components/LearnCard.vue'
 import { solutionText } from '../lib/grade.js'
 
 const route = useRoute()
@@ -75,8 +76,14 @@ watch(shown, async (list) => {
           </template>
           <template v-else-if="lessons[`${w.id}/${l.id}`]">
             <p><em>{{ lessons[`${w.id}/${l.id}`].lesson.intro }}</em></p>
+            <p v-for="m in checkLesson(lessons[`${w.id}/${l.id}`].lesson)" :key="m" class="warn-box">⚠ {{ m }}</p>
             <ol class="review-exercises">
-              <li v-for="ex in lessons[`${w.id}/${l.id}`].lesson.exercises" :key="ex.id" :class="{ 'fmt-code': ex.format === 'code' }">
+              <li v-for="ex in lessons[`${w.id}/${l.id}`].lesson.steps" :key="ex.id" :class="{ 'fmt-code': ex.format === 'code' }">
+                <template v-if="ex.type === 'learn'">
+                  <p><code>{{ ex.id }}</code> · Lernkarte</p>
+                  <LearnCard :step="ex" />
+                </template>
+                <template v-else>
                 <p><code>{{ ex.id }}</code> · {{ ex.type }}<template v-if="ex.format === 'code'"> · Code</template></p>
                 <p class="review-prompt">{{ ex.type === 'truefalse' ? ex.statement : ex.prompt }}</p>
                 <pre v-if="ex.code" class="code-block"><code>{{ ex.code }}</code></pre>
@@ -89,7 +96,7 @@ watch(shown, async (list) => {
                 <p v-if="ex.type === 'gap' && ex.distractors.length">Ablenker: <span class="answer">{{ ex.distractors.join(', ') }}</span></p>
                 <p><strong>Lösung:</strong> <span class="answer">{{ ex.type === 'input' ? ex.answers.join(' | ') : solutionText(ex) }}</span></p>
                 <p><strong>Erklärung:</strong> {{ ex.explanation }}</p>
-                <p v-for="m in checkExercise(ex)" :key="m" class="warn-box">⚠ {{ m }}</p>
+                </template>
               </li>
             </ol>
           </template>

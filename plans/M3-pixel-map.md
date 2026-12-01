@@ -34,7 +34,7 @@ The whole app looks like a coherent pixel-art game. Each world has its own walka
 
 ## 3. Steps
 1. **Pixel core:** `palette.js`, `schema.js` (Sprite), `raster.js`, `PixelSprite.vue`, fonts, base CSS (`style.css` rewritten: tokens from palette, pixel frames, no dark mode). Style guide route with palette/fonts.
-2. **UI sprites and components:** icons (heart, star, lock, check, flame, coin placeholder for M5, arrow), buttons, cards, bars. Restyle `App.vue`, `HomeView`, `LessonView`, `ExerciseView`, `ProfileView`, `ReviewView`.
+2. **UI sprites and components:** icons (heart, star, lock, check, flame, coin placeholder for M5, arrow), buttons, cards, bars. Restyle `App.vue`, `HomeView`, `LessonView`, `LearnCard`, `ExerciseView`, `ProfileView`, `ReviewView`.
 3. **Avatar:** layer sprites, `PixelAvatar.vue` (replaces `AvatarFigure.vue`), items in `items.js` reference sprite ids, profile editor (skin, hair style/colour, slots), save v2 + migration.
 4. **Biomes:** four tilesets + decorations + landmarks + node sprites; schema `theme.biome` (+ palette keys for `theme.primary`/`accent`, `theme.background` removed or derived from the biome — decide and document); update all `world.json` files and the `welt-gliedern` skill.
 5. **Map generator** with tests, then **map view** (canvas + node buttons + avatar walk + scroll to current + unlock animation), then **home previews**.
