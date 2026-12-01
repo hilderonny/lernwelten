@@ -25,7 +25,7 @@ npm run generate -- --world <worldId> --id <lessonId> --topic "<topic>" [--age 1
 - `docs/content-guide.md` – rules for lesson content (also the generator's instructions)
 - `docs/inhalte-erstellen.md` – how to have worlds and lessons created (German)
 - `.claude/skills/` – authoring skills `/welt-gliedern`, `/lektionen-erstellen`
-- `plans/` – milestone plans (German), one fresh session per plan
+- `plans/` – milestone plans (English), one fresh session per plan
 
 ## Structure
 ```
