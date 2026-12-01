@@ -40,14 +40,12 @@ if (existsSync(outPath) && !args.force) throw new Error(`${outPath} exists (use 
 
 const [minAge, maxAge] = (args.age ?? `${world.audience.minAge}-${world.audience.maxAge}`).split('-').map(Number)
 
+const guide = await readFile(new URL('../docs/content-guide.md', import.meta.url), 'utf8')
 const system = `You write short, game-like learning lessons for a mobile learning app.
-All learner-facing text must be in German (correct, natural, age-appropriate).
-Facts must be accurate; prefer well-established knowledge over edge cases.
-Every exercise needs a concise "explanation" that teaches why the answer is right.
-Vary the exercise types (${EXERCISE_TYPES.join(', ')}) and build difficulty gradually.
-Rules: for "gap", "text" contains exactly one "___" per entry in "answers";
-for "order", list "items" in the correct order (the app shuffles them);
-for "input", answers must be short (1-3 words) and list common spelling variants.`
+Available exercise types: ${EXERCISE_TYPES.join(', ')}.
+Follow this content guide exactly:
+
+${guide}`
 
 const user = `World: "${world.title}" (${world.category}) — ${world.description}
 Lesson id: "${args.id}"

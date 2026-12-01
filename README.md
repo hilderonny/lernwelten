@@ -12,10 +12,18 @@ Vue 3 · Vite · Pinia · Vue Router · vite-plugin-pwa · Zod
 npm install
 npm run dev        # dev server
 npm run build      # production build (dist/)
+npm test           # vitest
 npm run validate   # validate all content against the schemas
 npm run generate -- --world <worldId> --id <lessonId> --topic "<topic>" [--age 12-14] [--exercises 8] [--add-to <unitId>]
 ```
 `generate` needs `ANTHROPIC_API_KEY`. Always review generated lessons before committing.
+
+## Documentation
+- `CLAUDE.md` – conventions and workflow for Claude Code sessions
+- `docs/architecture.md` – modules, mechanisms, decisions, progress
+- `docs/assumptions.md` – numbered assumptions
+- `docs/content-guide.md` – rules for lesson content (also the generator's instructions)
+- `plans/` – milestone plans (German), one fresh session per plan
 
 ## Structure
 ```

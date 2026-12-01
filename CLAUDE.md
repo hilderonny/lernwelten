@@ -1,0 +1,40 @@
+# CLAUDE.md – Lernwelten
+
+## Goal
+Gamified learning PWA (similar mechanics to Duolingo-style coding apps, but our own content and look). Themed **worlds** cover programming, school subjects, languages, AI literacy and more. One local profile per device, no server. Content is generated with Claude **at build time** and shipped as static JSON.
+
+## Tech stack
+Vue 3 (`<script setup>`) · Vite · Pinia · Vue Router (hash history) · vite-plugin-pwa · Zod · Vitest · `@anthropic-ai/sdk` (scripts only, never in `src/`). Node ≥ 22.
+
+## Commands
+```
+npm install
+npm run dev        # dev server
+npm run build      # production build → dist/
+npm test           # vitest run
+npm run validate   # schema + cross-reference check of all content
+npm run generate -- --world <id> --id <lessonId> --topic "<topic>" [--age 10-12] [--exercises 8] [--add-to <unitId>]
+```
+`generate` needs `ANTHROPIC_API_KEY`. Generated lessons are reviewed by a human before committing.
+
+## Conventions
+- **Language:** UI German with informal **„du“**. Code, identifiers, comments, commits and `docs/` in English. Plans in `plans/` are German (they come from discussions with the owner).
+- **Schemas are the single source of truth** for content shape: `src/content/schema.js` (Zod), used by the app, the generator (structured output) and the validator. New field → schema first, then `docs/architecture.md`.
+- **Game rules only in `src/lib/progression.js`** (pure, deterministic, tested; "today" is injectable). Components never compute XP, levels, hearts or streaks themselves.
+- **Answer checking only in `src/lib/grade.js`.** New exercise type → schema + `ExerciseView.vue` + `grade.js` (`grade` and `solutionText`) + `docs/content-guide.md` + test sample in `test/grade.test.js`. `test/content.test.js` fails if a place is missing.
+- **Fairness rules (non-negotiable):** no artificial scarcity, no daily limits, no timers that block play, no purchases, no punishment for pausing. Hearts are lesson-local and refill by learning. Streaks forgive a missed day. Age ranges are **recommendations only, never locks**.
+- **Save game:** Pinia store `src/stores/game.js`, persisted in `localStorage`, validated with Zod on load and import. Changing the save shape → bump `SAVE_VERSION` and add a migration in the store (old saves must still load). Export/import via JSON file is the only device transfer.
+- **Content:** `src/content/worlds/<worldId>/world.json` + `lessons/<lessonId>.json`; folder/file name = id. Content rules in `docs/content-guide.md` (also the generator's instructions). Never ship an API key or call the Claude API from `src/`.
+- **Avatar:** layered SVG in a 100×100 viewBox (`src/components/AvatarFigure.vue`); items in `src/content/items.js`, unlocked by level/achievement only (cosmetic, never purchasable).
+- **Theming:** a world sets `--primary`/`--accent`/background via its `theme`; global tokens in `src/style.css` (light + dark). Status is never shown by colour alone (icon or text too).
+- **Accessibility/mobile:** works at 360 px width, touch targets ≥ 44 px, buttons have text or `aria-label`.
+
+## Orientation
+For the current state or how something works, read **`docs/architecture.md` first** (sections "Modules" and "Cross-cutting mechanisms"), then the code. Assumptions are numbered in `docs/assumptions.md` (append, never renumber). When fields, rules or modules change, update these docs **in the same commit**.
+
+## Workflow
+Features are planned in discussion and written to `plans/Mx-<name>.md` (template: `plans/README.md`). A fresh session implements a plan with "Setze `plans/Mx-….md` um" without further questions. At the end of a milestone: tests + validate + build green, docs updated, status below and "Progress" in `docs/architecture.md` updated.
+
+## Status / milestones
+M1 Scaffold ✔ (see `docs/architecture.md` → Progress for the roadmap).
+Do not build: accounts/login, backend/cloud sync, payments/ads, push notifications, multiplayer, running real code in the browser (for now).

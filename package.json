@@ -8,7 +8,9 @@
     "build": "vite build",
     "preview": "vite preview",
     "validate": "node scripts/validate-content.mjs",
-    "generate": "node scripts/generate-lesson.mjs"
+    "generate": "node scripts/generate-lesson.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "dependencies": {
     "pinia": "^4.1.0",
@@ -20,6 +22,7 @@
     "@anthropic-ai/sdk": "^1.15.0",
     "@vitejs/plugin-vue": "^6.0.11",
     "vite": "^8.4.0",
-    "vite-plugin-pwa": "^2.0.0"
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
   }
 }
