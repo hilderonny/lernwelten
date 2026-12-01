@@ -1,10 +1,10 @@
 :root {
   --bg: #f8fafc; --fg: #0f172a; --muted: #64748b; --card: #fff; --border: #e2e8f0;
-  --primary: #4f46e5; --accent: #f59e0b; --ok: #16a34a; --bad: #dc2626;
+  --primary: #4f46e5; --accent: #f59e0b; --ok: #16a34a; --bad: #dc2626; --code-bg: #f1f5f9; --code-fg: #0f172a;
   font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; color: var(--fg);
 }
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #0f172a; --fg: #e2e8f0; --muted: #94a3b8; --card: #1e293b; --border: #334155; }
+  :root { --bg: #0f172a; --fg: #e2e8f0; --muted: #94a3b8; --card: #1e293b; --border: #334155; --code-bg: #020617; --code-fg: #e2e8f0; }
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); min-height: 100dvh; }
@@ -66,6 +66,13 @@ button:disabled { opacity: .5; cursor: default; }
 .bank { display: flex; flex-wrap: wrap; padding-top: .5rem; border-top: 1px solid var(--border); }
 .order-list { min-height: 2rem; }
 .match { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+/* Code in exercises: the block scrolls inside itself, the page never does. */
+.exercise { min-width: 0; }
+.code-block { margin: .5rem 0 1rem; padding: .75rem; background: var(--code-bg); color: var(--code-fg); border: 1px solid var(--border);
+  border-radius: 10px; overflow-x: auto; max-width: 100%; font-size: .95rem; line-height: 1.45; }
+.code-block, .fmt-code .option, .fmt-code .chip, .fmt-code .gap-text, .fmt-code .statement, .fmt-code .text-input, .mono {
+  font-family: ui-monospace, 'Cascadia Mono', 'Consolas', 'Liberation Mono', monospace; }
+.fmt-code .gap-text, .fmt-code .chip, .fmt-code .option { white-space: pre-wrap; }
 .feedback { margin-top: 1rem; padding: 1rem; border-radius: 12px; }
 .feedback.ok { background: color-mix(in srgb, var(--ok) 15%, var(--card)); }
 .feedback.bad { background: color-mix(in srgb, var(--bad) 15%, var(--card)); }
@@ -75,3 +82,14 @@ button:disabled { opacity: .5; cursor: default; }
 .swatch { width: 36px; height: 36px; border-radius: 50%; padding: 0; }
 .swatch.sel, .item.sel { border-color: var(--primary); border-width: 3px; }
 .item { padding: .4rem .8rem; }
+
+/* Dev review page */
+.review nav .button { min-height: 44px; display: inline-flex; align-items: center; }
+.review nav .sel { border-color: var(--primary); }
+.review-lesson { border-top: 1px solid var(--border); padding: .5rem 0; }
+.review-lesson summary { cursor: pointer; min-height: 44px; display: list-item; padding-top: .6rem; }
+.review-exercises > li { margin: .75rem 0; padding-bottom: .5rem; border-bottom: 1px dashed var(--border); min-width: 0; }
+.review-prompt { font-weight: 600; }
+.status { margin-left: .5rem; color: var(--muted); }
+.warn-box { background: color-mix(in srgb, var(--accent) 20%, var(--card)); border-radius: 10px; padding: .5rem .8rem; list-style: none; overflow-wrap: anywhere; }
+.fmt-code .answer, .fmt-code .gap-text { font-family: ui-monospace, 'Cascadia Mono', 'Consolas', 'Liberation Mono', monospace; white-space: pre-wrap; }

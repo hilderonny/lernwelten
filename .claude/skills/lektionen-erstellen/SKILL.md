@@ -22,15 +22,15 @@ Goal: complete, correct, validated lesson JSON files for an approved outline.
 - `id` = file name, `title` from the outline, `intro` teaches the core idea, `audience` from the world unless the outline says otherwise.
 - 6–10 exercises covering **all goals** of the outline entry, rising difficulty, at least 4 different types, never the same type more than twice in a row.
 - Only use concepts introduced in this lesson or earlier lessons.
-- Every exercise has a teaching `explanation`. Use `code`/`format: "code"` for any code.
+- Every exercise has a teaching `explanation`. Put code snippets in `code` (`\n` line breaks, spaces for indentation) and set `format: "code"` whenever answers are code or program output (see "Code in exercises" in the content guide). In a code `gap`, the code with `___` goes into `text`.
 - Double-check every answer yourself: for code, trace the output exactly; for languages, check grammar and all accepted variants; for facts, only use well-established knowledge.
 
 ## 4. Register and check
-- Add the new lesson ids to the matching unit in `world.json` in outline order (only lessons whose file exists).
+- Add the new lesson ids to the matching unit in `world.json` in outline order (only lessons whose file exists). The validator rejects wrong order, lessons from another unit, listed lessons without file and lesson files without outline entry.
 - `npm run validate` and `npm test` must be green. Fix and repeat.
 
 ## 5. Report
-For each lesson: title, number and types of exercises, anything uncertain (facts you were not fully sure about, ambiguous answers). Point the owner to the review page: `npm run dev`, then `#/review?world=<world>`.
+For each lesson: title, number and types of exercises, anything uncertain (facts you were not fully sure about, ambiguous answers). Point the owner to the review page: `npm run dev`, then `http://localhost:5173/#/review?world=<world>` (dev server only; shows all exercises with solution, explanation and checker warnings).
 
 ## 6. Finish
 Commit (`content: <world> lessons <ids>`), push to the working branch. Apply review feedback in the same session if the owner gives it.

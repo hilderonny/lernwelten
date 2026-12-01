@@ -16,6 +16,11 @@ const router = createRouter({
   ],
 })
 
+// Content review page for authors: dev server only, never in the production bundle.
+if (import.meta.env.DEV) {
+  router.addRoute({ path: '/review', component: () => import('./views/ReviewView.vue') })
+}
+
 const app = createApp(App).use(createPinia()).use(router)
 persistGameStore(useGameStore())
 app.mount('#app')

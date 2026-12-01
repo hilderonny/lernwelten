@@ -6,6 +6,7 @@
     { "id": "e1", "type": "gap", "prompt": "Vervollständige die Überschrift.", "text": "<___>Hallo</___>", "answers": ["h1", "/h1"], "distractors": ["p", "/p"], "explanation": "Das End-Tag hat einen Schrägstrich: </h1>." },
     { "id": "e2", "type": "choice", "prompt": "Welches Tag erzeugt einen Absatz?", "options": ["<p>", "<a>", "<img>"], "answer": 0, "explanation": "<p> steht für paragraph (Absatz)." },
     { "id": "e3", "type": "order", "prompt": "Bringe die Grundstruktur in die richtige Reihenfolge.", "items": ["<html>", "<head>", "</head>", "<body>", "</body>", "</html>"], "explanation": "head kommt vor body, beide stecken in html." },
-    { "id": "e4", "type": "truefalse", "statement": "<img> braucht kein End-Tag.", "answer": true, "explanation": "<img> ist ein leeres Element." }
+    { "id": "e4", "type": "truefalse", "statement": "<img> braucht kein End-Tag.", "answer": true, "explanation": "<img> ist ein leeres Element." },
+    { "id": "e5", "type": "choice", "prompt": "Welches Tag fehlt am Ende dieses Codes?", "code": "<ul>\n  <li>Apfel</li>\n  <li>Birne</li>\n___", "format": "code", "options": ["</ul>", "</li>", "<ul/>"], "answer": 0, "explanation": "Die Liste wurde mit <ul> geöffnet, also muss sie mit </ul> geschlossen werden." }
   ]
 }

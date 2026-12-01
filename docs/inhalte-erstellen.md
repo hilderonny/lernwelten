@@ -2,7 +2,7 @@
 
 Diese Anleitung richtet sich an dich als Owner (deshalb auf Deutsch). Alle Inhalte schreibt eine Claude-Code-Sitzung direkt ins Repository. Du brauchst keinen API-Key; es läuft über dein Claude-Abo.
 
-> Voraussetzung: Meilenstein M2 ist umgesetzt (Gliederungsdateien, Prüf-Vorschau, Skills).
+> Einmalig für die Veröffentlichung: Im GitHub-Repository unter **Settings → Pages → Source** „GitHub Actions“ auswählen.
 
 ## Überblick
 
@@ -62,13 +62,13 @@ npm install
 npm run dev
 ```
 
-Dann im Browser `http://localhost:5173/#/review?world=python` öffnen: Alle Aufgaben mit Lösung und Erklärung auf einer Seite. Zum Ausprobieren wie ein Spieler einfach die Welt normal öffnen.
+Dann im Browser `http://localhost:5173/#/review?world=python` öffnen: Gliederung, alle Aufgaben mit Lösung und Erklärung auf einer Seite. Lektionen ohne Datei stehen dort als „fehlt noch“, Prüfwarnungen mit ⚠. Ohne `?world=…` siehst du alle Welten. Die Prüfseite gibt es nur im Entwicklungsserver, nicht in der veröffentlichten App. Zum Ausprobieren wie ein Spieler einfach die Welt normal öffnen.
 
 Rückmeldungen gibst du in derselben Sitzung (oder einer neuen) ganz normal: „In `variables` ist Aufgabe e4 mehrdeutig“, „Lektion `loops` braucht mehr Beispiele“.
 
 ## 4. Veröffentlichen
 
-Wenn alles passt, den Arbeitsbranch nach `main` zusammenführen (Pull Request). GitHub Actions testet, baut und veröffentlicht auf GitHub Pages.
+Wenn alles passt, den Arbeitsbranch nach `main` zusammenführen (Pull Request). GitHub Actions (`.github/workflows/deploy.yml`) testet, prüft die Inhalte, baut und veröffentlicht auf GitHub Pages. Schlägt ein Schritt fehl, wird nichts veröffentlicht.
 
 ## Weitere Aufträge (ohne eigenen Skill)
 

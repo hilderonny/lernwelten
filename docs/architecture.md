@@ -4,8 +4,7 @@
 | Milestone | Status | Plan |
 |---|---|---|
 | M1 Scaffold: app shell, schemas, lesson player, avatar, save export/import, generator, tests | ✔ | (built before plans existed; decisions below) |
-
-| M2 Content tooling: outline, code exercises, review page, authoring skills, deployment | planned | `plans/M2-content-tooling.md` |
+| M2 Content tooling: outline, code exercises, review page, authoring skills, deployment | ✔ | `plans/M2-content-tooling.md` |
 | — Start worlds Python, Latin, History, AI basics (age 12), created via skills after M2 | open | `docs/inhalte-erstellen.md` |
 | M3 Pixel-art look + world map (whole UI, avatar and items as pixel art) | planned | `plans/M3-pixel-map.md` |
 | M4 Practice & review (mistake pool, spaced repetition light) | open | |
@@ -28,6 +27,7 @@
 - Hearts: start 5, wrong −1, every 5 correct in a row +1 (max 5). At 0 → `failed`, restart immediately.
 - Result: XP (first clear only) and stars (0 mistakes = 3, ≤ 2 = 2, else 1); best stars are kept on replay.
 - `ExerciseView` renders all types and emits `change(response | null)`; the player grades with `grade.js`.
+- Every type may carry `code` (rendered as `<pre><code>` below the prompt, scrolls horizontally inside itself, no highlighting) and `format: 'text' | 'code'` (`code` → class `fmt-code`, answer elements in monospace).
 
 ### Exercise types (`schema.js`, `grade.js`)
 | Type | Response shape | Correct when |
@@ -53,13 +53,20 @@
 - Shape: `{ version, profile, xp, streak, completed{"world/lesson": {stars}}, avatar }`, Zod-validated on load/import.
 - Persisted to `localStorage` key `lernwelten.save` on every change. Export downloads JSON; import replaces the state after validation. Reset asks for confirmation.
 
-### Content pipeline (`scripts/`)
-- `generate-lesson.mjs`: Claude (structured output against the `Lesson` schema, `docs/content-guide.md` as instructions) → validated JSON → optionally appended to a unit.
-- `validate-content.mjs` / `lib/check-content.mjs`: schema, id/file consistency, duplicates, answer indices, gap placeholders. Also run by the tests.
+### Content tooling
+- **Authoring:** Claude Code sessions write content via the project skills `/welt-gliedern` (world.json + outline.json) and `/lektionen-erstellen` (lesson files) in `.claude/skills/`; owner guide `docs/inhalte-erstellen.md`.
+- **Outline** (`outline.json`, schema `Outline`): `{ worldId, units: [{ id, title, lessons: [{ id, title, topic, goals[] }] }] }`. Not loaded by the app (only checker, generator, review page). Optional; worlds without one stay valid.
+- **Outline ↔ world rules** (`checkOutline` in `src/content/checks.js`): same unit ids in the same order; each world unit lists a subsequence of its outline unit's lesson ids; no lesson file without outline entry; outline lesson ids unique. Listed lessons must have a file (`check-content.mjs`).
+- `generate-lesson.mjs` (optional, needs API key): Claude (structured output against `Lesson`, `docs/content-guide.md` as instructions, outline + this lesson's entry as context when present) → validated JSON → optionally appended to a unit.
+- `validate-content.mjs` / `lib/check-content.mjs`: schema, id/file consistency, duplicates, answer indices, gap placeholders, outline rules. Takes the worlds root as parameter (fixtures in `test/fixtures/`). Also run by the tests.
+- **Review page** `#/review[?world=<id>]` (`ReviewView.vue`): registered only when `import.meta.env.DEV`, so it and the outlines (`src/content/outlines.dev.js`) are absent from the production bundle. Shows worlds → units → lessons ("fehlt noch" for outline lessons without file) → exercises with solution, explanation and `checkExercise` warnings.
+
+### Deployment
+- `.github/workflows/deploy.yml`: push to `main` (or manual run) → `npm ci`, `npm test`, `npm run validate`, `npm run build` → `actions/upload-pages-artifact` + `actions/deploy-pages`. Repository setting: Pages source "GitHub Actions".
 
 ## Cross-cutting mechanisms
 - **Schema-first:** every content shape lives in `schema.js`; the same schema drives generation, validation and runtime parsing.
-- **Wiring tests:** `test/content.test.js` checks that every exercise type is rendered and graded, that content is valid, and that avatar items are consistent.
+- **Wiring tests:** `test/content.test.js` checks that every exercise type is rendered and graded, accepts `code`/`format`, that content is valid, that the review route is dev-only, and that avatar items are consistent. `test/check-content.test.js` covers the outline rules with fixtures.
 - **PWA/offline:** `vite-plugin-pwa` precaches all built assets including lesson chunks; `registerType: autoUpdate`. Hash routing, relative `base` → deployable to any static host.
 - **Theming:** world theme sets CSS variables on the page root; global tokens + dark mode in `style.css`.
 
@@ -68,16 +75,20 @@
 src/
   content/schema.js      Zod schemas (content)
   content/index.js       world list + lazy lesson loader
+  content/checks.js      pure content checks (exercise, outline)
+  content/outlines.dev.js  outlines for the dev review page
   content/items.js       avatar items
-  content/worlds/<id>/   world.json, lessons/*.json
+  content/worlds/<id>/   world.json, outline.json, lessons/*.json
   lib/progression.js     game rules (pure)
   lib/grade.js           answer checking (pure)
   stores/game.js         save game
   components/            AvatarFigure, exercises/ExerciseView
-  views/                 Home, World, Lesson, Profile
+  views/                 Home, World, Lesson, Profile, Review (dev only)
 scripts/                 generate-lesson, validate-content, lib/check-content
-test/                    vitest
-docs/                    architecture, assumptions, content-guide
+test/                    vitest (+ fixtures/)
+.claude/skills/          authoring skills
+.github/workflows/       GitHub Pages deployment
+docs/                    architecture, assumptions, content-guide, inhalte-erstellen
 plans/                   milestone plans (English)
 ```
 
@@ -89,3 +100,11 @@ plans/                   milestone plans (English)
 - Single profile, browser storage only; device transfer by JSON file.
 - Hash history so the PWA works on static hosting without rewrites.
 - Avatar as layered SVG for crisp scaling and easy item combination.
+
+### M2
+- Content is written by Claude Code sessions via skills; the API generator stays optional (assumption 17).
+- Outline as a separate file reviewed before lessons; consistency enforced by the validator, not by the app.
+- Code in exercises via optional `code`/`format` on every type instead of a new exercise type; no syntax highlighting.
+- Review page dev-only (guarded route, tree-shaken from the build) instead of a separate tool.
+- Checks shared between Node validator and browser (`src/content/checks.js`, assumption 18).
+- Deployment by GitHub Actions to Pages on push to `main`.

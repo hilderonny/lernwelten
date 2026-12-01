@@ -8,7 +8,7 @@ description: Create or revise a learning world for Lernwelten – world.json (ti
 Goal: a reviewed curriculum (outline) for one world. **No lesson files are written here** – that is `/lektionen-erstellen`.
 
 ## 1. Read first
-- `CLAUDE.md`, `docs/content-guide.md` (especially "Gliederung" and the subject section), `src/content/schema.js` (`World`, `Outline`).
+- `CLAUDE.md`, `docs/content-guide.md` (especially "Outline" and the subject section under "Subject rules"), `src/content/schema.js` (`World`, `Outline`).
 - If the world already exists: its `world.json`, `outline.json` and the list of existing lesson files. Existing lesson ids must stay unchanged (saves reference them); never reorder or remove lessons that already have a file unless the owner explicitly says so.
 - One existing world as a format example.
 
@@ -21,14 +21,14 @@ Ask the owner in **one** message, offering sensible defaults they can just confi
 If the owner already gave this information, skip the question.
 
 ## 3. Write
-- `src/content/worlds/<id>/world.json`: id = folder name; German title and description; `category`; `audience`; `theme` (`primary`, `accent`, `background`, `icon` as emoji; colours with enough contrast for dark text); `unlock` (default none; for a follow-up world `afterWorld`); `units` listing **only lessons whose file exists** (new world: units with empty `lessons`).
+- `src/content/worlds/<id>/world.json`: id = folder name; German title and description; `category`; `audience`; `theme` (`primary`, `accent`, `background`, `icon` as emoji; colours with enough contrast for dark text); `unlock` (default none; for a follow-up world `afterWorld`); `units` with the **same ids in the same order as the outline**, each listing **only lessons whose file exists**, in outline order (new world: every unit has `"lessons": []`).
 - `src/content/worlds/<id>/outline.json`: `worldId`, units `{ id: "u1"…, title, lessons: [{ id, title, topic, goals[] }] }`.
   - Lesson ids: short kebab-case English, unique in the world, stable.
   - `topic`: one sentence what the lesson covers. `goals`: 2–4 checkable statements "Du kannst …".
   - Progression: each lesson builds only on earlier ones; first lesson needs no prior knowledge.
 
 ## 4. Check
-`npm run validate` and `npm test` must be green. Fix and repeat.
+`npm run validate` and `npm test` must be green (the validator checks outline ↔ world consistency). Fix and repeat. Optional: `npm run dev`, then `#/review?world=<id>` shows the outline with all lessons as "fehlt noch".
 
 ## 5. Present
 Show the outline compactly as a table (unit → lesson title → goals) and ask for approval or changes. Apply changes and show again until approved.

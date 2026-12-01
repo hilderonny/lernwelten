@@ -2,7 +2,7 @@
 import { describe, it, expect } from 'vitest'
 import { readFileSync } from 'node:fs'
 import { checkContent } from '../scripts/lib/check-content.mjs'
-import { EXERCISE_TYPES } from '../src/content/schema.js'
+import { EXERCISE_TYPES, Exercise } from '../src/content/schema.js'
 import { items, SLOTS } from '../src/content/items.js'
 import { worlds } from '../src/content/index.js'
 
@@ -29,6 +29,42 @@ describe('exercise types are wired everywhere', () => {
       expect(grader).toContain(`case '${type}'`)
     })
   }
+})
+
+describe('code in exercises', () => {
+  const minimal = {
+    choice: { prompt: 'p', options: ['a', 'b'], answer: 0 },
+    multi: { prompt: 'p', options: ['a', 'b', 'c'], answers: [0] },
+    truefalse: { statement: 's', answer: true },
+    gap: { prompt: 'p', text: '___', answers: ['a'], distractors: [] },
+    order: { prompt: 'p', items: ['a', 'b', 'c'] },
+    match: { prompt: 'p', pairs: [{ left: 'a', right: '1' }, { left: 'b', right: '2' }, { left: 'c', right: '3' }] },
+    input: { prompt: 'p', answers: ['a'] },
+  }
+  it('has a minimal sample for every type', () => {
+    expect(Object.keys(minimal).sort()).toEqual([...EXERCISE_TYPES].sort())
+  })
+  for (const type of EXERCISE_TYPES) {
+    it(`${type} accepts optional code and format`, () => {
+      const ex = { id: 'e1', explanation: 'x', type, ...minimal[type] }
+      expect(Exercise.safeParse(ex).success).toBe(true)
+      expect(Exercise.safeParse({ ...ex, code: 'print(1)', format: 'code' }).success).toBe(true)
+      expect(Exercise.safeParse({ ...ex, format: 'bold' }).success).toBe(false)
+    })
+  }
+  it('ExerciseView renders code and handles format', () => {
+    const view = src('src/components/exercises/ExerciseView.vue')
+    expect(view).toMatch(/v-if="ex\.code"[^>]*>\s*<code>\{\{ ex\.code \}\}<\/code>/)
+    expect(view).toContain("ex.format === 'code'")
+  })
+})
+
+describe('review page', () => {
+  it('route is registered only on the dev server', () => {
+    const main = src('src/main.js')
+    expect(main).toMatch(/if \(import\.meta\.env\.DEV\) \{\s*router\.addRoute\(\{ path: '\/review'/)
+    expect(main.match(/ReviewView/g)).toHaveLength(1)
+  })
 })
 
 describe('avatar items', () => {
