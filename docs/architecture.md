@@ -78,7 +78,7 @@ src/
 scripts/                 generate-lesson, validate-content, lib/check-content
 test/                    vitest
 docs/                    architecture, assumptions, content-guide
-plans/                   milestone plans (German)
+plans/                   milestone plans (English)
 ```
 
 ## Decisions per milestone
