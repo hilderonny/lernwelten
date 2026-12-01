@@ -1,0 +1,12 @@
+{
+  "id": "web-basics",
+  "title": "HTML-Wald",
+  "description": "Lerne, woraus Webseiten gebaut sind.",
+  "category": "programming",
+  "audience": { "minAge": 10, "maxAge": 99 },
+  "theme": { "primary": "#15803d", "accent": "#f59e0b", "background": "linear-gradient(160deg,#dcfce7,#bbf7d0)", "icon": "🌳" },
+  "unlock": {},
+  "units": [
+    { "id": "u1", "title": "Erste Schritte", "lessons": ["what-is-html", "tags"] }
+  ]
+}

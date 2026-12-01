@@ -1,0 +1,87 @@
+# Content guide
+
+Binding rules for all learning content (hand-written or AI-generated).
+`scripts/generate-lesson.mjs` sends this file to the model as its instructions,
+so changes here directly change generated content. Change deliberately.
+
+## Language and tone
+- All learner-facing text is **German**, natural and correct, informal address **„du“**.
+- Friendly, encouraging, never condescending. No sarcasm, no pressure ("schnell!", "nur noch heute").
+- Match vocabulary and sentence length to the target age. Under 12: short sentences, everyday examples.
+- Technical terms are introduced before they are tested.
+
+## Accuracy
+- Only well-established facts. No contested claims, no edge cases presented as rules.
+- If a simplification is needed for the age group, it must not be wrong (simplify, don't falsify).
+- Numbers, dates and names must be exact. Physics uses SI units with German notation (Komma als Dezimaltrenner).
+- Programming content: code snippets must be valid for the stated language/version.
+
+## Lesson structure
+- One lesson = one focused topic, 6–10 exercises, playable in about 3–5 minutes.
+- `intro`: 1–3 sentences that teach the core idea before the first exercise.
+- Difficulty rises gradually: recognise → recall → apply.
+- Mix at least 4 different exercise types per lesson. Don't use the same type more than twice in a row.
+- Every exercise has an `explanation` (1–2 sentences) that teaches *why*, not just repeats the answer.
+
+## Exercise type rules
+| Type | Rules |
+|---|---|
+| `choice` | 3–4 options, exactly one correct, plausible distractors of similar length. No "alle oben genannten". |
+| `multi` | 4–5 options, 2–3 correct. Prompt makes clear that several answers are possible. |
+| `truefalse` | A single, unambiguous statement. No double negations. |
+| `gap` | Exactly one `___` per entry in `answers`. 2–3 distractors that fit grammatically but are wrong. |
+| `order` | 3–6 items listed in the **correct** order (the app shuffles). The order must be objectively determined. |
+| `match` | 3–5 pairs, every right side unique. |
+| `input` | Answer is 1–3 words. List common spelling variants in `answers` (grading ignores case and extra spaces). |
+
+### Code in exercises
+- Every type may have `code`: a snippet shown as a code block below the prompt (no syntax highlighting; keep lines ≤ 40 characters where possible, long lines scroll inside the block).
+- `format: "code"` renders the answer elements (options, gap text and chips, order items, match items, statement, input) in monospace. Use it whenever answers are code or program output; otherwise omit it (default `text`).
+- Put the snippet in `code`, not in `prompt`. In `gap` exercises with code, the `___` placeholders go into `text` (which then holds the code).
+- Use `\n` for line breaks and spaces (never tabs) for indentation in JSON strings.
+
+## Safety and appropriateness
+- No violence, discrimination, frightening or adult content, also not in examples.
+- History: describe difficult topics factually and age-appropriately, no glorification.
+- No real persons in invented anecdotes. No brands as examples unless the topic requires it.
+- AI-literacy worlds teach responsible use (fact checking, privacy, no sharing of personal data).
+
+## World design (for authors)
+- A world has one subject area, a recommended age range (advisory only) and its own theme colours/icon.
+- Units group 3–8 lessons along a learning path; the last lesson of a unit may be a review.
+
+## Outline
+The curriculum of a world lives in `outline.json` (schema `Outline`) and is approved by the owner before lessons are written.
+- **Learning path:** the first lesson needs no prior knowledge; every lesson builds only on earlier ones. Order units from basic to advanced.
+- **Progression:** one new idea per lesson; later lessons combine earlier ideas. Plan a review lesson at the end of a longer unit.
+- **Size:** 3–8 lessons per unit.
+- **Ids:** short kebab-case English, unique within the world, never changed once a lesson file exists (save games reference them). Units are `u1`, `u2`, …
+- `topic`: one sentence what the lesson covers. `goals`: 2–4 checkable statements starting with „Du kannst …" (e.g. „Du kannst vorhersagen, was `print("Hi")` ausgibt."). Every goal must be testable by exercises.
+- `world.json` lists the same units in the same order; each unit lists only lessons whose file exists, in outline order.
+
+## Subject rules
+
+### Python
+- Python 3 only. Learners **read, understand and predict** code; they never have to type or run whole programs.
+- Expected outputs must be exact (spaces, quotes, line breaks, `True`/`False`, `3.0` vs `3`). Trace every snippet line by line before writing the answer.
+- Start with `print`, variables and data types (`int`, `float`, `str`, `bool`); then operators, input/strings, conditions, loops, lists, functions.
+- Use `code` + `format: "code"` for all code and outputs. Use German example values (names, words) but English Python keywords and built-ins.
+- Typical tasks: predict output (`choice`/`input`), find the bug, complete code (`gap`), order lines (`order`), match code to output (`match`).
+
+### Latin
+- School Latin, first year of learning (vocabulary and grammar as in common German textbooks for year 1). No macrons (write `amare`, not `amāre`).
+- Translations are `input` exercises with **several accepted variants** in `answers` (synonyms, word order, with/without article: "der Sklave", "Sklave").
+- Grammar terms in German school terminology (Nominativ, Akkusativ, a-Deklination, Infinitiv …).
+- Introduce every word before testing it; repeat vocabulary from earlier lessons.
+
+### History
+- German curriculum, grades 6/7. Start with early civilisations (Stone Age to early advanced civilisations, Egypt) and Ancient Greece; Rome comes later.
+- Dates use the German convention „v. Chr." / „n. Chr."; give approximate dates as such („um 3000 v. Chr.").
+- Only well-established facts; mark uncertainty in the explanation („Forscher vermuten …"). No legends presented as facts.
+- `order` exercises are good for chronology; only use events whose order is undisputed.
+
+### AI basics
+- Topics: what AI is (and isn't), how models learn — intuitively, with examples, no maths —, limits (errors, invented facts, bias), responsible use: fact checking, privacy, copyright.
+- **Vendor-neutral:** no product or company names unless needed for understanding; then neutral.
+- Encourage critical but not fearful use. No claims about AI consciousness or feelings.
+- Privacy rules are concrete and age-appropriate („Gib keine Adresse, Telefonnummer oder Passwörter ein.").

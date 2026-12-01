@@ -1,0 +1,11 @@
+{
+  "id": "force-basics",
+  "title": "Was ist eine Kraft?",
+  "intro": "Eine Kraft kann einen Körper bewegen, bremsen oder verformen.",
+  "exercises": [
+    { "id": "e1", "type": "choice", "prompt": "In welcher Einheit misst man Kraft?", "options": ["Newton", "Joule", "Watt"], "answer": 0, "explanation": "Kraft wird in Newton (N) gemessen." },
+    { "id": "e2", "type": "truefalse", "statement": "Die Gewichtskraft zieht Körper zum Erdmittelpunkt.", "answer": true, "explanation": "Die Erde zieht alle Massen an." },
+    { "id": "e3", "type": "multi", "prompt": "Was kann eine Kraft bewirken?", "options": ["Bewegung ändern", "Körper verformen", "Farbe ändern"], "answers": [0, 1], "explanation": "Kräfte ändern Bewegung oder Form." },
+    { "id": "e4", "type": "input", "prompt": "Mit welchem Gerät misst man Kräfte? (Federkraft...)", "answers": ["Federkraftmesser", "Kraftmesser"], "explanation": "Ein Federkraftmesser zeigt die Kraft über die Dehnung einer Feder." }
+  ]
+}

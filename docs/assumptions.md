@@ -1,0 +1,27 @@
+# Assumptions
+
+Numbered, append-only. Each row states what was assumed and why. Reference by number in plans and commits.
+
+| # | Assumption | Reason / consequence |
+|---|---|---|
+| 1 | Hearts exist only inside a lesson (5 per run); at 0 the lesson restarts immediately. | Tension without artificial scarcity; no waiting, no purchases. |
+| 2 | 5 correct answers in a row restore one heart. | Rewards focus; recovery through learning. |
+| 3 | Wrong answers are repeated at the end of the same lesson. | Immediate correction of mistakes. |
+| 4 | A streak tolerates one missed day; it is never used to pressure the player (no warnings or notifications). | Habit support without stress. |
+| 5 | Replaying a lesson grants XP again; stars keep the best result. | Practice is never punished. |
+| 6 | Age range on worlds/lessons is a recommendation only; the profile age is optional. | Owner decision: everyone may play everything. |
+| 7 | Lessons unlock sequentially across the whole world, not per unit. | Simple, clear path. |
+| 8 | Only one profile per device. | Owner decision. |
+| 9 | UI uses informal "du". | Target groups include children; tone of a game. |
+| 10 | AI content is generated at build time and reviewed by a human before commit. | Quality and safety; no key in the app. |
+| 11 | Avatar items are unlocked by level only (no currency for now). | No shop mechanics; a currency would be a separate decision. |
+| 12 | Visual style is **pixel art** (UI, avatar, items, world maps). Introduced in M3; until then new UI uses design tokens only. | Owner decision. |
+| 13 | Start worlds: Python, Latin, History, AI basics, recommended age 12 (range 11–14). | Owner decision. |
+| 14 | There will be an in-game currency, earned only by learning, spent only on cosmetics. It must not be farmable by replaying the easiest content (diminishing returns). Rules are fixed in M5. | Owner decision; supersedes the "level only" part of #11 from M5 on. |
+| 15 | Hosting on GitHub Pages via GitHub Actions. | Owner decision. |
+| 16 | XP is awarded only for the first successful completion of a lesson; replays earn no XP. Supersedes #5 (stars still keep the best result). | Owner decision: levels must not be farmable. |
+| 17 | Content is authored by Claude Code sessions via project skills (`/welt-gliedern`, `/lektionen-erstellen`) instead of API scripts; the API generator stays optional. Owner reviews the outline first, then lessons. | Owner decision: no API key or extra cost; sessions can validate and fix their own output. |
+| 18 | `checkExercise`/`checkOutline` live in `src/content/checks.js` (pure, no Node APIs) so the dev review page can show the same warnings as the validator; `scripts/lib/check-content.mjs` re-exports `checkExercise`. | Plan M2 needs checker warnings in the browser. |
+| 19 | `format: "code"` also renders the `truefalse` statement and the `input` field in monospace (plan lists options, gap, order, match). | Consistent look when the whole exercise is about code. |
+| 20 | Checker fixtures: one consistent fixture world under `test/fixtures/ok/`; the failing cases are copies of it mutated in a temp dir by the test. | Less duplicated fixture JSON; each case changes exactly one thing. |
+| 21 | A lesson file may exist without being listed in `world.json` (e.g. mid-authoring); the review page marks it "nicht in world.json eingetragen". Listed lessons must have a file. | Plan only requires listed ⇒ file, not file ⇒ listed. |

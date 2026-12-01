@@ -1,0 +1,12 @@
+{
+  "id": "what-is-html",
+  "title": "Was ist HTML?",
+  "intro": "HTML ist die Sprache, mit der der Inhalt einer Webseite beschrieben wird.",
+  "exercises": [
+    { "id": "e1", "type": "choice", "prompt": "Wofür steht HTML?", "options": ["HyperText Markup Language", "High Tech Modern Language", "Home Tool Markup Language"], "answer": 0, "explanation": "HTML = HyperText Markup Language, eine Auszeichnungssprache." },
+    { "id": "e2", "type": "truefalse", "statement": "HTML ist eine Programmiersprache wie Python.", "answer": false, "explanation": "HTML beschreibt Struktur, es kann nicht rechnen oder Entscheidungen treffen." },
+    { "id": "e3", "type": "match", "prompt": "Ordne zu: Welche Technik macht was?", "pairs": [ { "left": "HTML", "right": "Struktur" }, { "left": "CSS", "right": "Aussehen" }, { "left": "JavaScript", "right": "Verhalten" } ], "explanation": "Die drei Bausteine des Webs arbeiten zusammen." },
+    { "id": "e4", "type": "multi", "prompt": "Welche Programme zeigen HTML-Seiten an?", "options": ["Firefox", "Chrome", "Taschenrechner", "Safari"], "answers": [0, 1, 3], "explanation": "Webbrowser lesen HTML und stellen es dar." },
+    { "id": "e5", "type": "input", "prompt": "Wie heißt das Programm, mit dem man Webseiten ansieht? (ein Wort)", "answers": ["Browser", "Webbrowser"], "explanation": "Ein Browser lädt und zeigt Webseiten an." }
+  ]
+}
