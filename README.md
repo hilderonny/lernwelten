@@ -6,6 +6,8 @@ Programmieren, Schulfächer, Sprachen, KI-Kompetenz und mehr – folgst du
 **Lernpfaden** aus kurzen Lektionen, sammelst Erfahrungspunkte, steigst Level
 auf und schaltest Kleidung für deinen Avatar frei.
 
+▶️ **Jetzt spielen: <https://hilderonny.github.io/lernwelten/#/>**
+
 Die App läuft komplett im Browser, auch offline, ohne Anmeldung und ohne
 Server. Dein Spielstand bleibt auf deinem Gerät.
 
