@@ -61,7 +61,11 @@
       "type": "learn",
       "title": "Naturschutz: der Lebensraum",
       "text": "Tiere brauchen ein Zuhause in der Natur: Wald, Wiese, Fluss oder Meer. Das nennt man Lebensraum.\n\nNaturschutz schützt diese Lebensräume. In der Schule wäre das: das Schulgebäude erhalten. Ohne Lebensraum können Tiere nicht überleben – darum hilft Naturschutz auch dem Artenschutz.",
-      "tip": "Naturschutz schützt Lebensräume wie Wald, Wiese und Fluss."
+      "tip": "Naturschutz schützt Lebensräume wie Wald, Wiese und Fluss.",
+      "image": {
+        "sprite": "ill-tierschutz-habitat",
+        "alt": "Lebensräume: Wald, Wiese und Fluss mit Fisch, Ente und Schmetterling"
+      }
     },
     {
       "id": "e4",

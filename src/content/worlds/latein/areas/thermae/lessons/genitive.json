@@ -83,7 +83,11 @@
       "type": "learn",
       "title": "Die Thermen der Römer",
       "text": "Thermen waren große öffentliche Bäder. Dort badeten, trieben Sport und trafen sich viele Römer (Romani).\n\nEs gab ein Warmbad (caldarium), ein lauwarmes Bad (tepidarium) und ein Kaltbad (frigidarium).\n\nThermae Romanorum magnae sunt. – Die Thermen der Römer sind groß.",
-      "tip": "Romani = die Römer. Thermae Romanorum = die Thermen der Römer."
+      "tip": "Romani = die Römer. Thermae Romanorum = die Thermen der Römer.",
+      "image": {
+        "sprite": "ill-latein-thermae",
+        "alt": "Eine große Halle der Thermen mit Säulen und einem Becken voller Badender"
+      }
     },
     {
       "id": "e5",

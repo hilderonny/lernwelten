@@ -26,7 +26,11 @@
       "type": "learn",
       "title": "Nutztiere",
       "text": "Nutztiere halten Menschen, weil sie uns etwas geben: Kühe Milch, Hühner Eier, Schafe Wolle. Viele Nutztiere werden auch für Fleisch gehalten.\n\nAuch Nutztiere können fühlen. Darum gelten für sie Regeln, wie sie gehalten werden müssen.",
-      "tip": "Nutztiere liefern z. B. Milch, Eier, Wolle oder Fleisch – sie fühlen genauso."
+      "tip": "Nutztiere liefern z. B. Milch, Eier, Wolle oder Fleisch – sie fühlen genauso.",
+      "image": {
+        "sprite": "ill-tierschutz-farm",
+        "alt": "Nutztiere auf dem Bauernhof: Kuh, Schaf und Hühner"
+      }
     },
     {
       "id": "e2",
@@ -57,7 +61,11 @@
       "type": "learn",
       "title": "Wildtiere",
       "text": "Wildtiere leben frei in der Natur: Igel, Reh, Fuchs, Amsel, Frosch. Sie versorgen sich selbst.\n\nSie gehören in die Natur und nicht ins Haus. Wir helfen ihnen am besten, wenn wir ihren Lebensraum schützen und sie in Ruhe lassen.",
-      "tip": "Wildtiere leben frei und gehören in die Natur."
+      "tip": "Wildtiere leben frei und gehören in die Natur.",
+      "image": {
+        "sprite": "ill-tierschutz-wild",
+        "alt": "Wildtiere: Reh, Fuchs, Igel, Frosch und Amsel"
+      }
     },
     {
       "id": "e3",

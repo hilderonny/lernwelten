@@ -12,7 +12,11 @@
       "type": "learn",
       "title": "Der Jungvogel am Boden",
       "text": "Im Frühling sitzen manchmal junge Vögel mit kurzen Federn auf dem Boden. Sie sehen hilflos aus. Meist sind sie aber Ästlinge: Sie üben gerade das Fliegen. Ihre Eltern sind in der Nähe und füttern sie weiter.\n\nDarum: nicht mitnehmen! Nur wenn der Vogel auf der Straße sitzt, setzt du ihn in ein Gebüsch in der Nähe.",
-      "tip": "Jungvögel am Boden nicht mitnehmen – die Eltern füttern sie weiter."
+      "tip": "Jungvögel am Boden nicht mitnehmen – die Eltern füttern sie weiter.",
+      "image": {
+        "sprite": "ill-tierschutz-fledgling",
+        "alt": "Ein junger Vogel sitzt am Boden, ein Altvogel mit Wurm im Schnabel sitzt auf dem Ast"
+      }
     },
     {
       "id": "e1",
@@ -32,7 +36,11 @@
       "type": "learn",
       "title": "Der Igel im Herbst",
       "text": "Igel sind im Herbst viel unterwegs: Sie fressen sich Fett für den Winterschlaf an. Ein gesunder Igel braucht keine Hilfe.\n\nHilfe braucht ein Igel, der verletzt ist, am Tag herumtorkelt oder im Winter bei Frost unterwegs ist. Dann rufen Erwachsene eine Igelstation oder einen Tierarzt an. Wichtig: Igel nie mit Milch füttern – davon bekommen sie Durchfall.",
-      "tip": "Nur kranken oder geschwächten Igeln helfen – und niemals Milch geben."
+      "tip": "Nur kranken oder geschwächten Igeln helfen – und niemals Milch geben.",
+      "image": {
+        "sprite": "ill-tierschutz-hedgehog",
+        "alt": "Ein Igel im Herbstlaub"
+      }
     },
     {
       "id": "e2",

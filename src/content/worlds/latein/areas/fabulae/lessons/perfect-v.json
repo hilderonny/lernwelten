@@ -12,7 +12,11 @@
       "type": "learn",
       "title": "Ein Foto aus der Vergangenheit",
       "text": "Bisher geschah alles jetzt (Präsens). Für eine Handlung, die vorbei ist, hat Latein das Perfekt. Stell es dir wie ein Foto vor: Es hält einen abgeschlossenen Moment fest.\n\nIn der a-Konjugation erkennst du das Perfekt am -v-:\n\nvocat – er ruft\nvocavit – er rief / er hat gerufen",
-      "tip": "Perfekt der a-Konjugation: -v- vor der Endung (vocavit)."
+      "tip": "Perfekt der a-Konjugation: -v- vor der Endung (vocavit).",
+      "image": {
+        "sprite": "ill-latein-photo",
+        "alt": "Ein Foto: der Hund Ferox bellt"
+      }
     },
     {
       "id": "e1",

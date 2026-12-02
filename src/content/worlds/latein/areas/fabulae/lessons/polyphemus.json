@@ -103,7 +103,11 @@
       "type": "learn",
       "title": "Teil 2: Der Riese",
       "text": "Subito Polyphemus venit. Polyphemus gigas magnus erat et unum oculum habebat. Polyphemus Graecos in spelunca tenebat. Socii timebant.\n\ngigas = Riese, unum oculum = nur ein Auge (oculus = Auge), Graeci = die Griechen, tenere = festhalten, timere = sich fürchten\n\nPolyphem war ein Kyklop: ein Riese mit nur einem Auge.",
-      "tip": "Polyphemus Graecos tenebat – Polyphem hielt die Griechen fest."
+      "tip": "Polyphemus Graecos tenebat – Polyphem hielt die Griechen fest.",
+      "image": {
+        "sprite": "ill-latein-cyclops",
+        "alt": "Der Riese Polyphem mit nur einem Auge, vor ihm zwei kleine Griechen"
+      }
     },
     {
       "id": "e4",

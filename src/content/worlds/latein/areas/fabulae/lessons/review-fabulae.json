@@ -139,7 +139,11 @@
       "type": "learn",
       "title": "Teil 2: Der Flug",
       "text": "Sed Icarus laetus ad caelum volavit. Die Sonne ließ das Wachs der Flügel schmelzen. Alae Icarum non iam portabant et Icarus in aquam cecidit. Daedalus filium diu quaerebat.\n\nnon iam = nicht mehr, cecidit = fiel, diu = lange, quaerere = suchen",
-      "tip": "quaerebat = er suchte."
+      "tip": "quaerebat = er suchte.",
+      "image": {
+        "sprite": "ill-latein-icarus",
+        "alt": "Daedalus und Ikarus fliegen übers Meer, Ikarus nahe der Sonne verliert Federn"
+      }
     },
     {
       "id": "e7",

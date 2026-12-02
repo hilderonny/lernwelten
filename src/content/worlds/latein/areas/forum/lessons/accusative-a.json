@@ -115,7 +115,11 @@
       "type": "learn",
       "title": "Auf dem Forum",
       "text": "Das Forum ist der große Marktplatz in Rom. Dort gibt es viele Läden.\n\ntaberna = Laden\npecunia = Geld\n\nCornelia tabernam intrat. – Cornelia betritt den Laden.",
-      "tip": "taberna = Laden, pecunia = Geld."
+      "tip": "taberna = Laden, pecunia = Geld.",
+      "image": {
+        "sprite": "ill-latein-taberna",
+        "alt": "Ein Laden auf dem Forum: Händler hinter der Theke mit Obst, Brot und Münzen"
+      }
     },
     {
       "id": "e7",

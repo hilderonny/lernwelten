@@ -12,7 +12,11 @@
       "type": "learn",
       "title": "Viele Götter",
       "text": "Die Römer glaubten an viele Götter (deus = Gott, dea = Göttin).\n\nIuppiter war der oberste Gott. Er herrschte über den Himmel und schleuderte Blitze.\nIuno war seine Frau. Sie schützte die Ehe und die Frauen.",
-      "tip": "Iuppiter = oberster Gott, Iuno = seine Frau."
+      "tip": "Iuppiter = oberster Gott, Iuno = seine Frau.",
+      "image": {
+        "sprite": "ill-latein-jupiter",
+        "alt": "Iuppiter mit Bart auf einer Wolke, in der Hand ein Blitz"
+      }
     },
     {
       "id": "e1",
