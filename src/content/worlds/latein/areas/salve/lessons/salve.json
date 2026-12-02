@@ -116,7 +116,11 @@
       "type": "learn",
       "title": "Die Familie",
       "text": "Quintus und Livia sind Geschwister, etwa 12 Jahre alt. Sie leben um 100 n. Chr. in Rom. Ihr Vater heißt Marcus, ihre Mutter Cornelia.\n\nSyrus ist ein Sklave. Sklaven waren in Rom nicht frei und mussten ohne Lohn für ihre Besitzer arbeiten.\n\nDer Hund heißt Ferox – das bedeutet „wild“.",
-      "tip": "Quintus und Livia sind Geschwister. Marcus ist der Vater, Cornelia die Mutter, Syrus der Sklave, Ferox der Hund."
+      "tip": "Quintus und Livia sind Geschwister. Marcus ist der Vater, Cornelia die Mutter, Syrus der Sklave, Ferox der Hund.",
+      "image": {
+        "sprite": "ill-latein-family",
+        "alt": "Die Familie: Syrus, Vater Marcus in der Toga, Mutter Cornelia, Quintus, Livia und der Hund Ferox"
+      }
     },
     {
       "id": "e7",

@@ -17,6 +17,12 @@ import PixelAchievement from '../components/pixel/PixelAchievement.vue'
 import { achievements } from '../content/achievements.js'
 import { levelUpRewards } from '../lib/progression.js'
 import { worlds, areasOf, badgeOf } from '../content/index.js'
+import { loadAllIllustrations } from '../pixel/illustrations.js'
+import LearnCard from '../components/LearnCard.vue'
+
+const illustrations = ref([])
+loadAllIllustrations().then((list) => { illustrations.value = list })
+const sampleCard = { id: 'l1', type: 'learn', title: 'Lernkarte mit Bild', text: 'Eine Illustration steht über dem Titel und passt sich der Kartenbreite an.', image: { sprite: 'ill-demo-castle', alt: 'Eine Burg mit drei Türmen auf einer Wiese' } }
 
 const pick = (arr) => arr[Math.floor(Math.random() * arr.length)]
 function randomAvatar() {
@@ -69,6 +75,15 @@ const maps = Object.values(biomes).map((b) => ({ biome: b, map: generateMap({ le
         <figcaption><code>{{ s.id }}</code> {{ s.w }}×{{ s.h }}<template v-if="s.frames.length > 1"> · {{ s.frames.length }} Frames</template></figcaption>
       </figure>
     </div>
+
+    <h2>Illustrationen (×3)</h2>
+    <div class="sg-sprites">
+      <figure v-for="s in illustrations" :key="s.id">
+        <PixelSprite :sprite="s" :scale="3" />
+        <figcaption><code>{{ s.id }}</code> {{ s.w }}×{{ s.h }}</figcaption>
+      </figure>
+    </div>
+    <div class="card"><LearnCard :step="sampleCard" /></div>
 
     <h2>Avatare</h2>
     <div class="row wrap"><PixelAvatar v-for="(a, i) in avatars" :key="i" :avatar="a" :scale="3" /></div>

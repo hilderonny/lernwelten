@@ -12,7 +12,11 @@
       "type": "learn",
       "title": "in + Ablativ: wo?",
       "text": "Steht in mit dem Ablativ, ist keine Bewegung im Spiel – wie ein Punkt auf der Karte. Es antwortet auf „Wo?“:\n\nQuintus in piscina est. – Quintus ist im Schwimmbecken.\nMarcus in villa sedet. – Marcus sitzt im Landhaus.",
-      "tip": "in + Ablativ = in (Wo?)."
+      "tip": "in + Ablativ = in (Wo?).",
+      "image": {
+        "sprite": "ill-latein-in-abl",
+        "alt": "Ein roter Punkt mitten in einem Haus"
+      }
     },
     {
       "id": "e1",
@@ -118,7 +122,11 @@
       "type": "learn",
       "title": "Pfeil oder Punkt?",
       "text": "Bei in musst du genau auf die Endung schauen:\n\nin villam (Akkusativ) – ins Landhaus: Pfeil, Wohin?\nin villa (Ablativ) – im Landhaus: Punkt, Wo?\nin hortum – in den Garten / in horto – im Garten",
-      "tip": "in + Akkusativ = Wohin? (Pfeil), in + Ablativ = Wo? (Punkt)."
+      "tip": "in + Akkusativ = Wohin? (Pfeil), in + Ablativ = Wo? (Punkt).",
+      "image": {
+        "sprite": "ill-latein-arrow-point",
+        "alt": "Links ein Pfeil in ein Haus hinein, rechts ein Punkt in einem Haus"
+      }
     },
     {
       "id": "e7",

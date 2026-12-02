@@ -12,7 +12,11 @@
       "type": "learn",
       "title": "Ein Film im Hintergrund",
       "text": "Das Perfekt ist wie ein Foto: ein Moment. Das Imperfekt ist wie ein Film, der im Hintergrund läuft. Es beschreibt Zustände und Dinge, die immer wieder geschahen.\n\nDu erkennst es an -ba-:\n\nFerox latrabat. – Ferox bellte (immer wieder).\n\nIm Deutschen übersetzt du es meist mit dem Präteritum.",
-      "tip": "Imperfekt: -ba- vor der Endung (latrabat)."
+      "tip": "Imperfekt: -ba- vor der Endung (latrabat).",
+      "image": {
+        "sprite": "ill-latein-film",
+        "alt": "Ein Filmstreifen mit drei Bildern eines bellenden Hundes"
+      }
     },
     {
       "id": "e1",

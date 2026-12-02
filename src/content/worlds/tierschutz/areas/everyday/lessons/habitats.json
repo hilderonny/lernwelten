@@ -12,7 +12,11 @@
       "type": "learn",
       "title": "Ein Buffet für Insekten",
       "text": "Bienen, Hummeln und Schmetterlinge suchen Nektar und Pollen in Blüten. Heimische Wildblumen wie Kornblume oder Natternkopf sind für sie wie ein Buffet.\n\nViele gezüchtete Zierblumen haben „gefüllte“ Blüten mit vielen Blättern. Sie sehen schön aus, enthalten aber kaum Nektar – wie eine leere Verpackung.",
-      "tip": "Heimische Wildblumen helfen Insekten; gefüllte Blüten sind für sie wie leere Verpackungen."
+      "tip": "Heimische Wildblumen helfen Insekten; gefüllte Blüten sind für sie wie leere Verpackungen.",
+      "image": {
+        "sprite": "ill-tierschutz-wildflowers",
+        "alt": "Wildblumenwiese mit Hummel, Biene und Schmetterling"
+      }
     },
     {
       "id": "e1",
@@ -39,7 +43,11 @@
       "type": "learn",
       "title": "Wasser und Verstecke",
       "text": "An heißen Tagen haben auch Tiere Durst. Eine flache Schale mit Wasser und ein paar Steinen hilft Vögeln und Insekten: Auf den Steinen können Insekten landen, ohne zu ertrinken.\n\nEin Haufen aus Laub und Ästen in einer ruhigen Ecke ist ein Versteck für Igel, Käfer und Kröten.",
-      "tip": "Flache Wasserschale mit Steinen; Laub- und Asthaufen als Versteck."
+      "tip": "Flache Wasserschale mit Steinen; Laub- und Asthaufen als Versteck.",
+      "image": {
+        "sprite": "ill-tierschutz-water-bowl",
+        "alt": "Flache Wasserschale mit Steinen, Biene und Vogel, daneben ein Laubhaufen mit Igel"
+      }
     },
     {
       "id": "e3",

@@ -95,7 +95,11 @@
       "type": "learn",
       "title": "Wachstafel und Griffel",
       "text": "Papier war teuer. Zum Schreiben benutzten Schüler eine Wachstafel: ein Holzbrett mit einer Schicht Wachs.\n\nMit dem spitzen Ende eines Griffels (stilus) ritzte man Buchstaben ins Wachs. Mit dem flachen Ende strich man sie wieder glatt – wie bei einem Whiteboard, das man abwischt. Zum Rechnen nahm man kleine Steine, lateinisch calculi.",
-      "tip": "Wachstafel + Griffel: spitz schreibt, flach löscht."
+      "tip": "Wachstafel + Griffel: spitz schreibt, flach löscht.",
+      "image": {
+        "sprite": "ill-rom-wax-tablet",
+        "alt": "Eine Wachstafel mit eingeritzten Zeichen, daneben ein Griffel und Rechensteine"
+      }
     },
     {
       "id": "e5",

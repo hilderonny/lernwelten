@@ -73,7 +73,11 @@
       "type": "learn",
       "title": "Was auf einem Meilenstein steht",
       "text": "Ein Meilenstein ist eine Steinsäule, oft über zwei Meter hoch. Oben steht meist der Name des Kaisers, der die Straße bauen oder ausbessern ließ, mit Titeln wie IMP und AVG.\n\nDarunter steht die Entfernung, zum Beispiel M P XII: 12 Meilen. Gezählt wurde ab einer Stadt oder ab dem Anfang der Straße.",
-      "tip": "Meilenstein: oben der Kaiser, unten die Entfernung in Meilen."
+      "tip": "Meilenstein: oben der Kaiser, unten die Entfernung in Meilen.",
+      "image": {
+        "sprite": "ill-rom-milestone",
+        "alt": "Ein hoher Meilenstein mit eingemeißelter Inschrift am Straßenrand"
+      }
     },
     {
       "id": "e5",

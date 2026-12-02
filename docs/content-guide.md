@@ -40,6 +40,7 @@ Write for the **lower end** of the area's age range. What the learner can be exp
 - `title`: short heading. `text`: 2–5 short sentences (max. 600 characters) explaining **one** idea with an everyday example; a blank line (`\n\n`) starts a new paragraph, `` `backticks` `` mark inline code. Backticks also work in a lesson's `intro`, every `prompt`, `truefalse.statement`, `choice`/`multi` options and `explanation` (not when the exercise has `format: "code"`: then options and statement are shown literally in monospace).
 - `code` (optional): an example snippet shown below the text — show what you explain.
 - `tip` (optional): the one key fact as a „Merke"-sentence; this is what the following exercises check.
+- `image` (optional): `{ "sprite": "ill-<world>-<name>", "alt": "…" }`, a 64×48 pixel illustration above the title. Only where a picture clearly helps understanding (a building, an animal, a scene, a structure), never as decoration; at most 1 per card, as a guideline ≤ 2 per lesson. Only reference illustrations that exist in `src/pixel/sprites/illustrations/<world>.js` (new ones are drawn with `/pixel-art illustration <world> <name>`; the API generator must not set `image`). `alt` (German, 3–120 characters) says what the picture shows, not what it means („Eine römische Domus mit Atrium und Garten“).
 - Cards are read once, are not graded and cost no hearts. Write them for someone who has never heard of the topic.
 - Every exercise has an `explanation` (1–2 sentences) that teaches *why*, not just repeats the answer.
 

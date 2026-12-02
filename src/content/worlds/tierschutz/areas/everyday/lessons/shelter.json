@@ -12,7 +12,11 @@
       "type": "learn",
       "title": "Tiere im Tierheim",
       "text": "Im Tierheim warten viele Tiere auf ein neues Zuhause: Hunde, Katzen, Kaninchen, Vögel. Manche wurden abgegeben, manche gefunden.\n\nDie Tiere sind vom Tierarzt untersucht und meist geimpft. Die Menschen im Tierheim kennen die Tiere und beraten, welches Tier zu deiner Familie passt.",
-      "tip": "Tierheim: Tiere untersucht und meist geimpft, gute Beratung."
+      "tip": "Tierheim: Tiere untersucht und meist geimpft, gute Beratung.",
+      "image": {
+        "sprite": "ill-tierschutz-shelter",
+        "alt": "Drei Boxen im Tierheim mit Hund, Katze und Kaninchen"
+      }
     },
     {
       "id": "e1",

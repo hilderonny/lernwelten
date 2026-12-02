@@ -26,7 +26,11 @@
       "type": "learn",
       "title": "Die Zwillinge und die Wölfin",
       "text": "Die Sage erzählt: Die Zwillinge Romulus und Remus waren Söhne von Rhea Silvia und dem Kriegsgott Mars. König Amulius fürchtete die Kinder. Er ließ sie in einem Korb auf dem Tiber aussetzen.\n\nDer Korb strandete am Ufer. Eine Wölfin fand die Babys und säugte sie. Später nahm sie der Hirte Faustulus mit nach Hause und zog sie auf.",
-      "tip": "In der Sage rettet eine Wölfin die ausgesetzten Zwillinge."
+      "tip": "In der Sage rettet eine Wölfin die ausgesetzten Zwillinge.",
+      "image": {
+        "sprite": "ill-rom-wolf",
+        "alt": "Eine Wölfin, unter ihr sitzen zwei kleine Kinder"
+      }
     },
     {
       "id": "e2",

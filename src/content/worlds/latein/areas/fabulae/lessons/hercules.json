@@ -82,7 +82,11 @@
       "type": "learn",
       "title": "Teil 2: Die Ställe des Augeas",
       "text": "König Augeas hatte riesige Ställe, die lange niemand gesäubert hatte. Herkules sollte sie reinigen.\n\nStabula Augeae magna et sordida erant. Hercules aqua fluviorum stabula purgavit.\n\nstabulum = Stall, sordidus = schmutzig, fluvius = Fluss, purgare = reinigen",
-      "tip": "purgavit = er reinigte."
+      "tip": "purgavit = er reinigte.",
+      "image": {
+        "sprite": "ill-latein-stables",
+        "alt": "Ein Fluss fließt durch einen großen Stall, daneben Herkules mit Keule"
+      }
     },
     {
       "id": "e4",
@@ -127,7 +131,11 @@
       "type": "learn",
       "title": "Teil 3: Der Wächter der Unterwelt",
       "text": "Zuletzt sollte Herkules den Hund Kerberos (lateinisch Cerberus) holen. Der Hund hatte drei Köpfe.\n\nPostea Hercules in Orcum descendit. Ibi Cerberus, canis Orci, portam servabat. Hercules Cerberum superavit et in terram portavit. Postea Cerberum iterum in Orcum portavit.\n\npostea = später, Orcus = Unterwelt, descendit = stieg hinab, ibi = dort, porta = Tor, servare = bewachen, terra = Erde, iterum = wieder",
-      "tip": "servabat = er bewachte."
+      "tip": "servabat = er bewachte.",
+      "image": {
+        "sprite": "ill-latein-cerberus",
+        "alt": "Der Höllenhund Kerberos mit drei Köpfen vor dem Tor der Unterwelt"
+      }
     },
     {
       "id": "e7",

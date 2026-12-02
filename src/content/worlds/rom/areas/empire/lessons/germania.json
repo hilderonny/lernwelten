@@ -80,7 +80,11 @@
       "type": "learn",
       "title": "Rhein und Donau als Grenze",
       "text": "Nach der Niederlage gab Rom den Plan einer Provinz bis zur Elbe auf. Rhein und Donau wurden zur Grenze.\n\nZwischen beiden Flüssen baute Rom ab dem späten 1. Jahrhundert n. Chr. den Limes: eine etwa 550 Kilometer lange Grenzanlage mit Palisaden, Wall und Graben, Wachtürmen und Kastellen.",
-      "tip": "Der Limes war die römische Grenzanlage zwischen Rhein und Donau."
+      "tip": "Der Limes war die römische Grenzanlage zwischen Rhein und Donau.",
+      "image": {
+        "sprite": "ill-rom-limes",
+        "alt": "Der Limes: Graben, Palisade und ein Wachturm mit Tor"
+      }
     },
     {
       "id": "e5",

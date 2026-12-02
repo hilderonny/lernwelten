@@ -56,7 +56,11 @@
       "type": "learn",
       "title": "Hannibal über die Alpen",
       "text": "Im Zweiten Punischen Krieg (218–201 v. Chr.) wagte der karthagische Feldherr Hannibal einen kühnen Plan. 218 v. Chr. zog er mit seinem Heer und Kriegselefanten von Spanien aus über die Pyrenäen und die Alpen nach Italien.\n\nIn Kälte und Schnee starben viele Soldaten und fast alle Elefanten.",
-      "tip": "218 v. Chr.: Hannibal zieht von Spanien über die Alpen nach Italien."
+      "tip": "218 v. Chr.: Hannibal zieht von Spanien über die Alpen nach Italien.",
+      "image": {
+        "sprite": "ill-rom-elephant",
+        "alt": "Ein Kriegselefant mit Reiter im Schnee vor hohen Bergen"
+      }
     },
     {
       "id": "e4",

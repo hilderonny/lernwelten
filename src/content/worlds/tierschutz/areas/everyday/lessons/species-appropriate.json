@@ -85,7 +85,11 @@
       "type": "learn",
       "title": "Platz, Futter, Beschäftigung",
       "text": "Kaninchen wollen hoppeln und Haken schlagen. Ein kleiner Käfig reicht dafür nicht – sie brauchen viel Platz oder täglichen Auslauf.\n\nSie fressen vor allem Heu und frisches Grün. Zum Beschäftigen helfen Verstecke, Röhren und Dinge zum Nagen.",
-      "tip": "Kaninchen: viel Platz, vor allem Heu und Grün, Verstecke und Nagematerial."
+      "tip": "Kaninchen: viel Platz, vor allem Heu und Grün, Verstecke und Nagematerial.",
+      "image": {
+        "sprite": "ill-tierschutz-enclosure",
+        "alt": "Zwei Kaninchen im großen Gehege mit Häuschen, Röhre, Heuraufe und Wassernapf"
+      }
     },
     {
       "id": "e5",

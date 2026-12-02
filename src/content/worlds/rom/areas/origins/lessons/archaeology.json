@@ -83,7 +83,11 @@
       "type": "learn",
       "title": "Wie sahen die Hütten aus?",
       "text": "Die Hütten waren klein und meist oval. Die Wände bestanden aus Ästen, die mit Lehm verschmiert waren. Das Dach war aus Stroh oder Schilf.\n\nWoher man das weiß? Man fand Urnen aus Ton, die wie kleine Hütten geformt sind. Darin bestatteten die Menschen die Asche ihrer Toten. Man nennt sie Hüttenurnen.",
-      "tip": "Hüttenurnen aus Ton zeigen, wie die Hütten aussahen."
+      "tip": "Hüttenurnen aus Ton zeigen, wie die Hütten aussahen.",
+      "image": {
+        "sprite": "ill-rom-hut",
+        "alt": "Eine ovale Hütte mit Lehmwänden und Strohdach"
+      }
     },
     {
       "id": "e5",

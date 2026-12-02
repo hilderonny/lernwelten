@@ -24,6 +24,7 @@ Goal: complete, correct, validated lesson JSON files for an approved outline.
 - 6–10 exercises (ids `e1`, `e2`, …) covering **all goals** of the outline entry, rising difficulty, at least 4 different types, never the same type more than twice in a row.
 - **Age check:** write for the lower end of the lesson's age range, following „Age-appropriate teaching“ in the content guide. Below 14, every abstract concept gets an everyday analogy; reuse the analogies already used in this world (all its areas; list under „Subject rules“ in `docs/content-guide.md`, plus earlier lessons) instead of inventing new ones; add any new analogy to that list. Ask yourself for each card: would the youngest learner understand every word and symbol without help?
 - **Coverage check before saving:** for every exercise, name the learn card (this lesson) or earlier lesson that taught what it asks. If there is none, add it to a card or change the exercise. A learner who reads only the cards must be able to answer everything.
+- **Images (optional):** add `"image": { "sprite": "ill-<world>-<name>", "alt": "…" }` to a learn card only where a picture clearly helps understanding (see `image` under „Learn cards“ in the content guide; ≤ 1 per card, guideline ≤ 2 per lesson). Reuse an existing illustration of the world or draw a new one following `.claude/skills/pixel-art/SKILL.md` („Learn card illustration“). The `alt` text says in German what the picture shows.
 - Every exercise has a teaching `explanation`. Put code snippets in `code` (`\n` line breaks, spaces for indentation) and set `format: "code"` whenever answers are code or program output (see "Code in exercises" in the content guide). In a code `gap`, the code with `___` goes into `text`.
 - Double-check every answer yourself: for code, trace the output exactly; for languages, check grammar and all accepted variants; for facts, only use well-established knowledge.
 
@@ -32,7 +33,7 @@ Goal: complete, correct, validated lesson JSON files for an approved outline.
 - `npm run validate` and `npm test` must be green. Fix and repeat.
 
 ## 5. Report
-For each lesson: title, number of learn cards, number and types of exercises, the analogies used, anything uncertain (facts you were not fully sure about, ambiguous answers). Point the owner to the review page: `npm run dev`, then `http://localhost:5173/#/review?world=<world>&area=<area>` (dev server only; shows all exercises with solution, explanation and checker warnings).
+For each lesson: title, number of learn cards, new or reused illustrations (point the owner to `#/styleguide` → „Illustrationen“), number and types of exercises, the analogies used, anything uncertain (facts you were not fully sure about, ambiguous answers). Point the owner to the review page: `npm run dev`, then `http://localhost:5173/#/review?world=<world>&area=<area>` (dev server only; shows all exercises with solution, explanation and checker warnings).
 
 ## 6. Finish
 Commit (`content: <world>/<area> lessons <ids>`), push to the working branch. Apply review feedback in the same session if the owner gives it.

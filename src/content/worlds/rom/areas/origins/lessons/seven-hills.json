@@ -71,7 +71,11 @@
       "type": "learn",
       "title": "Sieben Hügel",
       "text": "Rom wurde auf Hügeln gebaut. Die Römer zählten sieben: Palatin, Kapitol, Aventin, Quirinal, Viminal, Esquilin und Caelius.\n\nAuf den Hügeln war man sicher, wenn der Tiber Hochwasser hatte. Und von oben sah man Feinde schon von weitem. Ein Hügel ließ sich gut verteidigen.",
-      "tip": "Hügel schützten vor Hochwasser und vor Feinden."
+      "tip": "Hügel schützten vor Hochwasser und vor Feinden.",
+      "image": {
+        "sprite": "ill-rom-hills",
+        "alt": "Sieben grüne Hügel an einem Fluss, darauf kleine Hütten"
+      }
     },
     {
       "id": "e5",

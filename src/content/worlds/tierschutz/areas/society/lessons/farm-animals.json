@@ -12,7 +12,11 @@
       "type": "learn",
       "title": "Viele Tiere, wenig Platz",
       "text": "Die meisten Schweine, Hühner und Puten in Deutschland leben in großen Ställen mit sehr vielen Tieren. Man spricht von Intensivhaltung.\n\nSo lassen sich Fleisch, Milch und Eier günstig herstellen. Für die Tiere heißt das oft: wenig Platz, kein Auslauf ins Freie und kaum Möglichkeiten für natürliches Verhalten wie Wühlen oder Scharren.",
-      "tip": "Intensivhaltung: viele Tiere, wenig Platz, günstige Produkte."
+      "tip": "Intensivhaltung: viele Tiere, wenig Platz, günstige Produkte.",
+      "image": {
+        "sprite": "ill-tierschutz-barn",
+        "alt": "Viele Schweine dicht gedrängt in einem Stall mit Spaltenboden"
+      }
     },
     {
       "id": "e1",

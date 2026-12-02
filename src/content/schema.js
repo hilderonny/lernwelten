@@ -78,6 +78,10 @@ export const LearnStep = z.object({
   text: z.string().describe('Teaching text. A blank line starts a new paragraph; `backticks` mark inline code'),
   code: z.string().optional().describe('Example code shown as a code block below the text'),
   tip: z.string().optional().describe('"Merke" box: the one key fact of this card'),
+  image: z.object({
+    sprite: z.string().regex(/^ill-[a-z0-9-]+$/).describe('Id of an existing 64×48 illustration of this world, "ill-<world>-<name>"'),
+    alt: z.string().min(3).max(120).describe('German description of the picture for screen readers'),
+  }).optional().describe('Pixel illustration above the title; only an illustration that already exists, only where it helps understanding'),
 })
 
 // A lesson is a sequence of learn cards and exercises.

@@ -45,7 +45,11 @@
       "type": "learn",
       "title": "in + Akkusativ: hinein",
       "text": "Steht in mit dem Akkusativ, zeigt es eine Bewegung – wie ein Pfeil. Es antwortet auf „Wohin?“:\n\nPueri in piscinam properant. – Die Jungen eilen in das Schwimmbecken.\n\npiscina = Schwimmbecken",
-      "tip": "in + Akkusativ = in … hinein (Wohin?)."
+      "tip": "in + Akkusativ = in … hinein (Wohin?).",
+      "image": {
+        "sprite": "ill-latein-in-acc",
+        "alt": "Ein roter Pfeil führt von draußen durch die Tür in ein Haus hinein"
+      }
     },
     {
       "id": "e3",

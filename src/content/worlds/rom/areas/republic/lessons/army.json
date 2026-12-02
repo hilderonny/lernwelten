@@ -79,7 +79,11 @@
       "type": "learn",
       "title": "Ausrüstung",
       "text": "Ein Legionär trug einen Helm und oft ein Kettenhemd. Er hatte einen großen Schild (scutum) und ein Kurzschwert (gladius). Viele trugen außerdem Wurfspeere (pila; ein Speer hieß pilum).\n\nDie Ausrüstung war schwer: Auf Märschen trugen die Soldaten auch Werkzeug und Vorräte.",
-      "tip": "gladius = Kurzschwert, scutum = Schild, pilum = Wurfspeer"
+      "tip": "gladius = Kurzschwert, scutum = Schild, pilum = Wurfspeer",
+      "image": {
+        "sprite": "ill-rom-legionary",
+        "alt": "Ein Legionär mit Helm, Kettenhemd, Schild, Kurzschwert und Wurfspeer"
+      }
     },
     {
       "id": "e5",
@@ -110,7 +114,11 @@
       "type": "learn",
       "title": "Lager, Drill und Ordnung",
       "text": "Nach jedem Marschtag bauten die Soldaten ein befestigtes Lager mit Graben und Wall – immer nach demselben Plan. So fand jeder sofort seinen Platz, wie bei einer Klassenfahrt mit festem Zimmerplan.\n\nHartes Training und strenge Disziplin gehörten dazu. Verluste konnte Rom ersetzen, weil Bürger und Bundesgenossen immer neue Soldaten stellten.",
-      "tip": "Ordnung, Training und viele Soldaten machten das römische Heer erfolgreich."
+      "tip": "Ordnung, Training und viele Soldaten machten das römische Heer erfolgreich.",
+      "image": {
+        "sprite": "ill-rom-camp",
+        "alt": "Ein Lager von oben: Graben, Wall, zwei Hauptstraßen und Reihen von Zelten"
+      }
     },
     {
       "id": "e6",
