@@ -1,0 +1,132 @@
+{
+  "id": "review-llm",
+  "title": "Wiederholung: Sprachmodelle",
+  "intro": "Du wiederholst alles über Sprachmodelle an neuen Beispielen.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Vom Training …",
+      "text": "Ein Sprachmodell lernt im Vortraining auf riesigen Textmengen, das nächste Token vorherzusagen – selbstüberwacht, ohne von Hand vergebene Labels. Das Gelernte steckt in Milliarden von Parametern.\n\nFeintuning mit Beispieldialogen und Lernen aus menschlichem Feedback machen daraus einen Assistenten.",
+      "tip": "Vortraining → Feintuning → menschliches Feedback."
+    },
+    {
+      "id": "e1",
+      "type": "order",
+      "prompt": "Bringe die Stationen in die richtige Reihenfolge.",
+      "items": [
+        "Vortraining",
+        "Feintuning",
+        "Lernen aus menschlichem Feedback",
+        "Gespräch mit Systemprompt"
+      ],
+      "explanation": "Die ersten drei Schritte verändern die Parameter. Beim Gespräch werden sie nur noch benutzt."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Warum braucht das Vortraining keine von Menschen vergebenen Labels?",
+      "options": [
+        "Das richtige nächste Token steht schon im Text.",
+        "Das Modell rät einfach.",
+        "Labels werden erst im Gespräch vergeben.",
+        "Sprachmodelle lernen unüberwacht ohne jede Rückmeldung."
+      ],
+      "answer": 0,
+      "explanation": "Jeder Text ist zugleich Aufgabe und Lösung. Darum heißt das Verfahren selbstüberwacht."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "… zur Antwort",
+      "text": "Im Gespräch zerlegt das Modell den Text in Token. Es berücksichtigt nur, was ins Kontextfenster passt.\n\nDann berechnet es Wahrscheinlichkeiten für das nächste Token, zieht eines – die Temperatur regelt, wie zufällig – und hängt es an. Schleife für Schleife entsteht die Antwort.",
+      "tip": "Token → Kontextfenster → Wahrscheinlichkeiten → Ziehen → Anhängen."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "Token",
+          "right": "Textstück, oft ein Wort oder Wortteil"
+        },
+        {
+          "left": "Kontextfenster",
+          "right": "begrenzte Textmenge, die das Modell auf einmal sieht"
+        },
+        {
+          "left": "Temperatur",
+          "right": "regelt, wie zufällig gezogen wird"
+        },
+        {
+          "left": "Parameter",
+          "right": "Gewichte, in denen das Gelernte steckt"
+        }
+      ],
+      "explanation": "Mit diesen vier Begriffen kannst du die meisten Eigenschaften von Chatbots erklären."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Ein Chatbot lernt aus jedem Gespräch sofort dauerhaft dazu.",
+      "answer": false,
+      "explanation": "Seine Parameter ändern sich im Gespräch nicht. Er liest nur den Verlauf im Kontextfenster erneut."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Stärken und Grenzen",
+      "text": "Sprachmodelle formulieren flüssig, fassen zusammen, übersetzen und erklären – oft sehr gut. Sie erzeugen aber plausiblen Text, keine geprüften Fakten.\n\nBei seltenen Themen, genauen Details und neuen Ereignissen halluzinieren sie leichter. Websuche hilft, ersetzt aber das eigene Prüfen nicht.",
+      "tip": "Stark im Formulieren, unzuverlässig bei genauen Fakten – prüfen!"
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Welche Aussagen stimmen? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Sprachmodelle eignen sich gut zum Umformulieren von Texten.",
+        "Genaue Zitate und Quellen müssen geprüft werden.",
+        "Nach dem Wissensstichtag kennt das Modell alle Ereignisse.",
+        "Eine überzeugend klingende Antwort kann falsch sein.",
+        "Halluzinationen sind absichtliche Lügen."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Formulieren ist die Stärke, genaue Fakten sind die Schwachstelle. Absicht steckt hinter Fehlern nicht."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Bei Fragen mit einer klaren richtigen Antwort ist eine ___ Temperatur sinnvoll.",
+      "answers": [
+        "niedrige"
+      ],
+      "distractors": [
+        "hohe",
+        "wechselnde",
+        "zufällige"
+      ],
+      "explanation": "Weniger Zufall heißt: Das Modell bleibt beim Wahrscheinlichsten."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Wie nennt man eine überzeugend klingende, aber erfundene Information eines Sprachmodells?",
+      "answers": [
+        "Halluzination",
+        "eine Halluzination",
+        "Halluzinationen"
+      ],
+      "explanation": "Der Begriff ist bildhaft: Das Modell „sieht“ etwas, das nicht da ist."
+    }
+  ]
+}

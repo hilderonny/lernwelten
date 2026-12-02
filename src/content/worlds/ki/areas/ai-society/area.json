@@ -1,0 +1,26 @@
+{
+  "id": "ai-society",
+  "title": "KI und Gesellschaft",
+  "description": "Verzerrte Daten, Deepfakes, Urheberrecht, Arbeit und Regeln: Du kannst Chancen und Risiken von KI begründet beurteilen.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "theme": {
+    "icon": "⚖️"
+  },
+  "unlock": {
+    "after": [
+      "ki/working-with-ai"
+    ]
+  },
+  "lessons": [
+    "bias",
+    "deepfakes",
+    "copyright",
+    "work",
+    "environment",
+    "regulation",
+    "review-society"
+  ]
+}

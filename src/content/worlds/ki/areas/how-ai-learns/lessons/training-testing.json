@@ -1,0 +1,149 @@
+{
+  "id": "training-testing",
+  "title": "Üben und prüfen",
+  "intro": "Du lernst, wie man prüft, ob ein Modell wirklich gelernt hat – und was Überanpassung ist.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Nicht mit den Übungsaufgaben prüfen",
+      "text": "Bevor trainiert wird, teilt man die Daten auf: Trainingsdaten (meist der größere Teil, etwa 80 %) und Testdaten (der Rest).\n\nGeprüft wird nur mit den Testdaten, die das Modell beim Training nie gesehen hat. Eine Klassenarbeit mit genau den Übungsaufgaben würde schließlich nur zeigen, wer auswendig gelernt hat – nicht, wer es verstanden hat.",
+      "tip": "Getestet wird mit Daten, die das Modell im Training nicht gesehen hat."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Ein Modell sollte mit genau den Daten getestet werden, mit denen es trainiert wurde.",
+      "answer": false,
+      "explanation": "Dann misst man nur, wie gut es sich an bekannte Beispiele erinnert. Entscheidend ist, wie es mit neuen Fällen umgeht."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Wozu dienen Testdaten?",
+      "options": [
+        "um zu prüfen, wie gut das Modell mit unbekannten Fällen zurechtkommt",
+        "um das Modell schneller zu trainieren",
+        "um die Trainingsdaten zu ersetzen",
+        "um die Labels zu erzeugen"
+      ],
+      "answer": 0,
+      "explanation": "Im Einsatz trifft das Modell nur auf neue Fälle. Testdaten simulieren genau diese Situation."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Genauigkeit",
+      "text": "Ein einfaches Maß ist die Genauigkeit: richtige Vorhersagen geteilt durch alle Testbeispiele. 180 richtige von 200 ergeben 90 %.\n\nVorsicht bei seltenen Fällen: Wenn nur 1 % aller Mails Spam ist, erreicht ein Modell, das immer „kein Spam“ sagt, 99 % Genauigkeit – und ist trotzdem nutzlos.",
+      "tip": "Genauigkeit = richtige ÷ alle Testbeispiele. Bei seltenen Fällen kann sie täuschen."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Ein Modell ordnet von 250 Testbildern 225 richtig ein. Wie hoch ist die Genauigkeit in Prozent? (nur die Zahl)",
+      "answers": [
+        "90",
+        "90 %",
+        "90%"
+      ],
+      "explanation": "225 ÷ 250 = 0,9, also 90 %."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "In einem Datensatz sind 2 % der Zahlungen Betrug. Ein Modell sagt immer „kein Betrug“. Welche Genauigkeit erreicht es?",
+      "options": [
+        "98 %",
+        "2 %",
+        "50 %",
+        "100 %"
+      ],
+      "answer": 0,
+      "explanation": "Es liegt bei allen 98 % ehrlichen Zahlungen richtig – findet aber keinen einzigen Betrug. Darum schaut man bei seltenen Fällen auf weitere Maße."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Auswendig gelernt",
+      "text": "Überanpassung (englisch overfitting) heißt: Das Modell lernt die Trainingsdaten samt Zufälligkeiten auswendig. Im Training ist es fast perfekt, bei neuen Daten schlecht.\n\nDas Gegenteil ist Unteranpassung: Das Modell ist zu einfach und schneidet in Training und Test schwach ab. Gut ist ein Modell, das verallgemeinert – also auch auf neuen Daten gut funktioniert.",
+      "tip": "Überanpassung: Training super, Test schlecht. Unteranpassung: beides schwach."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne die Ergebnisse zu.",
+      "pairs": [
+        {
+          "left": "Training 99 %, Test 60 %",
+          "right": "Überanpassung"
+        },
+        {
+          "left": "Training 55 %, Test 54 %",
+          "right": "Unteranpassung"
+        },
+        {
+          "left": "Training 92 %, Test 90 %",
+          "right": "gute Verallgemeinerung"
+        }
+      ],
+      "explanation": "Entscheidend ist der Abstand zwischen Training und Test – und ob beide Werte hoch genug sind."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Ein Modell, das die Trainingsdaten auswendig lernt und bei neuen Daten versagt, ist ___.",
+      "answers": [
+        "überangepasst"
+      ],
+      "distractors": [
+        "unterangepasst",
+        "ausgewogen",
+        "untrainiert"
+      ],
+      "explanation": "Es hat Zufälligkeiten der Trainingsdaten gelernt statt der allgemeinen Muster."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Was hilft?",
+      "text": "Gegen Überanpassung helfen mehr und vielfältigere Trainingsdaten, ein einfacheres Modell und das rechtzeitige Beenden des Trainings, bevor das Modell anfängt auswendig zu lernen.\n\nTestdaten dürfen dabei nie ins Training gelangen – sonst wäre der Test wertlos.",
+      "tip": "Mehr vielfältige Daten, einfacheres Modell, rechtzeitig stoppen – Testdaten bleiben getrennt."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Was hilft gegen Überanpassung? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "mehr und unterschiedlichere Trainingsdaten",
+        "das Training rechtzeitig beenden",
+        "die Testdaten mit ins Training nehmen",
+        "ein einfacheres Modell wählen",
+        "so lange trainieren, bis das Training 100 % erreicht"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Testdaten im Training machen den Test wertlos. Und 100 % im Training ist oft gerade ein Zeichen von Auswendiglernen."
+    },
+    {
+      "id": "e8",
+      "type": "order",
+      "prompt": "Bringe die Arbeitsschritte in die richtige Reihenfolge.",
+      "items": [
+        "Daten sammeln und beschriften",
+        "Daten in Trainings- und Testdaten aufteilen",
+        "Modell mit den Trainingsdaten trainieren",
+        "Genauigkeit mit den Testdaten messen",
+        "Modell einsetzen"
+      ],
+      "explanation": "Erst wenn der Test zeigt, dass das Modell verallgemeinert, wird es eingesetzt."
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "prompt-techniques",
+  "title": "Beispiele und Schritte",
+  "intro": "Du lernst Techniken, mit denen du bessere Ergebnisse aus einem Sprachmodell holst.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Beispiele zeigen",
+      "text": "Oft ist es leichter, ein Beispiel zu zeigen, als ein Format zu beschreiben. Willst du Vokabelkarten im Stil „Wort – Bedeutung – Beispielsatz“, gib eine fertige Karte vor.\n\nDas Modell setzt das Muster fort. Gibt man ein oder wenige Beispiele mit, heißt das Few-Shot-Prompting.",
+      "tip": "Ein Beispiel im Prompt zeigt das gewünschte Muster."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wozu dient ein Beispiel im Prompt?",
+      "options": [
+        "Es zeigt dem Modell das gewünschte Muster oder Format.",
+        "Es trainiert das Modell dauerhaft um.",
+        "Es ersetzt die Aufgabe.",
+        "Es macht die Antwort zufälliger."
+      ],
+      "answer": 0,
+      "explanation": "Das Beispiel liegt im Kontextfenster und prägt die Fortsetzung. Die Parameter ändern sich dabei nicht."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Wie nennt man es, wenn man einem Sprachmodell wenige Beispiele im Prompt mitgibt? (englischer Begriff)",
+      "answers": [
+        "Few-Shot-Prompting",
+        "Few-Shot",
+        "Few Shot",
+        "Few-Shot Prompting",
+        "Fewshot"
+      ],
+      "explanation": "„Few shots“ heißt „wenige Versuche“ – hier: wenige Beispiele."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "In Schritte zerlegen",
+      "text": "Große Aufgaben gelingen besser in Teilschritten. Statt „Schreib meine Facharbeit“ etwa: erst Gliederung vorschlagen lassen, dann zu einem Abschnitt Gegenargumente sammeln, dann deinen eigenen Entwurf kommentieren lassen.\n\nAuch die Bitte „Geh Schritt für Schritt vor“ hilft bei Rechen- und Logikaufgaben, weil Zwischenschritte im Text stehen und das Modell darauf aufbauen kann.",
+      "tip": "Große Aufgaben in Teilschritte zerlegen; „Schritt für Schritt“ hilft bei Logik."
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "prompt": "Bringe die Teilschritte für ein Referat in eine sinnvolle Reihenfolge.",
+      "items": [
+        "Gliederung vorschlagen lassen",
+        "zu einem Abschnitt Fragen und Gegenargumente sammeln",
+        "eigenen Entwurf schreiben",
+        "Feedback zum eigenen Entwurf einholen"
+      ],
+      "explanation": "Du bleibst Autorin oder Autor: Die KI unterstützt bei Planung und Feedback, schreiben tust du selbst."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Die Bitte „Geh Schritt für Schritt vor“ kann bei Rechenaufgaben helfen.",
+      "answer": true,
+      "explanation": "Jedes Token hängt vom bisherigen Text ab. Stehen Zwischenschritte da, kann das Modell darauf aufbauen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Rolle und Rückfragen",
+      "text": "Eine Rolle kann den Blickwinkel steuern: „Du bist eine kritische Gutachterin. Nenne die drei größten Schwächen meiner Argumentation.“\n\nNützlich ist auch: „Stell mir zuerst Rückfragen, bevor du antwortest.“ So merkt man, welcher Kontext fehlt.",
+      "tip": "Rolle steuert den Blickwinkel; Rückfragen zeigen fehlenden Kontext."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne jeder Technik ihre Wirkung zu.",
+      "pairs": [
+        {
+          "left": "Beispiel mitgeben",
+          "right": "zeigt das gewünschte Format"
+        },
+        {
+          "left": "in Teilschritte zerlegen",
+          "right": "macht große Aufgaben handhabbar"
+        },
+        {
+          "left": "Rolle vorgeben",
+          "right": "steuert den Blickwinkel der Antwort"
+        },
+        {
+          "left": "um Rückfragen bitten",
+          "right": "deckt fehlenden Kontext auf"
+        }
+      ],
+      "explanation": "Die Techniken lassen sich kombinieren – etwa Rolle plus Format plus Beispiel."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Im Dialog verbessern",
+      "text": "Die erste Antwort ist selten die beste. Bessere Ergebnisse entstehen im Gespräch: „Kürzer“, „Erkläre Punkt 2 genauer“, „Das stimmt nicht, weil …“.\n\nWird ein Gespräch lang und verworren, hilft ein neuer Chat mit einem besseren Prompt – denn alles Alte im Kontextfenster beeinflusst weiter die Antworten.",
+      "tip": "Nachsteuern statt neu würfeln; bei Chaos neu anfangen."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Nachfragen verbessern eine Antwort gezielt? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "„Erkläre Punkt 2 mit einem Beispiel.“",
+        "„Kürze auf die Hälfte.“",
+        "„Nochmal.“",
+        "„Der dritte Punkt ist falsch, weil das Gesetz erst 2024 kam – korrigiere ihn.“",
+        "„Hm.“"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Gezielte Nachfragen sagen, was sich ändern soll. „Nochmal“ würfelt nur neu."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Wird ein Gespräch lang und verworren, hilft ein neuer ___ mit einem besseren Prompt.",
+      "answers": [
+        "Chat"
+      ],
+      "distractors": [
+        "Computer",
+        "Account",
+        "Systemprompt"
+      ],
+      "explanation": "Ein neuer Chat startet mit leerem Kontextfenster – ohne alte Missverständnisse."
+    }
+  ]
+}

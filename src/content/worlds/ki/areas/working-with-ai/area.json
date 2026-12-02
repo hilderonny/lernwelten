@@ -1,0 +1,26 @@
+{
+  "id": "working-with-ai",
+  "title": "Klug mit KI arbeiten",
+  "description": "Gute Prompts, Fakten prüfen, Daten schützen: Du nutzt KI-Werkzeuge gezielt für Schule und Alltag, ohne dir das Denken abnehmen zu lassen.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "theme": {
+    "icon": "🛠️"
+  },
+  "unlock": {
+    "after": [
+      "ki/language-models"
+    ]
+  },
+  "lessons": [
+    "prompt-basics",
+    "prompt-techniques",
+    "fact-checking",
+    "privacy",
+    "learning-with-ai",
+    "beyond-text",
+    "review-working"
+  ]
+}

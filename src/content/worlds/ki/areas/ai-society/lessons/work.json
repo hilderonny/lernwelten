@@ -1,0 +1,136 @@
+{
+  "id": "work",
+  "title": "KI und Arbeit",
+  "intro": "Du lernst, wie KI die Arbeitswelt verändert und welche Fähigkeiten wichtiger werden.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Aufgaben statt Berufe",
+      "text": "Ein Beruf besteht aus vielen Aufgaben. KI übernimmt meist einzelne davon: Texte entwerfen, Daten sortieren, Anfragen vorsortieren. Andere Aufgaben bleiben beim Menschen – etwa Gespräche führen, Verantwortung übernehmen, handwerklich arbeiten.\n\nDarum verändern sich viele Berufe, statt komplett zu verschwinden. Manche Tätigkeiten fallen aber tatsächlich weg.",
+      "tip": "KI übernimmt eher einzelne Aufgaben als ganze Berufe."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Warum verändert KI eher einzelne Tätigkeiten als ganze Berufe?",
+      "options": [
+        "Weil ein Beruf aus vielen verschiedenen Aufgaben besteht.",
+        "Weil KI nur am Wochenende arbeitet.",
+        "Weil KI gesetzlich auf einen Beruf beschränkt ist.",
+        "Weil KI keine Texte schreiben kann."
+      ],
+      "answer": 0,
+      "explanation": "Eine Ärztin dokumentiert, untersucht, berät und entscheidet. KI kann bei einigem helfen, aber nicht alles übernehmen."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Durch KI verschwinden niemals einzelne Tätigkeiten.",
+      "answer": false,
+      "explanation": "Manche Tätigkeiten fallen tatsächlich weg oder schrumpfen stark – wie schon bei früheren technischen Umbrüchen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Neue Aufgaben",
+      "text": "Wie bei früheren Technologien entstehen auch neue Aufgaben: KI-Systeme auswählen, anpassen, überwachen, ihre Ergebnisse prüfen, Daten aufbereiten.\n\nWer die Veränderung mitgestaltet, profitiert eher. Gleichzeitig braucht es Weiterbildung und soziale Absicherung für jene, deren Tätigkeiten wegfallen.",
+      "tip": "Neue Aufgaben entstehen; Weiterbildung und Absicherung sind nötig."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Welche Aufgaben entstehen durch KI neu oder werden wichtiger? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "KI-Ergebnisse prüfen",
+        "Trainingsdaten aufbereiten",
+        "Formulare von Hand abschreiben",
+        "KI-Systeme auswählen und überwachen",
+        "Telefonbücher sortieren"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Abschreiben und Sortieren sind gerade die Routineaufgaben, die Maschinen gut übernehmen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Was wichtiger wird",
+      "text": "Wenn Routineaufgaben automatisiert werden, zählen andere Fähigkeiten mehr: kritisches Denken und Prüfen, Fachwissen zum Beurteilen von Ergebnissen, Kommunikation und Teamarbeit, Kreativität sowie die Bereitschaft, Neues zu lernen.\n\nParadoxerweise braucht man Fachwissen also nicht weniger, sondern um KI-Ergebnisse überhaupt beurteilen zu können.",
+      "tip": "Kritisches Denken, Fachwissen, Kommunikation, Lernbereitschaft."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Um KI-Ergebnisse beurteilen zu können, braucht man eigenes ___.",
+      "answers": [
+        "Fachwissen"
+      ],
+      "distractors": [
+        "Glück",
+        "Passwort",
+        "Rechenzentrum"
+      ],
+      "explanation": "Wer nichts vom Thema versteht, erkennt auch keine Fehler in der Antwort."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Eine Anwältin lässt eine KI einen Vertrag entwerfen. Was bleibt ihre Aufgabe?",
+      "options": [
+        "den Entwurf prüfen und die Verantwortung übernehmen",
+        "nichts mehr, die KI haftet",
+        "nur noch den Drucker bedienen",
+        "den Vertrag ungelesen verschicken"
+      ],
+      "answer": 0,
+      "explanation": "Die Verantwortung kann man nicht an eine Maschine abgeben. Wer ein Ergebnis verwendet, steht dafür ein."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Verantwortung bleibt menschlich",
+      "text": "Eine KI kann nicht haften, sich nicht entschuldigen und keine Verantwortung übernehmen. Wer KI-Ergebnisse verwendet – im Beruf wie in der Schule –, ist für sie verantwortlich.\n\n„Das hat die KI gemacht“ ist deshalb keine Ausrede.",
+      "tip": "Wer ein KI-Ergebnis verwendet, trägt die Verantwortung."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "Routineaufgabe",
+          "right": "wird oft automatisiert"
+        },
+        {
+          "left": "Ergebnisse prüfen",
+          "right": "neue, wichtigere Aufgabe"
+        },
+        {
+          "left": "Fachwissen",
+          "right": "nötig, um KI-Fehler zu erkennen"
+        },
+        {
+          "left": "Verantwortung",
+          "right": "bleibt beim Menschen"
+        }
+      ],
+      "explanation": "KI verschiebt die Arbeit – vom Erledigen hin zum Steuern und Prüfen."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "Wenn ein KI-Ergebnis falsch ist, trägt die Person, die es verwendet, keine Verantwortung.",
+      "answer": false,
+      "explanation": "Wer ein Ergebnis übernimmt, steht dafür ein. Darum muss man prüfen, bevor man verwendet."
+    }
+  ]
+}

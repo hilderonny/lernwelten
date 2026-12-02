@@ -1,0 +1,108 @@
+{
+  "id": "next-token",
+  "title": "Das nächste Wort",
+  "intro": "Du lernst, was ein Sprachmodell eigentlich berechnet und wie daraus ganze Texte entstehen.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Eine Vorhersagemaschine",
+      "text": "Ein Sprachmodell ist ein neuronales Netz, das eine einzige Aufgabe hat: Es schätzt, wie ein Text weitergeht.\n\nBekommt es „Der Himmel ist heute“, berechnet es für mögliche Fortsetzungen Wahrscheinlichkeiten, etwa „blau“ 40 %, „bewölkt“ 30 %, „grau“ 20 %. Große Sprachmodelle (englisch Large Language Models, LLM) sind die Grundlage heutiger Chatbots.",
+      "tip": "Ein Sprachmodell berechnet Wahrscheinlichkeiten für die Fortsetzung eines Textes."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was berechnet ein Sprachmodell im Kern?",
+      "options": [
+        "Wahrscheinlichkeiten dafür, wie ein Text weitergeht",
+        "die eine wahre Antwort auf jede Frage",
+        "eine Suche in einer Datenbank mit fertigen Antworten",
+        "die Gefühle der Person, die schreibt"
+      ],
+      "answer": 0,
+      "explanation": "Alles, was ein Chatbot schreibt, entsteht aus solchen Wahrscheinlichkeiten – auch Antworten, die wie Wissen klingen."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Ein Sprachmodell schlägt jede Antwort in einer Datenbank mit fertigen Texten nach.",
+      "answer": false,
+      "explanation": "Es erzeugt den Text neu, Stück für Stück. Darum kann es auch Sätze schreiben, die es so nie gesehen hat."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Stück für Stück",
+      "text": "Ein ganzer Text entsteht in einer Schleife: Das Modell wählt eine Fortsetzung, hängt sie an den Text an und berechnet mit dem verlängerten Text die nächste Fortsetzung.\n\nSo wächst die Antwort Wort für Wort – das sieht man, wenn ein Chatbot seine Antwort nach und nach auf den Bildschirm schreibt. Fachleute sagen: Das Modell arbeitet autoregressiv.",
+      "tip": "Wählen, anhängen, weiterrechnen – so entsteht Text Stück für Stück."
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "prompt": "Bringe die Schritte der Textschleife in die richtige Reihenfolge.",
+      "items": [
+        "Wahrscheinlichkeiten für die Fortsetzung berechnen",
+        "eine Fortsetzung auswählen",
+        "die Fortsetzung an den Text anhängen",
+        "mit dem verlängerten Text von vorn beginnen"
+      ],
+      "explanation": "Jedes neue Stück hängt vom gesamten bisherigen Text ab – auch von dem, was das Modell selbst gerade geschrieben hat."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Ein Sprachmodell erzeugt Text Stück für Stück; jedes neue Stück wird an den Text ___.",
+      "answers": [
+        "angehängt"
+      ],
+      "distractors": [
+        "gelöscht",
+        "übersetzt",
+        "gesendet"
+      ],
+      "explanation": "Deshalb kann eine frühe, falsche Wendung den Rest der Antwort beeinflussen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Plausibel ist nicht wahr",
+      "text": "Ein Sprachmodell ist darauf trainiert, plausible Fortsetzungen zu erzeugen – also Text, der so klingt, wie Menschen schreiben.\n\nOft ist das Plausible auch richtig, weil die Trainingstexte viel Wissen enthalten. Eine eingebaute Faktenprüfung gibt es aber nicht. Klingt eine Antwort überzeugend, ist sie deshalb noch nicht wahr.",
+      "tip": "Sprachmodelle erzeugen plausiblen Text – Wahrheit ist nicht garantiert."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Welche Aussagen stimmen? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Sprachmodelle erzeugen Text, der plausibel klingt.",
+        "Eine überzeugend klingende Antwort ist automatisch richtig.",
+        "Viele Antworten sind richtig, weil die Trainingstexte viel Wissen enthalten.",
+        "Sprachmodelle prüfen jede Aussage gegen eine Faktendatenbank.",
+        "Die Antwort entsteht Stück für Stück."
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Plausibilität und Wahrheit fallen oft zusammen – aber nicht immer. Warum, erfährst du in der Lektion „Erfundene Fakten“."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Wofür steht die Abkürzung LLM? (englisch)",
+      "answers": [
+        "Large Language Model",
+        "Large Language Models",
+        "Large-Language-Model"
+      ],
+      "explanation": "Large Language Model heißt großes Sprachmodell. „Groß“ bezieht sich auf die riesige Zahl an Gewichten und Trainingstexten."
+    }
+  ]
+}

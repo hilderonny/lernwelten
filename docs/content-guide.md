@@ -193,3 +193,12 @@ The curriculum of an area lives in `areas/<area>/outline.json` (schema `Outline`
 - **Vendor-neutral:** no product or company names unless needed for understanding; then neutral.
 - Encourage critical but not fearful use. No claims about AI consciousness or feelings.
 - Privacy rules are concrete and age-appropriate („Gib keine Adresse, Telefonnummer oder Passwörter ein.").
+- World `ki` („KI verstehen“, ages 16–19, Gymnasium upper school): areas `how-ai-learns` → `language-models` → `working-with-ai` → `ai-society`, each requires the previous one. State concepts directly with exact terms (German term first, English in brackets where common: Überanpassung (overfitting)); simple arithmetic is fine (accuracy, weighted sum), no formulas beyond that.
+- Legal content (EU AI Act, German copyright, Recht am eigenen Bild) stays at the level of established principles; hedge with „in der Regel“ where courts are still deciding; no legal advice for individual cases.
+- **Analogies in use** (world `ki`, all areas; optional at 16+, reuse them):
+  | Concept | Analogy |
+  |---|---|
+  | Test data vs. training data | a class test that only repeats the practice tasks measures memorising |
+  | Reinforcement learning | training a dog with treats |
+  | Shortcut learning | cows recognised by the green meadow, not by the animal |
+  | Temperature | particles moving more wildly when hot |

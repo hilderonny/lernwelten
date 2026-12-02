@@ -1,0 +1,136 @@
+{
+  "id": "environment",
+  "title": "Energie und Ressourcen",
+  "intro": "Du lernst, wofür KI Energie und Ressourcen braucht und wie du sie sparsam nutzt.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Rechenzentren",
+      "text": "KI läuft in Rechenzentren: Hallen voller Computer mit spezialisierten Chips. Sie brauchen viel Strom zum Rechnen und zum Kühlen – oft auch Wasser für die Kühlung.\n\nDazu kommt die Herstellung der Chips und Server, für die Rohstoffe abgebaut und viel Energie aufgewendet werden.",
+      "tip": "KI braucht Strom, Kühlung und Hardware aus Rohstoffen."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Wofür brauchen KI-Systeme Ressourcen? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Strom für die Berechnungen",
+        "Kühlung der Rechenzentren",
+        "Herstellung von Chips und Servern",
+        "Druckerpapier für jede Antwort",
+        "Benzin für die Chatbots"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Der Verbrauch fällt nicht auf deinem Handy an, sondern im Rechenzentrum und bei der Herstellung der Hardware."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Training und Nutzung",
+      "text": "Zwei Phasen verbrauchen Energie. Das Training eines großen Modells braucht über Wochen Tausende Chips – ein großer, aber einmaliger Aufwand.\n\nDie Nutzung (jede einzelne Anfrage) braucht viel weniger. Weil aber Millionen Menschen täglich Anfragen stellen, summiert sich das. Inzwischen macht die Nutzung insgesamt einen großen Teil des Verbrauchs aus.",
+      "tip": "Training: groß, einmalig. Nutzung: klein pro Anfrage, aber milliardenfach."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "Training",
+          "right": "großer, einmaliger Aufwand über Wochen"
+        },
+        {
+          "left": "einzelne Anfrage",
+          "right": "kleiner Aufwand"
+        },
+        {
+          "left": "Millionen Anfragen täglich",
+          "right": "großer Gesamtverbrauch"
+        }
+      ],
+      "explanation": "Auf die Summe kommt es an: Viele kleine Anfragen können mehr verbrauchen als ein einmaliges Training."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Eine einzelne Chat-Anfrage verbraucht mehr Energie als das gesamte Training eines großen Modells.",
+      "answer": false,
+      "explanation": "Eine einzelne Anfrage ist winzig im Vergleich zum Training. Erst die riesige Zahl der Anfragen macht die Nutzung bedeutsam."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Nicht jede Anfrage ist gleich",
+      "text": "Ein kurzer Text braucht weniger Rechenleistung als ein langer. Bilder und vor allem Videos zu erzeugen ist deutlich aufwendiger als Text. Große Modelle brauchen pro Anfrage mehr als kleine.\n\nFür eine einfache Faktenfrage – „Wann hat die Bibliothek geöffnet?“ – reicht oft eine normale Websuche.",
+      "tip": "Video > Bild > Text; große Modelle > kleine."
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "prompt": "Ordne die Aufgaben nach typischem Rechenaufwand – vom geringsten zum höchsten.",
+      "items": [
+        "eine kurze Textantwort",
+        "ein Bild erzeugen",
+        "ein Video erzeugen"
+      ],
+      "explanation": "Video besteht aus vielen Bildern hintereinander – entsprechend mehr muss berechnet werden."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Du willst wissen, wann die Stadtbibliothek heute geöffnet hat. Was ist am sparsamsten?",
+      "options": [
+        "die Webseite der Bibliothek aufrufen",
+        "ein großes Sprachmodell fünfmal fragen",
+        "ein Video mit der Antwort erzeugen lassen",
+        "ein Bild der Bibliothek generieren"
+      ],
+      "answer": 0,
+      "explanation": "Für einfache Fakten ist die direkte Quelle sparsamer – und zuverlässiger."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Abwägen",
+      "text": "KI kann auch beim Energiesparen helfen, etwa bei der Steuerung von Stromnetzen oder in der Klimaforschung. Es geht also ums Abwägen: Steht der Nutzen in einem guten Verhältnis zum Aufwand?\n\nSparsam nutzen heißt: gezielt fragen statt endlos neu generieren, kleinere Modelle für einfache Aufgaben, Bilder und Videos nur, wenn sie wirklich gebraucht werden.",
+      "tip": "Nutzen und Aufwand abwägen; gezielt und sparsam nutzen."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Für einfache Aufgaben reicht oft ein ___ Modell.",
+      "answers": [
+        "kleineres"
+      ],
+      "distractors": [
+        "größeres",
+        "teureres",
+        "neueres"
+      ],
+      "explanation": "Kleinere Modelle brauchen pro Anfrage weniger Rechenleistung."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Wie heißen die Gebäude voller Computer, in denen KI-Modelle laufen?",
+      "answers": [
+        "Rechenzentren",
+        "Rechenzentrum",
+        "Datacenter",
+        "Rechenzentrums",
+        "Datenzentren"
+      ],
+      "explanation": "Ihr Standort spielt eine Rolle: Strom aus erneuerbaren Quellen und kühles Klima senken die Umweltbelastung."
+    }
+  ]
+}

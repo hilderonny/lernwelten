@@ -1,0 +1,73 @@
+{
+  "worldId": "ki",
+  "areaId": "language-models",
+  "lessons": [
+    {
+      "id": "next-token",
+      "title": "Das nächste Wort",
+      "topic": "Ein Sprachmodell berechnet Wahrscheinlichkeiten für die Fortsetzung eines Textes und erzeugt Text Stück für Stück.",
+      "goals": [
+        "Du kannst erklären, was ein Sprachmodell vorhersagt.",
+        "Du kannst beschreiben, wie aus vielen Vorhersagen ein ganzer Text entsteht."
+      ]
+    },
+    {
+      "id": "tokens",
+      "title": "Token und Kontext",
+      "topic": "Text wird in Token zerlegt; das Kontextfenster begrenzt, wie viel Text das Modell auf einmal berücksichtigt.",
+      "goals": [
+        "Du kannst erklären, was ein Token ist.",
+        "Du kannst den Begriff Kontextfenster erklären.",
+        "Du kannst Folgen eines begrenzten Kontextfensters nennen."
+      ]
+    },
+    {
+      "id": "pretraining",
+      "title": "Vortraining",
+      "topic": "Vortraining auf riesigen Textmengen durch Vorhersagen des nächsten Tokens; Parameter speichern Muster, keine Texte als Datenbank.",
+      "goals": [
+        "Du kannst beschreiben, womit und wie ein Sprachmodell vortrainiert wird.",
+        "Du kannst erklären, warum dafür keine von Menschen beschrifteten Daten nötig sind.",
+        "Du kannst den Begriff Parameter einordnen."
+      ]
+    },
+    {
+      "id": "fine-tuning",
+      "title": "Vom Textvervollständiger zum Assistenten",
+      "topic": "Feintuning mit Beispieldialogen, Lernen aus menschlichem Feedback, Systemprompt.",
+      "goals": [
+        "Du kannst erklären, warum ein nur vortrainiertes Modell noch kein Assistent ist.",
+        "Du kannst Feintuning und Lernen aus menschlichem Feedback beschreiben.",
+        "Du kannst erklären, was ein Systemprompt ist."
+      ]
+    },
+    {
+      "id": "sampling",
+      "title": "Zufall im Text",
+      "topic": "Auswahl aus der Wahrscheinlichkeitsverteilung, Temperatur, warum gleiche Fragen verschiedene Antworten bekommen.",
+      "goals": [
+        "Du kannst erklären, warum dieselbe Frage unterschiedliche Antworten bekommen kann.",
+        "Du kannst die Wirkung einer niedrigen und einer hohen Temperatur beschreiben."
+      ]
+    },
+    {
+      "id": "hallucinations",
+      "title": "Erfundene Fakten",
+      "topic": "Halluzinationen, Wissensstichtag, Sprachmodelle als Mustergeneratoren statt Datenbanken; Websuche als Werkzeug.",
+      "goals": [
+        "Du kannst erklären, warum Sprachmodelle überzeugend klingende Fehler machen.",
+        "Du kannst den Begriff Wissensstichtag erklären.",
+        "Du kannst Situationen nennen, in denen Halluzinationen besonders wahrscheinlich sind."
+      ]
+    },
+    {
+      "id": "review-llm",
+      "title": "Wiederholung: Sprachmodelle",
+      "topic": "Wiederholung aller Begriffe des Gebiets an neuen Beispielen.",
+      "goals": [
+        "Du kannst den Weg vom Vortraining bis zur Antwort im Chat beschreiben.",
+        "Du kannst Stärken und Grenzen von Sprachmodellen begründen."
+      ]
+    }
+  ]
+}

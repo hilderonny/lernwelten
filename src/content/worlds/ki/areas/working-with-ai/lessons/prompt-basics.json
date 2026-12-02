@@ -1,0 +1,131 @@
+{
+  "id": "prompt-basics",
+  "title": "Gute Prompts",
+  "intro": "Du lernst, aus welchen Bausteinen ein guter Prompt besteht.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Was ist ein Prompt?",
+      "text": "Ein Prompt ist die Eingabe, mit der du einem KI-Modell sagst, was es tun soll. Das Modell kennt nur, was im Kontextfenster steht – nicht deine Absicht, deinen Kurs oder deine Lehrkraft.\n\nEin vager Prompt wie „Schreib was über Klimawandel“ führt deshalb zu einer allgemeinen, beliebigen Antwort.",
+      "tip": "Das Modell kennt nur, was du hineinschreibst."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Ein KI-Modell weiß automatisch, für welchen Kurs und welches Niveau du eine Antwort brauchst.",
+      "answer": false,
+      "explanation": "Es sieht nur den Text im Kontextfenster. Was du nicht sagst, muss es raten."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Vier Bausteine",
+      "text": "Ein guter Prompt enthält meist:\n\nZiel – was soll herauskommen? Kontext – worum geht es, was ist schon bekannt? Zielgruppe – für wen ist das Ergebnis? Format – Länge, Form, Sprache (Stichpunkte, Tabelle, 200 Wörter …).\n\nNicht jeder Prompt braucht alle vier, aber jeder fehlende Baustein wird geraten.",
+      "tip": "Ziel, Kontext, Zielgruppe, Format."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Ordne die Teile des Prompts den Bausteinen zu.",
+      "pairs": [
+        {
+          "left": "„Erkläre den Treibhauseffekt“",
+          "right": "Ziel"
+        },
+        {
+          "left": "„für ein Referat in der 11. Klasse Erdkunde“",
+          "right": "Kontext"
+        },
+        {
+          "left": "„so, dass Mitschüler ohne Vorwissen folgen können“",
+          "right": "Zielgruppe"
+        },
+        {
+          "left": "„in fünf Stichpunkten“",
+          "right": "Format"
+        }
+      ],
+      "explanation": "Zusammen ergeben die Teile einen Prompt, bei dem das Modell kaum noch raten muss."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Welche Bausteine fehlen im Prompt „Schreib was über Klimawandel“? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "das Format",
+        "die Zielgruppe",
+        "ein Thema",
+        "der Kontext"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Ein Thema ist da – aber nicht, wofür, für wen und in welcher Form."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Genau statt höflich",
+      "text": "Höflichkeit schadet nicht, aber Genauigkeit wirkt mehr. Statt „Mach den Text besser“ hilft: „Kürze den Text auf 150 Wörter und ersetze Fachwörter durch einfache Begriffe.“\n\nGib auch an, was du nicht willst („keine Einleitung“, „ohne Fremdwörter“), und füge benötigtes Material direkt ein, etwa den Text, der überarbeitet werden soll.",
+      "tip": "Konkret sagen, was sich wie ändern soll – und Material mitgeben."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Welcher Prompt ist am besten?",
+      "options": [
+        "„Kürze meinen Text auf 150 Wörter und ersetze Fachwörter durch einfache Begriffe: [Text]“",
+        "„Mach den Text besser.“",
+        "„Bitte, bitte hilf mir mit dem Text!“",
+        "„Text.“"
+      ],
+      "answer": 0,
+      "explanation": "Er nennt Ziel, Format und Maßstab – und enthält den Text, um den es geht."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Ein guter Prompt nennt das Ziel, den ___, die Zielgruppe und das ___.",
+      "answers": [
+        "Kontext",
+        "Format"
+      ],
+      "distractors": [
+        "Passwort",
+        "Modell"
+      ],
+      "explanation": "Mit diesen Bausteinen kannst du jeden vagen Prompt systematisch verbessern."
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Bringe die Prompts von vage nach präzise.",
+      "items": [
+        "„Was über Bienen.“",
+        "„Erkläre, warum Bienen wichtig sind.“",
+        "„Erkläre in 5 Stichpunkten, warum Bienen für die Landwirtschaft wichtig sind.“",
+        "„Erkläre in 5 Stichpunkten für ein Bio-Referat (Klasse 11), warum Bienen für die Landwirtschaft wichtig sind.“"
+      ],
+      "explanation": "Jede Stufe ergänzt einen Baustein: erst das Ziel, dann Format und Thema, dann den Kontext."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Wie heißt die Eingabe, mit der du einem KI-Modell sagst, was es tun soll?",
+      "answers": [
+        "Prompt",
+        "der Prompt",
+        "Eingabe"
+      ],
+      "explanation": "Das englische Wort „prompt“ bedeutet so viel wie Aufforderung oder Stichwort."
+    }
+  ]
+}

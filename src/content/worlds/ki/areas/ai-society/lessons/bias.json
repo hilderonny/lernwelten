@@ -1,0 +1,139 @@
+{
+  "id": "bias",
+  "title": "Verzerrte Ergebnisse",
+  "intro": "Du lernst, wie Verzerrungen in KI-Systeme gelangen, was sie bewirken und was dagegen hilft.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Was Bias bedeutet",
+      "text": "Bias (englisch für Verzerrung, Voreingenommenheit) heißt: Ein KI-System behandelt bestimmte Gruppen systematisch schlechter oder liefert einseitige Ergebnisse.\n\nDie KI hat dabei keine Meinung. Sie gibt Muster wieder, die in ihren Daten oder in ihrer Aufgabenstellung stecken.",
+      "tip": "Bias = systematische Verzerrung zulasten bestimmter Gruppen oder Sichtweisen."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was bedeutet Bias bei einem KI-System?",
+      "options": [
+        "Es liefert systematisch verzerrte Ergebnisse, etwa zulasten bestimmter Gruppen.",
+        "Es stürzt regelmäßig ab.",
+        "Es hat eine eigene politische Meinung.",
+        "Es arbeitet besonders langsam."
+      ],
+      "answer": 0,
+      "explanation": "Bias ist systematisch, also kein Zufallsfehler: Er trifft immer wieder dieselben Gruppen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Woher Bias kommt",
+      "text": "Typische Quellen: Daten, in denen manche Gruppen fehlen oder selten sind; Daten, die frühere Ungleichbehandlung abbilden; und Labels, die Vorurteile der beschriftenden Menschen enthalten.\n\nAuch die Zielgröße kann verzerren: Wer „frühere Gesundheitskosten“ als Maß für „Krankheit“ nimmt, benachteiligt Menschen, die seltener zum Arzt gehen konnten.",
+      "tip": "Bias stammt aus Daten, Labels und der gewählten Zielgröße."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Wie kann Bias in ein KI-System gelangen? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Manche Gruppen fehlen in den Trainingsdaten.",
+        "Die Daten bilden frühere Ungleichbehandlung ab.",
+        "Der Computer ist zu langsam.",
+        "Die Zielgröße misst nicht genau das, was gemeint ist.",
+        "Der Bildschirm ist zu klein."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Bias entsteht bei Daten und Aufgabenstellung – nicht bei der Hardware."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Bias kann auch entstehen, wenn die Trainingsdaten die Vergangenheit korrekt abbilden.",
+      "answer": true,
+      "explanation": "Wenn die Vergangenheit ungerecht war, lernt das Modell genau diese Ungerechtigkeit – gerade weil die Daten stimmen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Folgen",
+      "text": "Bekannte Fälle: Gesichtserkennungssysteme irrten sich in Studien bei Frauen mit dunkler Haut deutlich häufiger als bei Männern mit heller Haut. Ein Bewerbungsfilter eines großen Unternehmens bewertete Bewerbungen von Frauen schlechter und wurde gestoppt.\n\nTrifft eine KI viele Entscheidungen, vervielfacht sich ein Bias – und Betroffene merken oft nicht, dass sie benachteiligt werden.",
+      "tip": "Bias in vielen automatischen Entscheidungen vervielfacht Benachteiligung."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Warum ist Bias in automatischen Entscheidungen besonders problematisch?",
+      "options": [
+        "Er wirkt in sehr vielen Entscheidungen gleichzeitig, oft unbemerkt.",
+        "Er betrifft immer nur eine einzige Person.",
+        "Er lässt sich nie messen.",
+        "Er tritt nur bei Bildern auf."
+      ],
+      "answer": 0,
+      "explanation": "Ein voreingenommener Mensch entscheidet über wenige Fälle; ein System womöglich über Millionen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Gegenmaßnahmen",
+      "text": "Was hilft: vielfältige, geprüfte Daten; Ergebnisse getrennt nach Gruppen testen; vielfältige Entwicklungsteams; Transparenz darüber, wo KI entscheidet; und Menschen, die wichtige Entscheidungen überprüfen und korrigieren können.\n\nBias ganz zu beseitigen ist schwer – ihn zu messen und zu verringern ist möglich.",
+      "tip": "Messen, testen, vielfältig entwickeln, Menschen entscheiden mit."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne jeder Maßnahme ihr Ziel zu.",
+      "pairs": [
+        {
+          "left": "getrennt nach Gruppen testen",
+          "right": "Benachteiligung sichtbar machen"
+        },
+        {
+          "left": "vielfältige Daten sammeln",
+          "right": "alle Gruppen ausreichend abbilden"
+        },
+        {
+          "left": "Menschen prüfen wichtige Entscheidungen",
+          "right": "Fehler korrigieren können"
+        },
+        {
+          "left": "offenlegen, wo KI entscheidet",
+          "right": "Betroffenen Widerspruch ermöglichen"
+        }
+      ],
+      "explanation": "Keine Maßnahme reicht allein. Zusammen machen sie Bias sichtbar und korrigierbar."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Eine KI hat keine eigene Meinung; Bias entsteht aus ___ und der Aufgabenstellung.",
+      "answers": [
+        "Daten"
+      ],
+      "distractors": [
+        "Gefühlen",
+        "Absicht",
+        "Strom"
+      ],
+      "explanation": "Darum setzen Gegenmaßnahmen bei Daten, Tests und Zielgrößen an."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Wie lautet der englische Fachbegriff für systematische Verzerrungen in KI-Ergebnissen?",
+      "answers": [
+        "Bias",
+        "der Bias"
+      ],
+      "explanation": "Das Wort wird auch im Deutschen benutzt, etwa in „Bestätigungsbias“."
+    }
+  ]
+}

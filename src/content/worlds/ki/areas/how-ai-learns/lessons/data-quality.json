@@ -1,0 +1,145 @@
+{
+  "id": "data-quality",
+  "title": "Daten entscheiden",
+  "intro": "Du lernst, warum die Qualität der Trainingsdaten über die Qualität eines Modells entscheidet.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Müll rein, Müll raus",
+      "text": "Ein Modell kann nur so gut sein wie seine Trainingsdaten. Sind viele Bilder falsch beschriftet, lernt das Modell diese Fehler mit.\n\nIn der Informatik heißt das: „garbage in, garbage out“ – Müll rein, Müll raus.",
+      "tip": "Ein Modell ist nur so gut wie seine Daten."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Wenn viele Trainingsbilder falsch beschriftet sind, lernt das Modell diese Fehler mit.",
+      "answer": true,
+      "explanation": "Das Modell hat keinen anderen Maßstab als die Labels. Falsche Labels führen zu falschen Mustern."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Ergänze den englischen Merksatz: „garbage in, …“",
+      "answers": [
+        "garbage out"
+      ],
+      "explanation": "Müll rein, Müll raus: Fehler in den Daten tauchen in den Ergebnissen wieder auf."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Genug und vielfältig",
+      "text": "Trainingsdaten müssen alle Fälle abdecken, denen das Modell später begegnet. Man sagt: Sie müssen repräsentativ sein.\n\nBeispiel: Ein Modell für Hautveränderungen, das fast nur mit Fotos heller Haut trainiert wurde, erkennt Veränderungen auf dunkler Haut schlechter. Den Fehler sieht man nur, wenn man auch mit solchen Fotos testet.",
+      "tip": "Repräsentative Daten spiegeln die Fälle wider, auf die das Modell später trifft."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Eine Spracherkennung wurde nur mit Stimmen von Erwachsenen trainiert. Was ist zu erwarten?",
+      "options": [
+        "Sie versteht Kinderstimmen schlechter.",
+        "Sie versteht alle Stimmen gleich gut.",
+        "Sie versteht Kinderstimmen besser.",
+        "Sie funktioniert gar nicht."
+      ],
+      "answer": 0,
+      "explanation": "Kinderstimmen klingen anders als die Trainingsbeispiele. Was im Training fehlte, kann das Modell nicht gelernt haben."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Trainingsdaten sollten ___ sein: Sie spiegeln die Fälle wider, auf die das Modell später trifft.",
+      "answers": [
+        "repräsentativ"
+      ],
+      "distractors": [
+        "geheim",
+        "einheitlich",
+        "verschlüsselt"
+      ],
+      "explanation": "Einheitliche Daten wären gerade das Problem: Vielfalt in den Daten sorgt dafür, dass das Modell für alle funktioniert."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Muster, die nicht gemeint sind",
+      "text": "Ein Modell lernt jedes Muster, das hilft – auch ungewollte Abkürzungen. Zeigen alle Kuhfotos Wiesen, lernt es vielleicht „grüne Wiese = Kuh“ und erkennt eine Kuh am Strand nicht.\n\nAuch alte Ungerechtigkeiten stecken in Daten: Wurden früher für einen Beruf fast nur Männer eingestellt, kann ein Bewerbungsfilter lernen, Frauen schlechter zu bewerten.",
+      "tip": "Modelle lernen auch ungewollte Muster – bis hin zu alten Ungerechtigkeiten."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "In den Trainingsdaten zeigen alle Fotos von Kühen eine grüne Wiese. Was kann passieren?",
+      "options": [
+        "Das Modell erkennt eine Kuh am Strand nicht.",
+        "Das Modell erkennt Kühe überall gleich gut.",
+        "Das Modell lernt, wie Kühe sich anfühlen.",
+        "Das Modell weigert sich, Fotos zu bewerten."
+      ],
+      "answer": 0,
+      "explanation": "Der Hintergrund war ein bequemes Muster. Fehlt er, fehlt dem Modell der wichtigste Hinweis, den es gelernt hat."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Ordne jedem Problem ein Beispiel zu.",
+      "pairs": [
+        {
+          "left": "falsche Labels",
+          "right": "Katzenfotos sind als „Hund“ beschriftet"
+        },
+        {
+          "left": "fehlende Vielfalt",
+          "right": "Spracherkennung nur mit Erwachsenenstimmen trainiert"
+        },
+        {
+          "left": "ungewollte Abkürzung",
+          "right": "Kühe werden an der Wiese statt am Tier erkannt"
+        },
+        {
+          "left": "alte Ungerechtigkeit",
+          "right": "Bewerbungsfilter lernt aus einseitigen früheren Einstellungen"
+        }
+      ],
+      "explanation": "Alle vier Probleme stecken in den Daten – nicht im Lernverfahren selbst."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Bessere Daten",
+      "text": "Was hilft: Daten aus vielen Quellen und von verschiedenen Gruppen sammeln, Labels von mehreren Personen prüfen lassen, dokumentieren, woher die Daten stammen.\n\nUnd: Testergebnisse getrennt nach Gruppen auswerten. Eine hohe Gesamtgenauigkeit kann verbergen, dass das Modell bei einer Gruppe deutlich schlechter ist.",
+      "tip": "Vielfältig sammeln, Labels prüfen, Herkunft dokumentieren, nach Gruppen getrennt testen."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Maßnahmen verbessern Trainingsdaten? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Daten aus vielen Quellen und Gruppen sammeln",
+        "Labels von mehreren Personen prüfen lassen",
+        "nur die Daten behalten, die am einfachsten zu bekommen sind",
+        "dokumentieren, woher die Daten stammen",
+        "Fehler in den Labels ignorieren"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Bequem verfügbare Daten sind oft einseitig. Sorgfalt beim Sammeln und Prüfen zahlt sich im fertigen Modell aus."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "Es reicht, die Gesamtgenauigkeit zu kennen – ob das Modell bei allen Gruppen gleich gut ist, spielt keine Rolle.",
+      "answer": false,
+      "explanation": "Eine kleine Gruppe kann im Durchschnitt untergehen. Nur getrennte Auswertungen zeigen, ob das Modell für alle funktioniert."
+    }
+  ]
+}

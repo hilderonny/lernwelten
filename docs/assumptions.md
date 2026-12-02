@@ -33,3 +33,4 @@ Numbered, append-only. Each row states what was assumed and why. Reference by nu
 | 27 | A world is a subject area and contains areas (learning paths, e.g. Einsteiger → Fortgeschritten); an area is a flat lesson list without units. | Owner decision (M2c): related paths stay together, home stays clear. |
 | 28 | Worlds are always open; only areas can be locked (`minLevel`, `after` other areas, also across worlds). | Prerequisites belong to learning paths, not to whole subjects. |
 | 29 | All content before M2c was deleted; old saves keep profile, XP, streak and avatar but lose lesson progress. | Owner decision: worlds are rebuilt from scratch, no mapping of old lessons. |
+| 30 | World `ki` targets ages 16–19 with Gymnasium background (supersedes the age of #13 for this world); four consecutive areas of 7 lessons each (6 + review). | Owner decision. |

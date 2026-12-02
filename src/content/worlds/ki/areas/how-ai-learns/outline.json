@@ -1,0 +1,75 @@
+{
+  "worldId": "ki",
+  "areaId": "how-ai-learns",
+  "lessons": [
+    {
+      "id": "what-is-ai",
+      "title": "Was ist KI?",
+      "topic": "Künstliche Intelligenz als Sammelbegriff; heutige KI ist spezialisiert (schwache KI) und lernt Muster aus Daten.",
+      "goals": [
+        "Du kannst KI als Systeme beschreiben, die Aufgaben lösen, für die man sonst menschliche Intelligenz braucht.",
+        "Du kannst schwache und starke KI unterscheiden.",
+        "Du kannst Alltagsbeispiele für KI erkennen."
+      ]
+    },
+    {
+      "id": "rules-vs-learning",
+      "title": "Regeln oder Beispiele",
+      "topic": "Klassische Programmierung (Regeln von Menschen) vs. maschinelles Lernen (Regeln aus Beispielen).",
+      "goals": [
+        "Du kannst erklären, worin sich ein regelbasiertes Programm und ein lernendes System unterscheiden.",
+        "Du kannst die Begriffe Trainingsdaten und Modell erklären.",
+        "Du kannst begründen, wann Lernen aus Beispielen sinnvoller ist als feste Regeln."
+      ]
+    },
+    {
+      "id": "learning-types",
+      "title": "Drei Arten zu lernen",
+      "topic": "Überwachtes Lernen (Merkmale, Labels, Klassifikation, Regression), unüberwachtes Lernen (Clustering) und bestärkendes Lernen (Belohnung).",
+      "goals": [
+        "Du kannst Merkmal und Label an einem Beispiel benennen.",
+        "Du kannst Klassifikation und Regression unterscheiden.",
+        "Du kannst Aufgaben der passenden Lernart zuordnen."
+      ]
+    },
+    {
+      "id": "training-testing",
+      "title": "Üben und prüfen",
+      "topic": "Trainings- und Testdaten, Genauigkeit, Überanpassung und Unteranpassung.",
+      "goals": [
+        "Du kannst erklären, warum ein Modell mit Daten getestet wird, die es nicht kennt.",
+        "Du kannst Überanpassung erkennen und erklären.",
+        "Du kannst eine Genauigkeit aus Testergebnissen berechnen."
+      ]
+    },
+    {
+      "id": "neural-networks",
+      "title": "Neuronale Netze",
+      "topic": "Künstliche Neuronen, Gewichte, Schichten, Lernen als schrittweises Verringern des Fehlers; Deep Learning.",
+      "goals": [
+        "Du kannst den Aufbau eines neuronalen Netzes aus Schichten beschreiben.",
+        "Du kannst erklären, was beim Training mit den Gewichten passiert.",
+        "Du kannst den Begriff Deep Learning einordnen."
+      ]
+    },
+    {
+      "id": "data-quality",
+      "title": "Daten entscheiden",
+      "topic": "Menge, Qualität und Repräsentativität von Trainingsdaten; Verzerrung durch einseitige Daten.",
+      "goals": [
+        "Du kannst erklären, warum schlechte Daten zu schlechten Modellen führen.",
+        "Du kannst einseitige Trainingsdaten in einem Beispiel erkennen.",
+        "Du kannst Maßnahmen für bessere Daten nennen."
+      ]
+    },
+    {
+      "id": "review-learning",
+      "title": "Wiederholung: Wie Maschinen lernen",
+      "topic": "Wiederholung aller Begriffe des Gebiets an neuen Beispielen.",
+      "goals": [
+        "Du kannst die Begriffe des Gebiets an neuen Beispielen anwenden.",
+        "Du kannst den Weg von Daten über Training und Test zum Modell beschreiben."
+      ]
+    }
+  ]
+}

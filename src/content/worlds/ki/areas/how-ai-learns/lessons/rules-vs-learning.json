@@ -1,0 +1,151 @@
+{
+  "id": "rules-vs-learning",
+  "title": "Regeln oder Beispiele",
+  "intro": "Du lernst, wie sich klassische Programme von lernenden Systemen unterscheiden.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Regeln von Hand",
+      "text": "Ein klassisches Programm folgt Regeln, die Menschen aufgeschrieben haben. Ein einfacher Spamfilter könnte lauten: „Wenn der Betreff ‚Gewinn‘ enthält, ist die Mail Spam.“\n\nDas Schema: Eingabe + Regeln → Ausgabe. Das Problem: Spam ändert sich ständig. Man bräuchte unzählige Regeln, und jede neue Masche müsste jemand von Hand ergänzen.",
+      "tip": "Klassische Programmierung: Menschen schreiben die Regeln."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Bei klassischer Programmierung legen Menschen die Regeln fest.",
+      "answer": true,
+      "explanation": "Das Programm macht genau das, was in den Regeln steht – nicht mehr und nicht weniger."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Regeln aus Beispielen",
+      "text": "Maschinelles Lernen dreht das um. Man gibt dem Computer viele Beispiele mit der richtigen Antwort, etwa Tausende Mails, die als „Spam“ oder „kein Spam“ markiert sind.\n\nEin Lernverfahren sucht darin selbst nach Mustern, die Spam von normalen Mails unterscheiden. Das Schema: Eingaben + richtige Antworten → gelernte Regeln.",
+      "tip": "Maschinelles Lernen: Das System gewinnt die Regeln aus Beispielen."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Was gibt man einem System beim maschinellen Lernen vor?",
+      "options": [
+        "viele Beispiele mit den richtigen Antworten",
+        "eine vollständige Liste aller Regeln",
+        "nur die Frage, ohne Beispiele",
+        "die fertige Ausgabe für jeden künftigen Fall"
+      ],
+      "answer": 0,
+      "explanation": "Aus den Beispielen leitet das Lernverfahren die Regeln selbst ab. Genau das unterscheidet es von klassischer Programmierung."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Trainingsdaten und Modell",
+      "text": "Die Beispiele, aus denen gelernt wird, heißen Trainingsdaten. Den Lernvorgang nennt man Training.\n\nSein Ergebnis ist ein Modell: Es enthält das Gelernte und kann danach neue, unbekannte Fälle einschätzen – etwa eine Mail, die es noch nie gesehen hat. Training ist meist aufwendig, die Anwendung des fertigen Modells geht dagegen schnell.",
+      "tip": "Trainingsdaten → Training → Modell, das neue Fälle einschätzt."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne die Begriffe zu.",
+      "pairs": [
+        {
+          "left": "Trainingsdaten",
+          "right": "Beispiele, aus denen gelernt wird"
+        },
+        {
+          "left": "Training",
+          "right": "Vorgang, bei dem Muster gesucht werden"
+        },
+        {
+          "left": "Modell",
+          "right": "Ergebnis, das neue Fälle einschätzt"
+        },
+        {
+          "left": "klassisches Programm",
+          "right": "folgt Regeln, die Menschen geschrieben haben"
+        }
+      ],
+      "explanation": "Diese Begriffe brauchst du in der ganzen Welt „KI verstehen“."
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "prompt": "Bringe die Schritte in die richtige Reihenfolge.",
+      "items": [
+        "Beispiele sammeln und beschriften",
+        "Modell trainieren",
+        "Modell auf neue Daten anwenden"
+      ],
+      "explanation": "Ohne beschriftete Beispiele gibt es nichts zu lernen, und ohne Training kein Modell, das man anwenden könnte."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Wann lohnt sich Lernen?",
+      "text": "Lernen aus Beispielen lohnt sich, wenn Regeln kaum aufzuschreiben sind – bei Gesichtern, Handschrift oder gesprochener Sprache – und es viele Beispiele gibt.\n\nFeste Regeln sind besser, wenn die Regel klar ist und immer exakt stimmen muss, etwa beim Berechnen eines Notendurchschnitts. Ein lernendes System liegt nämlich gelegentlich daneben.",
+      "tip": "Lernen: wenn Regeln schwer zu fassen sind. Feste Regeln: wenn Exaktheit zählt."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Wofür eignet sich maschinelles Lernen besonders? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Handschrift erkennen",
+        "einen Notendurchschnitt berechnen",
+        "gesprochene Sprache in Text umwandeln",
+        "die Uhrzeit anzeigen",
+        "Hautveränderungen auf Fotos einschätzen"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Für Handschrift, Sprache und Bilder lässt sich kaum eine vollständige Regelliste schreiben. Durchschnitt und Uhrzeit folgen dagegen klaren Regeln."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Warum berechnet man einen Notendurchschnitt besser mit einer festen Regel als mit einem lernenden Modell?",
+      "options": [
+        "Die Regel ist klar, und das Ergebnis muss immer exakt stimmen.",
+        "Lernende Modelle können nicht mit Zahlen umgehen.",
+        "Es gibt zu viele Beispiele dafür.",
+        "Feste Regeln sind immer moderner."
+      ],
+      "answer": 0,
+      "explanation": "Ein gelerntes Modell rechnet nur ungefähr richtig. Wo eine exakte Regel bekannt ist, ist sie zuverlässiger."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Beim maschinellen Lernen entsteht aus ___ durch Training ein ___.",
+      "answers": [
+        "Trainingsdaten",
+        "Modell"
+      ],
+      "distractors": [
+        "Regeln",
+        "Taschenrechner"
+      ],
+      "explanation": "Die Daten sind der Rohstoff, das Modell ist das Ergebnis des Trainings."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Wie heißt das Ergebnis des Trainings, das danach neue Fälle einschätzt?",
+      "answers": [
+        "Modell",
+        "das Modell",
+        "KI-Modell"
+      ],
+      "explanation": "Wenn von „einem KI-Modell“ die Rede ist, ist genau dieses Ergebnis eines Trainings gemeint."
+    }
+  ]
+}

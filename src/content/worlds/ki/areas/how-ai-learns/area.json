@@ -1,0 +1,22 @@
+{
+  "id": "how-ai-learns",
+  "title": "Wie Maschinen lernen",
+  "description": "Von Regeln zu Daten: Du verstehst, was KI ist, wie Modelle aus Beispielen lernen und woran man erkennt, ob sie gut lernen.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "theme": {
+    "icon": "🧠"
+  },
+  "unlock": {},
+  "lessons": [
+    "what-is-ai",
+    "rules-vs-learning",
+    "learning-types",
+    "training-testing",
+    "neural-networks",
+    "data-quality",
+    "review-learning"
+  ]
+}

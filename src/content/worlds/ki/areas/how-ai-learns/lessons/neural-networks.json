@@ -1,0 +1,137 @@
+{
+  "id": "neural-networks",
+  "title": "Neuronale Netze",
+  "intro": "Du lernst, wie neuronale Netze aufgebaut sind und was beim Training in ihnen passiert.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ein künstliches Neuron",
+      "text": "Neuronale Netze sind vom Gehirn nur lose inspiriert. Ein künstliches Neuron ist eine kleine Rechnung: Es bekommt Zahlen als Eingaben, multipliziert jede mit einem Gewicht und addiert alles zu einer gewichteten Summe.\n\nDas Ergebnis wird leicht umgeformt und an die nächsten Neuronen weitergegeben. Ein großes Gewicht heißt: Diese Eingabe zählt viel.",
+      "tip": "Neuron: Eingaben × Gewichte, aufaddiert, weitergegeben."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Künstliche neuronale Netze sind eine genaue Nachbildung des menschlichen Gehirns.",
+      "answer": false,
+      "explanation": "Sie übernehmen nur die Grundidee vieler verbundener Einheiten. Im Kern sind sie Rechnungen mit sehr vielen Zahlen."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Ein Neuron bekommt die Eingaben 2 und 3. Die Gewichte sind 0,5 und 2. Wie groß ist die gewichtete Summe?",
+      "answers": [
+        "7",
+        "7,0",
+        "7.0"
+      ],
+      "explanation": "2 · 0,5 = 1 und 3 · 2 = 6. Zusammen ergibt das 7."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Schichten",
+      "text": "Neuronen sind in Schichten angeordnet. Die Eingabeschicht nimmt die Daten auf, etwa die Helligkeit jedes Pixels. Dann folgen eine oder mehrere verborgene Schichten. Die Ausgabeschicht liefert das Ergebnis, etwa „Katze: 0,9 – Hund: 0,1“.\n\nNetze mit vielen verborgenen Schichten heißen tiefe Netze. Lernen mit ihnen nennt man Deep Learning.",
+      "tip": "Eingabeschicht → verborgene Schichten → Ausgabeschicht. Viele Schichten = Deep Learning."
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "prompt": "Bringe die Schichten in die Reihenfolge, in der die Daten sie durchlaufen.",
+      "items": [
+        "Eingabeschicht",
+        "verborgene Schichten",
+        "Ausgabeschicht"
+      ],
+      "explanation": "Die Daten fließen von der Eingabe über die verborgenen Schichten bis zum Ergebnis."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Netze mit vielen verborgenen Schichten nennt man ___ Netze.",
+      "answers": [
+        "tiefe"
+      ],
+      "distractors": [
+        "flache",
+        "kleine",
+        "leere"
+      ],
+      "explanation": "Daher kommt der Name Deep Learning: „deep“ bezieht sich auf die vielen Schichten."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Lernen heißt Gewichte anpassen",
+      "text": "Am Anfang sind die Gewichte zufällig, die Ausgaben also falsch. Beim Training vergleicht man die Ausgabe mit dem Label und misst den Fehler.\n\nDann wird jedes Gewicht ein kleines Stück so verändert, dass der Fehler sinkt. Das wiederholt sich millionenfach. Die Fachbegriffe dafür sind Backpropagation (Fehlerrückführung) und Gradientenabstieg.",
+      "tip": "Training = Gewichte schrittweise so anpassen, dass der Fehler kleiner wird."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Was wird beim Training eines neuronalen Netzes verändert?",
+      "options": [
+        "die Gewichte",
+        "die Trainingsdaten",
+        "die Labels",
+        "die Anzahl der Eingaben"
+      ],
+      "answer": 0,
+      "explanation": "Das Wissen eines Netzes steckt in seinen Gewichten. Daten und Labels bleiben, wie sie sind."
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Bringe einen Trainingsschritt in die richtige Reihenfolge.",
+      "items": [
+        "ein Beispiel eingeben",
+        "die Ausgabe berechnen",
+        "die Ausgabe mit dem Label vergleichen",
+        "die Gewichte so anpassen, dass der Fehler sinkt"
+      ],
+      "explanation": "Diese Schleife läuft beim Training immer wieder – mit Tausenden oder Millionen Beispielen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Stark, aber undurchsichtig",
+      "text": "Große Netze haben Millionen bis Milliarden Gewichte. Damit erkennen sie sehr komplexe Muster in Bildern, Sprache oder Tönen.\n\nDer Preis: Warum ein Netz zu einem Ergebnis kommt, lässt sich kaum nachvollziehen – kein einzelnes Gewicht hat eine klar benannte Bedeutung. Man spricht von einer Black Box. Erklärbare KI ist deshalb ein eigenes Forschungsfeld.",
+      "tip": "Große Netze sind leistungsfähig, aber schwer zu durchschauen (Black Box)."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Aussagen stimmen? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Große Netze haben oft Milliarden Gewichte.",
+        "Warum ein großes Netz so entscheidet, ist schwer nachzuvollziehen.",
+        "Jedes Gewicht hat eine klar beschriftete Bedeutung.",
+        "Die Gewichte werden beim Training angepasst.",
+        "Neuronale Netze kommen ohne Daten aus."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Die Bedeutung ist über unzählige Gewichte verteilt. Und ohne Trainingsdaten gäbe es nichts, woran sich die Gewichte anpassen könnten."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Wie heißt das Lernen mit neuronalen Netzen aus vielen Schichten? (englischer Fachbegriff)",
+      "answers": [
+        "Deep Learning",
+        "Deeplearning",
+        "Deep-Learning"
+      ],
+      "explanation": "Fast alle großen Fortschritte der letzten Jahre bei Bild- und Spracherkennung beruhen auf Deep Learning."
+    }
+  ]
+}

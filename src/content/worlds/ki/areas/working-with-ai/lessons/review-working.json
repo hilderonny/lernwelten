@@ -1,0 +1,133 @@
+{
+  "id": "review-working",
+  "title": "Wiederholung: Klug mit KI arbeiten",
+  "intro": "Du wiederholst Prompten, Prüfen, Datenschutz und Lernen mit KI an neuen Situationen.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Gut fragen",
+      "text": "Ein guter Prompt nennt Ziel, Kontext, Zielgruppe und Format. Beispiele zeigen das gewünschte Muster, Teilschritte machen große Aufgaben handhabbar, eine Rolle steuert den Blickwinkel.\n\nDie erste Antwort ist selten die beste: gezielt nachsteuern oder mit besserem Prompt neu beginnen.",
+      "tip": "Bausteine, Techniken, Nachsteuern."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welcher Prompt nutzt die meisten Bausteine eines guten Prompts?",
+      "options": [
+        "„Erstelle für meine Chemie-Klausur (Klasse 12) eine Tabelle mit 8 organischen Stoffklassen und je einem Beispiel.“",
+        "„Chemie.“",
+        "„Hilf mir mit Chemie.“",
+        "„Erstelle eine Tabelle.“"
+      ],
+      "answer": 0,
+      "explanation": "Er nennt Ziel, Kontext, Format und Umfang. Die anderen lassen fast alles offen."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Ordne jedem Problem eine passende Technik zu.",
+      "pairs": [
+        {
+          "left": "Die Antwort hat das falsche Format",
+          "right": "ein Beispiel mitgeben"
+        },
+        {
+          "left": "Die Aufgabe ist riesig",
+          "right": "in Teilschritte zerlegen"
+        },
+        {
+          "left": "Unklar, was die KI noch wissen muss",
+          "right": "um Rückfragen bitten"
+        },
+        {
+          "left": "Das Gespräch ist verworren",
+          "right": "neuen Chat mit besserem Prompt starten"
+        }
+      ],
+      "explanation": "Wer die Techniken gezielt einsetzt, spart viele Versuche."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Prüfen und schützen",
+      "text": "Zahlen, Namen, Zitate und Quellen prüfst du durch Querlesen in unabhängigen, seriösen Quellen – und öffnest jede Quelle selbst.\n\nPersönliche und sensible Daten, Passwörter und Daten anderer gibst du nicht ein. Wenn nötig, anonymisierst du vorher.",
+      "tip": "Querlesen, Quellen öffnen, Daten schützen."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Wenn ein Chatbot auf Nachfrage bestätigt, dass seine Angabe stimmt, ist sie geprüft.",
+      "answer": false,
+      "explanation": "Der Chatbot kann seine eigene Halluzination bestätigen. Geprüft ist eine Aussage erst mit unabhängigen Quellen."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Was ist in dieser Situation richtig? Du schreibst eine Facharbeit und lässt dir von einer KI Quellen vorschlagen. (Mehrere Antworten sind richtig.)",
+      "options": [
+        "jede Quelle selbst suchen und öffnen",
+        "prüfen, ob die Aussage wirklich in der Quelle steht",
+        "Quellen übernehmen, weil sie mit Jahreszahl angegeben sind",
+        "die KI-Nutzung nach den Regeln der Schule kennzeichnen",
+        "deine Schülernummer angeben, damit die KI passendere Quellen findet"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Quellen prüfen und KI-Nutzung offenlegen gehören zusammen. Persönliche Daten braucht die KI nicht."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Lernen und Grenzen",
+      "text": "Zum Lernen nutzt du KI als Tutor: erklären, abfragen, Feedback – die Denkarbeit bleibt bei dir. KI-Detektoren sind unzuverlässig, Ehrlichkeit ist der bessere Weg.\n\nBilder, Stimmen und Code aus KI können täuschend echt sein und trotzdem Fehler enthalten.",
+      "tip": "KI als Tutor; Ehrlichkeit; auch Bilder und Code prüfen."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Beim Lernen mit KI bleibt die ___ bei dir; die KI erklärt, fragt ab und gibt ___.",
+      "answers": [
+        "Denkarbeit",
+        "Feedback"
+      ],
+      "distractors": [
+        "Note",
+        "Lösungen"
+      ],
+      "explanation": "So nutzt du die KI als Trainingspartner statt als Abkürzung."
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Bringe einen sinnvollen Ablauf für ein Referat mit KI-Unterstützung in die richtige Reihenfolge.",
+      "items": [
+        "Regeln der Schule klären",
+        "Gliederung mit der KI besprechen",
+        "Fakten in seriösen Quellen prüfen",
+        "Referat selbst schreiben",
+        "KI-Nutzung kennzeichnen"
+      ],
+      "explanation": "Regeln zuerst, Kennzeichnung zuletzt – dazwischen bleibt die eigentliche Arbeit bei dir."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Wie heißt es, wenn du Namen und Details vor der Eingabe durch Platzhalter ersetzt?",
+      "answers": [
+        "Anonymisieren",
+        "anonymisieren",
+        "Anonymisierung"
+      ],
+      "explanation": "Anonymisieren schützt die Menschen, um die es im Text geht."
+    }
+  ]
+}

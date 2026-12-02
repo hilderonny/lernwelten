@@ -1,0 +1,143 @@
+{
+  "id": "learning-types",
+  "title": "Drei Arten zu lernen",
+  "intro": "Du lernst überwachtes, unüberwachtes und bestärkendes Lernen kennen.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Merkmale und Labels",
+      "text": "Beim überwachten Lernen besteht jedes Trainingsbeispiel aus zwei Teilen: den Merkmalen (Eingaben) und dem Label (der richtigen Antwort).\n\nBeispiel Wohnungsmarkt: Größe, Lage und Zimmerzahl sind Merkmale, die Miete ist das Label. „Überwacht“ heißt es, weil die richtigen Antworten wie bei einer Lehrkraft vorgegeben sind.",
+      "tip": "Merkmale = Eingaben, Label = richtige Antwort."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Eine Anlage soll anhand von Farbe, Größe und Gewicht entscheiden, ob ein Apfel aussortiert wird. Was ist das Label?",
+      "options": [
+        "aussortieren: ja oder nein",
+        "die Farbe",
+        "das Gewicht",
+        "die Größe"
+      ],
+      "answer": 0,
+      "explanation": "Farbe, Größe und Gewicht sind Merkmale. Das Label ist die Antwort, die das Modell lernen soll."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Beim überwachten Lernen enthalten die Trainingsdaten die richtigen Antworten.",
+      "answer": true,
+      "explanation": "Genau daher kommt der Name: Die Labels „überwachen“ das Lernen, weil das Modell seine Vorhersagen mit ihnen vergleichen kann."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Klassifikation und Regression",
+      "text": "Überwachtes Lernen hat zwei Hauptaufgaben.\n\nKlassifikation sagt eine Kategorie voraus: Spam oder kein Spam, Hund oder Katze, Ziffer 0 bis 9.\n\nRegression sagt einen Zahlenwert voraus: die Miete in Euro, die Temperatur von morgen, die Fahrzeit in Minuten.",
+      "tip": "Klassifikation → Kategorie. Regression → Zahl."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Welche Aufgaben sind Regression? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "die Miete einer Wohnung schätzen",
+        "eine Ziffer auf einem Foto erkennen",
+        "den Stromverbrauch von morgen vorhersagen",
+        "eine Mail als Spam einordnen",
+        "die Ankunftszeit eines Busses schätzen"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Miete, Stromverbrauch und Ankunftszeit sind Zahlenwerte. Ziffer und Spam sind Kategorien – also Klassifikation."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Eine Vorhersage von Kategorien heißt ___, eine Vorhersage von Zahlenwerten heißt ___.",
+      "answers": [
+        "Klassifikation",
+        "Regression"
+      ],
+      "distractors": [
+        "Clustering",
+        "Training"
+      ],
+      "explanation": "Faustregel: Kann man das Ergebnis in Schubladen sortieren, ist es Klassifikation; ist es eine Messgröße, Regression."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Lernen ohne Lösungen",
+      "text": "Beim unüberwachten Lernen gibt es keine Labels. Das Verfahren sucht selbst Strukturen, zum Beispiel Gruppen ähnlicher Daten. Das heißt Clustering.\n\nEin Onlineshop kann so Kundschaft mit ähnlichem Kaufverhalten gruppieren. Was die Gruppen bedeuten, müssen danach Menschen deuten – das Verfahren liefert nur „diese gehören zusammen“.",
+      "tip": "Unüberwacht: keine Labels; Clustering findet Gruppen ähnlicher Daten."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Ein Musikdienst gruppiert Songs nach Ähnlichkeit, ohne dass vorher Genres angegeben wurden. Welche Lernart ist das?",
+      "options": [
+        "unüberwachtes Lernen",
+        "überwachtes Lernen",
+        "bestärkendes Lernen",
+        "klassische Programmierung"
+      ],
+      "answer": 0,
+      "explanation": "Es gibt keine vorgegebenen Antworten (Labels). Das System findet die Gruppen selbst."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Lernen durch Belohnung",
+      "text": "Beim bestärkenden Lernen probiert ein System (Agent) Aktionen aus und bekommt dafür Belohnungen oder Abzüge – ähnlich wie beim Training eines Hundes mit Leckerli.\n\nNach vielen Versuchen hat es eine Strategie gelernt, die möglichst viel Belohnung bringt. So lernen Programme Brettspiele wie Go oder simulierte Roboter das Laufen.",
+      "tip": "Bestärkend: Ausprobieren, Belohnung bekommen, Strategie verbessern."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Ordne jede Aufgabe der passenden Lernart zu.",
+      "pairs": [
+        {
+          "left": "Fotos mit beschrifteten Tierarten",
+          "right": "überwachtes Lernen"
+        },
+        {
+          "left": "Kundendaten ohne Beschriftung in Gruppen teilen",
+          "right": "unüberwachtes Lernen"
+        },
+        {
+          "left": "ein Roboter lernt durch Belohnung das Laufen",
+          "right": "bestärkendes Lernen"
+        }
+      ],
+      "explanation": "Achte auf die Daten: Labels → überwacht, keine Labels → unüberwacht, Belohnung für Aktionen → bestärkend."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "Beim bestärkenden Lernen bekommt das System zu jedem Beispiel die richtige Antwort.",
+      "answer": false,
+      "explanation": "Es bekommt nur eine Rückmeldung, wie gut eine Aktion war. Die beste Strategie muss es selbst durch Ausprobieren finden."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Wie heißt das Verfahren, das ähnliche Daten ohne Labels zu Gruppen zusammenfasst?",
+      "answers": [
+        "Clustering",
+        "Clusteranalyse",
+        "Clusterbildung"
+      ],
+      "explanation": "Clustering kommt von „cluster“ (Haufen, Gruppe). Es ist die bekannteste Aufgabe des unüberwachten Lernens."
+    }
+  ]
+}
