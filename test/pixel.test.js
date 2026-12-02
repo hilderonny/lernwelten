@@ -7,12 +7,12 @@ import { allSprites, getSprite } from '../src/pixel/sprites/index.js'
 import { biomes } from '../src/pixel/biomes/index.js'
 import { BIOMES } from '../src/content/schema.js'
 import { items, SLOTS, skinTones, hairColors } from '../src/content/items.js'
-import { worlds, areasOf, areaTheme } from '../src/content/index.js'
+import { worlds, areasOf, areaTheme, badgeOf } from '../src/content/index.js'
 import { generateMap, WIDTH } from '../src/map/generate.js'
 import { pathRects } from '../src/map/render.js'
 import { composeAvatar } from '../src/pixel/avatar.js'
 import { pixels } from '../src/pixel/raster.js'
-import { badgeSprite, downscale2 } from '../src/pixel/badge.js'
+import { badgeSprite, downscale2, MAX_TIER } from '../src/pixel/badge.js'
 
 const src = (p) => readFileSync(new URL(`../${p}`, import.meta.url), 'utf8')
 
@@ -171,6 +171,33 @@ describe('area badges', () => {
       expect([s.w, s.h]).toEqual([32, 32])
     }
     expect(Sprite.safeParse(badgeSprite(areaTheme(worlds[0], areasOf(worlds[0])[0]), { earned: false })).success).toBe(true)
+  })
+  it('every area has its own 16×16 symbol and a tier within the pip limit', () => {
+    const icons = new Set()
+    for (const w of worlds) {
+      expect(w.areas.length, w.id).toBeLessThanOrEqual(MAX_TIER)
+      for (const a of areasOf(w)) {
+        expect(a.badgeIcon, `${w.id}/${a.id}`).toBeTruthy()
+        const icon = getSprite(a.badgeIcon)
+        expect(icon, a.badgeIcon).toBeTruthy()
+        expect([icon.w, icon.h]).toEqual([16, 16])
+        icons.add(a.badgeIcon)
+      }
+    }
+    expect(icons.size).toBe(worlds.reduce((n, w) => n + areasOf(w).length, 0))
+  })
+  it('badges of one world differ (symbol and pips)', () => {
+    for (const w of worlds) {
+      const ids = areasOf(w).map((a) => JSON.stringify(badgeSprite(badgeOf(w, a).theme, badgeOf(w, a)).frames))
+      expect(new Set(ids).size, w.id).toBe(ids.length)
+    }
+  })
+  it('draws one pip per tier, also on the locked badge', () => {
+    const theme = { primary: 'b', accent: 'T', biome: 'tech' }
+    const pips = (s) => [...s.frames[0][28]].filter((c) => c === '5').length
+    expect(pips(badgeSprite(theme, { tier: 3 }))).toBe(3)
+    expect(pips(badgeSprite(theme, { tier: 3, earned: false }))).toBe(3)
+    expect(pips(badgeSprite(theme))).toBe(0)
   })
   it('replaces every frame placeholder (no stray frame colours)', () => {
     const s = badgeSprite({ primary: 'b', accent: 'T', biome: 'tech' })

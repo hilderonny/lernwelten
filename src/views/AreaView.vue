@@ -2,7 +2,7 @@
 <script setup>
 import { computed, ref } from 'vue'
 import { useRoute } from 'vue-router'
-import { getWorld, getArea, areaTheme, lessonTitle } from '../content/index.js'
+import { getWorld, getArea, areaTheme, badgeOf, lessonTitle } from '../content/index.js'
 import { themeStyle } from '../pixel/theme.js'
 import { useGameStore } from '../stores/game.js'
 import AreaMap from '../components/pixel/AreaMap.vue'
@@ -16,6 +16,7 @@ const game = useGameStore()
 const world = computed(() => getWorld(props.worldId))
 const area = computed(() => getArea(props.worldId, props.areaId))
 const theme = computed(() => areaTheme(world.value, area.value))
+const badge = computed(() => badgeOf(world.value, area.value))
 const unlocked = computed(() => game.isAreaUnlocked(area.value))
 const ref_ = computed(() => `${props.worldId}/${props.areaId}`)
 // The map celebrates once when it opens with an unseen badge.
@@ -43,7 +44,7 @@ const nodes = computed(() => {
     <RouterLink :to="`/world/${worldId}`" class="back"><PixelSprite sprite="arrow-left" /> {{ world.title }}</RouterLink>
     <h1>{{ theme.icon }} {{ area.title }}</h1>
     <p class="hint area-progress">
-      <PixelBadge v-if="game.hasBadge(ref_)" :theme="theme" :title="area.title" :scale="1" />
+      <PixelBadge v-if="game.hasBadge(ref_)" v-bind="badge" :title="area.title" :scale="1" />
       {{ game.doneCount(worldId, area) }}/{{ area.lessons.length }} Lektionen geschafft<template v-if="game.hasBadge(ref_)"> · Abzeichen verdient</template>
     </p>
     <p v-if="!unlocked" class="note"><PixelSprite sprite="lock" /> Dieses Gebiet ist noch gesperrt.</p>
@@ -54,7 +55,7 @@ const nodes = computed(() => {
     <AreaMap v-else :key="`${worldId}/${areaId}`" :world-id="worldId" :area-id="areaId" :biome="theme.biome"
       :nodes="nodes" :unlocked="unlocked" :done-id="route.query.done ?? null" :celebrate="celebrate" @celebrate="showDialog = true" />
     <!-- Order: level-up/achievements (App) first, then the area badge. -->
-    <BadgeDialog v-if="showDialog && !game.pendingRewards" :theme="theme" :title="area.title" @close="closeDialog" />
+    <BadgeDialog v-if="showDialog && !game.pendingRewards" :badge="badge" :title="area.title" @close="closeDialog" />
   </main>
   <main v-else class="page"><p class="note">Dieses Gebiet gibt es nicht. <RouterLink to="/">Zu den Welten</RouterLink></p></main>
 </template>

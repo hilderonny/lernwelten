@@ -8,7 +8,7 @@ import { hex } from '../pixel/palette.js'
 import PixelAvatar from '../components/pixel/PixelAvatar.vue'
 import PixelSprite from '../components/pixel/PixelSprite.vue'
 import PixelBadge from '../components/pixel/PixelBadge.vue'
-import { worlds, areasOf, areaTheme } from '../content/index.js'
+import { worlds, areasOf, badgeOf } from '../content/index.js'
 import { CATEGORIES, STAT_UNITS, achievementById } from '../content/achievements.js'
 import PixelAchievement from '../components/pixel/PixelAchievement.vue'
 
@@ -20,7 +20,7 @@ const message = ref('')
 const badgeGroups = computed(() => worlds.map((w) => ({
   world: w,
   areas: areasOf(w).filter((a) => a.lessons.length || game.hasBadge(`${w.id}/${a.id}`))
-    .map((a) => ({ area: a, theme: areaTheme(w, a), earned: game.hasBadge(`${w.id}/${a.id}`) })),
+    .map((a) => ({ area: a, badge: badgeOf(w, a), earned: game.hasBadge(`${w.id}/${a.id}`) })),
 })).filter((g) => g.areas.length))
 const badgeTotal = computed(() => badgeGroups.value.reduce((n, g) => n + g.areas.length, 0))
 const badgeEarned = computed(() => badgeGroups.value.reduce((n, g) => n + g.areas.filter((a) => a.earned).length, 0))
@@ -120,7 +120,7 @@ function onReset() {
         <h3>{{ g.world.theme.icon }} {{ g.world.title }}</h3>
         <ul class="badge-grid">
           <li v-for="b in g.areas" :key="b.area.id" :class="{ locked: !b.earned }">
-            <PixelBadge :theme="b.theme" :title="b.area.title" :earned="b.earned" :scale="2" />
+            <PixelBadge v-bind="b.badge" :title="b.area.title" :earned="b.earned" :scale="2" />
             <span>{{ b.area.title }}<template v-if="!b.earned"><br /><small>noch nicht verdient</small></template></span>
           </li>
         </ul>

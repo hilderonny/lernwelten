@@ -9,6 +9,7 @@
   "theme": {
     "icon": "♨️"
   },
+  "badgeIcon": "area-latein-thermae",
   "unlock": {
     "after": [
       "latein/forum"

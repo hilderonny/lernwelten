@@ -9,6 +9,7 @@
   "theme": {
     "icon": "👋"
   },
+  "badgeIcon": "area-latein-salve",
   "unlock": {},
   "lessons": [
     "salve",

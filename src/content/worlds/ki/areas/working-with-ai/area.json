@@ -9,6 +9,7 @@
   "theme": {
     "icon": "🛠️"
   },
+  "badgeIcon": "area-ki-working-with-ai",
   "unlock": {
     "after": [
       "ki/language-models"

@@ -16,7 +16,7 @@ import RewardDialog from '../components/RewardDialog.vue'
 import PixelAchievement from '../components/pixel/PixelAchievement.vue'
 import { achievements } from '../content/achievements.js'
 import { levelUpRewards } from '../lib/progression.js'
-import { worlds, areasOf, areaTheme } from '../content/index.js'
+import { worlds, areasOf, badgeOf } from '../content/index.js'
 
 const pick = (arr) => arr[Math.floor(Math.random() * arr.length)]
 function randomAvatar() {
@@ -30,7 +30,7 @@ function randomAvatar() {
 const avatars = ref([])
 const reroll = () => { avatars.value = Array.from({ length: 8 }, randomAvatar) }
 reroll()
-const badges = worlds.flatMap((w) => areasOf(w).map((a) => ({ key: `${w.id}/${a.id}`, theme: areaTheme(w, a), title: a.title })))
+const badges = worlds.flatMap((w) => areasOf(w).map((a) => ({ key: `${w.id}/${a.id}`, badge: badgeOf(w, a), title: a.title })))
 const dialog = ref(false)
 const rewardDialog = ref(false)
 // Sample: level-up to 5 plus every achievement that unlocks an item.
@@ -85,16 +85,16 @@ const maps = Object.values(biomes).map((b) => ({ biome: b, map: generateMap({ le
     <h2>Abzeichen</h2>
     <div class="sg-sprites">
       <figure v-for="b in badges" :key="b.key">
-        <PixelBadge :theme="b.theme" :title="b.title" :scale="3" />
+        <PixelBadge v-bind="b.badge" :title="b.title" :scale="3" />
         <figcaption><code>{{ b.key }}</code></figcaption>
       </figure>
       <figure>
-        <PixelBadge :theme="badges[0].theme" title="Beispiel" :earned="false" :scale="3" />
+        <PixelBadge v-bind="badges[0].badge" title="Beispiel" :earned="false" :scale="3" />
         <figcaption>noch nicht verdient</figcaption>
       </figure>
     </div>
     <button @click="dialog = true">Feier-Dialog zeigen</button>
-    <BadgeDialog v-if="dialog" :theme="badges[0].theme" :title="badges[0].title" @close="dialog = false" />
+    <BadgeDialog v-if="dialog" :badge="badges[0].badge" :title="badges[0].title" @close="dialog = false" />
 
     <h2>Erfolge</h2>
     <div class="sg-sprites">

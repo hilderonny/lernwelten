@@ -9,6 +9,7 @@
   "theme": {
     "icon": "🧱"
   },
+  "badgeIcon": "area-html-first-page",
   "unlock": {},
   "lessons": [
     "what-is-html",

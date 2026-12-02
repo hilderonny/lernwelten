@@ -9,6 +9,7 @@
   "theme": {
     "icon": "🧠"
   },
+  "badgeIcon": "area-ki-how-ai-learns",
   "unlock": {},
   "lessons": [
     "what-is-ai",

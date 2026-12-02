@@ -126,6 +126,7 @@ export const Area = z.object({
   description: z.string(),
   audience: Audience,
   theme: Theme.partial().optional().describe('Overrides the world theme field by field'),
+  badgeIcon: z.string().optional().describe('Sprite id of the 16×16 badge symbol (src/pixel/sprites/area-icons.js); default: biome landmark'),
   unlock: z.object({
     minLevel: z.number().int().optional(),
     after: z.array(z.string()).optional().describe('Areas that must be done first, as "<worldId>/<areaId>"'),

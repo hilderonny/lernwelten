@@ -9,6 +9,7 @@
   "theme": {
     "icon": "🗃️"
   },
+  "badgeIcon": "area-python-data-structures",
   "unlock": {
     "after": [
       "python/basics"

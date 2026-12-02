@@ -36,6 +36,11 @@ export function areaTheme(world, area) {
   return { ...world.theme, ...area?.theme }
 }
 
+/** Props for `PixelBadge` of an area: theme, tier (1-based position in the world) and symbol. */
+export function badgeOf(world, area) {
+  return { theme: areaTheme(world, area), tier: world.areas.indexOf(area.id) + 1, icon: area.badgeIcon ?? null }
+}
+
 const lessonPath = (worldId, areaId, lessonId) => `./worlds/${worldId}/areas/${areaId}/lessons/${lessonId}.json`
 
 export function hasLesson(worldId, areaId, lessonId) {

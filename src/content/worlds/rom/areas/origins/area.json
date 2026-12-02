@@ -9,6 +9,7 @@
   "theme": {
     "icon": "🐺"
   },
+  "badgeIcon": "area-rom-origins",
   "unlock": {},
   "lessons": [
     "seven-hills",
