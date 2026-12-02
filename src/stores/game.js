@@ -1,18 +1,20 @@
 // Single-profile save game, persisted in localStorage with JSON export/import.
 import { defineStore } from 'pinia'
 import { z } from 'zod'
-import { levelFromXp, lessonXp, lessonStars, isAreaUnlocked, visibleRewards } from '../lib/progression.js'
+import { levelFromXp, lessonXp, lessonStars, isAreaUnlocked, visibleRewards, newBadges } from '../lib/progression.js'
 import { items, SLOTS, skinTones, hairColors, itemById, defaultAvatar } from '../content/items.js'
-import { getArea } from '../content/index.js'
+import { getArea, allAreaRefs } from '../content/index.js'
 
 const STORAGE_KEY = 'lernwelten.save'
-export const SAVE_VERSION = 4
+export const SAVE_VERSION = 5
 
 export const SaveGame = z.object({
   version: z.literal(SAVE_VERSION),
   profile: z.object({ name: z.string(), age: z.number().int().nullable() }),
   xp: z.number().int().nonnegative(),
   completed: z.record(z.string(), z.object({ stars: z.number().int().min(1).max(3) })),
+  // key: "<worldId>/<areaId>"; `seen` = celebration shown
+  badges: z.record(z.string().regex(/^[^/]+\/[^/]+$/), z.object({ earnedAt: z.string().datetime(), seen: z.boolean() })),
   avatar: z.object({
     skin: z.enum(Object.keys(skinTones)),
     hairColor: z.enum(Object.keys(hairColors)),
@@ -26,6 +28,7 @@ function freshSave() {
     profile: { name: 'Entdecker', age: null },
     xp: 0,
     completed: {}, // key: "<worldId>/<areaId>/<lessonId>"
+    badges: {}, // key: "<worldId>/<areaId>"
     avatar: defaultAvatar(),
   }
 }
@@ -36,6 +39,8 @@ function freshSave() {
  * so lesson progress (`completed`) is dropped; profile, XP and avatar stay.
  * v2 → v3: streaks were removed, so `streak` is dropped.
  * v3 → v4: SVG avatar → pixel avatar (`migrateAvatar`).
+ * v4 → v5: area badges; areas already done get a badge, marked as seen
+ * (no celebration for old progress).
  */
 export function migrateSave(data) {
   if (data?.version === 1) data = { ...data, version: 2, completed: {} }
@@ -44,6 +49,11 @@ export function migrateSave(data) {
     data = { ...rest, version: 3 }
   }
   if (data?.version === 3) data = { ...data, version: 4, avatar: migrateAvatar(data.avatar) }
+  if (data?.version === 4) {
+    const earnedAt = new Date().toISOString()
+    const refs = newBadges({ areas: allAreaRefs(), isAreaDone: areaDoneIn(data.completed ?? {}), badges: {} })
+    data = { ...data, version: 5, badges: Object.fromEntries(refs.map((r) => [r, { earnedAt, seen: true }])) }
+  }
   return SaveGame.parse(data)
 }
 
@@ -64,6 +74,15 @@ export function migrateAvatar(old) {
     if (mapped && itemById(mapped[1])) avatar.equipped[mapped[0]] = mapped[1]
   }
   return avatar
+}
+
+/** `isAreaDone(ref)` for a `completed` map. An area without lessons is never done. */
+export function areaDoneIn(completed) {
+  return (ref) => {
+    const [worldId, areaId] = ref.split('/')
+    const area = getArea(worldId, areaId)
+    return !!area && area.lessons.length > 0 && area.lessons.every((l) => !!completed[`${ref}/${l}`])
+  }
 }
 
 function load() {
@@ -91,13 +110,11 @@ export const useGameStore = defineStore('game', {
       return (worldId, area) => area.lessons.filter((l) => this.isLessonDone(worldId, area.id, l)).length
     },
     /** `ref` = "world/area". An area without lessons is never done. */
-    isAreaDone() {
-      return (ref) => {
-        const [worldId, areaId] = ref.split('/')
-        const area = getArea(worldId, areaId)
-        return !!area && area.lessons.length > 0 && this.doneCount(worldId, area) === area.lessons.length
-      }
-    },
+    isAreaDone: (s) => areaDoneIn(s.completed),
+    hasBadge: (s) => (ref) => !!s.badges[ref],
+    /** True when the area's badge is earned but its celebration not shown yet. */
+    unseenBadge: (s) => (ref) => s.badges[ref]?.seen === false,
+    badgeCount: (s) => Object.keys(s.badges).length,
     isAreaUnlocked() {
       return (area) => isAreaUnlocked(area, { level: this.level, isAreaDone: this.isAreaDone })
     },
@@ -119,7 +136,14 @@ export const useGameStore = defineStore('game', {
       const prev = this.completed[key]?.stars ?? 0
       this.completed[key] = { stars: Math.max(prev, stars) }
       this.xp += xp
+      const ref = `${worldId}/${areaId}`
+      for (const r of newBadges({ areas: [ref], isAreaDone: this.isAreaDone, badges: this.badges })) {
+        this.badges[r] = { earnedAt: new Date().toISOString(), seen: false }
+      }
       return xp
+    },
+    markBadgeSeen(ref) {
+      if (this.badges[ref]) this.badges[ref].seen = true
     },
     equip(slot, itemId) {
       this.avatar.equipped[slot] = itemId

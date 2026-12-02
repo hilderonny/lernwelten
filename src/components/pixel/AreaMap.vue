@@ -20,7 +20,9 @@ const props = defineProps({
   nodes: Array,
   unlocked: Boolean,
   doneId: { type: String, default: null }, // lesson just finished (unlock animation)
+  celebrate: Boolean, // area badge earned, celebration not shown yet
 })
+const emit = defineEmits(['celebrate'])
 const router = useRouter()
 const game = useGameStore()
 const tileset = computed(() => biomes[props.biome])
@@ -53,6 +55,16 @@ const stepMs = ref(250)
 const walking = ref(false)
 const hint = ref('')
 const nodeEls = ref([])
+const landmarkEl = ref(null)
+const sparkling = ref(false)
+
+/** Landmark sparkle, then the parent shows the badge dialog. */
+function celebrateNow() {
+  landmarkEl.value?.scrollIntoView({ block: 'center' })
+  if (reducedMotion()) { emit('celebrate'); return }
+  sparkling.value = true
+  setTimeout(() => emit('celebrate'), 1500)
+}
 
 function cellOf(i) {
   const n = map.value.nodes[i]
@@ -105,7 +117,8 @@ onMounted(async () => {
   avatarCell.value = cellOf(start)
   await nextTick()
   nodeEls.value[currentIndex.value]?.scrollIntoView({ block: 'center' })
-  if (start !== currentIndex.value) setTimeout(() => walk(start, currentIndex.value, () => {}), 900)
+  if (start !== currentIndex.value) setTimeout(() => walk(start, currentIndex.value, () => props.celebrate && celebrateNow()), 900)
+  else if (props.celebrate) setTimeout(celebrateNow, reducedMotion() ? 0 : 600)
 })
 onBeforeUnmount(() => observer?.disconnect())
 </script>
@@ -130,6 +143,12 @@ onBeforeUnmount(() => observer?.disconnect())
           <PixelSprite sprite="sparkle" :scale="3" />
         </span>
       </button>
+      <div ref="landmarkEl" class="map-landmark" :class="{ sparkling }" aria-hidden="true"
+        :style="{ left: px(map.landmark.x + 0.5) - 16 * scale + 'px', top: px(map.landmark.y + 1) - 32 * scale + 'px', width: 32 * scale + 'px', height: 32 * scale + 'px' }">
+        <template v-if="sparkling">
+          <PixelSprite v-for="k in 3" :key="k" sprite="sparkle" :scale="scale + 1" />
+        </template>
+      </div>
       <div v-if="avatarCell && unlocked" class="map-avatar" aria-hidden="true"
         :style="{ left: (avatarCell.x * TILE - 8) * scale + 'px', top: (avatarCell.y * TILE + 7 - 31) * scale + 'px' }">
         <PixelAvatar :avatar="game.avatar" :scale="scale" alt="" />

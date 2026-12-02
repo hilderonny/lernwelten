@@ -12,6 +12,7 @@ import { generateMap, WIDTH } from '../src/map/generate.js'
 import { pathRects } from '../src/map/render.js'
 import { composeAvatar } from '../src/pixel/avatar.js'
 import { pixels } from '../src/pixel/raster.js'
+import { badgeSprite, downscale2 } from '../src/pixel/badge.js'
 
 const src = (p) => readFileSync(new URL(`../${p}`, import.meta.url), 'utf8')
 
@@ -156,5 +157,26 @@ describe('dev-only routes', () => {
     const devBlock = main.split('if (import.meta.env.DEV) {')[1].split('\n}')[0]
     expect(devBlock).toContain("path: '/styleguide'")
     expect(main.match(/StyleguideView/g)).toHaveLength(1)
+  })
+})
+
+describe('area badges', () => {
+  it('downscale2 keeps the majority colour of each 2×2 block', () => {
+    expect(downscale2(['00RR', '0.R.', '....', '.Y.Y'])).toEqual(['0R', '..'])
+  })
+  it('compose a valid 32×32 sprite for every area and the locked state', () => {
+    for (const w of worlds) for (const a of areasOf(w)) {
+      const s = badgeSprite(areaTheme(w, a))
+      expect(Sprite.safeParse(s).success, `${w.id}/${a.id}`).toBe(true)
+      expect([s.w, s.h]).toEqual([32, 32])
+    }
+    expect(Sprite.safeParse(badgeSprite(areaTheme(worlds[0], areasOf(worlds[0])[0]), { earned: false })).success).toBe(true)
+  })
+  it('replaces every frame placeholder (no stray frame colours)', () => {
+    const s = badgeSprite({ primary: 'b', accent: 'T', biome: 'tech' })
+    const rows = s.frames[0]
+    expect(rows[1][14]).toBe('b') // ring = primary
+    expect(rows[4][14]).toBe('T') // inner ring = accent
+    expect(pixels(s).flat().filter(Boolean).length).toBeGreaterThan(500)
   })
 })

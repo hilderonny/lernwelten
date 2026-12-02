@@ -1,16 +1,27 @@
 <!-- Profile, avatar editor and save game export/import. -->
 <script setup>
-import { ref } from 'vue'
+import { ref, computed } from 'vue'
 import { useGameStore } from '../stores/game.js'
 import { SLOTS, OPTIONAL_SLOTS, skinTones, hairColors } from '../content/items.js'
 import { levelProgress } from '../lib/progression.js'
 import { hex } from '../pixel/palette.js'
 import PixelAvatar from '../components/pixel/PixelAvatar.vue'
 import PixelSprite from '../components/pixel/PixelSprite.vue'
+import PixelBadge from '../components/pixel/PixelBadge.vue'
+import { worlds, areasOf, areaTheme } from '../content/index.js'
 
 const game = useGameStore()
 const slotNames = { hair: 'Frisur', top: 'Oberteil', bottom: 'Unterteil', hat: 'Kopf', accessory: 'Accessoire' }
 const message = ref('')
+
+// Every area that can be earned (has lessons) or already was, grouped by world.
+const badgeGroups = computed(() => worlds.map((w) => ({
+  world: w,
+  areas: areasOf(w).filter((a) => a.lessons.length || game.hasBadge(`${w.id}/${a.id}`))
+    .map((a) => ({ area: a, theme: areaTheme(w, a), earned: game.hasBadge(`${w.id}/${a.id}`) })),
+})).filter((g) => g.areas.length))
+const badgeTotal = computed(() => badgeGroups.value.reduce((n, g) => n + g.areas.length, 0))
+const badgeEarned = computed(() => badgeGroups.value.reduce((n, g) => n + g.areas.filter((a) => a.earned).length, 0))
 
 // Preview of the current avatar with one slot changed ("try on").
 const tryOn = (slot, id) => ({ ...game.avatar, equipped: { ...game.avatar.equipped, [slot]: id } })
@@ -86,6 +97,20 @@ function onReset() {
             </template>
           </button>
         </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Abzeichen</h2>
+      <p>{{ badgeEarned }}/{{ badgeTotal }} verdient – schließe alle Lektionen eines Gebiets ab, um sein Abzeichen zu bekommen.</p>
+      <div v-for="g in badgeGroups" :key="g.world.id">
+        <h3>{{ g.world.theme.icon }} {{ g.world.title }}</h3>
+        <ul class="badge-grid">
+          <li v-for="b in g.areas" :key="b.area.id" :class="{ locked: !b.earned }">
+            <PixelBadge :theme="b.theme" :title="b.area.title" :earned="b.earned" :scale="2" />
+            <span>{{ b.area.title }}<template v-if="!b.earned"><br /><small>noch nicht verdient</small></template></span>
+          </li>
+        </ul>
       </div>
     </section>
 
