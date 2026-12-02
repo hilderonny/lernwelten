@@ -1,0 +1,128 @@
+{
+  "id": "species-appropriate",
+  "title": "Artgerecht halten",
+  "intro": "Du lernst, was artgerechte Haltung bedeutet und welche Tiere Gesellschaft brauchen.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Was heißt artgerecht?",
+      "text": "Schuhe müssen zu deinen Füßen passen. Sind sie zu klein, tut jeder Schritt weh.\n\nSo ist es mit der Haltung von Tieren. Artgerecht heißt: Platz, Futter, Gesellschaft und Beschäftigung passen zu der Tierart. Ein Kaninchen braucht anderes als ein Hamster oder ein Fisch.",
+      "tip": "Artgerecht = die Haltung passt zu den Bedürfnissen der Tierart."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was bedeutet „artgerecht“?",
+      "options": [
+        "Die Haltung passt zu den Bedürfnissen der Tierart.",
+        "Das Tier bekommt das teuerste Futter.",
+        "Das Tier wird so gehalten wie ein Mensch.",
+        "Alle Tiere werden gleich gehalten."
+      ],
+      "answer": 0,
+      "explanation": "Teuer ist nicht automatisch gut. Wichtig ist, was die Tierart von Natur aus braucht."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Gruppentiere",
+      "text": "Kaninchen, Meerschweinchen und Wellensittiche leben in der Natur in Gruppen. Allein werden sie traurig und krank – stell dir vor, du lebst allein auf einer Insel.\n\nDarum hält man sie mindestens zu zweit, mit einem Tier der gleichen Art. Kaninchen und Meerschweinchen passen nicht zusammen: Sie „sprechen“ verschiedene Sprachen.",
+      "tip": "Kaninchen, Meerschweinchen und Wellensittiche nie allein – immer mit Artgenossen."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Ein Meerschweinchen ist ein guter Partner für ein Kaninchen.",
+      "answer": false,
+      "explanation": "Beide verständigen sich ganz unterschiedlich. Jedes braucht einen Partner seiner eigenen Art."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Welche Tiere sollten nie allein gehalten werden? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Kaninchen",
+        "Meerschweinchen",
+        "Wellensittich",
+        "Goldhamster"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Der Goldhamster ist eine Ausnahme: Er lebt lieber allein."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Einzelgänger und Nachttiere",
+      "text": "Der Goldhamster ist ein Einzelgänger. Mit anderen Hamstern streitet er sich oft heftig.\n\nAußerdem ist er nachtaktiv: Er schläft am Tag und wird abends wach. Weckt man ihn tagsüber, bekommt er Stress. Darum passt ein Hamster nicht gut zu Kindern, die tagsüber mit ihm spielen wollen.",
+      "tip": "Goldhamster: Einzelgänger und nachtaktiv – tagsüber schlafen lassen."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Ein Goldhamster ist ein ___ und schläft am Tag, weil er ___ ist.",
+      "answers": [
+        "Einzelgänger",
+        "nachtaktiv"
+      ],
+      "distractors": [
+        "Gruppentier",
+        "müde"
+      ],
+      "explanation": "Wer das weiß, lässt den Hamster tagsüber in Ruhe und beobachtet ihn am Abend."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Platz, Futter, Beschäftigung",
+      "text": "Kaninchen wollen hoppeln und Haken schlagen. Ein kleiner Käfig reicht dafür nicht – sie brauchen viel Platz oder täglichen Auslauf.\n\nSie fressen vor allem Heu und frisches Grün. Zum Beschäftigen helfen Verstecke, Röhren und Dinge zum Nagen.",
+      "tip": "Kaninchen: viel Platz, vor allem Heu und Grün, Verstecke und Nagematerial."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne jedem Tier passende Haltung zu.",
+      "pairs": [
+        {
+          "left": "Kaninchen",
+          "right": "zu zweit, viel Platz, Heu und Grün"
+        },
+        {
+          "left": "Goldhamster",
+          "right": "allein, tagsüber schlafen lassen"
+        },
+        {
+          "left": "Wellensittich",
+          "right": "mindestens zu zweit, Freiflug"
+        },
+        {
+          "left": "Meerschweinchen",
+          "right": "in der Gruppe mit anderen Meerschweinchen"
+        }
+      ],
+      "explanation": "Jede Art hat eigene Bedürfnisse. Darum informiert man sich vor der Anschaffung."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Ein Kaninchen lebt allein in einem kleinen Käfig und bekommt nur Trockenfutter. Was ist falsch?",
+      "options": [
+        "fast alles: keine Gesellschaft, kein Platz, falsches Futter",
+        "nichts, so ist es richtig",
+        "nur die Farbe des Käfigs",
+        "Kaninchen sollten gar nicht fressen"
+      ],
+      "answer": 0,
+      "explanation": "Ein Kaninchen braucht einen Partner, Platz zum Hoppeln und vor allem Heu und Grünes."
+    }
+  ]
+}

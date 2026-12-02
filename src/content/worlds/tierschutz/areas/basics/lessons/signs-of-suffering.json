@@ -1,0 +1,122 @@
+{
+  "id": "signs-of-suffering",
+  "title": "Wenn es Tieren schlecht geht",
+  "intro": "Du lernst, an welchen Zeichen du erkennst, dass ein Tier leidet.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 12
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Sichtbare Zeichen",
+      "text": "Manchmal sieht man sofort, dass es einem Tier schlecht geht: Es hat eine Wunde, humpelt oder ist sehr dünn. Die Knochen stehen hervor oder das Fell ist verfilzt und schmutzig.\n\nAuch ein Tier ohne Wasser an einem heißen Tag ist in Not.",
+      "tip": "Wunden, Humpeln, Abmagerung, verfilztes Fell, kein Wasser: Das Tier ist in Not."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Welche Zeichen zeigen, dass ein Tier in Not ist? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Die Knochen stehen deutlich hervor.",
+        "Das Tier humpelt.",
+        "Das Tier spielt fröhlich.",
+        "Das Fell ist verfilzt und schmutzig.",
+        "Das Tier schläft in seinem Körbchen."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Spielen und Schlafen im Körbchen sind normale, gute Zeichen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Seltsames Verhalten",
+      "text": "Leid zeigt sich auch im Verhalten. Ein Tiger im zu kleinen Käfig läuft immer denselben Weg hin und her. Ein Papagei rupft sich die Federn aus. Ein Pferd beißt ständig in die Stallwand.\n\nSolche Wiederholungen ohne Sinn heißen Verhaltensstörungen. Sie sind wie ein Hilferuf: Dem Tier fehlt etwas.",
+      "tip": "Verhaltensstörungen (z. B. immer hin und her laufen, Federn rupfen) sind ein Hilferuf."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Ein Papagei rupft sich ständig die Federn aus. Was bedeutet das wahrscheinlich?",
+      "options": [
+        "Ihm fehlt etwas – er leidet.",
+        "Er putzt sich besonders gründlich.",
+        "Er bekommt neue, schönere Federn.",
+        "Es ist ein Spiel."
+      ],
+      "answer": 0,
+      "explanation": "Federrupfen ist eine Verhaltensstörung. Oft fehlen dem Vogel Gesellschaft oder Beschäftigung."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Wenn ein Tier immer wieder dasselbe ohne Sinn tut, nennt man das eine ___.",
+      "answers": [
+        "Verhaltensstörung"
+      ],
+      "distractors": [
+        "Belohnung",
+        "Mahlzeit",
+        "Pause"
+      ],
+      "explanation": "Die Störung ist nicht „schlechtes Benehmen“, sondern ein Zeichen, dass die Haltung nicht passt."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Falsche Haltung",
+      "text": "Oft entsteht Leid ohne böse Absicht: Ein Kaninchen sitzt allein in einem kleinen Käfig. Ein Hund wartet im heißen Auto. Ein Fisch schwimmt in einem kleinen Glas ohne Pflanzen.\n\nDann passt die Haltung nicht zum Tier. Auch das ist Leid – selbst wenn die Menschen ihr Tier lieb haben.",
+      "tip": "Leid entsteht oft durch falsche Haltung, auch ohne böse Absicht."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Ein Hund kann in einem heißen Auto schon nach kurzer Zeit in Lebensgefahr geraten.",
+      "answer": true,
+      "explanation": "Im Auto wird es in der Sonne sehr schnell sehr heiß. Hunde können nicht schwitzen wie wir."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne jedem Beispiel zu, was dem Tier fehlt.",
+      "pairs": [
+        {
+          "left": "Kaninchen allein im kleinen Käfig",
+          "right": "Gesellschaft und Platz"
+        },
+        {
+          "left": "Hund im heißen Auto",
+          "right": "Kühle und frische Luft"
+        },
+        {
+          "left": "Fisch im kleinen Glas ohne Pflanzen",
+          "right": "genug Wasser und Versteck"
+        },
+        {
+          "left": "Tiger läuft im Käfig hin und her",
+          "right": "Platz und Beschäftigung"
+        }
+      ],
+      "explanation": "Wer genau hinsieht, erkennt, welche der fünf Freiheiten fehlt."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Eine Familie liebt ihr Kaninchen. Es lebt aber allein in einem kleinen Käfig. Was stimmt?",
+      "options": [
+        "Das Kaninchen kann trotzdem leiden.",
+        "Weil die Familie es liebt, geht es ihm gut.",
+        "Kaninchen brauchen keinen Platz.",
+        "Kaninchen sind am liebsten allein."
+      ],
+      "answer": 0,
+      "explanation": "Liebe allein reicht nicht. Kaninchen brauchen Platz und andere Kaninchen. Mehr dazu im nächsten Gebiet."
+    }
+  ]
+}

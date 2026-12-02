@@ -1,0 +1,22 @@
+{
+  "id": "basics",
+  "title": "Was ist Tierschutz?",
+  "description": "Tiere fühlen, Tiere brauchen etwas: Du verstehst, was Tierschutz bedeutet, was Tiere zum Wohlfühlen brauchen und was das Gesetz dazu sagt.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 12
+  },
+  "theme": {
+    "icon": "💚"
+  },
+  "unlock": {},
+  "lessons": [
+    "animals-feel",
+    "protection-types",
+    "five-freedoms",
+    "animal-groups",
+    "animal-law",
+    "signs-of-suffering",
+    "review-basics"
+  ]
+}

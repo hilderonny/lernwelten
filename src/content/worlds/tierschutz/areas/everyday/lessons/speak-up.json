@@ -1,0 +1,115 @@
+{
+  "id": "speak-up",
+  "title": "Hinsehen und Hilfe holen",
+  "intro": "Du lernst, was du tun kannst, wenn ein Tier gequält wird oder in Not ist.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Nicht wegsehen",
+      "text": "Manchmal siehst du, dass es einem Tier schlecht geht: Ein Hund ist abgemagert, ein Tier wird geschlagen, ein Hund sitzt im heißen Auto.\n\nWegsehen hilft dem Tier nicht. Aber: Du musst das Problem nicht allein lösen. Bring dich nie selbst in Gefahr.",
+      "tip": "Nicht wegsehen – aber nie allein in Gefahr bringen."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Wenn du eine Tierquälerei siehst, solltest du den Täter allein zur Rede stellen.",
+      "answer": false,
+      "explanation": "Das kann gefährlich sein. Hol lieber einen Erwachsenen dazu."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Erwachsene einbeziehen",
+      "text": "Erzähl einem Erwachsenen davon, dem du vertraust: Eltern, Lehrkräften oder Nachbarn. Sie können helfen.\n\nMerkt euch: Wo und wann war es? Welches Tier? Was genau ist passiert? Diese Angaben brauchen die Helfer.",
+      "tip": "Vertrauten Erwachsenen Bescheid sagen; Ort, Zeit und Geschehen merken."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Was solltet ihr euch merken, wenn ihr eine Tierquälerei meldet? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "den Ort",
+        "die Uhrzeit",
+        "was genau passiert ist",
+        "die Lieblingsfarbe des Tieres",
+        "das Wetter vom Vortag"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Mit Ort, Zeit und genauer Beschreibung können Helfer schnell handeln."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Wer hilft?",
+      "text": "Das Veterinäramt kontrolliert, ob Tiere richtig gehalten werden. Dort kann man Tierquälerei melden – das machen am besten Erwachsene.\n\nIn einem Notfall, zum Beispiel bei einem Hund im heißen Auto, ruft ihr die Polizei unter 110 an. Auch Tierheime und Tierschutzvereine beraten.",
+      "tip": "Veterinäramt für Meldungen; im Notfall Polizei (110)."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jeder Stelle ihre Aufgabe zu.",
+      "pairs": [
+        {
+          "left": "Veterinäramt",
+          "right": "kontrolliert die Haltung von Tieren"
+        },
+        {
+          "left": "Polizei (110)",
+          "right": "hilft im akuten Notfall"
+        },
+        {
+          "left": "Tierschutzverein",
+          "right": "berät und kümmert sich um Tiere"
+        },
+        {
+          "left": "vertraute Erwachsene",
+          "right": "helfen dir beim Melden"
+        }
+      ],
+      "explanation": "Du musst nicht alles allein schaffen. Viele helfen mit."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Welche Nummer wählt man in Deutschland im Notfall für die Polizei?",
+      "answers": [
+        "110"
+      ],
+      "explanation": "Die 110 hilft auch, wenn ein Tier in akuter Lebensgefahr ist, zum Beispiel im heißen Auto."
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "prompt": "Bringe die Schritte in die richtige Reihenfolge, wenn du siehst, dass ein Tier gequält wird.",
+      "items": [
+        "dich nicht selbst in Gefahr bringen",
+        "Ort, Zeit und Geschehen merken",
+        "einem vertrauten Erwachsenen Bescheid sagen",
+        "gemeinsam das Veterinäramt informieren"
+      ],
+      "explanation": "So bekommt das Tier Hilfe, und du bleibst sicher."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "An einem heißen Tag sitzt ein Hund hechelnd in einem geschlossenen Auto. Kein Besitzer ist zu sehen. Was ist richtig?",
+      "options": [
+        "sofort Erwachsene holen und die Polizei rufen",
+        "weitergehen, das geht dich nichts an",
+        "die Scheibe selbst einschlagen",
+        "abwarten, ob der Besitzer in einer Stunde kommt"
+      ],
+      "answer": 0,
+      "explanation": "Ein Hund im heißen Auto ist ein Notfall. Die Polizei weiß, was zu tun ist – und darf eingreifen."
+    }
+  ]
+}

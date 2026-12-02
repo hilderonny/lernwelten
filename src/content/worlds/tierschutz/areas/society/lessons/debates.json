@@ -1,0 +1,116 @@
+{
+  "id": "debates",
+  "title": "Streitfragen abwägen",
+  "intro": "Du lernst, Argumente zu Tierschutzfragen zu sammeln, zu prüfen und eine eigene Meinung zu begründen.",
+  "audience": {
+    "minAge": 13,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Tatsachen und Meinungen",
+      "text": "Bei Streitfragen hilft es, zu unterscheiden: Eine Tatsache lässt sich prüfen („Eisbären sind auf Meereis angewiesen“). Eine Meinung ist eine Bewertung („Zoos sind gut“).\n\nGute Argumente verbinden beides: Sie stützen eine Meinung mit überprüfbaren Tatsachen.",
+      "tip": "Tatsache = überprüfbar. Meinung = Bewertung. Gute Argumente stützen Meinungen mit Tatsachen."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welche Aussage ist eine Tatsache?",
+      "options": [
+        "Mäuse sind die häufigsten Versuchstiere.",
+        "Zoos sollten abgeschafft werden.",
+        "Fleisch ist zu billig.",
+        "Zirkusse sind langweilig."
+      ],
+      "answer": 0,
+      "explanation": "Die Zahl der Versuchstiere kann man nachschlagen. Die anderen Sätze sind Bewertungen – also Meinungen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Der Zoo",
+      "text": "Für Zoos spricht: Sie züchten bedrohte Arten in Programmen und wildern manche wieder aus, sie forschen und wecken bei Besuchern Interesse am Naturschutz.\n\nGegen Zoos spricht: Manche Tiere – etwa Arten, die in der Natur riesige Strecken wandern – leiden in Gehegen, oft erkennbar an Verhaltensstörungen. Kritiker sagen, Schutz sollte vor allem in der Natur stattfinden.",
+      "tip": "Pro Zoo: Zucht, Forschung, Bildung. Contra: Gefangenschaft, Verhaltensstörungen."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Welche Argumente sprechen für Zoos? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Zuchtprogramme für bedrohte Arten",
+        "Forschung über Tiere",
+        "Besucher lernen etwas über Naturschutz",
+        "Tiere laufen im Gehege hin und her",
+        "Gehege sind kleiner als die Natur"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Hin-und-her-Laufen und kleine Gehege sind Argumente der Kritiker."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Wildtiere im Zirkus",
+      "text": "Löwen, Elefanten oder Bären im Zirkus reisen ständig, leben in engen Wagen und müssen Kunststücke lernen. Viele Fachleute halten das nicht für artgerecht.\n\nIn vielen Ländern Europas sind Wildtiere im Zirkus deshalb verboten. Befürworter sagen, gut gepflegte Tiere könnten auch dort gehalten werden.",
+      "tip": "Viele Fachleute halten Wildtiere im Zirkus nicht für artgerecht; in vielen Ländern verboten."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "In vielen Ländern Europas sind Wildtiere im Zirkus verboten.",
+      "answer": true,
+      "explanation": "Gründe sind die ständigen Transporte, enge Unterkünfte und das Training für Kunststücke."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Eine Meinung begründen",
+      "text": "So baust du ein Argument auf: Behauptung („Ich finde …“), Begründung („weil …“), Beleg oder Beispiel („Zum Beispiel …“).\n\nNimm Gegenargumente ernst und wäge ab. Bei Fragen wie „Wie viel Fleisch ist in Ordnung?“ kommen Menschen zu unterschiedlichen Antworten – wichtig ist, dass sie gut begründet sind und andere respektiert werden.",
+      "tip": "Behauptung – Begründung – Beleg; Gegenargumente ernst nehmen."
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "prompt": "Bringe die Teile eines Arguments in die richtige Reihenfolge.",
+      "items": [
+        "Behauptung: „Ich finde Zuchtprogramme in Zoos sinnvoll,“",
+        "Begründung: „weil sie bedrohte Arten erhalten.“",
+        "Beleg: „Zum Beispiel wurden Wisente in Zoos vor dem Aussterben bewahrt.“"
+      ],
+      "explanation": "Wisente waren in freier Wildbahn ausgestorben und überlebten nur in Gehegen und Zoos. Heute leben sie wieder frei."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Ein gutes Argument besteht aus Behauptung, ___ und Beleg.",
+      "answers": [
+        "Begründung"
+      ],
+      "distractors": [
+        "Beleidigung",
+        "Wiederholung",
+        "Lautstärke"
+      ],
+      "explanation": "Lautstärke überzeugt niemanden – Gründe und Belege schon."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "In einer Diskussion sagt jemand: „Zoos sind einfach doof.“ Was fehlt?",
+      "options": [
+        "eine Begründung mit Belegen",
+        "eine lautere Stimme",
+        "ein Smiley",
+        "nichts – das ist ein starkes Argument"
+      ],
+      "answer": 0,
+      "explanation": "Ohne Begründung ist es nur eine Meinung. Erst Gründe machen daraus ein Argument."
+    }
+  ]
+}

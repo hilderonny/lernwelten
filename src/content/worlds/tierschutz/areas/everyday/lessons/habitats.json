@@ -1,0 +1,131 @@
+{
+  "id": "habitats",
+  "title": "Lebensraum schaffen",
+  "intro": "Du lernst, wie du Tieren in Garten, Hof oder auf dem Balkon ein Zuhause bietest.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ein Buffet für Insekten",
+      "text": "Bienen, Hummeln und Schmetterlinge suchen Nektar und Pollen in Blüten. Heimische Wildblumen wie Kornblume oder Natternkopf sind für sie wie ein Buffet.\n\nViele gezüchtete Zierblumen haben „gefüllte“ Blüten mit vielen Blättern. Sie sehen schön aus, enthalten aber kaum Nektar – wie eine leere Verpackung.",
+      "tip": "Heimische Wildblumen helfen Insekten; gefüllte Blüten sind für sie wie leere Verpackungen."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welche Blumen helfen Bienen und Hummeln am meisten?",
+      "options": [
+        "heimische Wildblumen",
+        "Plastikblumen",
+        "Blumen mit gefüllten Blüten",
+        "gar keine Blumen"
+      ],
+      "answer": 0,
+      "explanation": "In heimischen Wildblumen finden Insekten viel Nektar und Pollen."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Gefüllte Blüten enthalten besonders viel Nektar für Insekten.",
+      "answer": false,
+      "explanation": "Bei gefüllten Blüten wurden die Teile für Nektar und Pollen oft zu Blütenblättern umgezüchtet."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Wasser und Verstecke",
+      "text": "An heißen Tagen haben auch Tiere Durst. Eine flache Schale mit Wasser und ein paar Steinen hilft Vögeln und Insekten: Auf den Steinen können Insekten landen, ohne zu ertrinken.\n\nEin Haufen aus Laub und Ästen in einer ruhigen Ecke ist ein Versteck für Igel, Käfer und Kröten.",
+      "tip": "Flache Wasserschale mit Steinen; Laub- und Asthaufen als Versteck."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "In eine Wasserschale für Insekten legt man ___, damit die Tiere landen können.",
+      "answers": [
+        "Steine"
+      ],
+      "distractors": [
+        "Brot",
+        "Zucker",
+        "Spielzeug"
+      ],
+      "explanation": "Ohne Landeplatz können Insekten im Wasser ertrinken."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Was hilft Tieren im Garten oder auf dem Balkon? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "ein Laubhaufen in einer ruhigen Ecke",
+        "eine flache Wasserschale mit Steinen",
+        "heimische Wildblumen",
+        "alles Laub im Herbst wegräumen",
+        "nur kurzer Rasen ohne Blumen"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Ein „ordentlicher“ Garten ohne Laub und Blumen bietet Tieren kaum Nahrung und Verstecke."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Nistkästen und Gefahren",
+      "text": "Viele Vögel finden kaum noch Höhlen zum Brüten. Ein Nistkasten an einem ruhigen Ort hilft ihnen.\n\nGefahren gibt es auch: Mähroboter, die nachts fahren, verletzen Igel. Darum sollten sie nur tagsüber laufen. Und offene Regentonnen sind Fallen – ein Deckel oder ein Brett zum Herausklettern hilft.",
+      "tip": "Nistkästen helfen; Mähroboter nur tagsüber, Regentonnen abdecken."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne jeder Gefahr eine Lösung zu.",
+      "pairs": [
+        {
+          "left": "Mähroboter fährt nachts",
+          "right": "nur tagsüber fahren lassen"
+        },
+        {
+          "left": "offene Regentonne",
+          "right": "Deckel oder Ausstiegsbrett"
+        },
+        {
+          "left": "keine Bruthöhlen für Vögel",
+          "right": "Nistkasten aufhängen"
+        }
+      ],
+      "explanation": "Kleine Änderungen machen einen Garten viel sicherer für Tiere."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Warum sollte ein Mähroboter nicht in der Nacht fahren?",
+      "options": [
+        "Igel sind nachts unterwegs und können verletzt werden.",
+        "Der Rasen wächst nachts nicht.",
+        "Der Roboter hat Angst im Dunkeln.",
+        "Nachts ist Mähen verboten, weil es zu laut ist."
+      ],
+      "answer": 0,
+      "explanation": "Igel flüchten nicht, sondern rollen sich zusammen. Das schützt sie nicht vor den Messern."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Was kann man aufhängen, damit Vögel einen Platz zum Brüten finden?",
+      "answers": [
+        "Nistkasten",
+        "einen Nistkasten",
+        "Nistkästen",
+        "Vogelhaus",
+        "Nisthöhle"
+      ],
+      "explanation": "Je nach Größe des Einfluglochs ziehen verschiedene Vogelarten ein."
+    }
+  ]
+}

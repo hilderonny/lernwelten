@@ -1,0 +1,26 @@
+{
+  "id": "society",
+  "title": "Tierschutz als gemeinsame Aufgabe",
+  "description": "Nutztiere, Tierversuche, bedrohte Arten: Du verstehst, wie Gesellschaft, Politik und Vereine Tiere schützen – und kannst Streitfragen begründet abwägen.",
+  "audience": {
+    "minAge": 13,
+    "maxAge": 16
+  },
+  "theme": {
+    "icon": "🌍"
+  },
+  "unlock": {
+    "after": [
+      "tierschutz/everyday"
+    ]
+  },
+  "lessons": [
+    "farm-animals",
+    "animal-testing",
+    "endangered-species",
+    "who-protects",
+    "debates",
+    "get-involved",
+    "review-society"
+  ]
+}

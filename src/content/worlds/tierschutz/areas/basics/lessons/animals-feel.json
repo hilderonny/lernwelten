@@ -1,0 +1,117 @@
+{
+  "id": "animals-feel",
+  "title": "Tiere fühlen",
+  "intro": "Du lernst, warum Tiere Schutz brauchen und woran du ihre Gefühle erkennst.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 12
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Tiere spüren Schmerz",
+      "text": "Ein Hund jault, wenn ihm jemand auf die Pfote tritt. Er spürt Schmerz – genau wie du.\n\nForscher haben gezeigt: Viele Tiere fühlen Schmerz, Angst, Stress und auch Freude. Das gilt für Säugetiere und Vögel, aber auch für Fische.",
+      "tip": "Tiere können Schmerz, Angst und Freude fühlen."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Fische können keinen Schmerz fühlen.",
+      "answer": false,
+      "explanation": "Auch Fische reagieren auf Schmerz. Man hört es nur nicht, weil sie keine Laute machen."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Was können viele Tiere fühlen? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Schmerz",
+        "Angst",
+        "Freude",
+        "Langeweile beim Fernsehen"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Schmerz, Angst und Freude sind bei vielen Tieren gut erforscht. Fernsehen gehört nicht zu ihrem Leben."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Tiere können nicht sprechen",
+      "text": "Ein Tier kann nicht sagen: „Mir tut etwas weh.“ Es zeigt es mit seinem Körper und seinem Verhalten.\n\nEine Katze mit Angst macht einen Buckel, faucht oder versteckt sich. Ein Hund mit Angst klemmt den Schwanz ein und duckt sich.",
+      "tip": "Tiere zeigen Gefühle mit Körper und Verhalten."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Ein Hund klemmt den Schwanz ein und duckt sich. Was zeigt er wahrscheinlich?",
+      "options": [
+        "Angst",
+        "Freude",
+        "Hunger",
+        "Müdigkeit"
+      ],
+      "answer": 0,
+      "explanation": "Ein eingeklemmter Schwanz ist ein typisches Angstzeichen. Ein fröhlicher Hund wedelt oft locker mit dem Schwanz."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne die Zeichen den Gefühlen zu.",
+      "pairs": [
+        {
+          "left": "Katze faucht und macht einen Buckel",
+          "right": "Angst oder Abwehr"
+        },
+        {
+          "left": "Katze schnurrt entspannt auf dem Sofa",
+          "right": "Wohlfühlen"
+        },
+        {
+          "left": "Hund humpelt und leckt die Pfote",
+          "right": "Schmerz"
+        }
+      ],
+      "explanation": "Wer genau hinschaut, versteht Tiere auch ohne Worte."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Darum brauchen Tiere Schutz",
+      "text": "Tiere können sich gegen Menschen oft nicht wehren. Und viele Tiere leben bei uns, zum Beispiel als Haustier. Dann hängt ihr Wohl von uns ab.\n\nTierschutz heißt: Wir Menschen sorgen dafür, dass Tiere nicht unnötig leiden und dass es ihnen gut geht.",
+      "tip": "Tierschutz: Menschen sorgen dafür, dass Tiere nicht unnötig leiden."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Tierschutz heißt: Tiere sollen nicht unnötig ___.",
+      "answers": [
+        "leiden"
+      ],
+      "distractors": [
+        "spielen",
+        "schlafen",
+        "fressen"
+      ],
+      "explanation": "Spielen, Schlafen und Fressen gehören zu einem guten Tierleben. Leiden soll verhindert werden."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Warum hängt das Wohl eines Haustiers besonders von Menschen ab?",
+      "options": [
+        "Es lebt bei uns und kann sich nicht selbst versorgen.",
+        "Es kann sprechen und Wünsche äußern.",
+        "Es kauft sein Futter selbst.",
+        "Es braucht gar nichts."
+      ],
+      "answer": 0,
+      "explanation": "Ein Haustier bekommt Futter, Wasser und Platz nur, wenn sein Mensch sich kümmert."
+    }
+  ]
+}

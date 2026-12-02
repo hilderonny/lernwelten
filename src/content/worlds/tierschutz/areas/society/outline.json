@@ -1,0 +1,73 @@
+{
+  "worldId": "tierschutz",
+  "areaId": "society",
+  "lessons": [
+    {
+      "id": "farm-animals",
+      "title": "Nutztiere",
+      "topic": "Haltungsformen, Probleme der Intensivhaltung, Fortschritte wie das Verbot des Kükentötens; Zielkonflikte zwischen Preis und Tierwohl.",
+      "goals": [
+        "Du kannst Haltungsformen vergleichen.",
+        "Du kannst Tierschutzprobleme in der Nutztierhaltung nennen.",
+        "Du kannst den Zielkonflikt zwischen günstigen Preisen und Tierwohl erklären."
+      ]
+    },
+    {
+      "id": "animal-testing",
+      "title": "Tierversuche",
+      "topic": "Wozu Tierversuche gemacht werden, Genehmigungspflicht, 3R-Prinzip, Verbot für Kosmetik in der EU.",
+      "goals": [
+        "Du kannst das 3R-Prinzip erklären.",
+        "Du kannst Regeln für Tierversuche in Deutschland und der EU nennen.",
+        "Du kannst Argumente der Debatte um Tierversuche wiedergeben."
+      ]
+    },
+    {
+      "id": "endangered-species",
+      "title": "Bedrohte Arten",
+      "topic": "Rote Liste, Hauptursachen des Artensterbens, Wilderei, Washingtoner Artenschutzübereinkommen.",
+      "goals": [
+        "Du kannst Ursachen für das Aussterben von Arten nennen.",
+        "Du kannst die Rote Liste erklären.",
+        "Du kannst erklären, wie internationaler Handel mit Tieren geregelt ist."
+      ]
+    },
+    {
+      "id": "who-protects",
+      "title": "Wer schützt Tiere?",
+      "topic": "Rollen von Politik, Veterinärämtern, Tierärzten, Tierschutzvereinen und Tierheimen.",
+      "goals": [
+        "Du kannst Akteuren ihre Aufgaben im Tierschutz zuordnen.",
+        "Du kannst erklären, was ein Veterinäramt tut."
+      ]
+    },
+    {
+      "id": "debates",
+      "title": "Streitfragen abwägen",
+      "topic": "Zoo, Wildtiere im Zirkus, Fleischkonsum: Argumente sammeln, unterscheiden und begründet abwägen.",
+      "goals": [
+        "Du kannst Argumente für und gegen Zoos nennen.",
+        "Du kannst Tatsachen von Meinungen unterscheiden.",
+        "Du kannst eine eigene Position begründen."
+      ]
+    },
+    {
+      "id": "get-involved",
+      "title": "Mitmachen",
+      "topic": "Ehrenamt, Spendenaktionen, Schulprojekte, Petitionen und sachliches Informieren.",
+      "goals": [
+        "Du kannst Wege nennen, wie du dich für Tiere engagieren kannst.",
+        "Du kannst erklären, was eine Petition ist."
+      ]
+    },
+    {
+      "id": "review-society",
+      "title": "Wiederholung: Tierschutz als gemeinsame Aufgabe",
+      "topic": "Wiederholung aller Inhalte des Gebiets an neuen Fällen.",
+      "goals": [
+        "Du kannst Tierschutzfragen aus verschiedenen Sichtweisen betrachten.",
+        "Du kannst die Begriffe des Gebiets anwenden."
+      ]
+    }
+  ]
+}

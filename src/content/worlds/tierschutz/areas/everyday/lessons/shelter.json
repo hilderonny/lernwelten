@@ -1,0 +1,116 @@
+{
+  "id": "shelter",
+  "title": "Tierheim statt Kofferraum",
+  "intro": "Du lernst, warum ein Tier aus dem Tierheim eine gute Wahl ist und woran du illegalen Tierhandel erkennst.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Tiere im Tierheim",
+      "text": "Im Tierheim warten viele Tiere auf ein neues Zuhause: Hunde, Katzen, Kaninchen, Vögel. Manche wurden abgegeben, manche gefunden.\n\nDie Tiere sind vom Tierarzt untersucht und meist geimpft. Die Menschen im Tierheim kennen die Tiere und beraten, welches Tier zu deiner Familie passt.",
+      "tip": "Tierheim: Tiere untersucht und meist geimpft, gute Beratung."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Welche Vorteile hat ein Tier aus dem Tierheim? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Es ist vom Tierarzt untersucht.",
+        "Man wird gut beraten.",
+        "Es bekommt eine zweite Chance.",
+        "Es braucht nie wieder einen Tierarzt.",
+        "Es kostet nie Futter."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Auch ein Tierheimtier braucht später Futter und Tierarzt – aber es startet gut versorgt."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Im Tierheim leben nur alte oder kranke Tiere.",
+      "answer": false,
+      "explanation": "Im Tierheim gibt es Tiere jeden Alters, auch junge und gesunde."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Welpen aus dem Kofferraum",
+      "text": "Manche Händler verkaufen Hundewelpen billig im Internet. Oft kommen die Welpen von weit her, sind zu jung, krank und nicht geimpft. Viele sterben.\n\nIn Deutschland darf ein Welpe erst von seiner Mutter getrennt werden, wenn er älter als acht Wochen ist.",
+      "tip": "Billige Welpen aus dem Internet sind oft zu jung, krank und nicht geimpft."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Wie viele Wochen muss ein Welpe mindestens alt sein, bevor er von seiner Mutter getrennt werden darf? (Zahl)",
+      "answers": [
+        "8",
+        "acht"
+      ],
+      "explanation": "Er muss sogar älter als acht Wochen sein. In dieser Zeit lernt er von der Mutter viel Wichtiges."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Warnzeichen",
+      "text": "Vorsicht, wenn der Verkäufer das Tier auf einem Parkplatz oder aus dem Kofferraum übergeben will. Vorsicht auch, wenn die Mutter nicht zu sehen ist, der Preis sehr niedrig ist oder viele Rassen gleichzeitig angeboten werden.\n\nSeriöse Züchter zeigen die Mutter, lassen dich mehrmals kommen und geben einen Impfpass mit.",
+      "tip": "Warnzeichen: Parkplatz, keine Mutter, sehr billig, viele Rassen."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne zu: Warnzeichen oder gutes Zeichen?",
+      "pairs": [
+        {
+          "left": "Übergabe auf einem Parkplatz",
+          "right": "Warnzeichen"
+        },
+        {
+          "left": "Du darfst die Mutter sehen.",
+          "right": "gutes Zeichen"
+        },
+        {
+          "left": "Welpe kostet nur ganz wenig",
+          "right": "verdächtig billig"
+        },
+        {
+          "left": "Du darfst mehrmals zu Besuch kommen.",
+          "right": "seriöser Züchter"
+        }
+      ],
+      "explanation": "Ein seriöser Mensch hat nichts zu verstecken und will, dass das Tier gut ankommt."
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "prompt": "Bringe die Schritte für eine gute Tieradoption in die richtige Reihenfolge.",
+      "items": [
+        "im Tierheim beraten lassen",
+        "das Tier mehrmals besuchen",
+        "zu Hause alles vorbereiten",
+        "das Tier zu sich holen"
+      ],
+      "explanation": "Mehrere Besuche zeigen, ob Tier und Familie zueinanderpassen."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Ein Angebot im Internet: „Süße Welpen, nur 150 Euro, Übergabe am Autobahnparkplatz.“ Was tust du?",
+      "options": [
+        "Finger weg und mit Erwachsenen sprechen",
+        "schnell zugreifen, bevor sie weg sind",
+        "zwei kaufen, weil es so billig ist",
+        "den Parkplatz suchen"
+      ],
+      "answer": 0,
+      "explanation": "Wer dort kauft, unterstützt den Handel – und bald werden die nächsten kranken Welpen verkauft."
+    }
+  ]
+}

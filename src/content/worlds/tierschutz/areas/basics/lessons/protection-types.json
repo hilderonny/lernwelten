@@ -1,0 +1,111 @@
+{
+  "id": "protection-types",
+  "title": "Tierschutz, Artenschutz, Naturschutz",
+  "intro": "Du lernst, wie sich Tierschutz, Artenschutz und Naturschutz unterscheiden.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 12
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Tierschutz: jedes einzelne Tier",
+      "text": "Denk an deine Schule. Eine Klassenlehrerin kümmert sich um jedes einzelne Kind: Geht es ihm gut?\n\nSo ist es beim Tierschutz. Er schaut auf jedes einzelne Tier: den Hund an der Kette, das Huhn im Stall, den verletzten Vogel. Jedes Tier soll nicht unnötig leiden.",
+      "tip": "Tierschutz kümmert sich um jedes einzelne Tier."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Beim Tierschutz geht es um das Wohl jedes einzelnen Tieres.",
+      "answer": true,
+      "explanation": "Auch wenn es Millionen Hühner gibt: Für den Tierschutz zählt, wie es jedem einzelnen Huhn geht."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Artenschutz: die ganze Art",
+      "text": "Eine Art ist eine Gruppe gleicher Tiere, zum Beispiel der Eisbär oder der Feldhamster. Manche Arten gibt es nur noch selten.\n\nArtenschutz sorgt dafür, dass eine Art nicht ausstirbt. In der Schule wäre das: dafür sorgen, dass es die ganze Schule weiter gibt.",
+      "tip": "Artenschutz sorgt dafür, dass eine Tierart nicht ausstirbt."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Worum geht es beim Artenschutz?",
+      "options": [
+        "dass eine ganze Tierart nicht ausstirbt",
+        "dass ein einzelner Hund genug Futter bekommt",
+        "dass Katzen schöne Halsbänder haben",
+        "dass Tiere sprechen lernen"
+      ],
+      "answer": 0,
+      "explanation": "Artenschutz schaut auf die ganze Gruppe. Der Hund mit Futter ist ein Fall für den Tierschutz."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze die Sätze.",
+      "text": "Der ___ kümmert sich um jedes einzelne Tier. Der ___ sorgt dafür, dass Arten nicht aussterben.",
+      "answers": [
+        "Tierschutz",
+        "Artenschutz"
+      ],
+      "distractors": [
+        "Sportverein",
+        "Zoo"
+      ],
+      "explanation": "Beides hängt zusammen, aber der Blick ist verschieden: einzelnes Tier oder ganze Art."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Naturschutz: der Lebensraum",
+      "text": "Tiere brauchen ein Zuhause in der Natur: Wald, Wiese, Fluss oder Meer. Das nennt man Lebensraum.\n\nNaturschutz schützt diese Lebensräume. In der Schule wäre das: das Schulgebäude erhalten. Ohne Lebensraum können Tiere nicht überleben – darum hilft Naturschutz auch dem Artenschutz.",
+      "tip": "Naturschutz schützt Lebensräume wie Wald, Wiese und Fluss."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne jedes Beispiel der passenden Schutzart zu.",
+      "pairs": [
+        {
+          "left": "Ein verletzter Igel wird gesund gepflegt.",
+          "right": "Tierschutz"
+        },
+        {
+          "left": "Für den seltenen Feldhamster gibt es ein Rettungsprogramm.",
+          "right": "Artenschutz"
+        },
+        {
+          "left": "Ein Moor wird vor dem Austrocknen bewahrt.",
+          "right": "Naturschutz"
+        }
+      ],
+      "explanation": "Igel = ein einzelnes Tier, Feldhamster = eine ganze Art, Moor = ein Lebensraum."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Wie nennt man das Zuhause einer Tierart in der Natur, zum Beispiel Wald oder Fluss?",
+      "answers": [
+        "Lebensraum",
+        "der Lebensraum",
+        "Lebensräume"
+      ],
+      "explanation": "Verschwindet der Lebensraum, verschwinden meist auch die Tiere, die dort leben."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Ein Bauer lässt am Feldrand einen Streifen mit Wildblumen stehen. Viele Insekten finden dort Nahrung. Welche Schutzart steht hier im Mittelpunkt?",
+      "options": [
+        "Naturschutz",
+        "Tierschutz für ein einzelnes Tier",
+        "Schutz von Haustieren",
+        "gar keine"
+      ],
+      "answer": 0,
+      "explanation": "Der Blühstreifen ist ein Lebensraum. Davon profitieren viele Tiere und Arten zugleich."
+    }
+  ]
+}

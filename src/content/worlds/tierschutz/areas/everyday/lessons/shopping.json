@@ -1,0 +1,119 @@
+{
+  "id": "shopping",
+  "title": "Einkaufen mit Blick auf Tiere",
+  "intro": "Du lernst, wie du beim Einkaufen und im Urlaub Tieren helfen kannst.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Der Eiercode",
+      "text": "Auf jedem Ei im Laden steht ein Code, zum Beispiel 1-DE-1234561. Er ist wie ein Steckbrief.\n\nDie erste Ziffer verrät, wie die Hühner gelebt haben:\n0 = Bio (Auslauf, mehr Platz, Bio-Futter)\n1 = Freiland (Auslauf ins Freie)\n2 = Bodenhaltung (im Stall, ohne Auslauf)\n3 = Käfighaltung",
+      "tip": "Eiercode, erste Ziffer: 0 Bio, 1 Freiland, 2 Boden, 3 Käfig."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne die erste Ziffer des Eiercodes zu.",
+      "pairs": [
+        {
+          "left": "0",
+          "right": "Bio"
+        },
+        {
+          "left": "1",
+          "right": "Freilandhaltung"
+        },
+        {
+          "left": "2",
+          "right": "Bodenhaltung"
+        },
+        {
+          "left": "3",
+          "right": "Käfighaltung"
+        }
+      ],
+      "explanation": "Je kleiner die Zahl, desto mehr Platz hatten die Hühner meist."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Auf einem Ei steht 2-DE-0356781. Wie lebten die Hühner?",
+      "options": [
+        "im Stall ohne Auslauf (Bodenhaltung)",
+        "Bio mit Auslauf",
+        "Freiland mit Auslauf",
+        "im Käfig"
+      ],
+      "answer": 0,
+      "explanation": "Die 2 steht für Bodenhaltung. DE zeigt: Das Ei kommt aus Deutschland."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Welche Ziffer steht am Anfang des Eiercodes bei Bio-Eiern?",
+      "answers": [
+        "0",
+        "null"
+      ],
+      "explanation": "Bio-Hühner haben Auslauf, mehr Platz im Stall und bekommen Bio-Futter."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Kosmetik ohne Tierversuche",
+      "text": "Früher wurden Cremes und Shampoos an Tieren getestet. Seit 2013 dürfen in der EU keine Kosmetikprodukte mehr verkauft werden, die an Tieren getestet wurden.\n\nViele Firmen zeigen das zusätzlich mit einem Zeichen auf der Verpackung, zum Beispiel einem Hasen.",
+      "tip": "Seit 2013: In der EU keine Kosmetik mehr verkaufen, die an Tieren getestet wurde."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "In der EU dürfen seit 2013 keine an Tieren getesteten Kosmetikprodukte verkauft werden.",
+      "answer": true,
+      "explanation": "Das war ein großer Erfolg für den Tierschutz. Es gilt für Cremes, Shampoos, Lippenstifte und mehr."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Souvenirs aus dem Urlaub",
+      "text": "Manche Souvenirs werden aus Tieren gemacht: Schmuck aus Korallen, Elfenbein oder Schildkrötenpanzern, Taschen aus Reptilienleder. Für viele dieser Tiere ist das gefährlich, manche Arten sind bedroht.\n\nOft ist es sogar verboten, sie mitzubringen. Auch Fotos mit Affen oder Tigerbabys für Touristen sind schlecht: Die Tiere leiden oft.",
+      "tip": "Keine Souvenirs aus Tieren; keine Fotos mit Wildtieren für Touristen."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Welche Souvenirs solltest du nicht kaufen? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Schmuck aus Korallen",
+        "Figuren aus Elfenbein",
+        "eine Postkarte mit einem Elefanten",
+        "Schmuck aus Schildkrötenpanzer",
+        "ein T-Shirt mit einem Delfin"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Postkarten und T-Shirts mit Tiermotiven schaden keinem Tier. Echte Tierteile schon."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Bei Eiern verrät die erste Ziffer des Codes die ___ der Hühner.",
+      "answers": [
+        "Haltung"
+      ],
+      "distractors": [
+        "Farbe",
+        "Größe",
+        "Namen"
+      ],
+      "explanation": "Mit dem Code kannst du selbst entscheiden, welche Haltung du unterstützt."
+    }
+  ]
+}

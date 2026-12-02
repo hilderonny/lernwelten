@@ -1,0 +1,112 @@
+{
+  "id": "farm-animals",
+  "title": "Nutztiere",
+  "intro": "Du lernst, wie Nutztiere gehalten werden und warum Tierwohl und günstige Preise oft im Konflikt stehen.",
+  "audience": {
+    "minAge": 13,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Viele Tiere, wenig Platz",
+      "text": "Die meisten Schweine, Hühner und Puten in Deutschland leben in großen Ställen mit sehr vielen Tieren. Man spricht von Intensivhaltung.\n\nSo lassen sich Fleisch, Milch und Eier günstig herstellen. Für die Tiere heißt das oft: wenig Platz, kein Auslauf ins Freie und kaum Möglichkeiten für natürliches Verhalten wie Wühlen oder Scharren.",
+      "tip": "Intensivhaltung: viele Tiere, wenig Platz, günstige Produkte."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "In der Intensivhaltung können Tiere ihr natürliches Verhalten meist gut ausleben.",
+      "answer": false,
+      "explanation": "Enge Ställe ohne Auslauf lassen wenig Raum für Wühlen, Scharren oder Erkunden."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Typische Probleme",
+      "text": "Wenn Schweine sich langweilen und eng stehen, beißen sie sich manchmal gegenseitig in den Schwanz. Darum werden vielen Ferkeln die Schwänze gekürzt – eigentlich ist das in der EU nur im Ausnahmefall erlaubt.\n\nWeitere Probleme: Tiere, die so schnell wachsen, dass ihre Beine das Gewicht kaum tragen, und lange Transporte zum Schlachthof.",
+      "tip": "Probleme: Schwanzbeißen und Kürzen, Qualzucht auf schnelles Wachstum, lange Transporte."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Welche Tierschutzprobleme gibt es in der Intensivhaltung? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Schwanzbeißen bei Schweinen durch Enge und Langeweile",
+        "Tiere wachsen so schnell, dass die Beine kaum tragen",
+        "lange Transporte",
+        "zu viel Auslauf auf der Weide",
+        "zu viel Platz im Stall"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Zu viel Platz oder Auslauf ist in der Intensivhaltung gerade nicht das Problem."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Es gibt Fortschritte",
+      "text": "Haltungsformen unterscheiden sich: Stallhaltung, Stall mit Auslauf, Freilandhaltung und Bio-Haltung mit mehr Platz und Auslauf.\n\nAuch Gesetze ändern sich: Seit 2022 ist es in Deutschland verboten, männliche Küken direkt nach dem Schlüpfen zu töten. Früher geschah das, weil sie keine Eier legen und wenig Fleisch ansetzen.",
+      "tip": "Seit 2022 ist das Töten männlicher Küken in Deutschland verboten."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Seit welchem Jahr ist das Töten männlicher Küken in Deutschland verboten?",
+      "answers": [
+        "2022"
+      ],
+      "explanation": "Deutschland war damit eines der ersten Länder mit einem solchen Verbot."
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "prompt": "Ordne die Haltungsformen nach dem Platz und Auslauf, den die Tiere meist haben – von wenig zu viel.",
+      "items": [
+        "Stallhaltung ohne Auslauf",
+        "Stall mit Auslauf",
+        "Bio-Haltung mit Auslauf und mehr Platz"
+      ],
+      "explanation": "Mehr Platz und Auslauf bedeuten meist mehr Tierwohl – und höhere Kosten."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Preis gegen Tierwohl",
+      "text": "Mehr Platz, Auslauf und Pflege kosten Geld. Darum sind Produkte aus besserer Haltung teurer. Viele Menschen wünschen sich mehr Tierwohl, kaufen aber vor allem günstig.\n\nDas ist ein Zielkonflikt: Zwei Ziele lassen sich nicht gleichzeitig voll erreichen. Er betrifft Landwirte, Handel, Politik und alle, die einkaufen.",
+      "tip": "Zielkonflikt: mehr Tierwohl kostet mehr Geld."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Wenn zwei Ziele wie niedrige Preise und mehr Tierwohl nicht gleichzeitig voll erreichbar sind, spricht man von einem ___.",
+      "answers": [
+        "Zielkonflikt"
+      ],
+      "distractors": [
+        "Zielwurf",
+        "Kompromiss",
+        "Gesetz"
+      ],
+      "explanation": "Ein Kompromiss wäre eine mögliche Lösung des Zielkonflikts – nicht der Konflikt selbst."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Ein Landwirt möchte seinen Schweinen mehr Platz geben. Was ist sein größtes Problem?",
+      "options": [
+        "Der Umbau kostet viel, und viele Kunden kaufen das Günstigste.",
+        "Schweine wollen keinen Platz.",
+        "Mehr Platz ist verboten.",
+        "Es gibt keine anderen Haltungsformen."
+      ],
+      "answer": 0,
+      "explanation": "Damit sich bessere Haltung lohnt, müssen Kunden, Handel und Politik mitziehen."
+    }
+  ]
+}

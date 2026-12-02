@@ -1,0 +1,129 @@
+{
+  "id": "review-basics",
+  "title": "Wiederholung: Was ist Tierschutz?",
+  "intro": "Du wiederholst alles aus diesem Gebiet an neuen Beispielen.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 12
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Tiere fühlen",
+      "text": "Tiere fühlen Schmerz, Angst und Freude. Sie zeigen es mit Körper und Verhalten.\n\nTierschutz kümmert sich um jedes einzelne Tier. Artenschutz rettet ganze Arten, Naturschutz ihre Lebensräume.",
+      "tip": "Tierschutz: einzelnes Tier. Artenschutz: Art. Naturschutz: Lebensraum."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "Tierschutz",
+          "right": "jedes einzelne Tier"
+        },
+        {
+          "left": "Artenschutz",
+          "right": "eine ganze Tierart"
+        },
+        {
+          "left": "Naturschutz",
+          "right": "Lebensräume wie Wald und Fluss"
+        }
+      ],
+      "explanation": "Wie in der Schule: jedes Kind, die ganze Schule, das Schulgebäude."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Eine Katze versteckt sich, faucht und macht einen Buckel. Was zeigt sie?",
+      "options": [
+        "Angst oder Abwehr",
+        "große Freude",
+        "Hunger",
+        "Müdigkeit"
+      ],
+      "answer": 0,
+      "explanation": "Fauchen und Buckel bedeuten: „Komm mir nicht zu nahe!“"
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Was Tiere brauchen",
+      "text": "Die fünf Freiheiten: kein Hunger und Durst, ein guter Platz, Gesundheit, keine Angst und natürliches Verhalten.\n\nHaustiere und Nutztiere sind auf uns angewiesen. Wildtiere gehören in die Natur.",
+      "tip": "Fünf Freiheiten; Haustiere, Nutztiere, Wildtiere."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Was brauchen Tiere nach den fünf Freiheiten? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Futter und Wasser",
+        "einen passenden Platz",
+        "teure Kleidung",
+        "ein Leben ohne Angst",
+        "ein eigenes Handy"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Kleidung und Handys sind Menschensachen. Tiere brauchen, was zu ihrer Natur passt."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Ein Reh im Wald ist ein ___, ein Huhn auf dem Bauernhof ist ein ___.",
+      "answers": [
+        "Wildtier",
+        "Nutztier"
+      ],
+      "distractors": [
+        "Haustier",
+        "Spielzeug"
+      ],
+      "explanation": "Wildtiere versorgen sich selbst. Nutztiere werden von Menschen gehalten."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Gesetz und Warnzeichen",
+      "text": "Das Tierschutzgesetz sagt: Niemand darf einem Tier ohne vernünftigen Grund Schmerzen, Leiden oder Schäden zufügen. Tiere sind keine Sachen. Seit 2002 steht der Tierschutz im Grundgesetz.\n\nWarnzeichen für Leid sind Wunden, Abmagerung und Verhaltensstörungen.",
+      "tip": "Tierschutzgesetz, „keine Sachen“, Grundgesetz; Warnzeichen erkennen."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Weil Tiere im Gesetz keine Sachen sind, werden sie besonders geschützt.",
+      "answer": true,
+      "explanation": "Tiere leben und fühlen. Das Gesetz behandelt sie deshalb anders als ein Fahrrad."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Ein Pferd beißt ständig in die Stallwand. Was ist das?",
+      "options": [
+        "eine Verhaltensstörung",
+        "ein lustiges Spiel",
+        "normales Fressen",
+        "ein Zeichen von Glück"
+      ],
+      "answer": 0,
+      "explanation": "Solches Verhalten ist ein Hilferuf: Dem Pferd fehlt etwas, zum Beispiel Bewegung oder Gesellschaft."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Welches Amt kontrolliert wie ein Schiedsrichter, ob Tiere richtig gehalten werden?",
+      "answers": [
+        "Veterinäramt",
+        "das Veterinäramt",
+        "Veterinaeramt"
+      ],
+      "explanation": "Im Veterinäramt arbeiten Amtstierärztinnen und Amtstierärzte."
+    }
+  ]
+}

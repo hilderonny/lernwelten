@@ -1,0 +1,27 @@
+{
+  "id": "everyday",
+  "title": "Tiere schützen im Alltag",
+  "description": "Vom Haustier bis zum Igel im Garten: Du weißt, was du selbst tun kannst, damit es Tieren besser geht.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 13
+  },
+  "theme": {
+    "icon": "🏡"
+  },
+  "unlock": {
+    "after": [
+      "tierschutz/basics"
+    ]
+  },
+  "lessons": [
+    "before-a-pet",
+    "species-appropriate",
+    "shelter",
+    "wild-animals",
+    "habitats",
+    "shopping",
+    "speak-up",
+    "review-everyday"
+  ]
+}

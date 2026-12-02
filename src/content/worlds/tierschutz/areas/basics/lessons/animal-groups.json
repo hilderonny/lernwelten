@@ -1,0 +1,119 @@
+{
+  "id": "animal-groups",
+  "title": "Haustiere, Nutztiere, Wildtiere",
+  "intro": "Du lernst drei Gruppen von Tieren kennen und welche Verantwortung wir für sie haben.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 12
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Haustiere",
+      "text": "Haustiere leben bei Menschen, weil wir sie gern haben: Hund, Katze, Kaninchen, Meerschweinchen, Wellensittich.\n\nSie sind ganz auf uns angewiesen. Wer ein Haustier hat, trägt die Verantwortung für sein ganzes Leben.",
+      "tip": "Haustiere leben bei uns – wir sind für ihr ganzes Leben verantwortlich."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Ein Haustier kann sich selbst versorgen, wenn sein Mensch keine Zeit hat.",
+      "answer": false,
+      "explanation": "Ein Haustier bekommt Futter, Wasser und Pflege nur von seinem Menschen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Nutztiere",
+      "text": "Nutztiere halten Menschen, weil sie uns etwas geben: Kühe Milch, Hühner Eier, Schafe Wolle. Viele Nutztiere werden auch für Fleisch gehalten.\n\nAuch Nutztiere können fühlen. Darum gelten für sie Regeln, wie sie gehalten werden müssen.",
+      "tip": "Nutztiere liefern z. B. Milch, Eier, Wolle oder Fleisch – sie fühlen genauso."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Ordne jedem Nutztier zu, was es uns gibt.",
+      "pairs": [
+        {
+          "left": "Huhn",
+          "right": "Eier"
+        },
+        {
+          "left": "Schaf",
+          "right": "Wolle"
+        },
+        {
+          "left": "Kuh",
+          "right": "Milch"
+        },
+        {
+          "left": "Biene",
+          "right": "Honig"
+        }
+      ],
+      "explanation": "Auch die Honigbiene zählt zu den Nutztieren, weil Menschen sie halten."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Wildtiere",
+      "text": "Wildtiere leben frei in der Natur: Igel, Reh, Fuchs, Amsel, Frosch. Sie versorgen sich selbst.\n\nSie gehören in die Natur und nicht ins Haus. Wir helfen ihnen am besten, wenn wir ihren Lebensraum schützen und sie in Ruhe lassen.",
+      "tip": "Wildtiere leben frei und gehören in die Natur."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Wie hilfst du einem gesunden Wildtier am besten?",
+      "options": [
+        "Du lässt es in Ruhe und schützt seinen Lebensraum.",
+        "Du nimmst es mit nach Hause.",
+        "Du streichelst es möglichst oft.",
+        "Du gibst ihm jeden Tag Schokolade."
+      ],
+      "answer": 0,
+      "explanation": "Ein gesundes Wildtier kommt allein zurecht. Mitnehmen oder Füttern schadet ihm oft."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Welche Tiere sind Wildtiere? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Igel",
+        "Fuchs",
+        "Meerschweinchen",
+        "Reh",
+        "Milchkuh"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Meerschweinchen sind Haustiere, Milchkühe Nutztiere. Igel, Fuchs und Reh leben frei."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Kühe, Hühner und Schweine nennt man ___, Igel und Füchse nennt man ___.",
+      "answers": [
+        "Nutztiere",
+        "Wildtiere"
+      ],
+      "distractors": [
+        "Haustiere",
+        "Kuscheltiere"
+      ],
+      "explanation": "Die Gruppe sagt etwas darüber, wo ein Tier lebt und wer für es sorgt."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Wie nennt man Tiere wie Hund oder Katze, die bei Menschen leben, weil wir sie gern haben?",
+      "answers": [
+        "Haustiere",
+        "Haustier"
+      ],
+      "explanation": "Haustiere brauchen ihren Menschen ein Leben lang."
+    }
+  ]
+}

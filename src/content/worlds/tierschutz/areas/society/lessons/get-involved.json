@@ -1,0 +1,127 @@
+{
+  "id": "get-involved",
+  "title": "Mitmachen",
+  "intro": "Du lernst, wie du dich selbst – auch schon jung – für den Tierschutz einsetzen kannst.",
+  "audience": {
+    "minAge": 13,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Im Tierheim helfen",
+      "text": "Tierheime freuen sich über Hilfe: Hunde ausführen, Katzen beschäftigen, Futter- und Sachspenden sammeln.\n\nFür manche Aufgaben gibt es eine Altersgrenze oder man braucht das Einverständnis der Eltern. Frag einfach beim Tierheim in deiner Nähe nach.",
+      "tip": "Tierheime brauchen Helfer und Spenden; Altersgrenzen erfragen."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Wie kannst du ein Tierheim unterstützen? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Futterspenden sammeln",
+        "nach Absprache Hunde ausführen",
+        "alte Decken und Handtücher spenden",
+        "ohne Absprache ein Tier mitnehmen",
+        "Tiere im Tierheim füttern, wann man will"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Hilfe klappt nur in Absprache mit dem Tierheim – die Tiere brauchen feste Regeln."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Projekte in Schule und Nachbarschaft",
+      "text": "Mit der Klasse lässt sich viel bewegen: Nistkästen bauen, eine Blühwiese anlegen, eine Spendenaktion für das Tierheim, ein Infostand zum Eiercode oder zu illegalem Welpenhandel.\n\nGemeinsam erreicht man mehr Menschen als allein.",
+      "tip": "Gemeinsame Projekte: Nistkästen, Blühwiesen, Spendenaktionen, Infostände."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welches Projekt hilft Wildtieren direkt?",
+      "options": [
+        "eine Blühwiese auf dem Schulhof anlegen",
+        "ein Plakat gegen Hausaufgaben malen",
+        "einen Kuchen für die Lehrkräfte backen",
+        "ein Fußballturnier veranstalten"
+      ],
+      "answer": 0,
+      "explanation": "Eine Blühwiese bietet Insekten Nahrung und Lebensraum."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die Petition",
+      "text": "Eine Petition ist eine Bitte oder Beschwerde an Politik oder Behörden. In Deutschland darf sich jeder mit einer Petition an den Bundestag wenden – ganz gleich, wie alt.\n\nViele Menschen unterschreiben Petitionen gemeinsam, um zu zeigen, dass ihnen ein Thema wichtig ist.",
+      "tip": "Petition = Bitte oder Beschwerde an Politik oder Behörden; jeder darf eine einreichen."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Man muss mindestens 18 Jahre alt sein, um eine Petition an den Bundestag zu richten.",
+      "answer": false,
+      "explanation": "Das Grundgesetz gibt jedem das Recht dazu – auch Kindern und Jugendlichen."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Wie heißt eine Bitte oder Beschwerde an Politik oder Behörden, die man oft gemeinsam unterschreibt?",
+      "answers": [
+        "Petition",
+        "eine Petition",
+        "Petitionen"
+      ],
+      "explanation": "Das Wort kommt vom lateinischen „petere“ = bitten, verlangen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Sachlich informieren",
+      "text": "Wer andere überzeugen will, informiert sachlich: mit geprüften Fakten aus seriösen Quellen statt mit Schockbildern oder Übertreibungen.\n\nUnd: Tierschutz beginnt bei dir selbst – beim Einkauf, beim Umgang mit Haustieren und Wildtieren und beim Hinsehen.",
+      "tip": "Sachlich mit geprüften Fakten informieren; Tierschutz beginnt bei dir."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne jedem Ziel eine passende Aktion zu.",
+      "pairs": [
+        {
+          "left": "Tierheim unterstützen",
+          "right": "Futterspenden sammeln"
+        },
+        {
+          "left": "Insekten helfen",
+          "right": "Blühwiese anlegen"
+        },
+        {
+          "left": "Politik auf ein Problem hinweisen",
+          "right": "Petition unterschreiben"
+        },
+        {
+          "left": "Mitschüler aufklären",
+          "right": "Infostand mit geprüften Fakten"
+        }
+      ],
+      "explanation": "Jede Aktion hat ein anderes Ziel – zusammen bewegen sie viel."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Wer andere überzeugen will, nutzt geprüfte ___ statt Übertreibungen.",
+      "answers": [
+        "Fakten"
+      ],
+      "distractors": [
+        "Gerüchte",
+        "Schockbilder",
+        "Drohungen"
+      ],
+      "explanation": "Übertreibungen fallen auf und schaden der Glaubwürdigkeit."
+    }
+  ]
+}

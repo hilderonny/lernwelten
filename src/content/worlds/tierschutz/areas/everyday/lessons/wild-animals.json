@@ -1,0 +1,127 @@
+{
+  "id": "wild-animals",
+  "title": "Wildtieren richtig helfen",
+  "intro": "Du lernst, wann ein Wildtier deine Hilfe braucht – und wann gut gemeinte Hilfe schadet.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Der Jungvogel am Boden",
+      "text": "Im Frühling sitzen manchmal junge Vögel mit kurzen Federn auf dem Boden. Sie sehen hilflos aus. Meist sind sie aber Ästlinge: Sie üben gerade das Fliegen. Ihre Eltern sind in der Nähe und füttern sie weiter.\n\nDarum: nicht mitnehmen! Nur wenn der Vogel auf der Straße sitzt, setzt du ihn in ein Gebüsch in der Nähe.",
+      "tip": "Jungvögel am Boden nicht mitnehmen – die Eltern füttern sie weiter."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Du findest einen jungen Vogel mit kurzen Federn auf dem Rasen. Was ist meist richtig?",
+      "options": [
+        "ihn in Ruhe lassen, die Eltern kümmern sich",
+        "ihn mit nach Hause nehmen",
+        "ihm Brot geben",
+        "ihn in einen Karton sperren"
+      ],
+      "answer": 0,
+      "explanation": "Die Eltern füttern ihn weiter, auch wenn du sie nicht siehst. Zu Hause würde er kaum überleben."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Der Igel im Herbst",
+      "text": "Igel sind im Herbst viel unterwegs: Sie fressen sich Fett für den Winterschlaf an. Ein gesunder Igel braucht keine Hilfe.\n\nHilfe braucht ein Igel, der verletzt ist, am Tag herumtorkelt oder im Winter bei Frost unterwegs ist. Dann rufen Erwachsene eine Igelstation oder einen Tierarzt an. Wichtig: Igel nie mit Milch füttern – davon bekommen sie Durchfall.",
+      "tip": "Nur kranken oder geschwächten Igeln helfen – und niemals Milch geben."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Man sollte einem Igel eine Schale Milch hinstellen.",
+      "answer": false,
+      "explanation": "Igel vertragen keine Milch und bekommen davon Durchfall. Eine flache Schale Wasser ist besser."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Wann braucht ein Igel wahrscheinlich Hilfe? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Er ist verletzt.",
+        "Er torkelt am Tag herum.",
+        "Er läuft an einem Herbstabend durch den Garten.",
+        "Er ist im Winter bei Frost unterwegs."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Abends im Herbst unterwegs zu sein ist ganz normal. Dann sucht er Futter."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Enten nicht mit Brot füttern",
+      "text": "Viele füttern Enten mit Brot. Doch Brot macht Enten krank. Was nicht gefressen wird, schimmelt im Wasser und lockt Ratten an.\n\nEnten finden in der Natur selbst Pflanzen, Insekten und Schnecken. Am besten schaust du ihnen einfach zu.",
+      "tip": "Kein Brot für Enten: Es macht sie krank und verschmutzt das Wasser."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Brot macht Enten ___ und verschmutzt das ___.",
+      "answers": [
+        "krank",
+        "Wasser"
+      ],
+      "distractors": [
+        "stark",
+        "Futter"
+      ],
+      "explanation": "Gut gemeint ist hier nicht gut gemacht. Wildtiere finden ihr Futter selbst."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Wen rufst du an?",
+      "text": "Findest du ein verletztes Wildtier, fasst du es nicht allein an: Es kann beißen oder krank sein. Hol einen Erwachsenen.\n\nGemeinsam ruft ihr eine Wildtierstation, einen Tierarzt oder das Tierheim an. Die wissen, was zu tun ist. Ein Wildtier gehört nach der Pflege zurück in die Natur.",
+      "tip": "Verletztes Wildtier: Erwachsenen holen, Wildtierstation, Tierarzt oder Tierheim anrufen."
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "prompt": "Bringe die Schritte bei einem verletzten Wildtier in die richtige Reihenfolge.",
+      "items": [
+        "nicht allein anfassen",
+        "einen Erwachsenen holen",
+        "Wildtierstation oder Tierarzt anrufen",
+        "Anweisungen der Fachleute befolgen"
+      ],
+      "explanation": "Fachleute wissen, was das Tier braucht. Falsche Hilfe kann mehr schaden als nutzen."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Ordne jedem Fall die richtige Reaktion zu.",
+      "pairs": [
+        {
+          "left": "Jungvogel sitzt auf der Straße",
+          "right": "ins nahe Gebüsch setzen"
+        },
+        {
+          "left": "Igel torkelt am Mittag herum",
+          "right": "Igelstation oder Tierarzt anrufen"
+        },
+        {
+          "left": "Enten am Teich",
+          "right": "zuschauen statt Brot füttern"
+        },
+        {
+          "left": "Reh mit verletztem Bein",
+          "right": "Erwachsenen holen, Fachleute anrufen"
+        }
+      ],
+      "explanation": "Manchmal heißt helfen: Fachleute rufen. Manchmal heißt es: in Ruhe lassen."
+    }
+  ]
+}

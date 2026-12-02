@@ -1,0 +1,111 @@
+{
+  "id": "animal-law",
+  "title": "Tierschutz im Gesetz",
+  "intro": "Du lernst, was das Gesetz in Deutschland zum Schutz von Tieren sagt.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 12
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Spielregeln für alle",
+      "text": "Beim Fußball gibt es Spielregeln, an die sich alle halten müssen. Auch für den Umgang mit Tieren gibt es Regeln. Sie stehen im Tierschutzgesetz. Es gilt seit 1972.\n\nDer wichtigste Satz lautet: „Niemand darf einem Tier ohne vernünftigen Grund Schmerzen, Leiden oder Schäden zufügen.“",
+      "tip": "Tierschutzgesetz: Niemand darf einem Tier ohne vernünftigen Grund Schmerzen, Leiden oder Schäden zufügen."
+    },
+    {
+      "id": "e1",
+      "type": "gap",
+      "prompt": "Ergänze den wichtigsten Satz des Tierschutzgesetzes.",
+      "text": "Niemand darf einem Tier ohne vernünftigen Grund ___, Leiden oder Schäden zufügen.",
+      "answers": [
+        "Schmerzen"
+      ],
+      "distractors": [
+        "Futter",
+        "Freude",
+        "Spielzeug"
+      ],
+      "explanation": "Futter und Freude sind gut für Tiere. Das Gesetz verbietet, ihnen grundlos zu schaden."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Das Tierschutzgesetz gilt für alle Menschen in Deutschland.",
+      "answer": true,
+      "explanation": "„Niemand darf …“ heißt: Die Regel gilt für Kinder wie für Erwachsene, für Tierhalter wie für alle anderen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Tiere sind keine Sachen",
+      "text": "Ein Fahrrad ist eine Sache. Wenn es kaputtgeht, kauft man ein neues. Ein Tier ist anders: Es lebt und fühlt.\n\nDarum steht seit 1990 in einem deutschen Gesetz der Satz: „Tiere sind keine Sachen.“ Sie werden besonders geschützt.",
+      "tip": "Seit 1990 gilt im Gesetz: Tiere sind keine Sachen."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Warum sind Tiere im Gesetz keine Sachen?",
+      "options": [
+        "Weil sie leben und fühlen können",
+        "Weil sie teurer sind als Sachen",
+        "Weil sie größer sind als Sachen",
+        "Weil man sie nicht kaufen kann"
+      ],
+      "answer": 0,
+      "explanation": "Ein Fahrrad spürt nichts, ein Tier schon. Darum braucht es besonderen Schutz."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Im Grundgesetz",
+      "text": "Das Grundgesetz ist das wichtigste Gesetz Deutschlands. Seit 2002 steht darin, dass der Staat auch die Tiere schützt.\n\nDarauf müssen sich alle anderen Gesetze stützen. Die Spielregeln werden auch kontrolliert: Das Veterinäramt passt auf – wie ein Schiedsrichter beim Fußball.",
+      "tip": "Seit 2002 steht der Tierschutz im Grundgesetz; das Veterinäramt kontrolliert."
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "prompt": "Bringe die Ereignisse in die richtige zeitliche Reihenfolge.",
+      "items": [
+        "Das Tierschutzgesetz entsteht (1972).",
+        "Im Gesetz steht: „Tiere sind keine Sachen“ (1990).",
+        "Tierschutz kommt ins Grundgesetz (2002)."
+      ],
+      "explanation": "Der Schutz der Tiere wurde in Deutschland Schritt für Schritt stärker."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "In welchem Jahr kam der Tierschutz ins Grundgesetz?",
+      "answers": [
+        "2002"
+      ],
+      "explanation": "Seit 2002 ist der Tierschutz ein Ziel des Staates – so wie der Schutz der Umwelt."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "Tierschutzgesetz",
+          "right": "Spielregeln für den Umgang mit Tieren"
+        },
+        {
+          "left": "Grundgesetz",
+          "right": "wichtigstes Gesetz Deutschlands"
+        },
+        {
+          "left": "Veterinäramt",
+          "right": "kontrolliert wie ein Schiedsrichter"
+        },
+        {
+          "left": "„Tiere sind keine Sachen“",
+          "right": "Tiere leben und fühlen"
+        }
+      ],
+      "explanation": "Gesetze sind nur so gut wie ihre Kontrolle – deshalb gibt es das Veterinäramt."
+    }
+  ]
+}

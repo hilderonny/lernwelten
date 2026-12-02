@@ -1,0 +1,125 @@
+{
+  "id": "who-protects",
+  "title": "Wer schützt Tiere?",
+  "intro": "Du lernst, wer in Deutschland für den Tierschutz zuständig ist und was die einzelnen Stellen tun.",
+  "audience": {
+    "minAge": 13,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Politik und Gesetze",
+      "text": "Tierschutz ist seit 2002 ein Staatsziel im Grundgesetz. Die Regeln stehen vor allem im Tierschutzgesetz und in Verordnungen, zum Beispiel für die Haltung von Hunden oder Nutztieren.\n\nDiese Gesetze beschließen der Bundestag und die Regierung. Viele Regeln kommen auch von der Europäischen Union.",
+      "tip": "Politik macht die Regeln: Tierschutzgesetz, Verordnungen, EU-Recht."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wer beschließt in Deutschland Tierschutzgesetze?",
+      "options": [
+        "der Bundestag",
+        "die Tierheime",
+        "die Tierärzte",
+        "die Zoos"
+      ],
+      "answer": 0,
+      "explanation": "Gesetze beschließt das Parlament. Tierheime, Tierärzte und Zoos müssen sich daran halten."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Das Veterinäramt",
+      "text": "Das Veterinäramt überwacht, ob die Regeln eingehalten werden. Amtstierärztinnen und Amtstierärzte kontrollieren Ställe, Zoos, Zoohandlungen und Schlachthöfe und gehen Meldungen über Tierquälerei nach.\n\nSie können Auflagen machen, Strafen verhängen und Tiere wegnehmen, wenn sie leiden.",
+      "tip": "Veterinäramt: kontrolliert, geht Meldungen nach, kann Tiere wegnehmen."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Was darf das Veterinäramt? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Ställe und Zoohandlungen kontrollieren",
+        "Meldungen über Tierquälerei prüfen",
+        "Tiere wegnehmen, wenn sie leiden",
+        "Gesetze beschließen",
+        "Haustiere verkaufen"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Gesetze beschließt das Parlament. Das Veterinäramt sorgt dafür, dass sie eingehalten werden."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Vereine, Tierheime, Tierärzte",
+      "text": "Tierschutzvereine betreiben die meisten Tierheime. Sie leben oft von Spenden und Ehrenamtlichen. Sie nehmen Fundtiere und abgegebene Tiere auf, vermitteln sie und klären auf.\n\nTierärztinnen und Tierärzte behandeln kranke Tiere und beraten Halter. Und jeder Mensch, der Tiere hält, ist für sie verantwortlich.",
+      "tip": "Vereine betreiben Tierheime; Tierärzte behandeln; Halter sind verantwortlich."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jeder Stelle ihre Hauptaufgabe zu.",
+      "pairs": [
+        {
+          "left": "Bundestag",
+          "right": "beschließt Gesetze"
+        },
+        {
+          "left": "Veterinäramt",
+          "right": "kontrolliert die Einhaltung"
+        },
+        {
+          "left": "Tierschutzverein",
+          "right": "betreibt Tierheime und klärt auf"
+        },
+        {
+          "left": "Tierarztpraxis",
+          "right": "behandelt kranke Tiere"
+        },
+        {
+          "left": "Tierhalterin",
+          "right": "versorgt ihr Tier jeden Tag"
+        }
+      ],
+      "explanation": "Tierschutz klappt nur, wenn alle ihre Rolle erfüllen."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Tierheime werden in Deutschland meist von Tierschutzvereinen betrieben.",
+      "answer": true,
+      "explanation": "Viele Tierheime sind auf Spenden und ehrenamtliche Hilfe angewiesen."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Im Veterinäramt arbeiten ___, die Tierhaltungen kontrollieren.",
+      "answers": [
+        "Amtstierärzte"
+      ],
+      "distractors": [
+        "Lehrer",
+        "Polizisten",
+        "Bäcker"
+      ],
+      "explanation": "Sie sind Tierärzte im Dienst des Staates."
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Bringe in die richtige Reihenfolge: Was passiert typischerweise nach einer Meldung über einen stark vernachlässigten Hund?",
+      "items": [
+        "Jemand meldet den Fall dem Veterinäramt.",
+        "Eine Amtstierärztin kontrolliert vor Ort.",
+        "Das Amt nimmt den Hund mit, weil er leidet.",
+        "Ein Tierheim nimmt den Hund auf und vermittelt ihn."
+      ],
+      "explanation": "Am Tierschutz wirken viele Stellen nacheinander mit."
+    }
+  ]
+}
