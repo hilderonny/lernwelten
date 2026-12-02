@@ -10,5 +10,15 @@
     "icon": "🧱"
   },
   "unlock": {},
-  "lessons": []
+  "lessons": [
+    "what-is-html",
+    "tags",
+    "headings",
+    "paragraphs",
+    "emphasis",
+    "lists",
+    "nesting",
+    "page-skeleton",
+    "review-foundation"
+  ]
 }

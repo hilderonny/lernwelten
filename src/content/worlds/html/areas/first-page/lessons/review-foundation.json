@@ -1,0 +1,157 @@
+{
+  "id": "review-foundation",
+  "title": "Wiederholung: Das Fundament",
+  "intro": "Du wiederholst alle Bausteine des Fundaments an kleinen Seiten.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Alles zusammen",
+      "text": "Du kennst jetzt die Bausteine des Fundaments: Überschriften, Absätze, Hervorhebungen und Listen.\n\nLies Code von oben nach unten, so wie der Browser. Frag dich bei jedem Tag: Was für eine Kiste ist das, und was liegt darin?",
+      "code": "<h1>Mein Baumhaus</h1>\n<p>Es steht im <strong>großen</strong> Apfelbaum.</p>\n<h2>Das brauchen wir</h2>\n<ul>\n  <li>Bretter</li>\n  <li>Nägel</li>\n</ul>",
+      "tip": "Lies Code von oben nach unten, Kiste für Kiste."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Was zeigt der Browser für diesen Code? Mehrere Antworten sind richtig.",
+      "code": "<h1>Mein Baumhaus</h1>\n<p>Es steht im <strong>großen</strong> Apfelbaum.</p>\n<h2>Das brauchen wir</h2>\n<ul>\n  <li>Bretter</li>\n  <li>Nägel</li>\n</ul>",
+      "options": [
+        "„Mein Baumhaus“ als größte Überschrift",
+        "das Wort „großen“ fett",
+        "einen Punkt • vor „Bretter“ und „Nägel“",
+        "eine 2. vor „Nägel“",
+        "die Tags <h1> und <p>"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "h1 ist die größte Überschrift, strong wird fett, und ul setzt Punkte. Zahlen gäbe es nur bei ol, und Tags zeigt der Browser nie."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Warum ist „Das brauchen wir“ eine h2 und keine h1?",
+      "options": [
+        "Es ist ein Unterthema von „Mein Baumhaus“.",
+        "h2 ist größer als h1.",
+        "Nach einem Absatz darf keine h1 kommen."
+      ],
+      "answer": 0,
+      "explanation": "Das Hauptthema bekommt h1, Unterthemen bekommen h2 – wie Kapitel und Unterkapitel im Schulbuch."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Fehler finden",
+      "text": "Wenn eine Seite komisch aussieht, steckt oft ein Fehler in den Tags. Prüfe bei jedem Start-Tag: Gibt es den passenden End-Tag mit Schrägstrich?\n\nPrüfe auch: Wird die innere Kiste zuerst geschlossen? Und denk daran: Leere Elemente wie `br` haben keinen End-Tag.",
+      "tip": "Jede Kiste schließen – die innere zuerst. br hat keinen End-Tag."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Was ist an diesem Code falsch?",
+      "code": "<p>Ich male <em>gern</p></em>",
+      "options": [
+        "Die innere Kiste em wird zu spät geschlossen.",
+        "em darf nicht in einem p stehen.",
+        "Es fehlt ein <br>."
+      ],
+      "answer": 0,
+      "explanation": "em wurde zuletzt geöffnet und muss zuerst geschlossen werden: <em>gern</em></p>."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den fehlenden End-Tag.",
+      "format": "code",
+      "text": "<ol>\n  <li>Bretter sägen</li>\n  <li>Nageln___\n</ol>",
+      "answers": [
+        "</li>"
+      ],
+      "distractors": [
+        "</ol>",
+        "<li>",
+        "</br>"
+      ],
+      "explanation": "Der zweite Listenpunkt ist noch offen. Er wird mit </li> geschlossen, bevor </ol> die Liste schließt."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Dieser Code ist richtig geschrieben.",
+      "code": "<p>Hallo<br>Welt</br></p>",
+      "answer": false,
+      "explanation": "br ist ein leeres Element und hat keinen End-Tag. </br> ist darum falsch."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die ganze Seite",
+      "text": "Zum Schluss das Gerüst: Oben steht `<!doctype html>`, dann die Kiste `html` mit `head` und `body`. Der `title` im `head` erscheint im Browser-Tab. Alles Sichtbare steht im `body`.\n\nUnd denk daran: Viele Leerzeichen oder Umbrüche im Code zeigt der Browser als ein Leerzeichen.",
+      "tip": "Sichtbares in den body, der title in den head."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Ordne jedem Tag zu, was er macht.",
+      "pairs": [
+        {
+          "left": "<title>",
+          "right": "Text im Browser-Tab"
+        },
+        {
+          "left": "<br>",
+          "right": "neue Zeile"
+        },
+        {
+          "left": "<ol>",
+          "right": "nummerierte Liste"
+        },
+        {
+          "left": "<em>",
+          "right": "betont, kursiv"
+        },
+        {
+          "left": "<body>",
+          "right": "alles Sichtbare"
+        }
+      ],
+      "explanation": "Jeder Tag hat eine eigene Aufgabe. Wenn du sie kennst, kannst du jede kleine Seite lesen."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Was zeigt der Browser für diesen Code?",
+      "code": "<p>Wir   bauen\n   heute.</p>",
+      "options": [
+        "Wir bauen heute. (in einer Zeile)",
+        "Wir   bauen   heute. (mit vielen Leerzeichen)",
+        "„Wir bauen“ und „heute.“ in zwei Zeilen"
+      ],
+      "answer": 0,
+      "explanation": "Leerzeichen und Umbrüche im Code werden zu je einem Leerzeichen. Für eine neue Zeile bräuchte man <br>."
+    },
+    {
+      "id": "e8",
+      "type": "order",
+      "prompt": "Bau den body: zuerst die Überschrift, dann die Liste.",
+      "format": "code",
+      "items": [
+        "<body>",
+        "<h1>Hobbys</h1>",
+        "<ul>",
+        "<li>Lesen</li>",
+        "</ul>",
+        "</body>"
+      ],
+      "explanation": "Der body umschließt alles. Darin kommt erst die Überschrift, dann die Liste. Die Liste wird vor dem body geschlossen."
+    }
+  ]
+}

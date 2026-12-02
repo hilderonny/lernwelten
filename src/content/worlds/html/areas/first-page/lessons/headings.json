@@ -1,0 +1,130 @@
+{
+  "id": "headings",
+  "title": "Überschriften",
+  "intro": "Du lernst, wie du mit h1 bis h6 Überschriften in sechs Stufen baust.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Sechs Stufen",
+      "text": "Überschriften schreibst du mit den Tags `h1` bis `h6`. Das h steht für „heading“, Englisch für Überschrift.\n\nDie Zahl ist die Stufe. `h1` ist die wichtigste und größte Überschrift. `h6` ist die kleinste.",
+      "code": "<h1>Mein Baumhaus</h1>\n<h2>Das Dach</h2>\n<h3>Die Ziegel</h3>",
+      "tip": "h1 ist die wichtigste und größte Überschrift, h6 die kleinste."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welche Überschrift ist die wichtigste?",
+      "format": "code",
+      "options": [
+        "<h1>",
+        "<h3>",
+        "<h6>"
+      ],
+      "answer": 0,
+      "explanation": "Je kleiner die Zahl, desto wichtiger die Überschrift. h1 ist ganz oben."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Der Browser zeigt eine h6-Überschrift größer an als eine h1-Überschrift.",
+      "answer": false,
+      "explanation": "Es ist umgekehrt: h1 ist die größte Überschrift, h6 die kleinste."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Wie viele Stufen von Überschriften gibt es in HTML? Gib die Zahl ein.",
+      "answers": [
+        "6",
+        "sechs"
+      ],
+      "explanation": "Es gibt h1, h2, h3, h4, h5 und h6, also sechs Stufen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Wie ein Inhaltsverzeichnis",
+      "text": "Denk an das Inhaltsverzeichnis in deinem Schulbuch: Es gibt Kapitel und darin Unterkapitel. So ordnest du auch Überschriften.\n\nDas Hauptthema der Seite bekommt `h1`, meist nur einmal. Unterthemen bekommen `h2`, deren Unterpunkte `h3`. Überspringe keine Stufe: Nach `h2` kommt `h3`, nicht `h5`.",
+      "code": "<h1>Unsere Klasse</h1>\n<h2>Ausflüge</h2>\n<h3>Zoo</h3>",
+      "tip": "Hauptthema h1, Unterthema h2, Unterpunkt h3."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Eine Seite über Haustiere. Ordne jeder Überschrift die passende Stufe zu.",
+      "pairs": [
+        {
+          "left": "Meine Haustiere",
+          "right": "h1"
+        },
+        {
+          "left": "Hunde",
+          "right": "h2"
+        },
+        {
+          "left": "Was Hunde fressen",
+          "right": "h3"
+        }
+      ],
+      "explanation": "„Meine Haustiere“ ist das Hauptthema, „Hunde“ ein Unterthema und „Was Hunde fressen“ ein Unterpunkt davon."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "„Ausflüge“ ist ein Unterthema von „Unsere Klasse“. Ergänze die passende Stufe.",
+      "format": "code",
+      "text": "<h1>Unsere Klasse</h1>\n<___>Ausflüge</h2>",
+      "answers": [
+        "h2"
+      ],
+      "distractors": [
+        "h1",
+        "h5",
+        "p"
+      ],
+      "explanation": "Ein Unterthema bekommt die nächste Stufe nach h1, also h2. Der End-Tag </h2> passt dazu."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Wichtigkeit statt Größe",
+      "text": "Wähle die Stufe danach, wie wichtig eine Überschrift ist, nicht danach, wie groß sie aussehen soll. Die Größe kannst du später mit CSS ändern.\n\nVorleseprogramme nutzen die Stufen. Damit springen blinde Menschen von Überschrift zu Überschrift. Auch Suchmaschinen verstehen deine Seite so besser.",
+      "tip": "Wähle die Stufe nach Wichtigkeit, nicht nach Aussehen."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Lea schreibt das Hauptthema ihrer Seite. Es soll aber eher klein aussehen. Welchen Tag nimmt sie?",
+      "format": "code",
+      "options": [
+        "<h1>",
+        "<h6>",
+        "<h4>"
+      ],
+      "answer": 0,
+      "explanation": "Das Hauptthema bekommt h1, egal wie groß es aussehen soll. Die Größe kann sie später mit CSS ändern."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Reihenfolgen von Überschriften sind sinnvoll? Mehrere Antworten sind richtig.",
+      "format": "code",
+      "options": [
+        "h1 → h2 → h3",
+        "h1 → h2 → h2",
+        "h1 → h4 → h6",
+        "h3 → h1 → h1"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Sinnvoll ist: oben h1, darunter h2, dann h3. Mehrere h2 nebeneinander sind gleichwertige Unterthemen. Stufen zu überspringen ist nicht sinnvoll."
+    }
+  ]
+}

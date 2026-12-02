@@ -1,0 +1,135 @@
+{
+  "id": "emphasis",
+  "title": "Fett und betont",
+  "intro": "Du lernst, wie du wichtige Wörter mit strong und em hervorhebst.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Wichtig: strong",
+      "text": "Mit `strong` markierst du, dass etwas besonders wichtig ist. Der Browser zeigt es fett an.\n\n`strong` kann mitten in einem Absatz stehen. Nur die Wörter in der `strong`-Kiste werden fett.",
+      "code": "<p><strong>Achtung:</strong> Die Leiter ist rutschig.</p>",
+      "tip": "strong heißt „wichtig“ und wird fett angezeigt."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wie zeigt der Browser diesen Absatz an?",
+      "code": "<p>Ich habe <strong>drei</strong> Katzen.</p>",
+      "options": [
+        "„drei“ ist fett, der Rest normal.",
+        "„drei“ ist schräg, der Rest normal.",
+        "Der ganze Satz ist fett.",
+        "„drei“ steht in einer neuen Zeile."
+      ],
+      "answer": 0,
+      "explanation": "Nur der Inhalt der strong-Kiste wird fett. Der übrige Text im Absatz bleibt normal."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Mit strong zeigst du, dass ein Wort besonders wichtig ist.",
+      "answer": true,
+      "explanation": "strong bedeutet „wichtig“. Darum zeigt der Browser es auffällig fett an."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Betont: em",
+      "text": "`em` kommt von „emphasis“, Englisch für Betonung. Damit betonst du ein Wort so, wie du es beim Sprechen betonen würdest.\n\nDer Browser zeigt `em` schräg an. Das nennt man kursiv.",
+      "code": "<p>Ich will <em>Schokolade</em>, nicht Vanille.</p>",
+      "tip": "em heißt „betont“ und wird kursiv (schräg) angezeigt."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jedem Tag zu, was er macht.",
+      "pairs": [
+        {
+          "left": "<strong>",
+          "right": "wichtig, fett"
+        },
+        {
+          "left": "<em>",
+          "right": "betont, kursiv"
+        },
+        {
+          "left": "<br>",
+          "right": "neue Zeile"
+        },
+        {
+          "left": "<p>",
+          "right": "Absatz"
+        }
+      ],
+      "explanation": "strong und em heben Wörter hervor, br bricht die Zeile um und p macht einen Absatz."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Tim sagt: „Ich war das nicht, Tom war das!“ Beim Sprechen betont er das Wort „Tom“. Welcher Tag passt dafür?",
+      "format": "code",
+      "options": [
+        "<em>",
+        "<strong>",
+        "<br>"
+      ],
+      "answer": 0,
+      "explanation": "em steht für Betonung beim Sprechen. strong wäre für etwas Wichtiges wie eine Warnung."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Nach der Bedeutung wählen",
+      "text": "Wähle den Tag nach der Bedeutung: Eine Warnung ist wichtig, also `strong`. Ein Wort, das du beim Sprechen betonst, bekommt `em`.\n\nBeide Tags können im selben Absatz vorkommen. Vorleseprogramme können betonte Wörter auch anders aussprechen.",
+      "code": "<p><strong>Vorsicht:</strong> Das ist <em>sehr</em> heiß!</p>",
+      "tip": "Warnung = strong, gesprochene Betonung = em."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Die Warnung soll als wichtig markiert werden. Ergänze.",
+      "format": "code",
+      "text": "<p><___>Vorsicht:</strong> Der Ofen ist heiß!</p>",
+      "answers": [
+        "strong"
+      ],
+      "distractors": [
+        "em",
+        "br",
+        "p"
+      ],
+      "explanation": "Eine Warnung ist wichtig, also strong. Der End-Tag </strong> zeigt auch, welche Kiste gemeint ist."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Welches Wort zeigt der Browser kursiv an?",
+      "code": "<p>Das ist <em>mein</em> Ball.</p>",
+      "answers": [
+        "mein"
+      ],
+      "explanation": "Nur „mein“ steckt in der em-Kiste. em wird kursiv, also schräg, angezeigt."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Was stimmt? Mehrere Antworten sind richtig.",
+      "options": [
+        "strong wird fett angezeigt.",
+        "em wird kursiv angezeigt.",
+        "em hat keinen End-Tag.",
+        "strong beginnt immer eine neue Zeile."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "strong wird fett, em kursiv. Beide sind Kisten mit End-Tag und bleiben in derselben Zeile."
+    }
+  ]
+}

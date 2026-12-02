@@ -1,0 +1,129 @@
+{
+  "id": "lists",
+  "title": "Listen",
+  "intro": "Du lernst, wie du Listen mit Punkten und mit Nummern baust.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Aufzählung mit ul",
+      "text": "Denk an einen Einkaufszettel: Jede Sache steht in einer eigenen Zeile. So eine Liste baust du mit `ul`. Das steht für „unordered list“, ungeordnete Liste.\n\nJeder Punkt der Liste steckt in einem `li` („list item“, Listenpunkt). Der Browser setzt vor jeden Punkt einen dicken Punkt •.",
+      "code": "<ul>\n  <li>Bretter</li>\n  <li>Nägel</li>\n  <li>Hammer</li>\n</ul>",
+      "tip": "ul = Liste mit Punkten, li = ein Listenpunkt."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was bedeutet li?",
+      "options": [
+        "ein Listenpunkt",
+        "eine ganze Liste",
+        "eine Linie",
+        "ein Link"
+      ],
+      "answer": 0,
+      "explanation": "li steht für „list item“, also einen einzelnen Punkt in der Liste."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Der Browser zeigt vor jedem Eintrag dieser Liste einen Punkt.",
+      "code": "<ul>\n  <li>Ball</li>\n  <li>Seil</li>\n</ul>",
+      "answer": true,
+      "explanation": "In einer ul-Liste setzt der Browser vor jeden Listenpunkt einen Punkt •."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Nummeriert mit ol",
+      "text": "Manchmal zählt die Reihenfolge, wie bei den Schritten in einem Rezept. Dann nimmst du `ol`. Das steht für „ordered list“, geordnete Liste.\n\nDer Browser nummeriert die Punkte selbst: 1., 2., 3. Die Zahlen schreibst du nicht hin.",
+      "code": "<ol>\n  <li>Teig rühren</li>\n  <li>Backen</li>\n  <li>Essen</li>\n</ol>",
+      "tip": "ol = nummerierte Liste; die Zahlen setzt der Browser."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jedem Tag zu, was er macht.",
+      "pairs": [
+        {
+          "left": "<ul>",
+          "right": "Liste mit Punkten"
+        },
+        {
+          "left": "<ol>",
+          "right": "Liste mit Zahlen"
+        },
+        {
+          "left": "<li>",
+          "right": "ein Listenpunkt"
+        }
+      ],
+      "explanation": "ul und ol sind die ganze Liste, li ist ein einzelner Punkt darin."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Wie zeigt der Browser „Zähne putzen“ an?",
+      "format": "code",
+      "code": "<ol>\n  <li>Aufstehen</li>\n  <li>Zähne putzen</li>\n  <li>Frühstücken</li>\n</ol>",
+      "options": [
+        "2. Zähne putzen",
+        "• Zähne putzen",
+        "1. Zähne putzen",
+        "Zähne putzen"
+      ],
+      "answer": 0,
+      "explanation": "In einer ol zählt der Browser mit. „Zähne putzen“ ist der zweite Punkt, also steht 2. davor."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Listen zusammenbauen",
+      "text": "Die `li`-Elemente stecken immer in `ul` oder `ol`. Erst öffnest du die Liste, dann kommen alle Punkte, am Ende schließt du die Liste.\n\nDie Punkte rückst du mit zwei Leerzeichen ein. Das hilft dir beim Lesen. Der Browser achtet nicht darauf.",
+      "tip": "li steht immer innerhalb von ul oder ol."
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "prompt": "Bau die nummerierte Liste in der richtigen Reihenfolge.",
+      "format": "code",
+      "items": [
+        "<ol>",
+        "<li>Socken anziehen</li>",
+        "<li>Schuhe anziehen</li>",
+        "</ol>"
+      ],
+      "explanation": "Erst wird die Liste geöffnet, dann kommen die Punkte in der richtigen Reihenfolge, zuletzt wird sie geschlossen."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Mach daraus eine nummerierte Liste.",
+      "format": "code",
+      "text": "<___>\n  <li>Start</li>\n  <li>Ziel</li>\n</___>",
+      "answers": [
+        "ol",
+        "ol"
+      ],
+      "distractors": [
+        "ul",
+        "li"
+      ],
+      "explanation": "Eine nummerierte Liste ist eine ol. Start- und End-Tag müssen denselben Namen haben."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Welchen Tag brauchst du für einen Einkaufszettel mit Punkten? Schreib nur den Namen ohne Klammern.",
+      "answers": [
+        "ul",
+        "<ul>"
+      ],
+      "explanation": "Beim Einkaufen ist die Reihenfolge egal, also passt eine Liste mit Punkten: ul."
+    }
+  ]
+}
