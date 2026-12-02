@@ -8,6 +8,7 @@ description: Create or revise a learning world for Lernwelten – world.json (ti
 Goal: a reviewed curriculum (outline) for one world. **No lesson files are written here** – that is `/lektionen-erstellen`.
 
 ## 1. Read first
+- `docs/content-workflow.md` (ids, extending worlds).
 - `CLAUDE.md`, `docs/content-guide.md` (especially "Outline" and the subject section under "Subject rules"), `src/content/schema.js` (`World`, `Outline`).
 - If the world already exists: its `world.json`, `outline.json` and the list of existing lesson files. Existing lesson ids must stay unchanged (saves reference them); never reorder or remove lessons that already have a file unless the owner explicitly says so.
 - One existing world as a format example.

@@ -17,7 +17,7 @@ npm test           # vitest
 npm run validate   # validate all content against the schemas
 npm run generate -- --world <worldId> --id <lessonId> --topic "<topic>" [--age 12-14] [--exercises 8] [--add-to <unitId>]
 ```
-`generate` is optional and needs `ANTHROPIC_API_KEY`. Normal authoring uses the skills (see `docs/inhalte-erstellen.md`).
+`generate` is optional and needs `ANTHROPIC_API_KEY`. Normal authoring uses the skills (see `docs/content-workflow.md`, owner guide `docs/inhalte-erstellen.md`).
 Review all content on the dev server at `#/review?world=<id>` (not part of the production build).
 
 ## Documentation
