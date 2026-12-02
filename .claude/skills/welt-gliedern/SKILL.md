@@ -1,6 +1,6 @@
 ---
 name: welt-gliedern
-description: Create or revise a Lernwelten world (subject area such as Python or Geschichte) – world.json (title, theme) and its areas (learning paths such as "Einsteiger", "Fortgeschritten") as area.json files with audience and unlock rules. No lesson outlines. Use when the owner asks for a new world, a new area in a world, or changes to a world's set of areas. Argument: the world id, e.g. "python".
+description: Create or revise a Lernwelten world (subject area such as Python or Geschichte) – world.json (title, theme) and its areas (learning paths such as "Einsteiger", "Fortgeschritten") as area.json files with audience, unlock rules and a pixel badge symbol per area. No lesson outlines. Use when the owner asks for a new world, a new area in a world, or changes to a world's set of areas. Argument: the world id, e.g. "python".
 ---
 
 # Welt gliedern
