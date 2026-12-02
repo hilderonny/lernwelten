@@ -1,0 +1,184 @@
+{
+  "id": "imperfect",
+  "title": "Es war einmal: Imperfekt",
+  "intro": "Du lernst das Imperfekt, mit dem Geschichten den Hintergrund beschreiben.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ein Film im Hintergrund",
+      "text": "Das Perfekt ist wie ein Foto: ein Moment. Das Imperfekt ist wie ein Film, der im Hintergrund läuft. Es beschreibt Zustände und Dinge, die immer wieder geschahen.\n\nDu erkennst es an -ba-:\n\nFerox latrabat. – Ferox bellte (immer wieder).\n\nIm Deutschen übersetzt du es meist mit dem Präteritum.",
+      "tip": "Imperfekt: -ba- vor der Endung (latrabat)."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was bedeutet laborabat?",
+      "options": [
+        "er arbeitete",
+        "er arbeitet",
+        "sie arbeiten"
+      ],
+      "answer": 0,
+      "explanation": "Das -ba- zeigt das Imperfekt: er arbeitete."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Im Imperfekt steht -ba- vor der Endung.",
+      "answer": true,
+      "explanation": "voca-ba-t, vide-ba-t: Das -ba- ist das Kennzeichen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Alle Personen",
+      "text": "vocabam – ich rief\nvocabas – du riefst\nvocabat – er/sie/es rief\nvocabamus – wir riefen\nvocabatis – ihr rieft\nvocabant – sie riefen\n\nBeim ich steht -m statt -o, wie bei sum.",
+      "tip": "Imperfekt: -bam, -bas, -bat, -bamus, -batis, -bant."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "vocabam",
+          "right": "ich rief"
+        },
+        {
+          "left": "vocabas",
+          "right": "du riefst"
+        },
+        {
+          "left": "vocabamus",
+          "right": "wir riefen"
+        },
+        {
+          "left": "vocabant",
+          "right": "sie riefen"
+        }
+      ],
+      "explanation": "-ba- plus die Personalendung (ich: -m)."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze: „Wir saßen im Garten.“",
+      "text": "In horto ___.",
+      "answers": [
+        "sedebamus"
+      ],
+      "distractors": [
+        "sedebant",
+        "sedemus"
+      ],
+      "explanation": "Imperfekt, wir: sede-ba-mus."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Andere Verben und esse",
+      "text": "Auch die anderen Familien haben -ba-:\n\nvidebat (er sah), audiebat (er hörte), currebat (er lief)\n\nesse ist wieder anders:\n\neram, eras, erat, eramus, eratis, erant – ich war, du warst …",
+      "tip": "audiebat, currebat mit -eba-. esse: erat = er war, erant = sie waren."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Übersetze: „Puellae in villa erant.“",
+      "answers": [
+        "Die Mädchen waren im Landhaus.",
+        "Die Mädchen waren im Landhaus",
+        "Die Mädchen waren in der Villa.",
+        "Die Mädchen waren in der Villa",
+        "Die Mädchen waren im Haus.",
+        "Die Mädchen waren im Haus"
+      ],
+      "explanation": "erant = sie waren. in villa (Ablativ) = Wo?"
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Formen sind Imperfekt? Mehrere Antworten sind richtig.",
+      "options": [
+        "audiebat",
+        "audit",
+        "currebant",
+        "erat",
+        "cucurrit"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "audiebat und currebant haben -ba-, erat ist Imperfekt von esse."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Foto oder Film?",
+      "text": "In Geschichten wechseln sich beide ab:\n\nQuintus in horto ludebat. Subito Ferox latravit.\nQuintus spielte im Garten. Plötzlich bellte Ferox.\n\nludebat ist der Film im Hintergrund, latravit das Foto: ein neues Ereignis. (subito = plötzlich, saepe = oft)",
+      "tip": "Imperfekt = Hintergrund (Film), Perfekt = Ereignis (Foto)."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "„Livia dormiebat. Subito Ferox latravit.“ – Welche Handlung ist der Hintergrund?",
+      "options": [
+        "Livia schlief.",
+        "Ferox bellte."
+      ],
+      "answer": 0,
+      "explanation": "dormiebat ist Imperfekt: der Film im Hintergrund."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "latravit ist ein Imperfekt.",
+      "answer": false,
+      "explanation": "latravit hat ein -v-: Perfekt. Das Imperfekt wäre latrabat."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Übersetze: „Pueri in horto ludebant, subito Marcus clamavit.“",
+      "answers": [
+        "Die Jungen spielten im Garten, plötzlich rief Marcus laut.",
+        "Die Jungen spielten im Garten, plötzlich rief Marcus laut",
+        "Die Jungen spielten im Garten plötzlich rief Marcus laut",
+        "Die Jungen spielten im Garten plötzlich rief Marcus laut.",
+        "Die Jungen spielten im Garten plötzlich rief Marcus laut!",
+        "Die Jungen spielten im Garten plötzlich rief Marcus laut?",
+        "Die Jungen spielten im Garten, plötzlich rief Marcus.",
+        "Die Jungen spielten im Garten, plötzlich rief Marcus",
+        "Die Jungen spielten im Garten plötzlich rief Marcus",
+        "Die Jungen spielten im Garten plötzlich rief Marcus.",
+        "Die Jungen spielten im Garten plötzlich rief Marcus!",
+        "Die Jungen spielten im Garten plötzlich rief Marcus?",
+        "Die Jungen spielten im Garten, plötzlich schrie Marcus.",
+        "Die Jungen spielten im Garten, plötzlich schrie Marcus",
+        "Die Jungen spielten im Garten plötzlich schrie Marcus",
+        "Die Jungen spielten im Garten plötzlich schrie Marcus.",
+        "Die Jungen spielten im Garten plötzlich schrie Marcus!",
+        "Die Jungen spielten im Garten plötzlich schrie Marcus?",
+        "Die Jungen spielten im Garten, da rief Marcus plötzlich.",
+        "Die Jungen spielten im Garten, da rief Marcus plötzlich",
+        "Die Jungen spielten im Garten da rief Marcus plötzlich",
+        "Die Jungen spielten im Garten da rief Marcus plötzlich.",
+        "Die Jungen spielten im Garten da rief Marcus plötzlich!",
+        "Die Jungen spielten im Garten da rief Marcus plötzlich?",
+        "Die Jungen spielten im Garten, da schrie Marcus plötzlich.",
+        "Die Jungen spielten im Garten, da schrie Marcus plötzlich",
+        "Die Jungen spielten im Garten da schrie Marcus plötzlich",
+        "Die Jungen spielten im Garten da schrie Marcus plötzlich.",
+        "Die Jungen spielten im Garten da schrie Marcus plötzlich!",
+        "Die Jungen spielten im Garten da schrie Marcus plötzlich?"
+      ],
+      "explanation": "ludebant = Hintergrund (spielten), clamavit = Ereignis (rief)."
+    }
+  ]
+}

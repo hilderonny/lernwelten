@@ -1,0 +1,228 @@
+{
+  "id": "review-fabulae",
+  "title": "Sagenhafte Wiederholung",
+  "intro": "Du wiederholst Präsens, Imperfekt und Perfekt und übersetzt eine neue Sage.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Drei Zeiten",
+      "text": "Du kennst jetzt drei Zeiten:\n\nPräsens: vocat – er ruft (jetzt)\nImperfekt: vocabat – er rief (Film im Hintergrund, -ba-)\nPerfekt: vocavit – er rief (Foto, ein Ereignis; -v-, -u-, Verdopplung)",
+      "tip": "Präsens = jetzt, Imperfekt = Hintergrund, Perfekt = Ereignis."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne jeder Form ihre Zeit zu.",
+      "pairs": [
+        {
+          "left": "vocat",
+          "right": "Präsens"
+        },
+        {
+          "left": "vocabat",
+          "right": "Imperfekt"
+        },
+        {
+          "left": "vocavit",
+          "right": "Perfekt"
+        }
+      ],
+      "explanation": "-ba- = Imperfekt, -v- = Perfekt, ohne beides = Präsens."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Welche Formen sind Perfekt? Mehrere Antworten sind richtig.",
+      "options": [
+        "monuit",
+        "monebat",
+        "fuerunt",
+        "erant",
+        "dedit"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "monuit (-u-), fuerunt (-erunt) und dedit (Verdopplung) sind Perfekt."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Welche Zeit beschreibt in einer Geschichte den Hintergrund?",
+      "options": [
+        "Imperfekt",
+        "Perfekt",
+        "Präsens"
+      ],
+      "answer": 0,
+      "explanation": "Das Imperfekt ist der Film im Hintergrund."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Teil 1: Gefangen auf Kreta",
+      "text": "Dädalus (lateinisch Daedalus) war ein geschickter Erfinder.\n\nDaedalus et filius Icarus in insula Creta captivi erant. Itaque Daedalus alas paravit. Pater filium monuit: „Cave! Noli ad caelum volare!“\n\ncaptivus = gefangen, itaque = deshalb, ala = Flügel, parare = herstellen, cave! = pass auf!, noli volare! = flieg nicht!, caelum = Himmel",
+      "tip": "itaque = deshalb, ala = Flügel."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Übersetze: „Itaque Daedalus alas paravit.“",
+      "answers": [
+        "Deshalb stellte Dädalus Flügel her.",
+        "Deshalb stellte Dädalus Flügel her",
+        "Deshalb baute Dädalus Flügel.",
+        "Deshalb baute Dädalus Flügel",
+        "Deshalb machte Dädalus Flügel.",
+        "Deshalb machte Dädalus Flügel",
+        "Deshalb hat Dädalus Flügel hergestellt.",
+        "Deshalb hat Dädalus Flügel hergestellt",
+        "Deshalb hat Dädalus Flügel gebaut.",
+        "Deshalb hat Dädalus Flügel gebaut",
+        "Deshalb stellte Dädalus die Flügel her.",
+        "Deshalb stellte Dädalus die Flügel her",
+        "Deshalb stellte Daedalus Flügel her.",
+        "Deshalb stellte Daedalus Flügel her",
+        "Deshalb stellte Daidalos Flügel her.",
+        "Deshalb stellte Daidalos Flügel her",
+        "Deshalb baute Daedalus Flügel.",
+        "Deshalb baute Daedalus Flügel",
+        "Deshalb baute Daidalos Flügel.",
+        "Deshalb baute Daidalos Flügel",
+        "Deshalb machte Daedalus Flügel.",
+        "Deshalb machte Daedalus Flügel",
+        "Deshalb machte Daidalos Flügel.",
+        "Deshalb machte Daidalos Flügel",
+        "Deshalb hat Daedalus Flügel hergestellt.",
+        "Deshalb hat Daedalus Flügel hergestellt",
+        "Deshalb hat Daidalos Flügel hergestellt.",
+        "Deshalb hat Daidalos Flügel hergestellt",
+        "Deshalb hat Daedalus Flügel gebaut.",
+        "Deshalb hat Daedalus Flügel gebaut",
+        "Deshalb hat Daidalos Flügel gebaut.",
+        "Deshalb hat Daidalos Flügel gebaut",
+        "Deshalb stellte Daedalus die Flügel her.",
+        "Deshalb stellte Daedalus die Flügel her",
+        "Deshalb stellte Daidalos die Flügel her.",
+        "Deshalb stellte Daidalos die Flügel her"
+      ],
+      "explanation": "paravit ist Perfekt von parare, alas Akkusativ Plural von ala."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Wovor warnte der Vater seinen Sohn?",
+      "options": [
+        "nicht zum Himmel zu fliegen",
+        "nicht ins Wasser zu springen",
+        "nicht auf Kreta zu bleiben"
+      ],
+      "answer": 0,
+      "explanation": "„Noli ad caelum volare!“ – Flieg nicht zum Himmel!"
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "monuit ist ein Perfekt von monere.",
+      "answer": true,
+      "explanation": "monere bildet das Perfekt mit -u-: monuit = er warnte."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Teil 2: Der Flug",
+      "text": "Sed Icarus laetus ad caelum volavit. Die Sonne ließ das Wachs der Flügel schmelzen. Alae Icarum non iam portabant et Icarus in aquam cecidit. Daedalus filium diu quaerebat.\n\nnon iam = nicht mehr, cecidit = fiel, diu = lange, quaerere = suchen",
+      "tip": "quaerebat = er suchte."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze: „Aber Ikarus flog fröhlich zum Himmel.“",
+      "text": "Sed Icarus laetus ad caelum ___.",
+      "answers": [
+        "volavit"
+      ],
+      "distractors": [
+        "volaverunt",
+        "volabant"
+      ],
+      "explanation": "Ein Ereignis, eine Person: Perfekt volavit."
+    },
+    {
+      "id": "e8",
+      "type": "order",
+      "prompt": "Bring die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "Dädalus und Ikarus sind auf Kreta gefangen.",
+        "Dädalus stellt Flügel her.",
+        "Der Vater warnt seinen Sohn.",
+        "Ikarus fliegt zum Himmel.",
+        "Ikarus fällt ins Wasser."
+      ],
+      "explanation": "So erzählt es der Text."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Übersetze: „Daedalus filium diu quaerebat.“",
+      "answers": [
+        "Dädalus suchte den Sohn lange.",
+        "Dädalus suchte den Sohn lange",
+        "Dädalus suchte seinen Sohn lange.",
+        "Dädalus suchte seinen Sohn lange",
+        "Dädalus suchte lange den Sohn.",
+        "Dädalus suchte lange den Sohn",
+        "Dädalus suchte lange seinen Sohn.",
+        "Dädalus suchte lange seinen Sohn",
+        "Dädalus suchte lange nach seinem Sohn.",
+        "Dädalus suchte lange nach seinem Sohn",
+        "Dädalus suchte lange nach dem Sohn.",
+        "Dädalus suchte lange nach dem Sohn",
+        "Daedalus suchte den Sohn lange.",
+        "Daedalus suchte den Sohn lange",
+        "Daidalos suchte den Sohn lange.",
+        "Daidalos suchte den Sohn lange",
+        "Daedalus suchte seinen Sohn lange.",
+        "Daedalus suchte seinen Sohn lange",
+        "Daidalos suchte seinen Sohn lange.",
+        "Daidalos suchte seinen Sohn lange",
+        "Daedalus suchte lange den Sohn.",
+        "Daedalus suchte lange den Sohn",
+        "Daidalos suchte lange den Sohn.",
+        "Daidalos suchte lange den Sohn",
+        "Daedalus suchte lange seinen Sohn.",
+        "Daedalus suchte lange seinen Sohn",
+        "Daidalos suchte lange seinen Sohn.",
+        "Daidalos suchte lange seinen Sohn",
+        "Daedalus suchte lange nach seinem Sohn.",
+        "Daedalus suchte lange nach seinem Sohn",
+        "Daidalos suchte lange nach seinem Sohn.",
+        "Daidalos suchte lange nach seinem Sohn",
+        "Daedalus suchte lange nach dem Sohn.",
+        "Daedalus suchte lange nach dem Sohn",
+        "Daidalos suchte lange nach dem Sohn.",
+        "Daidalos suchte lange nach dem Sohn"
+      ],
+      "explanation": "quaerebat ist Imperfekt: Das Suchen dauerte lange."
+    },
+    {
+      "id": "e10",
+      "type": "choice",
+      "prompt": "Welche Zeit ist quaerebat?",
+      "options": [
+        "Imperfekt",
+        "Perfekt",
+        "Präsens"
+      ],
+      "answer": 0,
+      "explanation": "quaere-ba-t: Das -ba- zeigt das Imperfekt."
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "id": "perfect-endings",
+  "title": "Die Perfekt-Endungen",
+  "intro": "Du lernst alle Personen im Perfekt: ich rief, du riefst, wir riefen …",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ich und du im Perfekt",
+      "text": "Das Perfekt hat eigene Endungen. Sie hängen am Perfektstamm, zum Beispiel vocav-:\n\nvocavi – ich rief\nvocavisti – du riefst\nvocavit – er/sie/es rief",
+      "tip": "Perfekt: -i = ich, -isti = du, -it = er/sie/es."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was bedeutet vocavi?",
+      "options": [
+        "ich rief",
+        "du riefst",
+        "er rief"
+      ],
+      "answer": 0,
+      "explanation": "Die Perfekt-Endung -i steht für „ich“."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Übersetze: „Laboravisti.“",
+      "answers": [
+        "Du arbeitetest.",
+        "Du arbeitetest",
+        "Du hast gearbeitet.",
+        "Du hast gearbeitet"
+      ],
+      "explanation": "-isti steht für „du“ im Perfekt."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Wir, ihr, sie im Perfekt",
+      "text": "vocavimus – wir riefen\nvocavistis – ihr rieft\nvocaverunt – sie riefen\n\nDie Endungen -imus, -istis, -erunt kommen nur im Perfekt vor.",
+      "tip": "Perfekt: -imus = wir, -istis = ihr, -erunt = sie."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Welche Person zeigt die Perfekt-Endung?",
+      "pairs": [
+        {
+          "left": "-i",
+          "right": "ich"
+        },
+        {
+          "left": "-isti",
+          "right": "du"
+        },
+        {
+          "left": "-it",
+          "right": "er/sie/es"
+        },
+        {
+          "left": "-imus",
+          "right": "wir"
+        },
+        {
+          "left": "-istis",
+          "right": "ihr"
+        }
+      ],
+      "explanation": "Die Endungen -isti und -istis gibt es nur im Perfekt."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze: „Gestern riefen wir die Freunde.“",
+      "text": "Heri amicos ___.",
+      "answers": [
+        "vocavimus"
+      ],
+      "distractors": [
+        "vocamus",
+        "vocavistis"
+      ],
+      "explanation": "Perfekt, wir: vocav- + -imus."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Präsens und Perfekt nebeneinander",
+      "text": "Vergleiche die Endungen:\n\nvoco – vocavi\nvocas – vocavisti\nvocat – vocavit\nvocamus – vocavimus\nvocatis – vocavistis\nvocant – vocaverunt\n\nVorsicht: Im Präsens heißt „ich“ -o, im Perfekt -i.",
+      "tip": "ich: -o im Präsens, -i im Perfekt."
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "prompt": "Bring die Perfektformen von amare in die Reihenfolge: ich, du, er/sie/es, wir, ihr, sie.",
+      "items": [
+        "amavi",
+        "amavisti",
+        "amavit",
+        "amavimus",
+        "amavistis",
+        "amaverunt"
+      ],
+      "explanation": "Perfektstamm amav- plus -i, -isti, -it, -imus, -istis, -erunt."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "spectavistis heißt „ihr schaut an“.",
+      "answer": false,
+      "explanation": "-v- und -istis zeigen das Perfekt: „ihr schautet an“."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Person und Zeit bestimmen",
+      "text": "Bestimme eine Verbform in zwei Schritten:\n\n1. Zeit: Gibt es ein -v- oder eine Perfekt-Endung? Dann Perfekt.\n2. Person: Welche Endung? -isti = 2. Person Singular.\n\nLivia: „Cur non laboravisti?“ – Quintus: „Laboravi!“",
+      "tip": "Erst die Zeit, dann die Person bestimmen."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Formen stehen in der 2. Person (du oder ihr)? Mehrere Antworten sind richtig.",
+      "options": [
+        "portavisti",
+        "portavistis",
+        "portavit",
+        "portavimus",
+        "portas"
+      ],
+      "answers": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "-isti, -istis (Perfekt) und -s (Präsens) zeigen die 2. Person."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Bestimme: intraverunt",
+      "options": [
+        "3. Person Plural Perfekt",
+        "3. Person Plural Präsens",
+        "2. Person Plural Perfekt"
+      ],
+      "answer": 0,
+      "explanation": "-v- und -erunt: Perfekt, „sie betraten“."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Übersetze: „Cur non laboravisti?“",
+      "answers": [
+        "Warum hast du nicht gearbeitet?",
+        "Warum hast du nicht gearbeitet",
+        "Warum arbeitetest du nicht?",
+        "Warum arbeitetest du nicht"
+      ],
+      "explanation": "cur = warum, laboravisti = du hast gearbeitet."
+    }
+  ]
+}

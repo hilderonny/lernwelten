@@ -1,0 +1,182 @@
+{
+  "id": "perfect-other",
+  "title": "Andere Perfektformen",
+  "intro": "Du lernst Perfektformen, die anders gebildet werden – wie monuit, venit, dedit und fuit.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Perfekt mit -u-",
+      "text": "Nicht jedes Verb bildet das Perfekt mit -v-. Viele Verben der e-Konjugation nehmen ein -u-:\n\nmonere (ermahnen, warnen) → monui, monuit\nhabere → habuit (er hatte)\ntacere → tacuit (er schwieg)\n\nDie Endungen bleiben gleich: -i, -isti, -it …",
+      "tip": "e-Konjugation: Perfekt oft mit -u- (monuit)."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was bedeutet habuit?",
+      "options": [
+        "er hatte",
+        "er hat",
+        "sie haben"
+      ],
+      "answer": 0,
+      "explanation": "habuit ist Perfekt von habere: -u- + -it."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Ergänze: „Syrus schwieg.“",
+      "text": "Syrus ___.",
+      "answers": [
+        "tacuit"
+      ],
+      "distractors": [
+        "tacet",
+        "tacevit"
+      ],
+      "explanation": "tacere bildet das Perfekt mit -u-: tacuit."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Perfekt mit langem Vokal",
+      "text": "Manche Verben dehnen im Perfekt nur den Vokal. Du siehst das nur in Büchern mit Längezeichen:\n\nvenire → veni, venit (er kam)\nvidere → vidi, vidit (er sah)\n\nVorsicht: venit kann „er kommt“ oder „er kam“ heißen. Der Text entscheidet.",
+      "tip": "venit = er kommt oder er kam; vidit = er sah."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "venit kann „er kommt“ oder „er kam“ heißen.",
+      "answer": true,
+      "explanation": "Präsens und Perfekt sehen ohne Längezeichen gleich aus. Wörter wie heri helfen."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Übersetze: „Heri Livia amicam vidit.“",
+      "answers": [
+        "Gestern sah Livia die Freundin.",
+        "Gestern sah Livia die Freundin",
+        "Gestern sah Livia ihre Freundin.",
+        "Gestern sah Livia ihre Freundin",
+        "Gestern hat Livia die Freundin gesehen.",
+        "Gestern hat Livia die Freundin gesehen",
+        "Gestern hat Livia ihre Freundin gesehen.",
+        "Gestern hat Livia ihre Freundin gesehen",
+        "Livia sah gestern die Freundin.",
+        "Livia sah gestern die Freundin",
+        "Livia sah gestern ihre Freundin.",
+        "Livia sah gestern ihre Freundin",
+        "Gestern sah Livia eine Freundin.",
+        "Gestern sah Livia eine Freundin"
+      ],
+      "explanation": "vidit ist Perfekt von videre: sie sah."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Verdopplung und fuit",
+      "text": "Andere Verben verdoppeln den Anfang:\n\ndare → dedi, dedit (er gab)\ncurrere → cucurri, cucurrit (er lief)\n\nUnd esse hat ein ganz eigenes Perfekt:\n\nesse → fui, fuit (er war)",
+      "tip": "dedit = er gab, cucurrit = er lief, fuit = er war."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne jedem Infinitiv sein Perfekt zu.",
+      "pairs": [
+        {
+          "left": "dare",
+          "right": "dedit"
+        },
+        {
+          "left": "currere",
+          "right": "cucurrit"
+        },
+        {
+          "left": "esse",
+          "right": "fuit"
+        },
+        {
+          "left": "monere",
+          "right": "monuit"
+        },
+        {
+          "left": "videre",
+          "right": "vidit"
+        }
+      ],
+      "explanation": "Diese Perfektformen lernst du am besten zusammen mit dem Infinitiv."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Was bedeutet „Marcus servo pecuniam dedit.“?",
+      "options": [
+        "Marcus gab dem Sklaven Geld.",
+        "Marcus gibt dem Sklaven Geld.",
+        "Der Sklave gab Marcus Geld."
+      ],
+      "answer": 0,
+      "explanation": "dedit ist Perfekt von dare. servo ist Dativ: Wem gab er Geld?"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Gleiche Endungen für alle",
+      "text": "So verschieden der Perfektstamm ist – die Endungen sind bei allen Verben gleich: -i, -isti, -it, -imus, -istis, -erunt.\n\nfui, fuisti, fuit, fuimus, fuistis, fuerunt\n\nDarum lernt man Verben mit Infinitiv, ich-Form und Perfekt: venire, venio, veni.",
+      "tip": "Perfekt-Endungen: -i, -isti, -it, -imus, -istis, -erunt – bei allen Verben."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Formen sind sicher Perfekt? Mehrere Antworten sind richtig.",
+      "options": [
+        "cucurrerunt",
+        "fuistis",
+        "currunt",
+        "monuisti",
+        "monet"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "-erunt, -istis und -isti gibt es nur im Perfekt."
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Ergänze: „Gestern waren wir in den Thermen.“",
+      "text": "Heri in thermis ___.",
+      "answers": [
+        "fuimus"
+      ],
+      "distractors": [
+        "sumus",
+        "fuerunt"
+      ],
+      "explanation": "Perfekt von esse, wir: fu- + -imus."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Übersetze: „Pueri in hortum cucurrerunt.“",
+      "answers": [
+        "Die Jungen liefen in den Garten.",
+        "Die Jungen liefen in den Garten",
+        "Die Jungen sind in den Garten gelaufen.",
+        "Die Jungen sind in den Garten gelaufen",
+        "Die Jungen rannten in den Garten.",
+        "Die Jungen rannten in den Garten",
+        "Die Jungen sind in den Garten gerannt.",
+        "Die Jungen sind in den Garten gerannt"
+      ],
+      "explanation": "cucurrerunt = sie liefen. in hortum (Akkusativ) zeigt die Richtung."
+    }
+  ]
+}

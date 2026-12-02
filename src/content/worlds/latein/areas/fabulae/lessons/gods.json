@@ -1,0 +1,157 @@
+{
+  "id": "gods",
+  "title": "Die Götter",
+  "intro": "Du lernst die wichtigsten römischen Götter kennen und liest Sätze über sie.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Viele Götter",
+      "text": "Die Römer glaubten an viele Götter (deus = Gott, dea = Göttin).\n\nIuppiter war der oberste Gott. Er herrschte über den Himmel und schleuderte Blitze.\nIuno war seine Frau. Sie schützte die Ehe und die Frauen.",
+      "tip": "Iuppiter = oberster Gott, Iuno = seine Frau."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Iuppiter war für die Römer der oberste Gott.",
+      "answer": true,
+      "explanation": "Iuppiter herrschte über den Himmel – wir sagen heute Jupiter."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Was bedeutet dea?",
+      "options": [
+        "Göttin",
+        "Gott",
+        "Tempel"
+      ],
+      "answer": 0,
+      "explanation": "deus = Gott, dea = Göttin – wie amicus und amica."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Meer, Krieg, Liebe, Weisheit",
+      "text": "Jeder Gott hatte seinen Bereich:\n\nNeptunus – das Meer\nMars – der Krieg\nVenus – die Liebe\nMinerva – die Weisheit und das Handwerk\n\nMinerva dea sapientiae est. – Minerva ist die Göttin der Weisheit. (sapientia = Weisheit)",
+      "tip": "Neptunus = Meer, Mars = Krieg, Venus = Liebe, Minerva = Weisheit."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jedem Gott seinen Bereich zu.",
+      "pairs": [
+        {
+          "left": "Neptunus",
+          "right": "Meer"
+        },
+        {
+          "left": "Mars",
+          "right": "Krieg"
+        },
+        {
+          "left": "Venus",
+          "right": "Liebe"
+        },
+        {
+          "left": "Minerva",
+          "right": "Weisheit"
+        }
+      ],
+      "explanation": "Viele dieser Namen kennst du noch heute – zum Beispiel von Planeten."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Übersetze: „Minerva dea sapientiae est.“",
+      "answers": [
+        "Minerva ist die Göttin der Weisheit.",
+        "Minerva ist die Göttin der Weisheit"
+      ],
+      "explanation": "sapientiae ist Genitiv: Göttin wessen? Der Weisheit."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Bote, Jagd und Herd",
+      "text": "Mercurius war der Bote (nuntius) der Götter und schützte Händler und Reisende.\nDiana war die Göttin der Jagd und des Waldes (silva = Wald).\nVesta schützte das Herdfeuer – das Herz jedes Hauses.",
+      "tip": "Mercurius = Götterbote, Diana = Jagd, Vesta = Herdfeuer."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Wer war der Bote der Götter?",
+      "options": [
+        "Mercurius",
+        "Mars",
+        "Neptunus"
+      ],
+      "answer": 0,
+      "explanation": "Mercurius brachte die Nachrichten der Götter."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze: „Diana ging oft in den Wäldern spazieren.“ (saepe = oft)",
+      "text": "Diana saepe in ___ ambulabat.",
+      "answers": [
+        "silvis"
+      ],
+      "distractors": [
+        "silvas",
+        "silvarum"
+      ],
+      "explanation": "in + Ablativ (Wo?): in silvis. Das Imperfekt ambulabat zeigt: immer wieder."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Tempel und Planeten",
+      "text": "Für ihre Götter bauten die Römer Tempel:\n\nRomani deis templa aedificabant. – Die Römer bauten den Göttern Tempel. (aedificare = bauen, deis = Dativ Plural von deus)\n\nNoch heute tragen Planeten ihre Namen: Merkur, Venus, Mars, Jupiter, Neptun.",
+      "tip": "Planeten tragen die Namen römischer Götter."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "Die Planeten Mars und Venus tragen die Namen römischer Götter.",
+      "answer": true,
+      "explanation": "Mars war der Gott des Krieges, Venus die Göttin der Liebe."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Übersetze: „Romani deis templa aedificabant.“",
+      "answers": [
+        "Die Römer bauten den Göttern Tempel.",
+        "Die Römer bauten den Göttern Tempel",
+        "Die Römer bauten Tempel für die Götter.",
+        "Die Römer bauten Tempel für die Götter",
+        "Die Römer bauten den Göttern die Tempel.",
+        "Die Römer bauten den Göttern die Tempel"
+      ],
+      "explanation": "deis ist Dativ (Wem?), templa Akkusativ Plural (Was?)."
+    },
+    {
+      "id": "e9",
+      "type": "multi",
+      "prompt": "Welche Zuordnungen stimmen? Mehrere Antworten sind richtig.",
+      "options": [
+        "Neptunus – Gott des Meeres",
+        "Mars – Gott der Liebe",
+        "Vesta – Göttin des Herdfeuers",
+        "Diana – Göttin der Jagd",
+        "Mercurius – Gott des Krieges"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Mars war Gott des Krieges, Mercurius der Götterbote."
+    }
+  ]
+}

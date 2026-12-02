@@ -1,0 +1,316 @@
+{
+  "id": "polyphemus",
+  "title": "Odysseus und der Kyklop",
+  "intro": "Du liest die Sage von Odysseus und dem Riesen Polyphem und verstehst einen längeren Text Satz für Satz.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Teil 1: Die Höhle",
+      "text": "Odysseus (lateinisch Ulixes) war ein schlauer Held. Nach einem langen Krieg segelte er mit seinen Gefährten nach Hause.\n\nUlixes cum sociis ad insulam navigavit. In insula spelunca magna erat. Ulixes et socii speluncam intraverunt.\n\nsocius = Gefährte, insula = Insel, navigare = segeln, spelunca = Höhle",
+      "tip": "Ulixes = Odysseus, socii = die Gefährten."
+    },
+    {
+      "id": "e1",
+      "type": "input",
+      "prompt": "Übersetze: „Ulixes et socii speluncam intraverunt.“",
+      "answers": [
+        "Odysseus und die Gefährten betraten die Höhle.",
+        "Odysseus und die Gefährten betraten die Höhle",
+        "Odysseus und seine Gefährten betraten die Höhle.",
+        "Odysseus und seine Gefährten betraten die Höhle",
+        "Odysseus und die Gefährten haben die Höhle betreten.",
+        "Odysseus und die Gefährten haben die Höhle betreten",
+        "Odysseus und seine Gefährten haben die Höhle betreten.",
+        "Odysseus und seine Gefährten haben die Höhle betreten",
+        "Odysseus und die Gefährten gingen in die Höhle.",
+        "Odysseus und die Gefährten gingen in die Höhle",
+        "Odysseus und seine Gefährten gingen in die Höhle.",
+        "Odysseus und seine Gefährten gingen in die Höhle",
+        "Ulixes und die Gefährten betraten die Höhle.",
+        "Ulixes und die Gefährten betraten die Höhle",
+        "Ulysses und die Gefährten betraten die Höhle.",
+        "Ulysses und die Gefährten betraten die Höhle",
+        "Ulixes und seine Gefährten betraten die Höhle.",
+        "Ulixes und seine Gefährten betraten die Höhle",
+        "Ulysses und seine Gefährten betraten die Höhle.",
+        "Ulysses und seine Gefährten betraten die Höhle",
+        "Ulixes und die Gefährten haben die Höhle betreten.",
+        "Ulixes und die Gefährten haben die Höhle betreten",
+        "Ulysses und die Gefährten haben die Höhle betreten.",
+        "Ulysses und die Gefährten haben die Höhle betreten",
+        "Ulixes und seine Gefährten haben die Höhle betreten.",
+        "Ulixes und seine Gefährten haben die Höhle betreten",
+        "Ulysses und seine Gefährten haben die Höhle betreten.",
+        "Ulysses und seine Gefährten haben die Höhle betreten",
+        "Ulixes und die Gefährten gingen in die Höhle.",
+        "Ulixes und die Gefährten gingen in die Höhle",
+        "Ulysses und die Gefährten gingen in die Höhle.",
+        "Ulysses und die Gefährten gingen in die Höhle",
+        "Ulixes und seine Gefährten gingen in die Höhle.",
+        "Ulixes und seine Gefährten gingen in die Höhle",
+        "Ulysses und seine Gefährten gingen in die Höhle.",
+        "Ulysses und seine Gefährten gingen in die Höhle"
+      ],
+      "explanation": "intraverunt ist Perfekt, 3. Person Plural: sie betraten."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Wohin segelte Odysseus?",
+      "options": [
+        "zu einer Insel",
+        "nach Rom",
+        "in die Unterwelt"
+      ],
+      "answer": 0,
+      "explanation": "ad insulam navigavit – er segelte zu einer Insel."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "socius",
+          "right": "Gefährte"
+        },
+        {
+          "left": "insula",
+          "right": "Insel"
+        },
+        {
+          "left": "spelunca",
+          "right": "Höhle"
+        },
+        {
+          "left": "oculus",
+          "right": "Auge"
+        },
+        {
+          "left": "navigare",
+          "right": "segeln"
+        }
+      ],
+      "explanation": "oculus begegnet dir gleich in Teil 2."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Teil 2: Der Riese",
+      "text": "Subito Polyphemus venit. Polyphemus gigas magnus erat et unum oculum habebat. Polyphemus Graecos in spelunca tenebat. Socii timebant.\n\ngigas = Riese, unum oculum = nur ein Auge (oculus = Auge), Graeci = die Griechen, tenere = festhalten, timere = sich fürchten\n\nPolyphem war ein Kyklop: ein Riese mit nur einem Auge.",
+      "tip": "Polyphemus Graecos tenebat – Polyphem hielt die Griechen fest."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "In „Socii timebant.“ beschreibt das Imperfekt einen Zustand im Hintergrund.",
+      "answer": true,
+      "explanation": "timebant: Die Angst hielt an – der Film im Hintergrund."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze: „Polyphem hatte nur ein Auge.“",
+      "text": "Polyphemus unum oculum ___.",
+      "answers": [
+        "habebat"
+      ],
+      "distractors": [
+        "habebant",
+        "habebamus"
+      ],
+      "explanation": "Polyphemus ist einer: 3. Person Singular, habebat."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Wörter aus Teil 2 stehen im Akkusativ? Mehrere Antworten sind richtig.",
+      "options": [
+        "oculum",
+        "Graecos",
+        "spelunca",
+        "socii",
+        "Polyphemus"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "oculum (-um) und Graecos (-os) sind Akkusativ. in spelunca ist Ablativ."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Teil 3: Niemand",
+      "text": "Ulixes Polyphemo vinum dedit. Polyphemus rogavit: „Quis es?“ Ulixes respondit: „Nemo sum.“\n\nAls der Riese schlief, blendete Odysseus sein Auge. Polyphem rief: „Nemo me laedit!“ Die anderen Kyklopen dachten: Niemand tut ihm etwas – und halfen nicht. So entkamen die Griechen.\n\nvinum = Wein, respondit = antwortete, nemo = niemand, me = mich, laedit = verletzt",
+      "tip": "nemo = niemand."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Übersetze: „Ulixes Polyphemo vinum dedit.“",
+      "answers": [
+        "Odysseus gab Polyphem Wein.",
+        "Odysseus gab Polyphem Wein",
+        "Odysseus gab dem Polyphem Wein.",
+        "Odysseus gab dem Polyphem Wein",
+        "Odysseus gab Polyphem den Wein.",
+        "Odysseus gab Polyphem den Wein",
+        "Odysseus gab dem Polyphem den Wein.",
+        "Odysseus gab dem Polyphem den Wein",
+        "Odysseus hat Polyphem Wein gegeben.",
+        "Odysseus hat Polyphem Wein gegeben",
+        "Odysseus hat dem Polyphem Wein gegeben.",
+        "Odysseus hat dem Polyphem Wein gegeben",
+        "Ulixes gab Polyphem Wein.",
+        "Ulixes gab Polyphem Wein",
+        "Ulysses gab Polyphem Wein.",
+        "Ulysses gab Polyphem Wein",
+        "Ulixes gab dem Polyphem Wein.",
+        "Ulixes gab dem Polyphem Wein",
+        "Ulysses gab dem Polyphem Wein.",
+        "Ulysses gab dem Polyphem Wein",
+        "Ulixes gab Polyphem den Wein.",
+        "Ulixes gab Polyphem den Wein",
+        "Ulysses gab Polyphem den Wein.",
+        "Ulysses gab Polyphem den Wein",
+        "Ulixes gab dem Polyphem den Wein.",
+        "Ulixes gab dem Polyphem den Wein",
+        "Ulysses gab dem Polyphem den Wein.",
+        "Ulysses gab dem Polyphem den Wein",
+        "Ulixes hat Polyphem Wein gegeben.",
+        "Ulixes hat Polyphem Wein gegeben",
+        "Ulysses hat Polyphem Wein gegeben.",
+        "Ulysses hat Polyphem Wein gegeben",
+        "Ulixes hat dem Polyphem Wein gegeben.",
+        "Ulixes hat dem Polyphem Wein gegeben",
+        "Ulysses hat dem Polyphem Wein gegeben.",
+        "Ulysses hat dem Polyphem Wein gegeben",
+        "Odysseus gab Polyphemus Wein.",
+        "Odysseus gab Polyphemus Wein",
+        "Odysseus gab Polyphemos Wein.",
+        "Odysseus gab Polyphemos Wein",
+        "Odysseus gab dem Polyphemus Wein.",
+        "Odysseus gab dem Polyphemus Wein",
+        "Odysseus gab dem Polyphemos Wein.",
+        "Odysseus gab dem Polyphemos Wein",
+        "Odysseus gab Polyphemus den Wein.",
+        "Odysseus gab Polyphemus den Wein",
+        "Odysseus gab Polyphemos den Wein.",
+        "Odysseus gab Polyphemos den Wein",
+        "Odysseus gab dem Polyphemus den Wein.",
+        "Odysseus gab dem Polyphemus den Wein",
+        "Odysseus gab dem Polyphemos den Wein.",
+        "Odysseus gab dem Polyphemos den Wein",
+        "Odysseus hat Polyphemus Wein gegeben.",
+        "Odysseus hat Polyphemus Wein gegeben",
+        "Odysseus hat Polyphemos Wein gegeben.",
+        "Odysseus hat Polyphemos Wein gegeben",
+        "Odysseus hat dem Polyphemus Wein gegeben.",
+        "Odysseus hat dem Polyphemus Wein gegeben",
+        "Odysseus hat dem Polyphemos Wein gegeben.",
+        "Odysseus hat dem Polyphemos Wein gegeben",
+        "Ulixes gab Polyphemus Wein.",
+        "Ulixes gab Polyphemus Wein",
+        "Ulixes gab Polyphemos Wein.",
+        "Ulixes gab Polyphemos Wein",
+        "Ulysses gab Polyphemus Wein.",
+        "Ulysses gab Polyphemus Wein",
+        "Ulysses gab Polyphemos Wein.",
+        "Ulysses gab Polyphemos Wein",
+        "Ulixes gab dem Polyphemus Wein.",
+        "Ulixes gab dem Polyphemus Wein",
+        "Ulixes gab dem Polyphemos Wein.",
+        "Ulixes gab dem Polyphemos Wein",
+        "Ulysses gab dem Polyphemus Wein.",
+        "Ulysses gab dem Polyphemus Wein",
+        "Ulysses gab dem Polyphemos Wein.",
+        "Ulysses gab dem Polyphemos Wein",
+        "Ulixes gab Polyphemus den Wein.",
+        "Ulixes gab Polyphemus den Wein",
+        "Ulixes gab Polyphemos den Wein.",
+        "Ulixes gab Polyphemos den Wein",
+        "Ulysses gab Polyphemus den Wein.",
+        "Ulysses gab Polyphemus den Wein",
+        "Ulysses gab Polyphemos den Wein.",
+        "Ulysses gab Polyphemos den Wein",
+        "Ulixes gab dem Polyphemus den Wein.",
+        "Ulixes gab dem Polyphemus den Wein",
+        "Ulixes gab dem Polyphemos den Wein.",
+        "Ulixes gab dem Polyphemos den Wein",
+        "Ulysses gab dem Polyphemus den Wein.",
+        "Ulysses gab dem Polyphemus den Wein",
+        "Ulysses gab dem Polyphemos den Wein.",
+        "Ulysses gab dem Polyphemos den Wein",
+        "Ulixes hat Polyphemus Wein gegeben.",
+        "Ulixes hat Polyphemus Wein gegeben",
+        "Ulixes hat Polyphemos Wein gegeben.",
+        "Ulixes hat Polyphemos Wein gegeben",
+        "Ulysses hat Polyphemus Wein gegeben.",
+        "Ulysses hat Polyphemus Wein gegeben",
+        "Ulysses hat Polyphemos Wein gegeben.",
+        "Ulysses hat Polyphemos Wein gegeben",
+        "Ulixes hat dem Polyphemus Wein gegeben.",
+        "Ulixes hat dem Polyphemus Wein gegeben",
+        "Ulixes hat dem Polyphemos Wein gegeben.",
+        "Ulixes hat dem Polyphemos Wein gegeben",
+        "Ulysses hat dem Polyphemus Wein gegeben.",
+        "Ulysses hat dem Polyphemus Wein gegeben",
+        "Ulysses hat dem Polyphemos Wein gegeben.",
+        "Ulysses hat dem Polyphemos Wein gegeben"
+      ],
+      "explanation": "Polyphemo ist Dativ (Wem?), vinum Akkusativ (Was?), dedit Perfekt von dare."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Warum halfen die anderen Kyklopen nicht?",
+      "options": [
+        "Polyphem rief: „Niemand verletzt mich!“",
+        "Die Kyklopen schliefen alle.",
+        "Odysseus hatte sich versteckt."
+      ],
+      "answer": 0,
+      "explanation": "Odysseus nannte sich „Nemo“ (Niemand) – eine List."
+    },
+    {
+      "id": "e9",
+      "type": "match",
+      "prompt": "Bestimme die Formen aus dem Text.",
+      "pairs": [
+        {
+          "left": "dedit",
+          "right": "Perfekt von dare"
+        },
+        {
+          "left": "timebant",
+          "right": "Imperfekt, 3. Person Plural"
+        },
+        {
+          "left": "intraverunt",
+          "right": "Perfekt, 3. Person Plural"
+        },
+        {
+          "left": "habebat",
+          "right": "Imperfekt, 3. Person Singular"
+        }
+      ],
+      "explanation": "-ba- zeigt das Imperfekt, -v- oder Verdopplung (dedit) das Perfekt."
+    },
+    {
+      "id": "e10",
+      "type": "input",
+      "prompt": "Übersetze: „Nemo sum.“",
+      "answers": [
+        "Ich bin Niemand.",
+        "Ich bin Niemand"
+      ],
+      "explanation": "sum = ich bin, nemo = niemand. Odysseus gibt sich diesen Namen als List."
+    }
+  ]
+}
