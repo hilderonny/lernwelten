@@ -13,9 +13,9 @@
 }
 * { box-sizing: border-box; border-radius: 0 !important; }
 body { margin: 0; background: var(--bg); min-height: 100dvh; font-size: 1.25rem; line-height: 1.35; }
-h1, h2, h3, .brand { font-family: var(--font-head); font-weight: 400; line-height: 1.1; letter-spacing: .02em; }
+h1, h2, h3, .brand, .prompt, .feedback-title { font-family: var(--font-head); font-weight: 400; line-height: 1.1; letter-spacing: .02em; }
 h1, h2, h3 { margin: .6em 0 .4em; }
-h1 { font-size: 2.3rem; } h2 { font-size: 1.75rem; } h3 { font-size: 1.4rem; }
+h1 { font-size: 2.8rem; } h2 { font-size: 2.1rem; } h3 { font-size: 1.65rem; }
 a { color: inherit; text-decoration: none; }
 img.px-sprite, canvas { image-rendering: pixelated; image-rendering: crisp-edges; }
 .px-sprite { display: inline-block; vertical-align: middle; }
@@ -97,7 +97,7 @@ button:disabled { cursor: default; color: var(--muted); background: var(--c-4); 
 .hearts { display: flex; gap: 2px; }
 .heart-lost { animation: heart-lost .6s steps(3); }
 @keyframes heart-lost { 0% { transform: scale(1.4); } 50% { transform: translateY(-6px); } }
-.prompt { font-size: 1.25rem; font-weight: 700; }
+.prompt { font-size: 1.6rem; }
 .statement { font-size: 1.15rem; padding: .8rem; background: var(--c-4); box-shadow: var(--frame); margin: 1rem var(--px); }
 .hint { color: var(--muted); }
 .option { display: block; width: calc(100% - 2 * var(--px)); text-align: left; margin: .7rem var(--px); }
@@ -134,7 +134,7 @@ button:disabled { cursor: default; color: var(--muted); background: var(--c-4); 
 .feedback { margin: 1.25rem var(--px) 0; padding: 1rem; box-shadow: var(--frame); }
 .feedback.ok { background: var(--ok-bg); }
 .feedback.bad { background: var(--bad-bg); }
-.feedback-title { display: flex; align-items: center; gap: .5rem; font-size: 1.25rem; }
+.feedback-title { display: flex; align-items: center; gap: .5rem; font-size: 1.6rem; font-weight: 400; }
 .sparkles { display: inline-flex; gap: 4px; }
 .sparkles .px-sprite { animation: sparkle .5s steps(3) both; }
 .sparkles .px-sprite:nth-child(2) { animation-delay: .1s; } .sparkles .px-sprite:nth-child(3) { animation-delay: .2s; }
