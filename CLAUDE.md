@@ -40,5 +40,5 @@ For the current state or how something works, read **`docs/architecture.md` firs
 Features are planned in discussion and written to `plans/Mx-<name>.md` (template: `plans/README.md`). A fresh session implements a plan with "Setze `plans/Mx-….md` um" without further questions (the owner may phrase requests in German). At the end of a milestone: tests + validate + build green, docs and `README.md` updated, status below and "Progress" in `docs/architecture.md` updated.
 
 ## Status / milestones
-M1 Scaffold ✔ · M2 Content tooling ✔ · M2b Learn cards ✔ · M2c Worlds and areas ✔ · Start worlds ✔ (`python`, `latein`, `rom`, `html`, `ki`, `tierschutz`; 202 lessons, owner review pending for `ki` and `tierschutz`) · next: M3 pixel art (`plans/M3-pixel-map.md`) (see `docs/architecture.md` → Progress for the roadmap).
+M1 Scaffold ✔ · M2 Content tooling ✔ · M2b Learn cards ✔ · M2c Worlds and areas ✔ · Start worlds ✔ (`python`, `latein`, `rom`, `html`, `ki`, `tierschutz`; 202 lessons, all reviewed by the owner) · next: M3 pixel art (`plans/M3-pixel-map.md`) (see `docs/architecture.md` → Progress for the roadmap).
 Do not build: accounts/login, backend/cloud sync, payments/ads, push notifications, multiplayer, running real code in the browser (for now).
