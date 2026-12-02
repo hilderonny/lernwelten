@@ -1,0 +1,147 @@
+{
+  "id": "etruscans",
+  "title": "Die Etrusker",
+  "intro": "Du lernst die Etrusker kennen und was die Römer von ihnen übernahmen.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Nachbarn im Norden",
+      "text": "Nördlich von Rom, auf der anderen Seite des Tibers, lebten die Etrusker. Ihr Land hieß Etrurien. Heute heißt diese Gegend Toskana.\n\nIm 7. und 6. Jahrhundert v. Chr. hatten die Etrusker reiche Städte, zum Beispiel Tarquinia und Veji. Veji lag nicht einmal 20 Kilometer von Rom entfernt.",
+      "tip": "Die Etrusker lebten in Etrurien, nördlich von Rom – heute Toskana."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wo lebten die Etrusker?",
+      "options": [
+        "Nördlich von Rom, in der heutigen Toskana",
+        "Südlich von Rom, auf Sizilien",
+        "In Griechenland",
+        "In Ägypten"
+      ],
+      "answer": 0,
+      "explanation": "Der Tiber war ungefähr die Grenze: Auf der einen Seite lag Etrurien, auf der anderen Latium mit Rom."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Wie heißt die Gegend der Etrusker heute?",
+      "answers": [
+        "Toskana",
+        "die Toskana"
+      ],
+      "explanation": "Der Name Toskana erinnert noch an die Etrusker: Die Römer nannten sie auch Tusci."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Ein rätselhaftes Volk",
+      "text": "Die Etrusker schrieben mit Buchstaben, die sie von den Griechen übernommen hatten. Darum können wir ihre Inschriften vorlesen.\n\nVerstehen können wir aber nur einen Teil. Ihre Sprache ist weder mit Latein noch mit Griechisch verwandt. Das ist, als könntest du alle Buchstaben eines Textes vorlesen, ohne zu wissen, was er bedeutet.",
+      "tip": "Etruskisch kann man lesen, aber nur zum Teil verstehen."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Forscher verstehen die etruskische Sprache heute vollständig.",
+      "answer": false,
+      "explanation": "Falsch. Die Buchstaben kann man lesen. Viele Wörter sind aber bis heute unbekannt."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Was Rom von den Etruskern lernte",
+      "text": "Rom lernte viel von seinen Nachbarn. Die Etrusker lasen den Willen der Götter aus dem Flug der Vögel und aus den Eingeweiden von Opfertieren. Die Römer machten es ihnen nach.\n\nAuch das Rutenbündel mit Beil (fasces), ein Zeichen der Macht, kam von den Etruskern. Die Schrift kam wohl ebenfalls über sie nach Rom.",
+      "tip": "Von den Etruskern: Götterzeichen deuten, Rutenbündel (fasces), wohl auch die Schrift."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Was übernahmen die Römer von den Etruskern? Mehrere Antworten sind richtig.",
+      "options": [
+        "Das Rutenbündel als Zeichen der Macht",
+        "Das Deuten von Götterzeichen",
+        "Wohl auch die Schrift",
+        "Den Bau von Pyramiden",
+        "Die Sage vom Trojanischen Pferd"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Pyramiden bauten die Ägypter. Die Sage von Troja kam von den Griechen."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne jedem Begriff seine Bedeutung zu.",
+      "pairs": [
+        {
+          "left": "fasces",
+          "right": "Rutenbündel mit Beil"
+        },
+        {
+          "left": "Etrurien",
+          "right": "Land der Etrusker"
+        },
+        {
+          "left": "Veji",
+          "right": "etruskische Stadt nahe Rom"
+        },
+        {
+          "left": "Toskana",
+          "right": "heutiger Name der Gegend"
+        }
+      ],
+      "explanation": "Das Rutenbündel trugen später Diener vor den höchsten Beamten Roms her."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Etruskische Könige in Rom",
+      "text": "Nach der Überlieferung herrschten in Rom zuletzt Könige aus einer etruskischen Familie: die Tarquinier.\n\nIn dieser Zeit wurde aus den Dörfern eine Stadt. Das sumpfige Tal zwischen den Hügeln wurde trockengelegt. Dort entstand das Forum, der Marktplatz Roms. Funde zeigen: Im 7. und 6. Jahrhundert v. Chr. bekam Rom einen gepflasterten Platz und Tempel.",
+      "tip": "Im 7. und 6. Jh. v. Chr. wurde Rom – auch unter etruskischem Einfluss – zu einer Stadt."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze die Lücken.",
+      "text": "Die letzten Könige Roms stammten nach der Überlieferung aus der Familie der ___. Im Tal zwischen den Hügeln entstand das ___.",
+      "answers": [
+        "Tarquinier",
+        "Forum"
+      ],
+      "distractors": [
+        "Julier",
+        "Kolosseum",
+        "Palatin"
+      ],
+      "explanation": "Unter den Tarquiniern bekam Rom nach der Überlieferung seinen Marktplatz und große Tempel."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Warum musste das Tal für das Forum zuerst trockengelegt werden?",
+      "options": [
+        "Es war sumpfig.",
+        "Es lag zu hoch.",
+        "Es war voller Felsen.",
+        "Dort stand ein heiliger Wald."
+      ],
+      "answer": 0,
+      "explanation": "Zwischen den Hügeln sammelte sich Wasser. Erst ein Abwasserkanal machte das Tal nutzbar."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "Das Rutenbündel (fasces) war in Rom ein Zeichen der Macht.",
+      "answer": true,
+      "explanation": "Richtig. Die Ruten standen für Strafen, das Beil für die höchste Gewalt. Die Römer übernahmen das Zeichen von den Etruskern."
+    }
+  ]
+}

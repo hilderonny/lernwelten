@@ -1,0 +1,142 @@
+{
+  "id": "clothing",
+  "title": "Tunika und Toga",
+  "intro": "Du lernst, was Römer trugen und was die Kleidung über einen Menschen verriet.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Tunika",
+      "text": "Das wichtigste Kleidungsstück für alle war die Tunika: ein Hemd aus Wolle oder Leinen, meist mit Gürtel. Männer trugen sie etwa bis zum Knie.\n\nOb Bauer, Handwerker, Sklave oder Senator – eine Tunika trug jeder. Für die Arbeit war sie praktisch.",
+      "tip": "Die Tunika trug jeder: ein gegürtetes Hemd."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welches Kleidungsstück trugen fast alle Menschen in Rom?",
+      "options": [
+        "Die Tunika",
+        "Die Toga",
+        "Die Stola",
+        "Die Hose"
+      ],
+      "answer": 0,
+      "explanation": "Die Tunika war das Grundkleidungsstück. Hosen galten bei den Römern lange als Kleidung fremder Völker."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die Toga",
+      "text": "Die Toga war ein großes Tuch aus weißer Wolle, mehrere Meter lang. Man wickelte es kunstvoll über die Tunika. Allein anziehen war schwer.\n\nDie Toga durften nur männliche römische Bürger tragen. Fremde und Sklaven durften es nicht. Wie ein Vereinstrikot zeigte sie: Ich gehöre dazu. Man trug sie zu offiziellen Anlässen, etwa vor Gericht oder bei der Wahl.",
+      "tip": "Die Toga war das Kleid der männlichen römischen Bürger."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Auch Sklaven und Fremde durften in Rom eine Toga tragen.",
+      "answer": false,
+      "explanation": "Falsch. Die Toga war römischen Bürgern vorbehalten. Sie war ein Zeichen des Bürgerrechts."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Was stimmt über die Toga? Mehrere Antworten sind richtig.",
+      "options": [
+        "Sie war ein großes Wolltuch.",
+        "Nur römische Bürger durften sie tragen.",
+        "Man trug sie bei der Feldarbeit.",
+        "Man trug sie zu offiziellen Anlässen.",
+        "Sie war aus Leder."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Für die Arbeit war die Toga zu unpraktisch. Sie war ein Festkleid für Bürger."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Purpur zeigt den Rang",
+      "text": "Purpur war eine sehr teure Farbe, gewonnen aus Meeresschnecken. Ein Purpurstreifen zeigte darum Rang und Ansehen.\n\nHohe Beamte trugen eine Toga mit Purpursaum, ebenso freigeborene Jungen. Mit etwa 14 bis 16 Jahren bekam ein Junge die ganz weiße Männertoga. Senatoren trugen eine Tunika mit einem breiten Purpurstreifen.",
+      "tip": "Purpurstreifen = hoher Rang. Breiter Streifen auf der Tunika = Senator."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne jedem Kleidungsstück zu, wer es trug.",
+      "pairs": [
+        {
+          "left": "Toga mit Purpursaum",
+          "right": "hoher Beamter"
+        },
+        {
+          "left": "Tunika mit breitem Purpurstreifen",
+          "right": "Senator"
+        },
+        {
+          "left": "weiße Männertoga",
+          "right": "erwachsener Bürger"
+        },
+        {
+          "left": "einfache Tunika",
+          "right": "Handwerker bei der Arbeit"
+        }
+      ],
+      "explanation": "An der Kleidung sah man in Rom sofort, welchen Rang jemand hatte."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Aus welchen Tieren gewann man die teure Farbe Purpur?",
+      "answers": [
+        "Meeresschnecken",
+        "Schnecken",
+        "Purpurschnecken",
+        "Meeresschnecke"
+      ],
+      "explanation": "Für wenig Farbe brauchte man sehr viele Schnecken. Darum war Purpur so kostbar."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Stola und Palla",
+      "text": "Verheiratete Frauen trugen über der Tunika eine Stola: ein langes Kleid bis zu den Füßen. Sie zeigte, dass eine Frau eine geachtete Ehefrau, eine matrona, war.\n\nDraußen legten Frauen einen großen Umhang um, die Palla. Sie konnte auch über den Kopf gezogen werden. Reiche Frauen trugen feine, gefärbte Stoffe und Schmuck.",
+      "tip": "Stola = langes Kleid der Ehefrau. Palla = Umhang."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze die Lücken.",
+      "text": "Eine verheiratete Frau trug eine ___ und draußen einen Umhang, die ___.",
+      "answers": [
+        "Stola",
+        "Palla"
+      ],
+      "distractors": [
+        "Toga",
+        "Bulla",
+        "Tunika"
+      ],
+      "explanation": "Auch bei Frauen verriet die Kleidung den Stand: Die Stola trug nur die Ehefrau."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Was verriet die Kleidung eines Römers?",
+      "options": [
+        "Seinen Stand und Rang",
+        "Sein Lieblingsessen",
+        "Seinen Geburtstag",
+        "Seine Schuhgröße"
+      ],
+      "answer": 0,
+      "explanation": "Toga, Purpurstreifen und Stola zeigten auf einen Blick, wer jemand war."
+    }
+  ]
+}

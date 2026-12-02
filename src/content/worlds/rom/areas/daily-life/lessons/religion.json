@@ -1,0 +1,144 @@
+{
+  "id": "religion",
+  "title": "Götter und Feste",
+  "intro": "Du lernst, welche Götter die Römer verehrten und wie sie zu Hause und im Tempel opferten.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Viele Götter",
+      "text": "Die Römer glaubten an viele Götter. Jeder Gott war für einen Bereich zuständig.\n\nJupiter war der Göttervater und Herr des Himmels und des Donners. Juno war seine Frau und schützte Frauen und Ehe. Minerva war Göttin der Weisheit und des Handwerks. Mars war Gott des Krieges, Venus Göttin der Liebe, Neptun Gott des Meeres. Merkur schützte Händler und Reisende.",
+      "tip": "Jeder Gott hatte seinen Bereich: Jupiter Himmel, Mars Krieg, Neptun Meer …"
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne jedem Gott seinen Bereich zu.",
+      "pairs": [
+        {
+          "left": "Jupiter",
+          "right": "Himmel und Donner"
+        },
+        {
+          "left": "Mars",
+          "right": "Krieg"
+        },
+        {
+          "left": "Neptun",
+          "right": "Meer"
+        },
+        {
+          "left": "Venus",
+          "right": "Liebe"
+        },
+        {
+          "left": "Merkur",
+          "right": "Händler und Reisende"
+        }
+      ],
+      "explanation": "Viele Götter glichen griechischen Göttern: Jupiter entsprach Zeus, Neptun Poseidon."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Wer war der Göttervater der Römer?",
+      "options": [
+        "Jupiter",
+        "Mars",
+        "Merkur",
+        "Neptun"
+      ],
+      "answer": 0,
+      "explanation": "Jupiter war der höchste Gott. Sein größter Tempel stand auf dem Kapitol."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Götter im Haus",
+      "text": "Jede Familie hatte eigene Schutzgötter. Die Laren beschützten das Haus und alle, die darin wohnten. Die Penaten wachten über die Vorräte. Ihr Name kommt von penus, „Vorratskammer“.\n\nIm Haus stand ein kleiner Altar, das Lararium. Dort betete die Familie und brachte kleine Gaben: etwas Essen, Wein oder Weihrauch.",
+      "tip": "Laren schützen das Haus, Penaten die Vorräte. Altar: Lararium."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze die Lücken.",
+      "text": "Die ___ beschützten das Haus, die ___ wachten über die Vorräte.",
+      "answers": [
+        "Laren",
+        "Penaten"
+      ],
+      "distractors": [
+        "Musen",
+        "Konsuln",
+        "Senatoren"
+      ],
+      "explanation": "Laren und Penaten waren Götter der Familie, nicht des ganzen Staates."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Wie heißt der kleine Hausaltar für die Laren?",
+      "answers": [
+        "Lararium",
+        "das Lararium"
+      ],
+      "explanation": "Lararien hat man zum Beispiel in den Häusern von Pompeji gefunden."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Opfer im Tempel",
+      "text": "Ein Tempel war das Haus eines Gottes. Darin stand seine Statue. Die Feiern fanden draußen statt, am Altar vor dem Tempel.\n\nDie Römer opferten Kuchen, Wein, Früchte und auch Tiere. Ihre Haltung war: „Ich gebe, damit du gibst.“ Wie bei einem Tausch erhoffte man sich von den Göttern Schutz und Hilfe.",
+      "tip": "Opfer nach dem Grundsatz: „Ich gebe, damit du gibst.“"
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Die Römer feierten ihre Opfer meist im Inneren des Tempels.",
+      "answer": false,
+      "explanation": "Falsch. Der Tempel war das Haus des Gottes. Die Opfer fanden am Altar davor statt."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Was brachten Römer den Göttern als Opfer? Mehrere Antworten sind richtig.",
+      "options": [
+        "Wein",
+        "Tiere",
+        "Weihrauch",
+        "Geldscheine",
+        "Wachstafeln"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Wein, Tiere und Weihrauch waren übliche Opfergaben. Geldscheine gab es in Rom nicht – nur Münzen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Feste",
+      "text": "Viele Tage im Jahr waren Feste für die Götter. Das fröhlichste waren die Saturnalien im Dezember, zu Ehren des Gottes Saturn.\n\nDann ruhte die Arbeit, man schenkte sich Kerzen und kleine Figuren. Sklaven durften mit ihren Herren an einem Tisch feiern. Für ein paar Tage schien die Welt auf den Kopf gestellt.",
+      "tip": "Saturnalien im Dezember: Geschenke, Feiern, verkehrte Welt."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Was geschah bei den Saturnalien?",
+      "options": [
+        "Man schenkte sich etwas und feierte zusammen.",
+        "Alle mussten fasten.",
+        "Das Kolosseum wurde eröffnet.",
+        "Der Senat wählte einen König."
+      ],
+      "answer": 0,
+      "explanation": "Die Saturnalien waren ein beliebtes Fest im Dezember, mit Geschenken und Feiern."
+    }
+  ]
+}

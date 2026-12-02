@@ -1,0 +1,153 @@
+{
+  "id": "buildings",
+  "title": "Bauinschriften",
+  "intro": "Du lernst, Bauinschriften zu übersetzen und daraus Erbauer und Amt abzulesen.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Wer hat das gebaut?",
+      "text": "An großen Bauwerken stand, wer sie errichten ließ. Solche Bauinschriften waren Werbung: Jeder sollte sehen, wer der Stadt etwas geschenkt hatte.\n\nDas wichtigste Wort ist FECIT: „hat gemacht“, „hat gebaut“. Die Endung -t kennst du von vocat und ridet: Sie zeigt, dass eine Person gemeint ist – er oder sie.",
+      "tip": "FECIT = (er/sie) hat gemacht, hat gebaut."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was bedeutet FECIT auf einer Bauinschrift?",
+      "options": [
+        "hat gebaut",
+        "liegt begraben",
+        "lebte",
+        "ist Konsul"
+      ],
+      "answer": 0,
+      "explanation": "FECIT ist das Schlüsselwort jeder Bauinschrift: Es sagt, wer etwas gemacht hat."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Die Endung -t in FECIT zeigt, dass eine einzelne Person gemeint ist: er oder sie.",
+      "answer": true,
+      "explanation": "Richtig. Wie bei vocat und ridet steht -t für er, sie oder es. Bei mehreren Personen hieße es FECERVNT."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Das Pantheon",
+      "text": "Am Pantheon in Rom steht in großen Buchstaben:\n\nM·AGRIPPA·L·F·COS·TERTIVM·FECIT\n\nAufgelöst: Marcus Agrippa, Lucii filius, consul tertium fecit. Übersetzt: „Marcus Agrippa, Sohn des Lucius, hat (dies) als Konsul zum dritten Mal gebaut.“ F steht für filius, „Sohn“.",
+      "tip": "L F = Lucii filius = Sohn des Lucius. TERTIVM = zum dritten Mal."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Wer hat laut dieser Inschrift gebaut? Nenne den Namen.",
+      "answers": [
+        "Marcus Agrippa",
+        "Agrippa",
+        "M. Agrippa"
+      ],
+      "explanation": "M. = Marcus. Der Name steht gleich am Anfang, vor seinem Vater und seinem Amt.",
+      "code": "M·AGRIPPA·L·F·COS·TERTIVM·FECIT"
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne jedem Teil der Pantheon-Inschrift seine Bedeutung zu.",
+      "pairs": [
+        {
+          "left": "M",
+          "right": "Marcus"
+        },
+        {
+          "left": "L F",
+          "right": "Sohn des Lucius"
+        },
+        {
+          "left": "COS",
+          "right": "Konsul"
+        },
+        {
+          "left": "TERTIVM",
+          "right": "zum dritten Mal"
+        },
+        {
+          "left": "FECIT",
+          "right": "hat gebaut"
+        }
+      ],
+      "explanation": "Wer, wessen Sohn, welches Amt, was getan: So sind viele Bauinschriften aufgebaut."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Ein Mann auf -a",
+      "text": "Agrippa endet auf -a und ist trotzdem ein Mann. Wörter auf -a sind eben nur meist weiblich, nicht immer.\n\nAgrippa war Feldherr und Freund von Kaiser Augustus. Er ließ das erste Pantheon um 25 v. Chr. bauen. Kaiser Hadrian baute es etwa 150 Jahre später ganz neu – und ließ Agrippas Inschrift stehen.",
+      "tip": "Das heutige Pantheon baute Hadrian; die Inschrift nennt Agrippa."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Das heutige Pantheon ließ Kaiser Hadrian bauen, obwohl dort Agrippas Name steht.",
+      "answer": true,
+      "explanation": "Richtig. Hadrian ehrte so den ersten Erbauer. Eine Inschrift verrät also nicht immer, wer den heutigen Bau errichtet hat."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze die Lücken.",
+      "text": "L F steht für Lucii ___, „Sohn des Lucius“. COS TERTIVM heißt: zum ___ Mal Konsul.",
+      "answers": [
+        "filius",
+        "dritten"
+      ],
+      "distractors": [
+        "filia",
+        "zweiten",
+        "servus"
+      ],
+      "explanation": "Filius heißt Sohn, filia Tochter. Tertium heißt „zum dritten Mal“."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Der Titusbogen",
+      "text": "Auch der Senat und das Volk konnten bauen lassen. Am Titusbogen am Forum in Rom steht oben:\n\nSENATVS·POPVLVSQVE·ROMANVS\n\nDer Bogen ehrt Kaiser Titus. Gestiftet haben ihn der Senat und das Volk von Rom – das steht gleich am Anfang der Inschrift.",
+      "tip": "Am Titusbogen steht SPQR ausgeschrieben: Senat und Volk sind die Stifter."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Wer hat laut Inschrift den Titusbogen gestiftet?",
+      "options": [
+        "Der Senat und das Volk von Rom",
+        "Marcus Agrippa",
+        "Kaiser Hadrian",
+        "Die Etrusker"
+      ],
+      "answer": 0,
+      "explanation": "SENATVS POPVLVSQVE ROMANVS – der Senat und das Volk von Rom. Geehrt wird Kaiser Titus."
+    },
+    {
+      "id": "e8",
+      "type": "multi",
+      "prompt": "Was kannst du aus einer Bauinschrift wie am Pantheon ablesen? Mehrere Antworten sind richtig.",
+      "options": [
+        "Wer gebaut hat",
+        "Welches Amt er hatte",
+        "Wessen Sohn er war",
+        "Wie viel der Bau gekostet hat",
+        "Wie lange die Arbeiter schliefen"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Name, Vater und Amt nennen viele Bauinschriften. Kosten stehen dort nur selten."
+    }
+  ]
+}

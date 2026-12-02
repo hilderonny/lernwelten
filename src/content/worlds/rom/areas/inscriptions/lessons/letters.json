@@ -1,0 +1,141 @@
+{
+  "id": "letters",
+  "title": "Römische Buchstaben",
+  "intro": "Du lernst, Wörter in römischer Schreibweise zu lesen.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Nur Großbuchstaben",
+      "text": "Auf Steinen schrieben die Römer nur Großbuchstaben. Kleinbuchstaben wie heute gab es noch nicht.\n\nDie Buchstaben wurden mit Hammer und Meißel in den Stein gehauen. Darum sind sie gerade und kantig. Viele Inschriften kann man bis heute lesen.",
+      "tip": "Römische Inschriften bestehen nur aus Großbuchstaben."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Auf römischen Inschriften findet man Klein- und Großbuchstaben gemischt.",
+      "answer": false,
+      "explanation": "Falsch. Auf Steinen stehen nur Großbuchstaben. Kleinbuchstaben entwickelten sich erst viel später."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "V für U, I für J",
+      "text": "Das lateinische Alphabet hatte kein U und kein J. Für U schrieb man V, für J schrieb man I.\n\nAus IVLIVS wird also Iulius – bei uns Julius. SERVVS liest du als servus. Das V kann also ein U oder ein V sein, je nachdem, was im Wort passt.",
+      "tip": "V steht für U oder V, I steht für I oder J."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Wie liest man IVLIVS?",
+      "options": [
+        "Iulius",
+        "Ivlivs",
+        "Iulvus",
+        "Ilius"
+      ],
+      "answer": 0,
+      "explanation": "Beide V sind hier ein U: I-V-L-I-V-S wird zu Iulius, bei uns Julius."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Schreib AMICVS in heutiger Schreibweise.",
+      "answers": [
+        "amicus"
+      ],
+      "explanation": "Das V steht für U. Amicus heißt „Freund“."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Lies die Wörter und ordne ihnen die deutsche Bedeutung zu.",
+      "pairs": [
+        {
+          "left": "SERVVS",
+          "right": "Sklave"
+        },
+        {
+          "left": "DOMINVS",
+          "right": "Herr"
+        },
+        {
+          "left": "PVELLA",
+          "right": "Mädchen"
+        },
+        {
+          "left": "AMICVS",
+          "right": "Freund"
+        }
+      ],
+      "explanation": "Liest du V als U, erkennst du bekannte Wörter: servus, dominus, puella, amicus."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Punkte zwischen den Wörtern",
+      "text": "Auf vielen Inschriften steht zwischen den Wörtern ein Punkt in halber Höhe. Leerzeichen wie heute gab es nicht. Der Punkt ist also wie die Leertaste auf deiner Tastatur.\n\nSo steht dort zum Beispiel: QVINTVS·AMICVS·EST. Das ist „Quintus amicus est“.",
+      "tip": "Ein Punkt in halber Höhe trennt die Wörter."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze die Lücken.",
+      "text": "Auf Inschriften steht für U der Buchstabe ___. Zwischen den Wörtern steht oft ein ___.",
+      "answers": [
+        "V",
+        "Punkt"
+      ],
+      "distractors": [
+        "W",
+        "Komma",
+        "J"
+      ],
+      "explanation": "Ein U oder W kannten die Römer nicht. Statt Leerzeichen setzten sie Punkte."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Übersetze diese Zeile ins Deutsche.",
+      "answers": [
+        "Quintus ist ein Freund",
+        "Quintus ist Freund",
+        "Quintus ist der Freund",
+        "Quintus ist ein Freund."
+      ],
+      "explanation": "Erst an den Punkten trennen, dann V als U lesen: Quintus amicus est = „Quintus ist ein Freund“.",
+      "code": "QVINTVS·AMICVS·EST"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Warum heute anders?",
+      "text": "Erst viele Jahrhunderte nach den Römern begann man, U von V und J von I zu unterscheiden. Darum schreiben wir heute Julius, die Römer aber IVLIVS.\n\nWenn du eine Inschrift liest, musst du also immer überlegen: Ist das V ein U? Ist das I ein J?",
+      "tip": "IVLIVS = Iulius = Julius: Die Römer hatten noch kein U und kein J."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "Die Römer schrieben IVLIVS, weil sie den Buchstaben U noch nicht hatten.",
+      "answer": true,
+      "explanation": "Richtig. U und J kamen erst viel später als eigene Buchstaben dazu."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Wie schrieben die Römer den Namen Julia auf einem Stein?",
+      "options": [
+        "IVLIA",
+        "JULIA",
+        "IULIA",
+        "JVLIA"
+      ],
+      "answer": 0,
+      "explanation": "Kein J und kein U: Aus Julia wird IVLIA."
+    }
+  ]
+}

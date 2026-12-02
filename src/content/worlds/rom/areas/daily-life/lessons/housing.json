@@ -1,0 +1,144 @@
+{
+  "id": "housing",
+  "title": "Domus und Insula",
+  "intro": "Du lernst, wie reiche und arme Menschen in der Stadt Rom wohnten.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Das Stadthaus der Reichen",
+      "text": "Reiche Familien wohnten in einer Domus, einem Stadthaus. Zur Straße hin hatte es kaum Fenster. Vorne lagen oft kleine Läden, die vermietet wurden.\n\nDas Leben spielte sich innen ab. Die Räume lagen um zwei offene Höfe herum: vorne das Atrium, hinten ein Garten mit Säulen.",
+      "tip": "Domus = Stadthaus reicher Familien, nach innen gebaut."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wer wohnte in einer Domus?",
+      "options": [
+        "Reiche Familien",
+        "Fast alle Menschen in Rom",
+        "Nur Soldaten",
+        "Nur Händler aus Griechenland"
+      ],
+      "answer": 0,
+      "explanation": "Eine Domus war teuer. Nur wenige Familien in Rom konnten sich eine leisten."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Eine Domus hatte zur Straße hin viele große Fenster.",
+      "answer": false,
+      "explanation": "Falsch. Zur lauten Straße hin war die Domus fast geschlossen. Licht kam über die Höfe herein."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Räume einer Domus",
+      "text": "Durch den Eingang kam man ins Atrium, die Eingangshalle. Im Dach war eine Öffnung. Darunter fing ein Becken, das Impluvium, das Regenwasser auf – wie eine Regentonne im Boden.\n\nWeitere Räume: das Tablinum (Arbeitszimmer des Hausherrn), das Triclinium (Speisezimmer), die Cubicula (Schlafzimmer), die Culina (Küche) und das Peristyl (Garten mit Säulengang).",
+      "tip": "Atrium mit Impluvium, Tablinum, Triclinium, Cubiculum, Culina, Peristyl."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jedem Raum der Domus seine Aufgabe zu.",
+      "pairs": [
+        {
+          "left": "Atrium",
+          "right": "Eingangshalle"
+        },
+        {
+          "left": "Triclinium",
+          "right": "Speisezimmer"
+        },
+        {
+          "left": "Cubiculum",
+          "right": "Schlafzimmer"
+        },
+        {
+          "left": "Peristyl",
+          "right": "Garten mit Säulengang"
+        },
+        {
+          "left": "Culina",
+          "right": "Küche"
+        }
+      ],
+      "explanation": "Viele Raumnamen kommen aus dem Lateinischen. Im Atrium empfing man Gäste, im Garten erholte man sich."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Wie heißt das Becken im Atrium, das Regenwasser auffängt?",
+      "answers": [
+        "Impluvium",
+        "das Impluvium"
+      ],
+      "explanation": "Durch die Dachöffnung regnete es ins Impluvium. Das Wasser wurde oft in einer Zisterne gesammelt."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Das Mietshaus der vielen",
+      "text": "Die meisten Menschen in Rom wohnten zur Miete in einer Insula. Das war ein Mietshaus mit mehreren Stockwerken – wie ein Wohnblock heute.\n\nUnten lagen Läden und Werkstätten. Oben wohnten Familien oft in einem oder zwei Zimmern. Wasser holte man am Brunnen auf der Straße. Eine eigene Küche hatten viele nicht.",
+      "tip": "Insula = Mietshaus mit mehreren Stockwerken für viele Familien."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze die Lücken.",
+      "text": "Die meisten Menschen in Rom wohnten in einer ___. Reiche Familien wohnten in einer ___.",
+      "answers": [
+        "Insula",
+        "Domus"
+      ],
+      "distractors": [
+        "Villa",
+        "Therme",
+        "Arena"
+      ],
+      "explanation": "Insula heißt eigentlich „Insel“: ein Häuserblock, um den herum Straßen laufen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Oben wohnen war gefährlich",
+      "text": "In einer Insula waren die oberen Stockwerke am billigsten. Dort war es eng, und es gab oft kein Wasser.\n\nGefährlich war es auch: Viele Insulae waren schlecht gebaut und stürzten manchmal ein. Gekocht und gewärmt wurde mit offenem Feuer. Brach ein Brand aus, kam man von oben schwer hinaus.",
+      "tip": "In der Insula waren die oberen Stockwerke billig, eng und gefährlich."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Aussagen über die Insula stimmen? Mehrere Antworten sind richtig.",
+      "options": [
+        "Oben wohnte man am billigsten.",
+        "Im Erdgeschoss lagen oft Läden.",
+        "Jede Wohnung hatte fließendes Wasser.",
+        "Brände und Einstürze waren eine Gefahr.",
+        "Sie hatte immer einen Garten mit Säulen."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Fließendes Wasser und Gärten gab es in der Domus der Reichen, nicht in den Mietwohnungen."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Was ist der wichtigste Unterschied zwischen Domus und Insula?",
+      "options": [
+        "Die Domus gehörte einer reichen Familie, in der Insula wohnten viele Mieter.",
+        "Die Domus stand auf dem Land, die Insula am Meer.",
+        "Die Domus war aus Holz, die Insula aus Gold.",
+        "In der Domus wohnten nur Sklaven."
+      ],
+      "answer": 0,
+      "explanation": "Domus und Insula zeigen, wie groß der Unterschied zwischen Arm und Reich in Rom war."
+    }
+  ]
+}

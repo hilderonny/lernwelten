@@ -1,0 +1,160 @@
+{
+  "id": "numerals",
+  "title": "Römische Zahlen",
+  "intro": "Du lernst, römische Zahlen zu lesen und Jahreszahlen umzuwandeln.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Sieben Zeichen",
+      "text": "Die Römer schrieben Zahlen mit Buchstaben. Sieben Zeichen reichen:\n\nI = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000.\n\nMerkhilfe: C wie centum (100, daher „Zentimeter“), M wie mille (1000, daher „Millimeter“).",
+      "tip": "I 1 · V 5 · X 10 · L 50 · C 100 · D 500 · M 1000"
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne jedem Zeichen seinen Wert zu.",
+      "pairs": [
+        {
+          "left": "I",
+          "right": "1"
+        },
+        {
+          "left": "V",
+          "right": "5"
+        },
+        {
+          "left": "X",
+          "right": "10"
+        },
+        {
+          "left": "L",
+          "right": "50"
+        },
+        {
+          "left": "C",
+          "right": "100"
+        }
+      ],
+      "explanation": "Diese Zeichen brauchst du ständig. Dazu kommen noch D = 500 und M = 1000."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welchen Wert hat M?",
+      "options": [
+        "1000",
+        "500",
+        "100",
+        "50"
+      ],
+      "answer": 0,
+      "explanation": "M steht für mille, tausend. Ein Millimeter ist der tausendste Teil eines Meters."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Zusammenzählen",
+      "text": "Stehen die Zeichen von groß nach klein, zählst du alle zusammen – wie beim Bezahlen mit Scheinen und Münzen.\n\nXVI = 10 + 5 + 1 = 16\nLXX = 50 + 10 + 10 = 70\nMDC = 1000 + 500 + 100 = 1600",
+      "tip": "Groß vor klein: zusammenzählen."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Welche Zahl ist XXVI? Schreib sie mit Ziffern.",
+      "answers": [
+        "26"
+      ],
+      "explanation": "X + X + V + I = 10 + 10 + 5 + 1 = 26."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "LX bedeutet 60.",
+      "answer": true,
+      "explanation": "Richtig. L = 50, X = 10. Groß vor klein, also zusammenzählen: 60."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Abziehen",
+      "text": "Steht ein kleines Zeichen vor einem größeren, ziehst du es ab:\n\nIV = 5 − 1 = 4\nIX = 10 − 1 = 9\nXL = 50 − 10 = 40\nXC = 100 − 10 = 90\nCD = 400, CM = 900\n\nAuf alten Steinen steht für 4 manchmal auch IIII.",
+      "tip": "Klein vor groß: abziehen."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Welche Zahl ist XC?",
+      "options": [
+        "90",
+        "110",
+        "80",
+        "190"
+      ],
+      "answer": 0,
+      "explanation": "X steht vor C, also wird abgezogen: 100 − 10 = 90."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze die Lücken.",
+      "text": "IX bedeutet 10 minus 1, also ___. XL bedeutet 50 minus 10, also ___.",
+      "answers": [
+        "9",
+        "40"
+      ],
+      "distractors": [
+        "11",
+        "60",
+        "14"
+      ],
+      "explanation": "Klein vor groß heißt abziehen. Groß vor klein hieße zusammenzählen: XI = 11, LX = 60."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Jahreszahlen",
+      "text": "Große Zahlen zerlegst du in Tausender, Hunderter, Zehner und Einer. Jeden Teil schreibst du einzeln:\n\n1987 = 1000 + 900 + 80 + 7 = M CM LXXX VII = MCMLXXXVII\n2026 = 2000 + 20 + 6 = MM XX VI = MMXXVI",
+      "tip": "Zahl zerlegen, Teile einzeln schreiben, aneinanderhängen."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Schreib das Jahr 2024 in römischen Zahlen.",
+      "answers": [
+        "MMXXIV"
+      ],
+      "explanation": "2000 = MM, 20 = XX, 4 = IV. Zusammen: MMXXIV."
+    },
+    {
+      "id": "e8",
+      "type": "order",
+      "prompt": "Ordne die Zahlen von klein nach groß.",
+      "items": [
+        "IX",
+        "XIV",
+        "XL",
+        "LX",
+        "XC"
+      ],
+      "explanation": "IX = 9, XIV = 14, XL = 40, LX = 60, XC = 90."
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": "Welche römische Zahl ist 1999?",
+      "options": [
+        "MCMXCIX",
+        "MIM",
+        "MCMIC",
+        "MXMIX"
+      ],
+      "answer": 0,
+      "explanation": "1000 = M, 900 = CM, 90 = XC, 9 = IX. Abziehen darf man nur mit dem nächstkleineren Zehner, Hunderter oder Einer – darum nicht MIM."
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "romulus-legend",
+  "title": "Romulus und Remus",
+  "intro": "Du lernst die Gründungssage Roms kennen und warum 753 v. Chr. ein Datum aus der Sage ist.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Was ist eine Sage?",
+      "text": "Eine Sage ist eine alte Geschichte, die lange mündlich weitererzählt wurde. Wie bei Stiller Post verändert sie sich dabei: Etwas kommt dazu, etwas fällt weg.\n\nSagen enthalten oft Götter und Wunder. Sie zeigen, wie sich Menschen ihre Vergangenheit vorstellten – nicht unbedingt, wie sie wirklich war.",
+      "tip": "Eine Sage ist eine weitererzählte Geschichte – kein Beweis dafür, was wirklich geschah."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Eine Sage erzählt immer genau, was wirklich passiert ist.",
+      "answer": false,
+      "explanation": "Falsch. Sagen wurden oft verändert und enthalten Wunder. Sie können einen wahren Kern haben, beweisen ihn aber nicht."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die Zwillinge und die Wölfin",
+      "text": "Die Sage erzählt: Die Zwillinge Romulus und Remus waren Söhne von Rhea Silvia und dem Kriegsgott Mars. König Amulius fürchtete die Kinder. Er ließ sie in einem Korb auf dem Tiber aussetzen.\n\nDer Korb strandete am Ufer. Eine Wölfin fand die Babys und säugte sie. Später nahm sie der Hirte Faustulus mit nach Hause und zog sie auf.",
+      "tip": "In der Sage rettet eine Wölfin die ausgesetzten Zwillinge."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welches Tier rettet in der Sage die Zwillinge?",
+      "options": [
+        "Eine Wölfin",
+        "Eine Bärin",
+        "Eine Löwin",
+        "Eine Ziege"
+      ],
+      "answer": 0,
+      "explanation": "Die Wölfin wurde zum Wahrzeichen Roms. Man sieht sie bis heute auf Bildern und Statuen."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne die Figuren der Sage ihrer Rolle zu.",
+      "pairs": [
+        {
+          "left": "Mars",
+          "right": "Gott und Vater der Zwillinge"
+        },
+        {
+          "left": "Rhea Silvia",
+          "right": "Mutter der Zwillinge"
+        },
+        {
+          "left": "Amulius",
+          "right": "König, der sie aussetzen ließ"
+        },
+        {
+          "left": "Faustulus",
+          "right": "Hirte, der sie aufzog"
+        }
+      ],
+      "explanation": "Dass ein Gott der Vater ist, ist typisch für eine Sage: Die Römer wünschten sich eine göttliche Herkunft."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Streit um die neue Stadt",
+      "text": "Als junge Männer wollten die Brüder eine Stadt gründen. Doch wer sollte König werden? Sie beobachteten Vögel als Zeichen der Götter. Romulus sah mehr Vögel.\n\nDie Brüder gerieten in Streit, und Romulus tötete Remus. Die neue Stadt wurde nach ihm benannt: Roma.",
+      "tip": "Nach der Sage ist Rom nach Romulus benannt, seinem ersten König."
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "prompt": "Bringe die Ereignisse der Sage in die richtige Reihenfolge.",
+      "items": [
+        "Die Zwillinge werden auf dem Tiber ausgesetzt.",
+        "Eine Wölfin säugt die Zwillinge.",
+        "Der Hirte Faustulus zieht sie auf.",
+        "Die Brüder streiten um die neue Stadt.",
+        "Romulus wird erster König von Rom."
+      ],
+      "explanation": "So erzählt die Sage den Weg von der Rettung bis zur Gründung der Stadt."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Nach wem ist Rom laut der Sage benannt?",
+      "answers": [
+        "Romulus"
+      ],
+      "explanation": "Romulus – Roma: Der Name der Stadt soll vom ersten König kommen. Forscher halten es eher für umgekehrt: Der Name Romulus wurde wohl nach der Stadt gebildet."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "753 v. Chr. – ein Datum aus der Sage",
+      "text": "Ein Merkspruch lautet: „Sieben-fünf-drei – Rom schlüpft aus dem Ei.“\n\nDieses Gründungsjahr hat aber damals niemand aufgeschrieben. Römische Gelehrte haben es erst rund 700 Jahre später ausgerechnet – mit Hilfe der Sagen. Es ist also ein überliefertes Datum, kein bewiesenes.",
+      "tip": "753 v. Chr. ist das Gründungsjahr aus der Sage, erst viel später berechnet."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze die Lücke.",
+      "text": "Nach der Sage wurde Rom im Jahr ___ v. Chr. gegründet.",
+      "answers": [
+        "753"
+      ],
+      "distractors": [
+        "509",
+        "44",
+        "1000"
+      ],
+      "explanation": "753 v. Chr. ist das überlieferte Gründungsjahr. Römer zählten ihre Jahre später oft „seit Gründung der Stadt“."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Warum ist 753 v. Chr. kein sicheres Datum? Mehrere Antworten sind richtig.",
+      "options": [
+        "Es wurde erst Jahrhunderte später berechnet.",
+        "Die Berechnung stützt sich auf Sagen.",
+        "Man fand eine Gründungsurkunde mit diesem Jahr.",
+        "Damals schrieb niemand das Datum auf.",
+        "Die Wölfin hat es überliefert."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Ein Datum, das spät aus Sagen errechnet wurde, ist kein Beweis. Eine Urkunde von damals gibt es nicht."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Welcher Teil der Erzählung zeigt typisch, dass sie eine Sage ist?",
+      "options": [
+        "Ein Gott ist der Vater der Zwillinge.",
+        "Rom liegt am Tiber.",
+        "In Italien lebten Wölfe.",
+        "Rom liegt auf Hügeln."
+      ],
+      "answer": 0,
+      "explanation": "Götter und Wunder sind typisch für Sagen. Die anderen Aussagen kann man an der Landschaft und an Funden prüfen."
+    }
+  ]
+}

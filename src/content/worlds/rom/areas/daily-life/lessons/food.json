@@ -1,0 +1,139 @@
+{
+  "id": "food",
+  "title": "Essen und Trinken",
+  "intro": "Du lernst, was Arme und Reiche in Rom aßen und wie ein Gastmahl ablief.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Brei und Brot",
+      "text": "Das wichtigste Essen der meisten Römer war Getreide. Daraus kochte man einen dicken Brei, puls genannt, oder backte Brot.\n\nDazu gab es Linsen, Bohnen, Kichererbsen, Gemüse, Oliven und Käse. Fleisch war teuer und kam bei armen Leuten selten auf den Tisch. Kartoffeln und Tomaten kannten die Römer nicht: Sie stammen aus Amerika.",
+      "tip": "Grundnahrung: Getreidebrei (puls) und Brot, dazu Hülsenfrüchte und Gemüse."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was war das wichtigste Nahrungsmittel der meisten Römer?",
+      "options": [
+        "Getreide als Brei oder Brot",
+        "Fleisch vom Rind",
+        "Kartoffeln",
+        "Fisch aus dem Tiber"
+      ],
+      "answer": 0,
+      "explanation": "Getreide war billig und machte satt. Fleisch konnten sich viele nur selten leisten."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Die Römer aßen schon Kartoffeln und Tomaten.",
+      "answer": false,
+      "explanation": "Falsch. Kartoffeln und Tomaten kamen erst nach 1492 aus Amerika nach Europa. Die Römer kannten sie nicht."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Essen für Arme",
+      "text": "In vielen Mietwohnungen gab es keine Küche. Offenes Feuer war dort gefährlich. Darum kauften viele Menschen warmes Essen an Garküchen an der Straße – wie an einem Imbiss heute.\n\nIn der Stadt Rom bekamen ärmere Bürger außerdem Getreide vom Staat, später sogar kostenlos.",
+      "tip": "Arme kauften warmes Essen an Garküchen und bekamen Getreide vom Staat."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Wie versorgten sich arme Menschen in Rom? Mehrere Antworten sind richtig.",
+      "options": [
+        "Sie kauften warmes Essen an Garküchen.",
+        "Sie bekamen Getreide vom Staat.",
+        "Sie ließen sich von eigenen Köchen bedienen.",
+        "Sie aßen Brei und Hülsenfrüchte.",
+        "Sie aßen jeden Tag Braten."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Eigene Köche und täglicher Braten waren etwas für Reiche."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Garum – die Lieblingssoße",
+      "text": "Fast überall kam Garum ins Essen. Das war eine salzige Soße aus Fisch. Man legte Fisch mit viel Salz in die Sonne und ließ ihn wochenlang reifen. Die Flüssigkeit war das Garum.\n\nDie Römer würzten damit, wie wir heute mit Ketchup oder Sojasoße. Zucker kannten sie kaum. Zum Süßen nahmen sie Honig.",
+      "tip": "Garum = salzige Fischsoße, das wichtigste Würzmittel."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Wie heißt die salzige Fischsoße der Römer?",
+      "answers": [
+        "Garum"
+      ],
+      "explanation": "Garum wurde in großen Mengen hergestellt und in Amphoren durch das ganze Reich gehandelt."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze die Lücken.",
+      "text": "Die Römer würzten mit ___ aus Fisch und süßten mit ___.",
+      "answers": [
+        "Garum",
+        "Honig"
+      ],
+      "distractors": [
+        "Zucker",
+        "Ketchup",
+        "Pfeffer"
+      ],
+      "explanation": "Zucker aus Zuckerrohr war in Rom fast unbekannt. Honig war das Süßungsmittel."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Das Gastmahl der Reichen",
+      "text": "Reiche Römer luden am späten Nachmittag zur cena ein, dem Gastmahl. Im Speisezimmer, dem Triclinium, standen drei Liegen um einen Tisch. Die Gäste lagen auf der linken Seite und aßen mit der rechten Hand.\n\nGegessen wurde mit den Fingern, Löffeln und Messern. Gabeln gab es nicht. Sklaven trugen viele Gänge auf, auch ausgefallene Speisen wie gefüllte Siebenschläfer.",
+      "tip": "Gastmahl (cena): im Liegen, im Triclinium, mit vielen Gängen."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "cena",
+          "right": "Gastmahl am Nachmittag"
+        },
+        {
+          "left": "Triclinium",
+          "right": "Speisezimmer mit drei Liegen"
+        },
+        {
+          "left": "puls",
+          "right": "Getreidebrei"
+        },
+        {
+          "left": "Garküche",
+          "right": "Imbiss an der Straße"
+        }
+      ],
+      "explanation": "Triclinium heißt wörtlich „drei Liegen“."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Wie aßen reiche Römer beim Gastmahl?",
+      "options": [
+        "Liegend, auf die linke Seite gestützt",
+        "Stehend an hohen Tischen",
+        "Sitzend auf Stühlen mit Gabel",
+        "Kniend auf dem Boden"
+      ],
+      "answer": 0,
+      "explanation": "Liegen beim Essen war ein Zeichen von Reichtum und Muße."
+    }
+  ]
+}

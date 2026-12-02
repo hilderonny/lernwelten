@@ -1,0 +1,151 @@
+{
+  "id": "tombstones",
+  "title": "Grabsteine lesen",
+  "intro": "Du lernst, die Formeln auf römischen Grabsteinen aufzulösen und Name und Alter abzulesen.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Gräber an der Straße",
+      "text": "Die Römer durften ihre Toten nicht in der Stadt begraben. Darum lagen die Gräber außerhalb, meist entlang der großen Straßen.\n\nViele Grabsteine sind erhalten. Sie verraten Namen, Alter und manchmal den Beruf – auch von einfachen Leuten, Frauen, Kindern und Freigelassenen.",
+      "tip": "Gräber lagen außerhalb der Stadt, an den Straßen."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Die Römer begruben ihre Toten meistens mitten in der Stadt.",
+      "answer": false,
+      "explanation": "Falsch. Gräber lagen vor der Stadt, an den Straßen. Wer in die Stadt kam, ging an ihnen vorbei."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "D M",
+      "text": "Viele Grabsteine beginnen mit D M. Das heißt Dis Manibus: „den Totengeistern“. Die Manen waren nach römischem Glauben die Geister der Verstorbenen. Der Stein war ihnen geweiht.\n\nVorsicht: D und M sind hier keine Zahlen.",
+      "tip": "D M = Dis Manibus = den Totengeistern (geweiht)."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Was bedeutet D M am Anfang eines Grabsteins?",
+      "options": [
+        "Den Totengeistern (geweiht)",
+        "Der Senat und das Volk",
+        "500 und 1000",
+        "Marcus der Dichter"
+      ],
+      "answer": 0,
+      "explanation": "D M ist eine feste Formel. Am Anfang eines Grabsteins sind die Buchstaben keine Zahlen."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Löse D M lateinisch auf.",
+      "answers": [
+        "Dis Manibus"
+      ],
+      "explanation": "Dis Manibus: „den Totengeistern“. Die Formel steht auf Tausenden römischer Grabsteine."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Name und Alter",
+      "text": "Nach D M folgt der Name des oder der Toten. Dann steht da, wie alt der Mensch wurde:\n\nVIXIT ANNOS XXV = „lebte 25 Jahre“.\n\nOft ist das abgekürzt: VIX ANN. Die Zahl liest du mit den römischen Zahlen.",
+      "tip": "VIXIT ANNOS (VIX ANN) = lebte … Jahre."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze die Lücke.",
+      "text": "VIXIT ANNOS XXV heißt: Er lebte ___ Jahre.",
+      "answers": [
+        "25"
+      ],
+      "distractors": [
+        "15",
+        "35",
+        "250"
+      ],
+      "explanation": "XXV = 10 + 10 + 5 = 25."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "H S E und S T T L",
+      "text": "Am Ende stehen oft weitere Formeln:\n\nH S E = hic situs est: „Hier liegt er (begraben).“ Bei einer Frau: hic sita est. Das Wort est kennst du: „ist“.\n\nS T T L = sit tibi terra levis: „Die Erde sei dir leicht.“ Das war ein guter Wunsch für den Toten.",
+      "tip": "H S E = hier liegt er/sie begraben. S T T L = die Erde sei dir leicht."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne jeder Formel ihre Bedeutung zu.",
+      "pairs": [
+        {
+          "left": "D M",
+          "right": "den Totengeistern"
+        },
+        {
+          "left": "VIX ANN",
+          "right": "lebte … Jahre"
+        },
+        {
+          "left": "H S E",
+          "right": "hier liegt er begraben"
+        },
+        {
+          "left": "S T T L",
+          "right": "die Erde sei dir leicht"
+        }
+      ],
+      "explanation": "Mit diesen vier Formeln kannst du schon viele echte Grabsteine verstehen."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Dies ist ein erfundenes Beispiel nach dem Muster echter Grabsteine. Wie alt wurde Iulia?",
+      "options": [
+        "14 Jahre",
+        "16 Jahre",
+        "6 Jahre",
+        "4 Jahre"
+      ],
+      "answer": 0,
+      "explanation": "XIV = 10 + 4 (IV = 5 − 1) = 14.",
+      "code": "D·M\nIVLIA\nVIX·ANN·XIV\nH·S·E"
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Auch dieser Grabstein ist ein erfundenes Beispiel. Wie viele Jahre wurde Marcus alt? Antworte mit einer Zahl.",
+      "answers": [
+        "62",
+        "zweiundsechzig"
+      ],
+      "explanation": "LXII = 50 + 10 + 2 = 62. H S E: Hier liegt er begraben.",
+      "code": "D·M\nMARCVS\nVIX·ANN·LXII\nH·S·E\nS·T·T·L"
+    },
+    {
+      "id": "e8",
+      "type": "multi",
+      "prompt": "Was kannst du von diesem Grabstein (erfundenes Beispiel) ablesen? Mehrere Antworten sind richtig.",
+      "options": [
+        "Den Namen: Livia",
+        "Das Alter: 35 Jahre",
+        "Dass sie hier begraben liegt",
+        "Ihr Geburtsjahr",
+        "Ihren Lieblingsgott"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Name, Alter und H S E stehen auf dem Stein. Ein Geburtsjahr nennen römische Grabsteine fast nie.",
+      "code": "D·M\nLIVIA\nVIX·ANN·XXXV\nH·S·E"
+    }
+  ]
+}

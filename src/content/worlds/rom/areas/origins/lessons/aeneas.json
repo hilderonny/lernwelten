@@ -1,0 +1,159 @@
+{
+  "id": "aeneas",
+  "title": "Aeneas aus Troja",
+  "intro": "Du lernst die Sage von Aeneas kennen und warum die Römer von ihm abstammen wollten.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Der Krieg um Troja",
+      "text": "Troja war eine Stadt in Kleinasien, der heutigen Türkei. Griechische Sagen erzählen von einem langen Krieg um diese Stadt.\n\nAm Ende versteckten sich griechische Krieger in einem großen Holzpferd. So kamen sie in die Stadt und eroberten sie. Diese Geschichten waren in der ganzen Mittelmeerwelt berühmt.",
+      "tip": "Troja: berühmte Stadt aus den griechischen Sagen, im Trojanischen Krieg zerstört."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wie eroberten die Griechen in der Sage die Stadt Troja?",
+      "options": [
+        "Mit einem Holzpferd voller Krieger",
+        "Durch einen Tunnel unter der Mauer",
+        "Durch einen Vertrag mit dem König",
+        "Mit Hilfe einer Wölfin"
+      ],
+      "answer": 0,
+      "explanation": "Das „Trojanische Pferd“ ist bis heute sprichwörtlich für eine List."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Troja lag in Italien, ganz nahe bei Rom.",
+      "answer": false,
+      "explanation": "Falsch. Troja lag in Kleinasien, in der heutigen Türkei – weit weg von Italien."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Aeneas flieht",
+      "text": "Einer der Trojaner war Aeneas. Nach der Sage war seine Mutter die Göttin Venus.\n\nAls Troja brannte, floh Aeneas. Er trug seinen alten Vater Anchises auf den Schultern und nahm seinen Sohn Ascanius mit. Nach einer langen Irrfahrt über das Meer kam er nach Latium in Italien.",
+      "tip": "Aeneas floh aus Troja nach Latium in Italien."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne die Figuren der Aeneas-Sage zu.",
+      "pairs": [
+        {
+          "left": "Aeneas",
+          "right": "trojanischer Held"
+        },
+        {
+          "left": "Venus",
+          "right": "Göttin, Mutter des Aeneas"
+        },
+        {
+          "left": "Anchises",
+          "right": "Vater, den Aeneas trug"
+        },
+        {
+          "left": "Ascanius",
+          "right": "Sohn des Aeneas"
+        }
+      ],
+      "explanation": "Dass Aeneas seinen Vater trug, galt den Römern als Vorbild: Man kümmert sich um seine Familie."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "In welche Landschaft Italiens kam Aeneas nach seiner Irrfahrt?",
+      "answers": [
+        "Latium"
+      ],
+      "explanation": "Latium ist die Landschaft um Rom. So verbindet die Sage Troja mit der Gegend, in der später Rom entstand."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Von Aeneas zu Romulus",
+      "text": "Die Römer verbanden zwei Sagen miteinander. Ascanius, der Sohn des Aeneas, gründete die Stadt Alba Longa. Dort herrschten seine Nachkommen viele Generationen lang als Könige.\n\nAus dieser Familie stammte Rhea Silvia, die Mutter von Romulus und Remus. So wurde Aeneas zum Urahn der Römer.",
+      "tip": "Aeneas → Ascanius → Könige von Alba Longa → Rhea Silvia → Romulus und Remus."
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "prompt": "Bringe die Ereignisse der Sagen in die richtige Reihenfolge.",
+      "items": [
+        "Die Griechen erobern Troja.",
+        "Aeneas flieht über das Meer.",
+        "Aeneas kommt nach Latium.",
+        "Ascanius gründet Alba Longa.",
+        "Romulus gründet Rom."
+      ],
+      "explanation": "Die Aeneas-Sage endet dort, wo die Romulus-Sage beginnt: bei den Königen von Alba Longa."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze die Lücken.",
+      "text": "Ascanius, der Sohn des ___, gründete die Stadt ___.",
+      "answers": [
+        "Aeneas",
+        "Alba Longa"
+      ],
+      "distractors": [
+        "Romulus",
+        "Troja",
+        "Athen"
+      ],
+      "explanation": "Alba Longa ist das Bindeglied zwischen Troja und Rom."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Warum ein berühmter Vorfahr?",
+      "text": "Kennst du jemanden, der stolz erzählt, sein Ur-Opa sei ein berühmter Held gewesen? Ähnlich dachten die Römer. Wer von Trojanern und der Göttin Venus abstammt, ist alt und edel – so alt wie die bewunderten Griechen.\n\nDie Familie der Julier, zu der Caesar gehörte, führte sich sogar auf Ascanius zurück, den sie Iulus nannten. Der Dichter Vergil schrieb die Sage unter Kaiser Augustus als großes Gedicht auf: die Aeneis.",
+      "tip": "Eine berühmte Herkunft machte Rom und mächtige Familien wichtiger."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Warum wollten die Römer von Aeneas abstammen? Mehrere Antworten sind richtig.",
+      "options": [
+        "Troja war aus berühmten Sagen bekannt.",
+        "Eine Göttin als Urahnin machte sie edel.",
+        "Sie wollten so alt wirken wie die Griechen.",
+        "Aeneas hatte ihnen Gold hinterlassen.",
+        "Die Wölfin hatte es so bestimmt."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Eine berühmte Herkunft brachte Ansehen. Mit Gold oder Befehlen hatte das nichts zu tun."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Wie heißt das Gedicht, in dem Vergil die Sage von Aeneas erzählt?",
+      "options": [
+        "Aeneis",
+        "Odyssee",
+        "Romulea",
+        "Ilias"
+      ],
+      "answer": 0,
+      "explanation": "Der Name Aeneis kommt vom Helden Aeneas. Ilias und Odyssee sind ältere griechische Gedichte über Troja."
+    },
+    {
+      "id": "e9",
+      "type": "truefalse",
+      "statement": "Dass Aeneas ein Vorfahr der Römer war, ist durch Funde bewiesen.",
+      "answer": false,
+      "explanation": "Falsch. Die Aeneas-Sage ist eine Erzählung. Kein Fund zeigt, dass Trojaner nach Latium kamen."
+    }
+  ]
+}
