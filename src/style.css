@@ -112,6 +112,17 @@ button:disabled { cursor: default; color: var(--muted); background: var(--c-4); 
 .order-list { min-height: 2rem; }
 .match { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
 .match .option { overflow-wrap: anywhere; }
+.match .col { min-width: 0; }
+.match-item { position: relative; }
+.match-item.target:not(.paired) { background: var(--c-4); }
+/* A pair shares number and colour on both sides (5 pairs max). */
+.match-item.paired { font-weight: 700; }
+.pair-1 { background: var(--c-c); } .pair-2 { background: var(--c-l); } .pair-3 { background: var(--c-p); }
+.pair-4 { background: var(--c-s); } .pair-5 { background: var(--c-T); }
+.pair-badge { position: absolute; top: -12px; left: -10px; min-width: 1.5em; text-align: center; font-family: var(--font); font-size: 1rem; line-height: 1.4;
+  font-weight: 700; background: var(--ink); color: var(--paper); z-index: 1; }
+.match-item.sel { background: var(--accent); }
+.match-item.sel::before { content: '>'; font-weight: 700; margin-right: .3em; }
 /* Code in exercises: the block scrolls inside itself, the page never does. */
 .exercise { min-width: 0; }
 .code-block { margin: .75rem var(--px) 1rem; padding: .75rem; background: var(--code-bg); color: var(--code-fg); box-shadow: var(--frame);

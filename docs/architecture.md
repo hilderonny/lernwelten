@@ -40,6 +40,7 @@
 - Result: XP (first clear only) and stars (`lessonStars`: 0 mistakes = 3, ≤ 2 = 2, else 1, shown as star sprites); best stars are kept on replay.
 - Feedback animations (CSS, off with reduced motion): card shake on a wrong answer, sparkles on a correct one, the lost heart pops; hearts are sprites with an `aria-label`.
 - `ExerciseView` renders all types and emits `change(response | null)`; the player grades with `grade.js`.
+- `match`: tap left, then right. A formed pair shows the same number badge and background colour on both sides (pair colours `c l p s T`, dark text); the active left item has the accent colour, a thick frame and a `>` marker, plus a hint line.
 - Every type may carry `code` (rendered as `<pre><code>` below the prompt, scrolls horizontally inside itself, no highlighting) and `format: 'text' | 'code'` (`code` → class `fmt-code`, answer elements in monospace).
 
 ### Exercise types (`schema.js`, `grade.js`)
