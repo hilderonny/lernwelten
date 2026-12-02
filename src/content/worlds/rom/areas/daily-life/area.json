@@ -9,6 +9,7 @@
   "theme": {
     "icon": "🍇"
   },
+  "badgeIcon": "area-rom-daily-life",
   "unlock": {},
   "lessons": [
     "housing",

@@ -9,6 +9,7 @@
   "theme": {
     "icon": "🧩"
   },
+  "badgeIcon": "area-python-functions",
   "unlock": {
     "after": [
       "python/basics"

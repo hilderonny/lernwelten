@@ -9,6 +9,7 @@
   "theme": {
     "icon": "🚀"
   },
+  "badgeIcon": "area-python-basics",
   "unlock": {},
   "lessons": [
     "print-values",

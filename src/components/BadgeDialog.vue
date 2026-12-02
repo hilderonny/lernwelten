@@ -5,7 +5,7 @@ import { ref, onMounted } from 'vue'
 import PixelBadge from './pixel/PixelBadge.vue'
 import PixelSprite from './pixel/PixelSprite.vue'
 
-defineProps({ theme: Object, title: String })
+defineProps({ badge: Object, title: String }) // badge = badgeOf(world, area)
 const emit = defineEmits(['close'])
 const dlg = ref(null)
 onMounted(() => dlg.value?.showModal?.())
@@ -17,7 +17,7 @@ onMounted(() => dlg.value?.showModal?.())
       <PixelSprite v-for="k in 3" :key="k" sprite="sparkle" :scale="3" />
     </p>
     <h2 id="badge-dialog-title">Gebiet abgeschlossen!</h2>
-    <PixelBadge :theme="theme" :title="title" :scale="4" />
+    <PixelBadge v-bind="badge" :title="title" :scale="4" />
     <p>Du hast alle Lektionen in „{{ title }}“ geschafft und dir das Abzeichen verdient. Du findest es in deinem Profil.</p>
     <form method="dialog"><button class="primary" autofocus>Weiter</button></form>
   </dialog>

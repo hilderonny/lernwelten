@@ -9,6 +9,7 @@
   "theme": {
     "icon": "📐"
   },
+  "badgeIcon": "area-html-site-plan",
   "unlock": {
     "after": [
       "html/links-images"

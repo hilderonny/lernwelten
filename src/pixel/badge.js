@@ -1,12 +1,31 @@
 // Composes an area badge (pure): medal frame in the area theme's colours with
-// the biome landmark scaled down 2:1 in the middle. Rendered via raster.js.
+// the area's own symbol (16×16, `badgeIcon`) or else the biome landmark scaled
+// down 2:1 in the middle, plus one pip per tier (position of the area in its
+// world) on the bottom of the frame. Rendered via raster.js.
 import { TRANSPARENT } from './palette.js'
 import { biomes } from './biomes/index.js'
 import { badgeFrame } from './sprites/badges.js'
+import { getSprite } from './sprites/index.js'
 
 // Placeholder keys of the frame (see sprites/badges.js).
 const INNER = 'S'
 const LOCKED = { V: '3', Y: '4', S: '4' }
+// Tier pips: rows of the frame's bottom band, drawn in white on the primary colour.
+const PIP_ROWS = [27, 28]
+const PIP_BAND = [8, 23] // columns repainted with the primary colour first
+const PIP = '5'
+export const MAX_TIER = 6
+
+/** Puts `tier` pips (1 px wide, 1 px apart, centred) on the bottom band of `grid` (mutates). */
+function drawPips(grid, tier, base) {
+  if (!tier) return
+  const n = Math.min(tier, MAX_TIER)
+  const x0 = 16 - n
+  for (const y of PIP_ROWS) {
+    for (let x = PIP_BAND[0]; x <= PIP_BAND[1]; x++) grid[y][x] = base
+    for (let i = 0; i < n; i++) grid[y][x0 + 2 * i] = PIP
+  }
+}
 
 /** Halves a frame (rows) by majority of each 2×2 block; a block with < 2 opaque pixels stays transparent. */
 export function downscale2(rows) {
@@ -35,19 +54,24 @@ function bbox(rows) {
 }
 
 /**
- * Badge sprite for an area theme `{ primary, accent, biome }`. `earned: false`
- * gives the grey frame without landmark (shown with a lock icon and text).
+ * Badge sprite for an area theme `{ primary, accent, biome }`. `tier` = 1-based
+ * position of the area in its world (pips), `icon` = sprite id of the area's
+ * symbol (else the biome landmark). `earned: false` gives the grey frame
+ * without symbol (shown with a lock icon and text).
  */
-export function badgeSprite(theme, { earned = true } = {}) {
+export function badgeSprite(theme, { earned = true, tier = 0, icon = null } = {}) {
   const frame = badgeFrame.frames[0]
   if (!earned) {
-    return { id: 'badge-locked', w: badgeFrame.w, h: badgeFrame.h, frames: [frame.map((r) => [...r].map((c) => LOCKED[c] ?? c).join(''))] }
+    const grid = frame.map((r) => [...r].map((c) => LOCKED[c] ?? c))
+    drawPips(grid, tier, LOCKED.V)
+    return { id: `badge-locked-t${tier}`, w: badgeFrame.w, h: badgeFrame.h, frames: [grid.map((r) => r.join(''))] }
   }
   const biome = biomes[theme.biome]
   const swap = { V: theme.primary, Y: theme.accent, S: biome.background }
   const grid = frame.map((r) => [...r])
-  // Centre the scaled landmark in the inner field, clipped to it.
-  const small = downscale2(biome.tiles.landmark.frames[0])
+  // Centre the symbol (or the scaled landmark) in the inner field, clipped to it.
+  const iconSprite = icon && getSprite(icon)
+  const small = iconSprite ? iconSprite.frames[0] : downscale2(biome.tiles.landmark.frames[0])
   const inner = bbox(frame.map((r) => r.replace(new RegExp(`[^${INNER}]`, 'g'), TRANSPARENT)))
   const lm = bbox(small)
   const dx = Math.round((inner.x0 + inner.x1) / 2 - (lm.x0 + lm.x1) / 2)
@@ -57,7 +81,8 @@ export function badgeSprite(theme, { earned = true } = {}) {
     const gx = x + dx, gy = y + dy
     if (c !== TRANSPARENT && grid[gy]?.[gx] === INNER) out[gy][gx] = c
   }))
+  drawPips(out, tier, theme.primary)
   // Ids are lowercase; palette keys are case-sensitive, so encode them (cache key in raster.js).
   const code = (k) => k.charCodeAt(0)
-  return { id: `badge-${theme.biome}-${code(theme.primary)}-${code(theme.accent)}`, w: badgeFrame.w, h: badgeFrame.h, frames: [out.map((r) => r.join(''))] }
+  return { id: `badge-${theme.biome}-${code(theme.primary)}-${code(theme.accent)}-t${tier}-${iconSprite ? icon : 'landmark'}`, w: badgeFrame.w, h: badgeFrame.h, frames: [out.map((r) => r.join(''))] }
 }

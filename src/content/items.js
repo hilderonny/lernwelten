@@ -1,6 +1,7 @@
 // Cosmetic avatar items (pixel sprites in src/pixel/sprites/avatar.js).
-// Unlocks are by level only (no purchases). Skin tones and hair colours are
-// palette swaps, not items.
+// Each item unlocks either by level (`minLevel`) or by an achievement
+// (`achievement`: id in achievements.js), never both; no currency, no purchases.
+// Skin tones and hair colours are palette swaps, not items.
 
 export const SLOTS = ['hair', 'top', 'bottom', 'hat', 'accessory']
 // Slots that can be left empty in the editor.
@@ -26,6 +27,9 @@ export const items = [
   { id: 'scarf', slot: 'accessory', name: 'Schal', minLevel: 5, sprite: 'avatar-acc-scarf' },
   { id: 'headphones', slot: 'accessory', name: 'Kopfhörer', minLevel: 6, sprite: 'avatar-acc-headphones' },
   { id: 'medal', slot: 'accessory', name: 'Medaille', minLevel: 10, sprite: 'avatar-acc-medal' },
+  { id: 'star-shirt', slot: 'top', name: 'Sternenshirt', achievement: 'perfect-10', sprite: 'avatar-top-star-shirt' },
+  { id: 'laurel', slot: 'hat', name: 'Lorbeerkranz', achievement: 'perfect-area', sprite: 'avatar-hat-laurel' },
+  { id: 'backpack', slot: 'accessory', name: 'Rucksack', achievement: 'worlds-all', sprite: 'avatar-acc-backpack' },
 ]
 
 // Swaps for the body sprite (a = base, A = shade).

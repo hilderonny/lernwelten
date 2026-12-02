@@ -1,4 +1,5 @@
-// Pure game rules: XP, levels, hearts, rewards, area unlocks, area badges.
+// Pure game rules: XP, levels, hearts, rewards, area unlocks, area badges,
+// achievements and level-up rewards.
 
 export const XP_PER_CORRECT = 10
 export const XP_PERFECT_BONUS = 20
@@ -43,10 +44,25 @@ export function levelProgress(xp) {
  * Items of later levels stay hidden.
  */
 export function visibleRewards(items, level) {
-  const nextLevel = Math.min(...items.filter((i) => i.minLevel > level).map((i) => i.minLevel))
-  return items
+  const byLevel = items.filter((i) => i.minLevel != null)
+  const nextLevel = Math.min(...byLevel.filter((i) => i.minLevel > level).map((i) => i.minLevel))
+  return byLevel
     .filter((i) => i.minLevel <= level || i.minLevel === nextLevel)
     .map((i) => ({ ...i, locked: i.minLevel > level }))
+}
+
+/**
+ * Whether an item can be worn: level items need `minLevel` ≤ level,
+ * achievement items need their achievement in `achievements` (id → record).
+ */
+export function isItemUnlocked(item, { level, achievements }) {
+  if (item.achievement) return !!achievements[item.achievement]
+  return item.minLevel <= level
+}
+
+/** Level items newly unlocked by a level-up from `fromLevel` to `toLevel`. */
+export function levelUpRewards(items, fromLevel, toLevel) {
+  return items.filter((i) => i.minLevel != null && i.minLevel > fromLevel && i.minLevel <= toLevel)
 }
 
 /**
@@ -66,4 +82,44 @@ export function isAreaUnlocked(area, { level, isAreaDone }) {
  */
 export function newBadges({ areas, isAreaDone, badges }) {
   return areas.filter((ref) => !badges[ref] && isAreaDone(ref))
+}
+
+/**
+ * Numbers the achievements are based on, derived from the save only.
+ * `worlds` = `[{ id, areas: [{ id, lessons: [lessonId] }] }]` (current content);
+ * completed lessons that no longer exist in the content do not count.
+ */
+export function gameStats({ completed, badges, xp, worlds }) {
+  const stats = { lessons: 0, perfectLessons: 0, areas: Object.keys(badges).length, perfectAreas: 0, worlds: 0, worldsTotal: 0, level: levelFromXp(xp) }
+  for (const w of worlds) {
+    let played = false
+    let hasLessons = false
+    for (const a of w.areas) {
+      if (!a.lessons.length) continue
+      hasLessons = true
+      let perfect = true
+      for (const l of a.lessons) {
+        const c = completed[`${w.id}/${a.id}/${l}`]
+        if (c) { stats.lessons++; played = true }
+        if (c?.stars === 3) stats.perfectLessons++
+        else perfect = false
+      }
+      if (perfect) stats.perfectAreas++
+    }
+    if (hasLessons) stats.worldsTotal++
+    if (played) stats.worlds++
+  }
+  return stats
+}
+
+/** `{ current, goal, done }` of one achievement; goal `'all'` means `worldsTotal`. */
+export function achievementProgress(def, stats) {
+  const goal = def.goal === 'all' ? stats.worldsTotal : def.goal
+  const current = Math.min(stats[def.stat], goal)
+  return { current, goal, done: goal > 0 && stats[def.stat] >= goal }
+}
+
+/** Ids of achievements reached now that are not in `earned` yet (never taken away). */
+export function newAchievements(defs, stats, earned) {
+  return defs.filter((d) => !earned[d.id] && achievementProgress(d, stats).done).map((d) => d.id)
 }

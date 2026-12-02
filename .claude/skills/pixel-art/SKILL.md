@@ -32,6 +32,7 @@ export const flag = sprite('flag-red', `
 | Landmark | 32×32 | centred on its anchor tile, bottom aligned; door in the middle |
 | Avatar layer | 32×32 | same canvas for every layer; head rows 4–16, torso 17–24, legs 24–30 |
 | UI icon | 8×8 (or 16×16) | shown at ×2 to ×5 |
+| Area badge symbol | 16×16 | drawn unscaled in the badge centre |
 
 ## 4. Style rules
 - Light from the **top left**: highlight top/left, shade bottom/right (one step darker key).
@@ -41,8 +42,9 @@ export const flag = sprite('flag-red', `
 - Effects (sparkle) may skip the outline.
 
 ## 5. Register
-- **Avatar item:** sprite in `src/pixel/sprites/avatar.js` (+ `avatarSprites` list), item in `src/content/items.js` (`{ id, slot, name, minLevel, sprite }`, German name). Item ids are stored in saves: never rename one.
+- **Avatar item:** sprite in `src/pixel/sprites/avatar.js` (+ `avatarSprites` list), item in `src/content/items.js` (`{ id, slot, name, minLevel | achievement, sprite }`, German name; exactly one unlock). Item ids are stored in saves: never rename one.
 - **Icon:** `src/pixel/sprites/icons.js` (+ `icons` list).
+- **Area badge symbol:** 16×16, id `area-<world>-<area>`, in `src/pixel/sprites/area-icons.js` (+ `areaIcons` list), modelled on the area's emoji; set `"badgeIcon"` in that `area.json`. It sits on the biome background inside the badge, so keep the dark outline. Check it in the style guide section „Abzeichen“.
 - **Biome:** new file `src/pixel/biomes/<id>.js` exporting `{ id, name, background, pathEdge, tiles: { ground: [≥3], path, water, decorations: [≥4], landmark, node: { open, done, locked } } }`; add it to `src/pixel/biomes/index.js` and its id to `BIOMES` in `src/content/schema.js`. `background` must give AA contrast with dark text (test). Node sprites: copy the shape of an existing biome via `recolor` with your colours (open = yellow, locked = grey stay the same everywhere).
 - Map layout is generated (`src/map/generate.js`); never hand-place tiles.
 

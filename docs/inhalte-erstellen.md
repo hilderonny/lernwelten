@@ -117,4 +117,6 @@ Ohne weitere Angabe schreibt `/lektionen-erstellen <welt> <gebiet>` nur Lektione
 
 Jedes Gebiet erscheint als begehbare Pixel-Karte. Ihr Aussehen bestimmt das **Biom** der Welt (`theme.biome` in `world.json`: `jungle`, `roman`, `desert` oder `tech`); ein Gebiet kann es in seinem `theme` überschreiben. Die Karte selbst wird automatisch erzeugt – nichts zu zeichnen.
 
+Das **Abzeichen** eines Gebiets zeigt ein eigenes 16×16-Pixel-Symbol (`badgeIcon` in `area.json`, gezeichnet mit `/pixel-art`, angelehnt an das Emoji des Gebiets) und Punkte für die Stufe (Position des Gebiets in der Welt). `/welt-gliedern` zeichnet das Symbol für jedes neue Gebiet gleich mit; du prüfst es im Style-Guide (`#/styleguide`, Abschnitt „Abzeichen“). Fehlt ein Symbol, schlägt `npm test` fehl.
+
 Passt kein Biom zum Thema, meldet `/welt-gliedern` das. Neue Biome, Avatar-Gegenstände oder Icons entstehen mit dem Skill `/pixel-art` (z. B. `/pixel-art biome ocean`). Ansehen und prüfen im Entwicklungsserver unter `#/styleguide`.

@@ -1,4 +1,5 @@
-<!-- Badge of one area: coloured medal with the biome landmark when earned,
+<!-- Badge of one area: coloured medal with the area symbol (or biome landmark)
+     and tier pips when earned,
      grey medal with a lock otherwise (status also in the label, not colour only). -->
 <script setup>
 import { computed } from 'vue'
@@ -10,8 +11,10 @@ const props = defineProps({
   title: { type: String, required: true }, // area title for the label
   earned: { type: Boolean, default: true },
   scale: { type: Number, default: 2 },
+  tier: { type: Number, default: 0 }, // position of the area in its world (pips)
+  icon: { type: String, default: null }, // area badge symbol sprite id
 })
-const sprite = computed(() => badgeSprite(props.theme, { earned: props.earned }))
+const sprite = computed(() => badgeSprite(props.theme, { earned: props.earned, tier: props.tier, icon: props.icon }))
 const label = computed(() => `Abzeichen ${props.title}${props.earned ? '' : ' – noch nicht verdient'}`)
 </script>
 

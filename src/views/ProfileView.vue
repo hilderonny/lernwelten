@@ -8,7 +8,9 @@ import { hex } from '../pixel/palette.js'
 import PixelAvatar from '../components/pixel/PixelAvatar.vue'
 import PixelSprite from '../components/pixel/PixelSprite.vue'
 import PixelBadge from '../components/pixel/PixelBadge.vue'
-import { worlds, areasOf, areaTheme } from '../content/index.js'
+import { worlds, areasOf, badgeOf } from '../content/index.js'
+import { CATEGORIES, STAT_UNITS, achievementById } from '../content/achievements.js'
+import PixelAchievement from '../components/pixel/PixelAchievement.vue'
 
 const game = useGameStore()
 const slotNames = { hair: 'Frisur', top: 'Oberteil', bottom: 'Unterteil', hat: 'Kopf', accessory: 'Accessoire' }
@@ -18,10 +20,17 @@ const message = ref('')
 const badgeGroups = computed(() => worlds.map((w) => ({
   world: w,
   areas: areasOf(w).filter((a) => a.lessons.length || game.hasBadge(`${w.id}/${a.id}`))
-    .map((a) => ({ area: a, theme: areaTheme(w, a), earned: game.hasBadge(`${w.id}/${a.id}`) })),
+    .map((a) => ({ area: a, badge: badgeOf(w, a), earned: game.hasBadge(`${w.id}/${a.id}`) })),
 })).filter((g) => g.areas.length))
 const badgeTotal = computed(() => badgeGroups.value.reduce((n, g) => n + g.areas.length, 0))
 const badgeEarned = computed(() => badgeGroups.value.reduce((n, g) => n + g.areas.filter((a) => a.earned).length, 0))
+
+const achievementGroups = computed(() => Object.entries(CATEGORIES).map(([key, c]) => ({
+  key, name: c.name, list: game.achievementList.filter((a) => a.category === key),
+})))
+const lockLabel = (it) => it.achievement
+  ? `Gesperrt – Erfolg „${achievementById(it.achievement).title}“`
+  : `Überraschung ab Level ${it.minLevel}`
 
 // Preview of the current avatar with one slot changed ("try on").
 const tryOn = (slot, id) => ({ ...game.avatar, equipped: { ...game.avatar.equipped, [slot]: id } })
@@ -85,9 +94,13 @@ function onReset() {
           <button v-for="it in game.visibleItems.filter((i) => i.slot === slot)" :key="it.id" class="item"
             :class="{ sel: game.avatar.equipped[slot] === it.id }" :disabled="it.locked"
             :aria-pressed="game.avatar.equipped[slot] === it.id"
-            :aria-label="it.locked ? `Überraschung ab Level ${it.minLevel}` : undefined"
+            :aria-label="it.locked ? lockLabel(it) : undefined"
             @click="game.equip(slot, it.id)">
-            <template v-if="it.locked">
+            <template v-if="it.locked && it.achievement">
+              <span class="item-mystery"><PixelSprite sprite="lock" :scale="4" /></span>
+              <span>Erfolg: {{ achievementById(it.achievement).title }}</span>
+            </template>
+            <template v-else-if="it.locked">
               <span class="item-mystery"><PixelSprite sprite="lock" :scale="4" /></span>
               <span>??? · Lv {{ it.minLevel }}</span>
             </template>
@@ -107,8 +120,26 @@ function onReset() {
         <h3>{{ g.world.theme.icon }} {{ g.world.title }}</h3>
         <ul class="badge-grid">
           <li v-for="b in g.areas" :key="b.area.id" :class="{ locked: !b.earned }">
-            <PixelBadge :theme="b.theme" :title="b.area.title" :earned="b.earned" :scale="2" />
+            <PixelBadge v-bind="b.badge" :title="b.area.title" :earned="b.earned" :scale="2" />
             <span>{{ b.area.title }}<template v-if="!b.earned"><br /><small>noch nicht verdient</small></template></span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Erfolge</h2>
+      <p>{{ game.achievementCount }}/{{ game.achievementList.length }} erreicht</p>
+      <div v-for="g in achievementGroups" :key="g.key">
+        <h3>{{ g.name }}</h3>
+        <ul class="achievement-list">
+          <li v-for="a in g.list" :key="a.id" :class="{ locked: !a.earned }">
+            <PixelAchievement :achievement="a" :earned="a.earned" :scale="3" />
+            <span>
+              <strong>{{ a.title }}</strong> – {{ a.description }}<br />
+              <small v-if="a.earned">erreicht</small>
+              <small v-else>noch nicht erreicht · {{ a.current }}/{{ a.goal }} {{ STAT_UNITS[a.stat] }}</small>
+            </span>
           </li>
         </ul>
       </div>

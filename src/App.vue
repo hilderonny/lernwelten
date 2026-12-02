@@ -4,6 +4,7 @@ import { useRoute } from 'vue-router'
 import { useGameStore } from './stores/game.js'
 import { levelProgress } from './lib/progression.js'
 import PixelAvatar from './components/pixel/PixelAvatar.vue'
+import RewardDialog from './components/RewardDialog.vue'
 
 const game = useGameStore()
 const route = useRoute()
@@ -28,4 +29,6 @@ const inLesson = computed(() => route.name === 'lesson')
     </div>
   </header>
   <RouterView />
+  <!-- Fallback: rewards not celebrated on the lesson result (e.g. left another way). -->
+  <RewardDialog v-if="!inLesson && game.pendingRewards" :rewards="game.pendingRewards" @close="game.markRewardsSeen()" />
 </template>

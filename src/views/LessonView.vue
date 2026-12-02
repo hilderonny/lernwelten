@@ -13,6 +13,7 @@ import ExerciseView from '../components/exercises/ExerciseView.vue'
 import LearnCard from '../components/LearnCard.vue'
 import InlineText from '../components/InlineText.vue'
 import PixelSprite from '../components/pixel/PixelSprite.vue'
+import RewardDialog from '../components/RewardDialog.vue'
 import { themeStyle } from '../pixel/theme.js'
 
 const props = defineProps({ worldId: String, areaId: String, lessonId: String })
@@ -144,6 +145,8 @@ onMounted(async () => { lesson.value = await loadLesson(props.worldId, props.are
       </p>
       <p>{{ xpGained ? `+${xpGained} XP` : 'Wiederholt – keine neuen XP' }} · {{ mistakes === 0 ? 'Fehlerfrei!' : `${mistakes} Fehler` }}</p>
       <button class="primary" @click="router.push(`${areaPath}?done=${lessonId}`)">Zurück zur Karte</button>
+      <!-- Level-up and new achievements, right after the result. -->
+      <RewardDialog v-if="game.pendingRewards" :rewards="game.pendingRewards" @close="game.markRewardsSeen()" />
     </section>
   </div>
 </template>

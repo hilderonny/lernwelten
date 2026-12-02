@@ -77,9 +77,10 @@ describe('save migration', () => {
     }
   })
   it('keeps a current save unchanged', () => {
-    const v5 = { ...structuredClone(v3), version: SAVE_VERSION, badges: { 'python/basics': { earnedAt: '2026-12-01T10:00:00.000Z', seen: false } },
+    const cur = { ...structuredClone(v3), version: SAVE_VERSION, badges: { 'python/basics': { earnedAt: '2026-12-01T10:00:00.000Z', seen: false } },
+      achievements: { 'first-lesson': { earnedAt: '2026-12-01T10:00:00.000Z', seen: false } }, seenLevel: 2,
       avatar: pixelAvatar({ hairColor: 'blond', equipped: { hair: 'hair-curly' } }) }
-    expect(migrateSave(structuredClone(v5))).toEqual(v5)
+    expect(migrateSave(structuredClone(cur))).toEqual(cur)
   })
   it('rejects garbage', () => {
     expect(() => migrateSave({ version: 1 })).toThrow()
@@ -96,7 +97,7 @@ describe('save migration', () => {
     expect(s.badges['python/basics'].seen).toBe(true)
   })
   it('rejects invalid badges', () => {
-    const base = { ...structuredClone(v3), version: SAVE_VERSION, avatar: defaultAvatar() }
+    const base = { ...structuredClone(v3), version: SAVE_VERSION, achievements: {}, seenLevel: 1, avatar: defaultAvatar() }
     expect(() => migrateSave({ ...base, badges: { python: { earnedAt: '2026-12-01T10:00:00.000Z', seen: true } } })).toThrow()
     expect(() => migrateSave({ ...base, badges: { 'python/basics': { earnedAt: 'gestern', seen: true } } })).toThrow()
     expect(() => migrateSave({ ...base, badges: { 'python/basics': { seen: true } } })).toThrow()

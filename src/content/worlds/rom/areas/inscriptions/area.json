@@ -9,6 +9,7 @@
   "theme": {
     "icon": "🪨"
   },
+  "badgeIcon": "area-rom-inscriptions",
   "unlock": {
     "after": [
       "rom/daily-life",

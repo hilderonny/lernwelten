@@ -9,6 +9,7 @@
   "theme": {
     "icon": "🧭"
   },
+  "badgeIcon": "area-rom-legacy",
   "unlock": {
     "after": [
       "rom/empire"

@@ -9,6 +9,7 @@
   "theme": {
     "icon": "⚖️"
   },
+  "badgeIcon": "area-rom-republic",
   "unlock": {
     "after": [
       "rom/origins"
