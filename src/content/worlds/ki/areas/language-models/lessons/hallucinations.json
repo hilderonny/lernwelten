@@ -1,0 +1,118 @@
+{
+  "id": "hallucinations",
+  "title": "Erfundene Fakten",
+  "intro": "Du lernst, warum Sprachmodelle überzeugend klingende Fehler machen und wann das besonders wahrscheinlich ist.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Halluzinationen",
+      "text": "Manchmal erfinden Sprachmodelle Fakten: ein Zitat, das niemand gesagt hat, ein Buch, das es nicht gibt, eine falsche Jahreszahl. Das nennt man Halluzination.\n\nDas Modell lügt nicht absichtlich. Es erzeugt eine plausible Fortsetzung – und eine erfundene Quellenangabe kann genauso plausibel klingen wie eine echte.",
+      "tip": "Halluzination = überzeugend klingende, aber erfundene Information."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was ist eine Halluzination bei einem Sprachmodell?",
+      "options": [
+        "eine überzeugend klingende, aber erfundene Information",
+        "eine absichtliche Lüge des Modells",
+        "ein Absturz des Programms",
+        "ein Bild, das das Modell erzeugt"
+      ],
+      "answer": 0,
+      "explanation": "Absicht steckt nicht dahinter – das Modell hat kein Ziel zu täuschen. Es fehlt ihm aber eine eingebaute Faktenprüfung."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Wenn ein Sprachmodell eine Quelle mit Autor, Titel und Jahr nennt, existiert diese Quelle sicher.",
+      "answer": false,
+      "explanation": "Auch genaue Details können erfunden sein, weil sie zum Muster einer Quellenangabe passen. Quellen immer selbst nachprüfen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Warum das passiert",
+      "text": "Ein Sprachmodell ist keine Datenbank. Es hat Muster gelernt, keine Liste geprüfter Fakten.\n\nAußerdem soll es antworten: Fehlt das Wissen, entsteht trotzdem eine plausible Fortsetzung, statt „weiß ich nicht“. Moderne Modelle sind darauf trainiert, Unsicherheit öfter zuzugeben – ganz verschwunden ist das Problem aber nicht.",
+      "tip": "Muster statt Faktenliste: Fehlt Wissen, entsteht trotzdem plausibler Text."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Ein Sprachmodell ist keine ___; es hat Muster gelernt, keine geprüften Fakten.",
+      "answers": [
+        "Datenbank"
+      ],
+      "distractors": [
+        "Software",
+        "Maschine",
+        "Sprache"
+      ],
+      "explanation": "In einer Datenbank fehlt ein Eintrag einfach. Ein Sprachmodell füllt Lücken dagegen mit Plausiblem."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Wann es riskant wird",
+      "text": "Besonders häufig sind Halluzinationen bei seltenen Themen (wenig Trainingsdaten), bei genauen Details wie Zahlen, Zitaten, Namen und Quellen sowie bei Ereignissen nach dem Wissensstichtag.\n\nDer Wissensstichtag ist der Zeitpunkt, an dem die Trainingsdaten enden. Was danach geschah, kann das Modell nur wissen, wenn es eine Websuche nutzt oder man es ihm mitteilt.",
+      "tip": "Riskant: seltene Themen, genaue Details, Ereignisse nach dem Wissensstichtag."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Wann sind Halluzinationen besonders wahrscheinlich? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "bei Fragen zu einem sehr seltenen Thema",
+        "bei genauen Zitaten und Quellenangaben",
+        "bei Ereignissen nach dem Wissensstichtag",
+        "bei der Frage, wie man „Hallo“ schreibt",
+        "bei sehr bekanntem Allgemeinwissen"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Bei häufigen, gut belegten Inhalten sind die Muster stabil. Je seltener oder genauer, desto mehr wird „aufgefüllt“."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Wie heißt der Zeitpunkt, an dem die Trainingsdaten eines Sprachmodells enden?",
+      "answers": [
+        "Wissensstichtag",
+        "der Wissensstichtag",
+        "Stichtag",
+        "Knowledge Cutoff",
+        "Wissensgrenze"
+      ],
+      "explanation": "Im Englischen heißt er „knowledge cutoff“. Er liegt oft Monate vor der Veröffentlichung des Modells."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Werkzeuge helfen – teilweise",
+      "text": "Viele Chatbots können im Web suchen oder hochgeladene Dokumente lesen. Dann stützen sie ihre Antwort auf echte Quellen und verlinken sie oft.\n\nDas senkt das Risiko, beseitigt es aber nicht: Das Modell kann eine Quelle falsch zusammenfassen oder eine unzuverlässige Seite erwischen. Wichtige Aussagen prüfst du deshalb selbst.",
+      "tip": "Websuche senkt das Risiko, ersetzt aber nicht das eigene Prüfen."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Ein Chatbot mit Websuche nennt dir eine Zahl und verlinkt eine Quelle. Was ist sinnvoll?",
+      "options": [
+        "den Link öffnen und prüfen, ob die Zahl dort wirklich steht",
+        "die Zahl übernehmen, weil ein Link dabei ist",
+        "die Frage so oft stellen, bis dieselbe Zahl zweimal kommt",
+        "die Quelle ignorieren, weil Chatbots nie Recht haben"
+      ],
+      "answer": 0,
+      "explanation": "Ein Link ist ein Angebot zum Prüfen, kein Beweis. Erst der Blick in die Quelle zeigt, ob die Aussage stimmt."
+    }
+  ]
+}

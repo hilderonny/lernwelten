@@ -1,0 +1,133 @@
+{
+  "id": "copyright",
+  "title": "Wem gehört das?",
+  "intro": "Du lernst, welche rechtlichen Fragen KI-Training und KI-Ergebnisse aufwerfen und wie du fair mit fremden Werken umgehst.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Trainingsdaten und Rechte",
+      "text": "KI-Modelle werden mit riesigen Mengen an Texten, Bildern und Musik trainiert – vieles davon urheberrechtlich geschützt. Viele Urheberinnen und Urheber wurden nicht gefragt und nicht bezahlt.\n\nIn der EU ist das automatisierte Auswerten von Daten (Text- und Data-Mining) unter Bedingungen erlaubt; Rechteinhaber können aber maschinenlesbar widersprechen. Viele Einzelfragen klären Gerichte gerade erst.",
+      "tip": "Training mit geschützten Werken ist umstritten; Rechteinhaber können widersprechen."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Rechteinhaber in der EU können der Nutzung ihrer Werke für Text- und Data-Mining widersprechen.",
+      "answer": true,
+      "explanation": "Der Widerspruch muss maschinenlesbar sein, etwa in den Nutzungsbedingungen oder technischen Angaben einer Webseite."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Warum sind viele Kunstschaffende unzufrieden mit dem Training von KI-Modellen?",
+      "options": [
+        "Ihre Werke wurden oft ohne Zustimmung und Bezahlung genutzt.",
+        "KI-Modelle löschen ihre Werke.",
+        "Sie dürfen selbst keine KI benutzen.",
+        "Trainingsdaten enthalten nie Kunstwerke."
+      ],
+      "answer": 0,
+      "explanation": "Die Modelle profitieren von ihren Werken und können ihnen sogar Konkurrenz machen – ohne dass sie gefragt wurden."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Wem gehört das Ergebnis?",
+      "text": "Das deutsche Urheberrecht schützt „persönliche geistige Schöpfungen“ – also Werke von Menschen. Ein Bild, das allein eine KI erzeugt hat, ist darum in der Regel nicht urheberrechtlich geschützt.\n\nAnders kann es sein, wenn ein Mensch das Ergebnis wesentlich selbst gestaltet. Ein KI-Ergebnis kann zudem fremde Rechte verletzen, wenn es einem geschützten Werk sehr ähnelt.",
+      "tip": "Rein KI-erzeugt = in der Regel kein Urheberrecht; fremde Rechte können trotzdem verletzt sein."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Welche Aussagen stimmen nach deutschem Recht? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Das Urheberrecht schützt Werke von Menschen.",
+        "Ein rein KI-erzeugtes Bild ist in der Regel nicht urheberrechtlich geschützt.",
+        "Wer einen Prompt eintippt, ist immer Urheber des Ergebnisses.",
+        "Ein KI-Ergebnis kann fremde Rechte verletzen.",
+        "KI-Modelle haben eigene Urheberrechte."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Ein kurzer Prompt reicht in der Regel nicht für eine eigene Schöpfung. Und Maschinen können keine Urheber sein."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Das Urheberrecht schützt persönliche geistige Schöpfungen von ___.",
+      "answers": [
+        "Menschen"
+      ],
+      "distractors": [
+        "Maschinen",
+        "Firmen",
+        "Programmen"
+      ],
+      "explanation": "Firmen können Rechte erwerben, aber die Schöpfung selbst muss von einem Menschen stammen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Bild und Stimme anderer",
+      "text": "Neben dem Urheberrecht gibt es Persönlichkeitsrechte: Fotos von Menschen darfst du grundsätzlich nur mit ihrer Einwilligung verbreiten (Recht am eigenen Bild).\n\nDas gilt erst recht für KI: Gesicht oder Stimme einer realen Person in Bilder, Videos oder Sprachnachrichten einzubauen, ohne dass sie zustimmt, verletzt ihre Rechte – auch „nur aus Spaß“.",
+      "tip": "Ohne Einwilligung keine fremden Gesichter oder Stimmen verwenden."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Ein Mitschüler will ein KI-Video erstellen, in dem eure Lehrerin singt. Was gilt?",
+      "options": [
+        "Ohne ihre Einwilligung verletzt das ihre Persönlichkeitsrechte.",
+        "Das ist erlaubt, weil die KI das Video erzeugt.",
+        "Das ist erlaubt, solange es lustig ist.",
+        "Das ist erlaubt, wenn man es nur in der Klassengruppe teilt."
+      ],
+      "answer": 0,
+      "explanation": "Auch in einer Gruppe ist es eine Verbreitung – und gerade dort kann es eine Person bloßstellen."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "Urheberrecht",
+          "right": "schützt Werke von Menschen"
+        },
+        {
+          "left": "Recht am eigenen Bild",
+          "right": "Fotos von Personen nur mit Einwilligung verbreiten"
+        },
+        {
+          "left": "Text- und Data-Mining",
+          "right": "automatisiertes Auswerten großer Datenmengen"
+        },
+        {
+          "left": "maschinenlesbarer Widerspruch",
+          "right": "Rechteinhaber verbieten die Nutzung fürs Training"
+        }
+      ],
+      "explanation": "Diese Begriffe tauchen in Debatten über KI und Kunst immer wieder auf."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Welches Recht schützt dich davor, dass Fotos von dir ohne deine Einwilligung verbreitet werden? (Recht am …)",
+      "answers": [
+        "eigenen Bild",
+        "Recht am eigenen Bild",
+        "am eigenen Bild"
+      ],
+      "explanation": "Es ist Teil des allgemeinen Persönlichkeitsrechts und gilt auch für KI-erzeugte Darstellungen realer Personen."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "privacy",
+  "title": "Daten schützen",
+  "intro": "Du lernst, welche Daten du einer KI nicht anvertraust und warum.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Was mit Eingaben passiert",
+      "text": "Was du in einen Chatbot eingibst, wird an die Server des Anbieters geschickt und dort verarbeitet. Je nach Anbieter und Einstellungen wird es gespeichert, von Menschen stichprobenartig gelesen oder zum Training künftiger Modelle verwendet.\n\nWas du einmal eingegeben hast, kannst du nicht sicher zurückholen. Darum lohnt ein Blick in die Datenschutzeinstellungen.",
+      "tip": "Eingaben landen auf fremden Servern und können gespeichert und weiterverwendet werden."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Was du in einen Chatbot eingibst, bleibt immer nur auf deinem eigenen Gerät.",
+      "answer": false,
+      "explanation": "Die Berechnung läuft meist auf den Servern des Anbieters. Dort können Eingaben gespeichert und weiterverwendet werden."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Was kannst du tun, um zu steuern, ob deine Eingaben zum Training verwendet werden?",
+      "options": [
+        "die Datenschutzeinstellungen des Dienstes prüfen",
+        "besonders höflich schreiben",
+        "nur abends chatten",
+        "Eingaben in Großbuchstaben schreiben"
+      ],
+      "answer": 0,
+      "explanation": "Viele Dienste bieten Einstellungen zu Speicherung und Training. Welche, steht in den Einstellungen und der Datenschutzerklärung."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Personenbezogene Daten",
+      "text": "Personenbezogen sind alle Daten, die sich einer Person zuordnen lassen: Name, Adresse, Telefonnummer, Geburtsdatum, Fotos, Schulzeugnisse.\n\nBesonders schützenswert sind Gesundheitsdaten, politische und religiöse Überzeugungen sowie Passwörter und Bankdaten. So etwas gehört nicht in einen Chatbot.",
+      "tip": "Personenbezogen = einer Person zuordenbar. Gesundheit, Passwörter, Bankdaten: tabu."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Welche Angaben solltest du nicht in einen Chatbot eingeben? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "dein Passwort",
+        "deine Wohnadresse",
+        "eine Frage zum Satz des Pythagoras",
+        "die Diagnose deiner Freundin",
+        "eine Frage zur Gliederung einer Erörterung"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Fachfragen sind unproblematisch. Persönliche und sensible Daten dagegen gehören nicht auf fremde Server."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Daten anderer",
+      "text": "Auch Daten anderer Menschen sind tabu: Chatverläufe aus der Klassengruppe, Fotos von Freunden, Noten von Mitschülern. Sie haben nicht zugestimmt.\n\nWer trotzdem einen Text mit persönlichen Details überarbeiten lassen will, ersetzt Namen und Details vorher durch Platzhalter wie „Person A“ – das nennt man Anonymisieren.",
+      "tip": "Keine Daten anderer ohne Zustimmung; sonst vorher anonymisieren."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Wer Namen und persönliche Details vor der Eingabe durch Platzhalter ersetzt, ___ den Text.",
+      "answers": [
+        "anonymisiert"
+      ],
+      "distractors": [
+        "veröffentlicht",
+        "verschlüsselt",
+        "übersetzt"
+      ],
+      "explanation": "So kann die KI beim Text helfen, ohne zu erfahren, um wen es geht."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Du willst einen Streit aus der Klassengruppe mit KI-Hilfe schlichten. Was ist am besten?",
+      "options": [
+        "die Situation ohne Namen und mit Platzhaltern beschreiben",
+        "den ganzen Chatverlauf mit allen Namen hineinkopieren",
+        "Screenshots mit Profilbildern hochladen",
+        "die Telefonnummern dazuschreiben, damit die KI alle erreichen kann"
+      ],
+      "answer": 0,
+      "explanation": "Die KI braucht für einen Rat keine echten Namen. Platzhalter schützen alle Beteiligten."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Vorsicht bei Fallen",
+      "text": "Manche Apps geben sich als KI-Helfer aus, um an Daten zu kommen. Kein seriöser Chatbot braucht dein Passwort.\n\nVorsicht auch bei KI-„Freunden“, die zu persönlichen Geständnissen ermutigen. Bei ernsten Problemen sind vertraute Menschen oder Beratungsstellen der bessere Ansprechpartner.",
+      "tip": "Kein seriöser Chatbot fragt nach Passwörtern; bei ernsten Problemen Menschen ansprechen."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Ordne jeder Situation die richtige Reaktion zu.",
+      "pairs": [
+        {
+          "left": "Eine App verlangt dein Passwort für einen „KI-Check“",
+          "right": "abbrechen, kein seriöser Dienst braucht das"
+        },
+        {
+          "left": "Du willst einen Text mit Namen anderer überarbeiten lassen",
+          "right": "Namen durch Platzhalter ersetzen"
+        },
+        {
+          "left": "Du weißt nicht, ob deine Chats zum Training genutzt werden",
+          "right": "Datenschutzeinstellungen prüfen"
+        },
+        {
+          "left": "Du hast ein ernstes persönliches Problem",
+          "right": "mit vertrauten Menschen oder einer Beratungsstelle sprechen"
+        }
+      ],
+      "explanation": "Mit diesen vier Regeln bist du im Alltag gut geschützt."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "worldId": "ki",
+  "areaId": "working-with-ai",
+  "lessons": [
+    {
+      "id": "prompt-basics",
+      "title": "Gute Prompts",
+      "topic": "Ein guter Prompt nennt Ziel, Kontext, Zielgruppe und gewünschtes Format.",
+      "goals": [
+        "Du kannst die Bausteine eines guten Prompts nennen.",
+        "Du kannst einen ungenauen Prompt verbessern."
+      ]
+    },
+    {
+      "id": "prompt-techniques",
+      "title": "Beispiele und Schritte",
+      "topic": "Beispiele mitgeben, Aufgaben in Schritte zerlegen, eine Rolle vorgeben, nachfragen lassen und im Dialog verbessern.",
+      "goals": [
+        "Du kannst erklären, wozu Beispiele im Prompt dienen.",
+        "Du kannst eine große Aufgabe in Teilschritte für die KI zerlegen.",
+        "Du kannst eine Antwort durch Nachfragen gezielt verbessern."
+      ]
+    },
+    {
+      "id": "fact-checking",
+      "title": "Fakten prüfen",
+      "topic": "Aussagen und Quellen aus KI-Antworten überprüfen: Querlesen, Primärquellen, erfundene Zitate und Quellenangaben erkennen.",
+      "goals": [
+        "Du kannst Strategien zum Prüfen einer KI-Antwort anwenden.",
+        "Du kannst erklären, warum Quellenangaben einer KI selbst geprüft werden müssen.",
+        "Du kannst einschätzen, welche Aussagen besonders geprüft werden müssen."
+      ]
+    },
+    {
+      "id": "privacy",
+      "title": "Daten schützen",
+      "topic": "Personenbezogene und sensible Daten, Daten anderer Menschen, Speicherung und Nutzung von Eingaben.",
+      "goals": [
+        "Du kannst personenbezogene und sensible Daten erkennen.",
+        "Du kannst entscheiden, was du einer KI nicht anvertraust.",
+        "Du kannst erklären, warum Eingaben gespeichert und weiterverwendet werden können."
+      ]
+    },
+    {
+      "id": "learning-with-ai",
+      "title": "Lernen statt abschreiben",
+      "topic": "KI als Lernhilfe: erklären lassen, sich abfragen lassen, Feedback holen; Regeln der Schule, Kennzeichnung, eigene Leistung.",
+      "goals": [
+        "Du kannst Lernstrategien mit KI von reinem Abschreiben unterscheiden.",
+        "Du kannst erklären, warum die eigene Denkarbeit für das Lernen nötig ist.",
+        "Du kannst sagen, wann KI-Nutzung offengelegt werden sollte."
+      ]
+    },
+    {
+      "id": "beyond-text",
+      "title": "Bilder, Stimmen und Code",
+      "topic": "Generative KI für Bilder, Audio und Code; Diffusionsmodelle grob; multimodale Modelle; typische Fehler.",
+      "goals": [
+        "Du kannst grob erklären, wie ein Bildgenerator ein Bild erzeugt.",
+        "Du kannst typische Schwächen generierter Bilder und Codes nennen.",
+        "Du kannst den Begriff multimodal erklären."
+      ]
+    },
+    {
+      "id": "review-working",
+      "title": "Wiederholung: Klug mit KI arbeiten",
+      "topic": "Wiederholung aller Strategien des Gebiets an neuen Situationen.",
+      "goals": [
+        "Du kannst für eine Aufgabe einen guten Prompt formulieren.",
+        "Du kannst Prompten, Prüfen und Datenschutz in einer Situation verbinden."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "worldId": "ki",
+  "areaId": "ai-society",
+  "lessons": [
+    {
+      "id": "bias",
+      "title": "Verzerrte Ergebnisse",
+      "topic": "Bias in KI-Systemen: Herkunft aus Daten und Zielsetzung, Beispiele, Folgen für Betroffene, Gegenmaßnahmen.",
+      "goals": [
+        "Du kannst erklären, wie Verzerrungen in ein KI-System gelangen.",
+        "Du kannst Folgen von Bias an einem Beispiel beschreiben.",
+        "Du kannst Gegenmaßnahmen nennen."
+      ]
+    },
+    {
+      "id": "deepfakes",
+      "title": "Deepfakes und Desinformation",
+      "topic": "Synthetische Bilder, Videos und Stimmen; Missbrauch; Prüfstrategien und Kennzeichnung.",
+      "goals": [
+        "Du kannst den Begriff Deepfake erklären.",
+        "Du kannst Strategien zum Prüfen verdächtiger Medien anwenden.",
+        "Du kannst Risiken von Deepfakes für Einzelne und Gesellschaft nennen."
+      ]
+    },
+    {
+      "id": "copyright",
+      "title": "Wem gehört das?",
+      "topic": "Urheberrecht bei Trainingsdaten und KI-Ergebnissen, Persönlichkeitsrechte, fairer Umgang mit fremden Werken.",
+      "goals": [
+        "Du kannst erklären, warum Trainingsdaten rechtliche Fragen aufwerfen.",
+        "Du kannst erklären, warum rein KI-erzeugte Inhalte in Deutschland in der Regel nicht urheberrechtlich geschützt sind.",
+        "Du kannst Regeln für den Umgang mit fremden Bildern und Stimmen nennen."
+      ]
+    },
+    {
+      "id": "work",
+      "title": "KI und Arbeit",
+      "topic": "KI automatisiert eher Aufgaben als ganze Berufe; Veränderung von Tätigkeiten, neue Kompetenzen, Verantwortung bleibt beim Menschen.",
+      "goals": [
+        "Du kannst erklären, warum KI eher einzelne Aufgaben als ganze Berufe übernimmt.",
+        "Du kannst Fähigkeiten nennen, die mit KI wichtiger werden."
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Energie und Ressourcen",
+      "topic": "Rechenzentren brauchen Strom, Kühlung und Hardware; Training und Nutzung; Abwägen von Nutzen und Aufwand.",
+      "goals": [
+        "Du kannst erklären, wofür KI-Systeme Energie und Ressourcen brauchen.",
+        "Du kannst Training und Nutzung als Energieverbraucher unterscheiden.",
+        "Du kannst Möglichkeiten nennen, KI sparsam zu nutzen."
+      ]
+    },
+    {
+      "id": "regulation",
+      "title": "Regeln für KI",
+      "topic": "Die KI-Verordnung der EU: risikobasierter Ansatz, verbotene Praktiken, Hochrisiko-Systeme, Transparenzpflichten; menschliche Aufsicht.",
+      "goals": [
+        "Du kannst den risikobasierten Ansatz der KI-Verordnung erklären.",
+        "Du kannst Beispiele den Risikostufen zuordnen.",
+        "Du kannst erklären, warum Menschen KI-Entscheidungen überprüfen können sollen."
+      ]
+    },
+    {
+      "id": "review-society",
+      "title": "Wiederholung: KI und Gesellschaft",
+      "topic": "Wiederholung aller Themen des Gebiets an neuen Fällen.",
+      "goals": [
+        "Du kannst Chancen und Risiken von KI an Fällen begründet abwägen.",
+        "Du kannst die Begriffe des Gebiets anwenden."
+      ]
+    }
+  ]
+}

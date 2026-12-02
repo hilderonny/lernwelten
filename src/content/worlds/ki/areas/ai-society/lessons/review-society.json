@@ -1,0 +1,133 @@
+{
+  "id": "review-society",
+  "title": "Wiederholung: KI und Gesellschaft",
+  "intro": "Du wägst Chancen und Risiken von KI an neuen Fällen ab.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Fairness und Wahrheit",
+      "text": "Bias entsteht aus Daten, Labels und Zielgrößen und wirkt in vielen Entscheidungen zugleich. Gegenmittel: vielfältige Daten, getrennte Tests, menschliche Kontrolle.\n\nDeepfakes täuschen echte Personen oder Ereignisse vor. Prüfe Herkunft und Berichterstattung, bevor du teilst.",
+      "tip": "Bias messen und korrigieren; Deepfakes über den Kontext prüfen."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Ein KI-System zur Kreditvergabe lehnt Menschen aus einem bestimmten Stadtteil auffällig oft ab. Was ist der beste erste Schritt?",
+      "options": [
+        "Ergebnisse getrennt nach Gruppen auswerten und die Daten prüfen",
+        "das System einfach weiterlaufen lassen",
+        "den Stadtteil aus der Karte löschen",
+        "die Betroffenen nicht informieren"
+      ],
+      "answer": 0,
+      "explanation": "Erst messen, dann verstehen, dann korrigieren – so geht man Bias systematisch an."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Ein Video, das sehr echt aussieht und von vielen geteilt wird, ist damit als echt belegt.",
+      "answer": false,
+      "explanation": "Weder Echtheit im Aussehen noch Reichweite beweisen etwas. Entscheidend sind Herkunft und unabhängige Bestätigung."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Recht und Verantwortung",
+      "text": "Rein KI-erzeugte Werke sind in der Regel nicht urheberrechtlich geschützt; fremde Gesichter und Stimmen nutzt du nur mit Einwilligung. Die KI-Verordnung der EU regelt KI nach Risiko.\n\nIn Schule und Beruf gilt: Wer ein KI-Ergebnis verwendet, trägt die Verantwortung dafür.",
+      "tip": "Einwilligung, Risikostufen, Verantwortung."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jeden Fall dem passenden Thema zu.",
+      "pairs": [
+        {
+          "left": "KI-Stimme einer Mitschülerin in einer Sprachnachricht",
+          "right": "Persönlichkeitsrecht"
+        },
+        {
+          "left": "KI bewertet Abiturklausuren",
+          "right": "Hochrisiko-System"
+        },
+        {
+          "left": "Ein Bild wurde allein per Prompt erzeugt",
+          "right": "in der Regel kein Urheberrecht"
+        },
+        {
+          "left": "Chatbot gibt sich als Mensch aus",
+          "right": "Verstoß gegen die Transparenzpflicht"
+        }
+      ],
+      "explanation": "Die Themen greifen ineinander: Recht, Regulierung und eigene Verantwortung."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Welche Aussagen stimmen? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "KI übernimmt eher einzelne Aufgaben als ganze Berufe.",
+        "Fachwissen wird durch KI überflüssig.",
+        "Die Nutzung von KI verbraucht insgesamt viel Energie, weil es so viele Anfragen gibt.",
+        "Für einfache Faktenfragen ist eine Websuche oft sparsamer.",
+        "Das Training eines Modells verbraucht keine Energie."
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Fachwissen braucht man gerade, um KI-Ergebnisse zu prüfen – und Training ist sehr energieaufwendig."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Abwägen statt schwarz-weiß",
+      "text": "KI ist weder nur gut noch nur gefährlich. Sie kann beim Lernen helfen, Krankheiten früher erkennen und Energie sparen – und zugleich benachteiligen, täuschen und Ressourcen verbrauchen.\n\nKlug ist, wer im Einzelfall fragt: Welcher Nutzen, welches Risiko, wer ist betroffen, wer trägt die Verantwortung?",
+      "tip": "Im Einzelfall abwägen: Nutzen, Risiko, Betroffene, Verantwortung."
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "prompt": "Bringe die Fragen für eine Abwägung in eine sinnvolle Reihenfolge.",
+      "items": [
+        "Welchen Nutzen hat der KI-Einsatz?",
+        "Welche Risiken gibt es?",
+        "Wer ist betroffen?",
+        "Wer trägt die Verantwortung und kann korrigieren?"
+      ],
+      "explanation": "Mit diesen vier Fragen kannst du jeden neuen KI-Einsatz begründet beurteilen."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Bei Entscheidungen über Lebenschancen verlangt die KI-Verordnung menschliche ___.",
+      "answers": [
+        "Aufsicht"
+      ],
+      "distractors": [
+        "Werbung",
+        "Unterhaltung",
+        "Geheimhaltung"
+      ],
+      "explanation": "Menschen müssen Ergebnisse überprüfen und sich über sie hinwegsetzen können."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Wie heißt die Fälschung echter Personen oder Ereignisse mit KI?",
+      "answers": [
+        "Deepfake",
+        "Deep Fake",
+        "Deep-Fake",
+        "Deepfakes"
+      ],
+      "explanation": "Deepfakes verbinden fast alle Themen dieses Gebiets: Persönlichkeitsrecht, Desinformation, Kennzeichnungspflicht."
+    }
+  ]
+}

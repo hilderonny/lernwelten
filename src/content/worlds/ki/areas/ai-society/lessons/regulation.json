@@ -1,0 +1,139 @@
+{
+  "id": "regulation",
+  "title": "Regeln für KI",
+  "intro": "Du lernst die Grundidee der europäischen KI-Verordnung kennen und warum Menschen KI-Entscheidungen überprüfen können sollen.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die KI-Verordnung der EU",
+      "text": "Die EU hat 2024 die KI-Verordnung beschlossen (englisch AI Act), das erste umfassende KI-Gesetz eines großen Wirtschaftsraums. Ihre Regeln gelten schrittweise.\n\nIhr Grundprinzip ist risikobasiert: Je größer das Risiko eines KI-Einsatzes für Gesundheit, Sicherheit und Grundrechte, desto strenger die Regeln.",
+      "tip": "Risikobasiert: je höher das Risiko, desto strengere Regeln."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was bedeutet „risikobasiert“ in der KI-Verordnung?",
+      "options": [
+        "Je größer das Risiko eines KI-Einsatzes, desto strenger die Regeln.",
+        "Alle KI-Systeme sind verboten.",
+        "Alle KI-Systeme unterliegen denselben Regeln.",
+        "Nur Firmen mit hohem Umsatz müssen sich an Regeln halten."
+      ],
+      "answer": 0,
+      "explanation": "Ein Spamfilter braucht andere Regeln als ein System, das über Kredite oder Prüfungen entscheidet."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Vier Stufen",
+      "text": "Unannehmbares Risiko – verboten: etwa staatliche Bewertung von Menschen nach ihrem Sozialverhalten (Social Scoring) oder Emotionserkennung in Schulen und am Arbeitsplatz.\n\nHohes Risiko – strenge Auflagen: z. B. KI bei Bewerbungen, Prüfungsbewertung oder Kreditvergabe. Begrenztes Risiko – Transparenz: Chatbots und Deepfakes müssen erkennbar sein. Minimales Risiko – keine besonderen Pflichten: z. B. Spamfilter.",
+      "tip": "Unannehmbar → verboten. Hoch → Auflagen. Begrenzt → Transparenz. Minimal → frei."
+    },
+    {
+      "id": "e2",
+      "type": "order",
+      "prompt": "Ordne die Risikostufen vom geringsten zum höchsten Risiko.",
+      "items": [
+        "minimales Risiko",
+        "begrenztes Risiko",
+        "hohes Risiko",
+        "unannehmbares Risiko"
+      ],
+      "explanation": "Mit jeder Stufe steigen die Pflichten – bis zum Verbot."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jedes Beispiel seiner Risikostufe zu.",
+      "pairs": [
+        {
+          "left": "Social Scoring durch den Staat",
+          "right": "unannehmbares Risiko – verboten"
+        },
+        {
+          "left": "KI sortiert Bewerbungen vor",
+          "right": "hohes Risiko – strenge Auflagen"
+        },
+        {
+          "left": "Chatbot auf einer Webseite",
+          "right": "begrenztes Risiko – muss erkennbar sein"
+        },
+        {
+          "left": "Spamfilter",
+          "right": "minimales Risiko – keine besonderen Pflichten"
+        }
+      ],
+      "explanation": "Bewerbungen betreffen Lebenschancen – darum gelten hier strenge Auflagen."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Nach der KI-Verordnung ist Emotionserkennung in Schulen grundsätzlich verboten.",
+      "answer": true,
+      "explanation": "Sie gilt als unannehmbares Risiko für Grundrechte. Ausnahmen gibt es nur für medizinische oder Sicherheitsgründe."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Transparenz",
+      "text": "Bei begrenztem Risiko geht es um Transparenz: Menschen sollen wissen, dass sie mit einer KI sprechen, und KI-erzeugte Inhalte wie Deepfakes sollen als solche gekennzeichnet sein.\n\nSo kannst du einschätzen, wem oder was du gegenübersitzt.",
+      "tip": "Transparenz: KI muss als KI erkennbar sein."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Bei Chatbots verlangt die KI-Verordnung vor allem ___: Menschen sollen wissen, dass sie mit einer KI sprechen.",
+      "answers": [
+        "Transparenz"
+      ],
+      "distractors": [
+        "Geheimhaltung",
+        "Werbung",
+        "Höflichkeit"
+      ],
+      "explanation": "Wer weiß, dass er mit einer KI spricht, kann ihre Antworten besser einordnen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Der Mensch entscheidet mit",
+      "text": "Für Hochrisiko-Systeme verlangt die Verordnung unter anderem gute Datenqualität, Dokumentation und menschliche Aufsicht: Menschen müssen Ergebnisse verstehen, überprüfen und sich darüber hinwegsetzen können.\n\nDer Grund: Modelle machen Fehler und können verzerrt sein – bei Entscheidungen über Lebenschancen muss jemand korrigieren können.",
+      "tip": "Menschliche Aufsicht: Fehler und Bias müssen korrigierbar sein."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Warum sollen Menschen Entscheidungen von Hochrisiko-KI überprüfen können? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Modelle machen Fehler.",
+        "Modelle können verzerrt sein.",
+        "Es geht um wichtige Lebenschancen.",
+        "Menschen machen nie Fehler.",
+        "KI-Systeme dürfen grundsätzlich nichts entscheiden."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Menschliche Aufsicht ist kein Misstrauen gegenüber Technik an sich, sondern eine Sicherung bei folgenreichen Entscheidungen."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Wie heißt das europäische KI-Gesetz auf Englisch? (zwei Wörter)",
+      "answers": [
+        "AI Act",
+        "EU AI Act",
+        "the AI Act"
+      ],
+      "explanation": "Auf Deutsch heißt es KI-Verordnung. Als Verordnung gilt es direkt in allen EU-Staaten."
+    }
+  ]
+}

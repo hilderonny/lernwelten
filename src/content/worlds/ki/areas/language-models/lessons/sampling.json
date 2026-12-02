@@ -1,0 +1,129 @@
+{
+  "id": "sampling",
+  "title": "Zufall im Text",
+  "intro": "Du lernst, warum dieselbe Frage verschiedene Antworten bekommen kann.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Auswählen statt immer das Wahrscheinlichste",
+      "text": "Das Modell berechnet für jedes mögliche nächste Token eine Wahrscheinlichkeit. Meist nimmt es dann nicht immer das wahrscheinlichste, sondern zieht zufällig – gewichtet nach den Wahrscheinlichkeiten.\n\nBei „blau 40 %, bewölkt 30 %, grau 20 %“ kommt „blau“ am häufigsten, aber nicht jedes Mal. Das macht Texte abwechslungsreicher.",
+      "tip": "Das nächste Token wird gewichtet zufällig gezogen."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Ein Sprachmodell wählt immer das Token mit der höchsten Wahrscheinlichkeit.",
+      "answer": false,
+      "explanation": "Meist wird gewichtet zufällig gezogen. Wahrscheinliche Token kommen häufiger, aber nicht immer dran."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Warum bekommt dieselbe Frage im Chat oft unterschiedliche Antworten?",
+      "options": [
+        "Das nächste Token wird gewichtet zufällig ausgewählt.",
+        "Das Modell lernt nach jeder Frage dazu.",
+        "Das Modell hat schlechte Laune.",
+        "Die Frage wird jedes Mal an einen anderen Menschen geschickt."
+      ],
+      "answer": 0,
+      "explanation": "Schon ein anderes Wort am Anfang führt die Antwort in eine andere Richtung – denn jedes Token hängt von den vorherigen ab."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die Temperatur",
+      "text": "Wie zufällig gezogen wird, regelt eine Einstellung namens Temperatur.\n\nNiedrige Temperatur: Das Wahrscheinlichste wird noch bevorzugter. Antworten werden vorhersehbarer und gleichförmiger. Hohe Temperatur: Auch unwahrscheinliche Token kommen öfter dran. Antworten werden überraschender – aber auch fehleranfälliger.",
+      "tip": "Niedrige Temperatur = vorhersehbar. Hohe Temperatur = abwechslungsreich, aber fehleranfälliger."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "niedrige Temperatur",
+          "right": "vorhersehbare, gleichförmige Antworten"
+        },
+        {
+          "left": "hohe Temperatur",
+          "right": "überraschende, aber fehleranfälligere Antworten"
+        },
+        {
+          "left": "gewichtet zufällig ziehen",
+          "right": "wahrscheinliche Token kommen häufiger dran"
+        }
+      ],
+      "explanation": "Die Temperatur verändert nicht das Wissen des Modells, nur die Auswahl aus den Wahrscheinlichkeiten."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Je ___ die Temperatur, desto häufiger kommen auch unwahrscheinliche Token zum Zug.",
+      "answers": [
+        "höher"
+      ],
+      "distractors": [
+        "niedriger",
+        "kälter",
+        "kürzer"
+      ],
+      "explanation": "Wie bei Teilchen, die sich bei Hitze wilder bewegen: Hohe Temperatur bringt mehr Zufall ins Spiel."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Wofür welche Einstellung?",
+      "text": "Für Aufgaben mit einer klaren richtigen Antwort – Fakten, Rechnen, Programmcode – ist eine niedrige Temperatur sinnvoll.\n\nFür Ideensammlungen, Geschichten oder Gedichte ist eine höhere Temperatur nützlich. In vielen Chat-Apps kann man sie nicht selbst einstellen; dort ist ein Mittelwert voreingestellt.",
+      "tip": "Klare Antworten: niedrig. Kreative Aufgaben: höher."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Für welche Aufgaben passt eine niedrige Temperatur? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Programmcode schreiben",
+        "ein Gedicht mit überraschenden Bildern",
+        "eine Rechenaufgabe lösen",
+        "Fakten zusammenfassen",
+        "möglichst ausgefallene Ideen für eine Party"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Wo es eine richtige Antwort gibt, stört Zufall. Bei kreativen Aufgaben ist Abwechslung dagegen erwünscht."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Du lässt dir fünfmal Ideen für einen Kurzfilm geben und bekommst fünfmal fast dasselbe. Was könnte helfen?",
+      "options": [
+        "eine höhere Temperatur",
+        "eine niedrigere Temperatur",
+        "ein kleineres Kontextfenster",
+        "weniger Token in der Frage"
+      ],
+      "answer": 0,
+      "explanation": "Eine höhere Temperatur lässt auch weniger naheliegende Fortsetzungen zu – genau das braucht ein Brainstorming."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Wie heißt die Einstellung, die regelt, wie zufällig ein Sprachmodell das nächste Token auswählt?",
+      "answers": [
+        "Temperatur",
+        "die Temperatur",
+        "Temperature"
+      ],
+      "explanation": "Der Name stammt aus der Physik. Rechnerisch macht sie die Wahrscheinlichkeiten flacher (hoch) oder spitzer (niedrig)."
+    }
+  ]
+}

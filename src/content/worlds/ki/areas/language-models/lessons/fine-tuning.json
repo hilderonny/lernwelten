@@ -1,0 +1,127 @@
+{
+  "id": "fine-tuning",
+  "title": "Vom Textvervollständiger zum Assistenten",
+  "intro": "Du lernst, wie aus einem vortrainierten Modell ein hilfreicher Chat-Assistent wird.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Nur vervollständigen",
+      "text": "Ein nur vortrainiertes Modell setzt Text bloß fort. Fragst du „Wie koche ich Nudeln?“, schreibt es vielleicht weitere Fragen dazu – denn so etwas steht oft in Forenlisten.\n\nEs ist ein Textvervollständiger, noch kein Assistent, der Anweisungen befolgt.",
+      "tip": "Ein nur vortrainiertes Modell setzt Text fort, statt Fragen zu beantworten."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Ein nur vortrainiertes Modell beantwortet Fragen immer so hilfsbereit wie ein Chat-Assistent.",
+      "answer": false,
+      "explanation": "Es setzt Text nur plausibel fort. Hilfsbereites Antworten muss es erst in weiteren Trainingsschritten lernen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Feintuning",
+      "text": "Im Feintuning wird das Modell mit vielen Beispieldialogen weitertrainiert: eine Frage oder Anweisung und dazu eine gute Antwort, oft von Menschen geschrieben.\n\nDie Datenmenge ist viel kleiner als im Vortraining. Das Modell lernt dabei vor allem das Format: Anweisungen erkennen und als Assistent antworten.",
+      "tip": "Feintuning: mit Beispieldialogen lernen, Anweisungen zu befolgen."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Womit wird ein Sprachmodell beim Feintuning zum Assistenten weitertrainiert?",
+      "options": [
+        "mit Beispieldialogen aus Anweisung und guter Antwort",
+        "mit noch mehr zufälligen Webseiten",
+        "mit Bildern",
+        "mit den Testdaten des Vortrainings"
+      ],
+      "answer": 0,
+      "explanation": "Die Beispieldialoge zeigen, wie ein guter Assistent antwortet. Das Wissen selbst stammt größtenteils aus dem Vortraining."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Lernen aus Bewertungen",
+      "text": "Danach folgt oft Lernen aus menschlichem Feedback (englisch RLHF): Menschen vergleichen mehrere Antworten des Modells und wählen die bessere.\n\nAus vielen solchen Bewertungen lernt das Modell – nach dem Prinzip des bestärkenden Lernens –, welche Antworten hilfreich, ehrlich und unbedenklich sind. So lernt es auch, gefährliche Anfragen abzulehnen.",
+      "tip": "Menschliches Feedback: Bewertungen von Antworten belohnen gutes Verhalten."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Was gehört zum Lernen aus menschlichem Feedback? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Menschen vergleichen Antworten und wählen die bessere.",
+        "Das Modell wird nach dem Prinzip des bestärkenden Lernens angepasst.",
+        "Das Modell liest dabei zum ersten Mal Texte.",
+        "Es soll hilfreiche und unbedenkliche Antworten fördern.",
+        "Jede einzelne Antwort im Chat wird live von Menschen geprüft."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Das Feedback fließt ins Training ein. Im fertigen Chat liest niemand deine Antworten mit, bevor du sie siehst."
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "prompt": "Bringe die Trainingsphasen in die richtige Reihenfolge.",
+      "items": [
+        "Vortraining auf riesigen Textmengen",
+        "Feintuning mit Beispieldialogen",
+        "Lernen aus menschlichem Feedback"
+      ],
+      "explanation": "Erst Sprache und Wissen, dann das Antwortformat, dann der Feinschliff des Verhaltens."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Der Systemprompt",
+      "text": "Im fertigen Produkt bekommt das Modell vor deinem Gespräch noch versteckte Anweisungen: den Systemprompt. Darin steht zum Beispiel, wie es sich vorstellen soll, welches Datum heute ist oder welche Regeln gelten.\n\nDer Systemprompt liegt im Kontextfenster wie deine Nachrichten auch – er ist kein Training, sondern eine Anweisung für dieses Gespräch.",
+      "tip": "Systemprompt = versteckte Anweisungen vor dem Gespräch, kein Training."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Die versteckten Anweisungen, die ein Chat-Assistent vor jedem Gespräch bekommt, heißen ___.",
+      "answers": [
+        "Systemprompt"
+      ],
+      "distractors": [
+        "Vortraining",
+        "Feintuning",
+        "Token"
+      ],
+      "explanation": "Weil er im Kontextfenster liegt, verändert er nicht die Parameter, sondern nur das Verhalten im aktuellen Gespräch."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "Vortraining",
+          "right": "Sprache und Wissen aus riesigen Textmengen"
+        },
+        {
+          "left": "Feintuning",
+          "right": "Anweisungen befolgen lernen"
+        },
+        {
+          "left": "menschliches Feedback",
+          "right": "bessere von schlechteren Antworten unterscheiden"
+        },
+        {
+          "left": "Systemprompt",
+          "right": "Anweisungen für das aktuelle Gespräch"
+        }
+      ],
+      "explanation": "Nur die ersten drei verändern die Parameter. Der Systemprompt wirkt erst beim Benutzen."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "language-models",
+  "title": "Sprachmodelle",
+  "description": "Token, Wahrscheinlichkeiten und Training: Du verstehst, wie Chatbots Text erzeugen – und warum sie dabei Fehler machen.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "theme": {
+    "icon": "💬"
+  },
+  "unlock": {
+    "after": [
+      "ki/how-ai-learns"
+    ]
+  },
+  "lessons": [
+    "next-token",
+    "tokens",
+    "pretraining",
+    "fine-tuning",
+    "sampling",
+    "hallucinations",
+    "review-llm"
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "fact-checking",
+  "title": "Fakten prüfen",
+  "intro": "Du lernst, wie du Aussagen und Quellen aus KI-Antworten überprüfst.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Was geprüft werden muss",
+      "text": "Nicht jede Antwort muss gleich gründlich geprüft werden. Ein Formulierungsvorschlag lässt sich direkt beurteilen. Prüfen musst du vor allem: Zahlen, Daten, Namen, Zitate, Quellen, Gesetze, Gesundheitsthemen – und alles, was du weitergeben oder abgeben willst.\n\nFaustregel: Je folgenreicher ein Fehler wäre, desto gründlicher prüfst du.",
+      "tip": "Zahlen, Namen, Zitate, Quellen und Folgenreiches immer prüfen."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Welche Teile einer KI-Antwort solltest du besonders prüfen? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "eine Jahreszahl",
+        "ein wörtliches Zitat",
+        "eine Formulierung, die dir einfach gefällt",
+        "eine Angabe zur Dosierung eines Medikaments",
+        "ob der Text höflich klingt"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Formulierung und Tonfall kannst du selbst beurteilen. Zahlen, Zitate und Gesundheitsangaben dagegen nicht ohne Prüfung."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Querlesen",
+      "text": "Profis prüfen nicht, indem sie lange auf einer Seite bleiben, sondern indem sie querlesen (englisch lateral reading): Sie öffnen neue Tabs und schauen, was andere, unabhängige Quellen zu derselben Aussage sagen.\n\nStimmen mehrere seriöse Quellen überein – etwa Fachbehörden, Lexika, Qualitätszeitungen –, ist die Aussage gut gestützt.",
+      "tip": "Querlesen: dieselbe Aussage in unabhängigen Quellen nachschlagen."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Wie prüfst du eine Aussage am besten?",
+      "options": [
+        "Du suchst sie in mehreren unabhängigen, seriösen Quellen.",
+        "Du fragst denselben Chatbot, ob er sich sicher ist.",
+        "Du prüfst, ob die Antwort selbstbewusst klingt.",
+        "Du stellst die Frage so lange, bis die Antwort gleich bleibt."
+      ],
+      "answer": 0,
+      "explanation": "Den Chatbot selbst zu fragen prüft nichts – er kann seine eigene Halluzination bestätigen. Unabhängige Quellen sind der Maßstab."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Beim ___ öffnet man neue Tabs und vergleicht, was unabhängige Quellen sagen.",
+      "answers": [
+        "Querlesen"
+      ],
+      "distractors": [
+        "Überfliegen",
+        "Auswendiglernen",
+        "Abschreiben"
+      ],
+      "explanation": "Querlesen ist schneller und verlässlicher, als eine einzelne Seite gründlich zu studieren."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Quellen der KI prüfen",
+      "text": "Nennt ein Chatbot Quellen, gibt es drei Fallen: Die Quelle existiert nicht. Sie existiert, sagt aber etwas anderes. Oder sie ist unseriös.\n\nÖffne deshalb jede Quelle, die du verwenden willst, und suche die konkrete Stelle. Ein Zitat, das du nicht im Original gefunden hast, übernimmst du nicht.",
+      "tip": "Existiert die Quelle? Steht es wirklich drin? Ist sie seriös?"
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "prompt": "Bringe die Prüfschritte für eine Quellenangabe in eine sinnvolle Reihenfolge.",
+      "items": [
+        "die Quelle suchen und öffnen",
+        "prüfen, ob die Aussage dort wirklich steht",
+        "einschätzen, ob die Quelle seriös ist",
+        "erst dann die Aussage verwenden"
+      ],
+      "explanation": "Erst wenn alle drei Fallen ausgeschlossen sind, ist die Quelle brauchbar."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Ein Zitat, das ein Chatbot wörtlich angibt, darfst du ungeprüft in deine Arbeit übernehmen.",
+      "answer": false,
+      "explanation": "Zitate werden besonders oft verfälscht oder erfunden. Nur was du im Original gefunden hast, zitierst du."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Woran du Seriosität erkennst",
+      "text": "Hinweise auf eine seriöse Quelle: ein erkennbarer Urheber (Behörde, Hochschule, Fachverlag, Redaktion), ein Impressum, Belege und ein Datum.\n\nWarnzeichen: kein Urheber, reißerische Überschriften, Verkaufsabsicht, keine Belege.",
+      "tip": "Urheber, Impressum, Belege, Datum – ohne sie ist Vorsicht geboten."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Ordne jedem Hinweis eine Bewertung zu.",
+      "pairs": [
+        {
+          "left": "Seite einer Bundesbehörde mit Impressum",
+          "right": "meist vertrauenswürdig"
+        },
+        {
+          "left": "anonymer Blog ohne Belege",
+          "right": "Vorsicht, kaum prüfbar"
+        },
+        {
+          "left": "Shop, der das empfohlene Produkt verkauft",
+          "right": "Vorsicht, Interessenkonflikt"
+        },
+        {
+          "left": "Quelle, die der Chatbot nennt, die aber nicht auffindbar ist",
+          "right": "nicht verwendbar"
+        }
+      ],
+      "explanation": "Seriosität ist keine Garantie, aber ein guter Anhaltspunkt. Eine unauffindbare Quelle ist dagegen wertlos."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Wie heißt die Prüfmethode, bei der man dieselbe Aussage in anderen, unabhängigen Quellen nachschlägt? (deutscher Begriff)",
+      "answers": [
+        "Querlesen",
+        "querlesen",
+        "laterales Lesen"
+      ],
+      "explanation": "So arbeiten auch Faktenprüferinnen und Faktenprüfer in Redaktionen."
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "what-is-ai",
+  "title": "Was ist KI?",
+  "intro": "Du lernst, was man unter Künstlicher Intelligenz versteht und was heutige KI kann – und was nicht.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ein Sammelbegriff",
+      "text": "Künstliche Intelligenz (KI) ist ein Sammelbegriff für Computersysteme, die Aufgaben lösen, für die Menschen Intelligenz brauchen: Sprache verstehen, Bilder erkennen, Entscheidungen vorbereiten.\n\nDer Begriff wurde 1956 auf einer Konferenz in Dartmouth (USA) geprägt. Mit Robotern in Menschengestalt hat KI meist wenig zu tun – sie steckt fast immer unsichtbar in Software.",
+      "tip": "KI = Systeme, die Aufgaben lösen, für die Menschen Intelligenz brauchen."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "KI bezeichnet nur Roboter, die wie Menschen aussehen.",
+      "answer": false,
+      "explanation": "Die meiste KI ist reine Software, etwa in Übersetzungs-Apps oder Spamfiltern. Ein Körper ist dafür nicht nötig."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welche Aufgabe ist ein typisches Beispiel für KI?",
+      "options": [
+        "gesprochene Sprache in Text umwandeln",
+        "zwei Zahlen addieren",
+        "eine Datei speichern",
+        "den Bildschirm heller stellen"
+      ],
+      "answer": 0,
+      "explanation": "Sprache zu verstehen braucht beim Menschen Intelligenz. Addieren oder Speichern folgt dagegen festen, einfachen Regeln."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "In welchem Jahr wurde der Begriff „Künstliche Intelligenz“ auf der Konferenz in Dartmouth geprägt?",
+      "answers": [
+        "1956"
+      ],
+      "explanation": "Die Dartmouth-Konferenz 1956 gilt als Geburtsstunde der KI als Forschungsgebiet."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Schwache und starke KI",
+      "text": "Lange war jedes KI-System auf eine Aufgabe spezialisiert: Ein Schachprogramm kann nicht übersetzen. Man spricht von schwacher oder enger KI. Auch heutige Sprachmodelle, die viele Aufgaben beherrschen, gehören dazu.\n\nStarke oder allgemeine KI wäre ein System, das jede geistige Aufgabe so flexibel bewältigt wie ein Mensch. So ein System gibt es bisher nicht. Ob und wann es entsteht, ist umstritten.",
+      "tip": "Schwache KI: spezialisiert. Starke KI: so flexibel wie ein Mensch – gibt es bisher nicht."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "schwache KI",
+          "right": "auf bestimmte Aufgaben spezialisiert"
+        },
+        {
+          "left": "starke KI",
+          "right": "so flexibel wie ein Mensch bei jeder geistigen Aufgabe"
+        },
+        {
+          "left": "Schachprogramm",
+          "right": "Beispiel für schwache KI"
+        }
+      ],
+      "explanation": "Fast alle KI, der du begegnest, ist schwache KI – auch wenn sie manchmal erstaunlich vielseitig wirkt."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Ein System, das jede geistige Aufgabe so flexibel löst wie ein Mensch, gibt es bisher nicht.",
+      "answer": true,
+      "explanation": "Starke KI ist bisher ein Ziel und ein Gedankenspiel. Fachleute streiten darüber, ob und wann sie möglich ist."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Muster statt Verstehen",
+      "text": "Die meisten heutigen KI-Systeme beruhen auf maschinellem Lernen: Sie finden Muster in großen Datenmengen.\n\nEine Bilderkennung „weiß“ nicht, was eine Katze ist. Sie hat gelernt, welche Pixelmuster oft zu Bildern mit der Beschriftung „Katze“ gehörten. Darum kann sie sehr sicher wirken und trotzdem danebenliegen.",
+      "tip": "Heutige KI erkennt Muster in Daten – sie versteht nicht wie ein Mensch."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Was tut eine Bilderkennung, die Katzen erkennt?",
+      "options": [
+        "Sie vergleicht das Bild mit Mustern, die sie aus vielen beschrifteten Bildern gelernt hat.",
+        "Sie weiß, was eine Katze ist, und erkennt sie wie ein Mensch.",
+        "Sie sucht das Bild in einer Datenbank aller Katzenfotos.",
+        "Sie fragt im Hintergrund einen Menschen."
+      ],
+      "answer": 0,
+      "explanation": "Das System rechnet mit gelernten Mustern. Ein Bild, das dem Muster ähnelt, kann es auch fälschlich als Katze einordnen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "KI im Alltag",
+      "text": "KI steckt in vielen Alltagsgeräten: Spamfilter sortieren Mails, Streamingdienste empfehlen Serien, Navigationsapps sagen Staus voraus, Smartphones entsperren per Gesicht, Apps übersetzen Texte.\n\nNicht jede Software ist KI. Ein Taschenrechner folgt festen Rechenregeln, die ein Mensch vollständig aufgeschrieben hat – er lernt nichts.",
+      "tip": "KI lernt aus Daten; feste Rechenregeln wie beim Taschenrechner sind keine KI."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Wo steckt typischerweise KI drin? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Spamfilter im Mailprogramm",
+        "Übersetzungs-App",
+        "Taschenrechner",
+        "Entsperren per Gesichtserkennung",
+        "Lichtschalter mit Zeitschaltuhr"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Spam, Sprache und Gesichter erkennen klappt nur mit gelernten Mustern. Taschenrechner und Zeitschaltuhr folgen festen Regeln."
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Die meisten heutigen KI-Systeme lernen ___ aus Daten.",
+      "answers": [
+        "Muster"
+      ],
+      "distractors": [
+        "Gefühle",
+        "Absichten",
+        "Meinungen"
+      ],
+      "explanation": "KI-Systeme finden statistische Muster. Gefühle oder eigene Absichten haben sie nicht."
+    }
+  ]
+}

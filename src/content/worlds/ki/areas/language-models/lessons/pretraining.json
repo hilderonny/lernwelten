@@ -1,0 +1,117 @@
+{
+  "id": "pretraining",
+  "title": "Vortraining",
+  "intro": "Du lernst, wie ein Sprachmodell aus riesigen Textmengen seine Fähigkeiten erwirbt.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Lernen aus Milliarden Sätzen",
+      "text": "Im Vortraining liest ein Sprachmodell riesige Textmengen: Webseiten, Bücher, Lexika, Programmcode – Milliarden von Sätzen.\n\nDie Aufgabe ist immer dieselbe: das nächste Token vorhersagen. Nach jedem Versuch werden die Gewichte so angepasst, dass der Fehler sinkt – genau wie bei jedem neuronalen Netz.",
+      "tip": "Vortraining: auf riesigen Textmengen das nächste Token vorhersagen."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was übt ein Sprachmodell im Vortraining?",
+      "options": [
+        "das nächste Token vorherzusagen",
+        "Fragen von Menschen höflich zu beantworten",
+        "Fakten in einer Datenbank zu speichern",
+        "Bilder zu malen"
+      ],
+      "answer": 0,
+      "explanation": "Aus dieser einfachen Aufgabe entstehen erstaunlich viele Fähigkeiten: Grammatik, Wissen, Stil, sogar einfaches Schlussfolgern."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Labels gratis",
+      "text": "Für überwachtes Lernen braucht man normalerweise Labels, die Menschen mühsam vergeben. Beim Vortraining ist das nicht nötig: Das richtige nächste Token steht ja schon im Text.\n\nDer Text liefert seine Labels also selbst. Man nennt das selbstüberwachtes Lernen. Nur deshalb lässt sich mit so riesigen Datenmengen trainieren.",
+      "tip": "Selbstüberwacht: Der Text liefert die richtige Antwort selbst."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Für das Vortraining müssen Menschen jeden Satz von Hand beschriften.",
+      "answer": false,
+      "explanation": "Das nächste Token steht schon im Text. Darum heißt das Verfahren selbstüberwachtes Lernen."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Beim Vortraining liefert der Text die richtige Antwort selbst. Das nennt man ___ Lernen.",
+      "answers": [
+        "selbstüberwachtes"
+      ],
+      "distractors": [
+        "bestärkendes",
+        "unüberwachtes",
+        "auswendiges"
+      ],
+      "explanation": "Es ist eine Sonderform des überwachten Lernens: Labels gibt es, aber sie stammen aus den Daten selbst."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Parameter statt Archiv",
+      "text": "Das Gelernte steckt in den Gewichten, bei Sprachmodellen meist Parameter genannt – bei großen Modellen viele Milliarden.\n\nDas Modell speichert die Trainingstexte nicht wie ein Archiv ab. Es speichert Muster: welche Wörter zusammenpassen, wie Sätze gebaut sind, welche Fakten oft zusammen vorkommen. Sehr häufige Texte kann es trotzdem fast wörtlich wiedergeben.",
+      "tip": "Parameter speichern Muster, kein vollständiges Textarchiv."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Welche Aussagen über Parameter stimmen? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Parameter ist ein anderes Wort für die Gewichte des Modells.",
+        "Große Modelle haben viele Milliarden Parameter.",
+        "In den Parametern ist jeder Trainingstext vollständig abgelegt.",
+        "Parameter werden im Training angepasst.",
+        "Parameter sind die Fragen, die man stellt."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Die Parameter enthalten verdichtete Muster aus den Daten – kein Archiv. Deine Fragen sind Eingaben, keine Parameter."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Was die Daten mitbringen",
+      "text": "Ein Modell übernimmt, was in seinen Trainingstexten steckt: viel Wissen, aber auch Fehler, Vorurteile und einseitige Sichtweisen. Sprachen, die im Internet häufig sind, beherrscht es meist besser als seltene.\n\nAußerdem endet das Wissen dort, wo die Trainingsdaten enden. Später Geschehenes kennt das Modell nicht.",
+      "tip": "Das Modell übernimmt Wissen, aber auch Fehler und Vorurteile seiner Daten."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Warum beherrscht ein Sprachmodell manche Sprachen besser als andere?",
+      "options": [
+        "In seinen Trainingsdaten kommen sie häufiger vor.",
+        "Manche Sprachen sind grundsätzlich logischer.",
+        "Die Entwickler haben andere Sprachen verboten.",
+        "Das Kontextfenster ist für seltene Sprachen kleiner."
+      ],
+      "answer": 0,
+      "explanation": "Mehr Beispiele bedeuten mehr gelernte Muster. Das gilt für Sprachen wie für Themen."
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Bringe die Schritte des Vortrainings in die richtige Reihenfolge.",
+      "items": [
+        "riesige Textmengen sammeln",
+        "Texte in Token zerlegen",
+        "das nächste Token vorhersagen lassen",
+        "Parameter anpassen, um den Fehler zu verringern"
+      ],
+      "explanation": "Die letzten beiden Schritte wiederholen sich unzählige Male – das Vortraining großer Modelle dauert Wochen bis Monate."
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "beyond-text",
+  "title": "Bilder, Stimmen und Code",
+  "intro": "Du lernst, wie KI Bilder, Audio und Code erzeugt und wo ihre typischen Schwächen liegen.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Bilder aus Rauschen",
+      "text": "Viele Bildgeneratoren sind Diffusionsmodelle. Im Training lernen sie, aus verrauschten Bildern Schritt für Schritt das Rauschen zu entfernen.\n\nBeim Erzeugen starten sie mit reinem Zufallsrauschen und entrauschen es in vielen Schritten – gelenkt von deinem Text-Prompt –, bis ein Bild entsteht, das zur Beschreibung passt.",
+      "tip": "Diffusionsmodell: aus Rauschen schrittweise ein Bild, gelenkt vom Prompt."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Womit beginnt ein Diffusionsmodell, wenn es ein neues Bild erzeugt?",
+      "options": [
+        "mit Zufallsrauschen",
+        "mit einem Foto aus dem Internet",
+        "mit einer leeren weißen Fläche, die es ausmalt",
+        "mit einer Skizze von Menschen"
+      ],
+      "answer": 0,
+      "explanation": "Aus dem Rauschen wird Schritt für Schritt ein Bild. Weil das Rauschen zufällig ist, entsteht jedes Mal ein anderes Bild."
+    },
+    {
+      "id": "e2",
+      "type": "order",
+      "prompt": "Bringe die Schritte beim Erzeugen eines Bildes in die richtige Reihenfolge.",
+      "items": [
+        "Text-Prompt eingeben",
+        "mit Zufallsrauschen starten",
+        "Rauschen schrittweise entfernen",
+        "fertiges Bild ausgeben"
+      ],
+      "explanation": "Der Prompt lenkt jeden Entrauschungsschritt in Richtung der Beschreibung."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Typische Bildfehler",
+      "text": "Generierte Bilder wirken oft verblüffend echt. Typische Fehler waren lange: falsche Anzahl von Fingern, unlesbare Schrift, unlogische Schatten oder Spiegelungen, verschmolzene Gegenstände.\n\nNeuere Modelle machen solche Fehler seltener. Darum taugen sie nur noch als Hinweis, nicht als sicherer Beweis, ob ein Bild echt ist.",
+      "tip": "Bildfehler sind Hinweise, aber kein sicherer Beweis mehr."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Welche Auffälligkeiten können auf ein KI-Bild hindeuten? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Hände mit sechs Fingern",
+        "unlesbare Buchstaben auf Schildern",
+        "Schatten, die in verschiedene Richtungen fallen",
+        "ein scharfes Foto",
+        "ein Foto mit Datum in den Bildinformationen"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Schärfe und Metadaten sagen wenig aus. Logikfehler in Details sind dagegen typische, wenn auch seltener werdende Spuren."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Multimodal",
+      "text": "Multimodale Modelle verarbeiten mehrere Arten von Daten: Text, Bilder, Audio, teils Video. Du kannst ein Foto eines Diagramms hochladen und Fragen dazu stellen oder dir einen Text vorlesen lassen.\n\nAuch Stimmen lassen sich inzwischen aus wenigen Sekunden Aufnahme täuschend echt nachahmen.",
+      "tip": "Multimodal = mehrere Datenarten wie Text, Bild und Audio."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Ein Modell, das Text, Bilder und Audio verarbeiten kann, nennt man ___.",
+      "answers": [
+        "multimodal"
+      ],
+      "distractors": [
+        "autoregressiv",
+        "überangepasst",
+        "selbstüberwacht"
+      ],
+      "explanation": "„Modalität“ meint hier die Art der Daten – Text, Bild, Ton."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Code mit KI",
+      "text": "Sprachmodelle schreiben auch Programmcode, oft erstaunlich gut. Aber: Der Code kann Fehler enthalten, veraltete oder ausgedachte Funktionen verwenden oder Sicherheitslücken haben.\n\nCode aus einer KI wird deshalb getestet und verstanden, bevor man ihn einsetzt – wie jede Antwort, die man nicht selbst geprüft hat.",
+      "tip": "KI-Code testen und verstehen, bevor man ihn nutzt."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Programmcode von einer KI ist fehlerfrei, wenn er ordentlich aussieht.",
+      "answer": false,
+      "explanation": "Ordentlich aussehender Code kann trotzdem falsch rechnen, nicht existierende Funktionen aufrufen oder unsicher sein."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "Diffusionsmodell",
+          "right": "erzeugt Bilder durch schrittweises Entrauschen"
+        },
+        {
+          "left": "multimodales Modell",
+          "right": "verarbeitet Text, Bild und Audio"
+        },
+        {
+          "left": "Stimmklon",
+          "right": "ahmt eine Stimme nach wenigen Sekunden Aufnahme nach"
+        },
+        {
+          "left": "KI-Code",
+          "right": "muss vor dem Einsatz getestet werden"
+        }
+      ],
+      "explanation": "Mehr zum Missbrauch von Bildern und Stimmen erfährst du im Gebiet „KI und Gesellschaft“."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Wie heißen Bildgeneratoren, die Bilder aus Rauschen schrittweise erzeugen?",
+      "answers": [
+        "Diffusionsmodelle",
+        "Diffusionsmodell",
+        "Diffusion Models",
+        "Diffusionsmodelle (Diffusion)"
+      ],
+      "explanation": "Der Name kommt aus der Physik: Diffusion beschreibt, wie sich Teilchen zufällig verteilen – das Modell kehrt diesen Vorgang um."
+    }
+  ]
+}

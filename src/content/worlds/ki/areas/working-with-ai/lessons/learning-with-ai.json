@@ -1,0 +1,124 @@
+{
+  "id": "learning-with-ai",
+  "title": "Lernen statt abschreiben",
+  "intro": "Du lernst, wie KI dir beim Lernen hilft, ohne dir das Denken abzunehmen.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Lernen braucht Anstrengung",
+      "text": "Lernen entsteht durch eigene Denkarbeit: erinnern, erklären, Fehler machen und korrigieren. Wer eine Aufgabe von der KI lösen lässt, hat ein Ergebnis – aber nichts gelernt.\n\nIn Prüfungen ohne KI zeigt sich der Unterschied. Die Frage ist also nicht „Darf ich KI nutzen?“, sondern „Lerne ich dabei etwas?“.",
+      "tip": "Gelernt wird durch eigenes Denken – nicht durch fertige Ergebnisse."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Wer eine Hausaufgabe vollständig von einer KI lösen lässt, lernt dabei genauso viel wie beim eigenen Lösen.",
+      "answer": false,
+      "explanation": "Das Gehirn lernt durch eigene Anstrengung. Ein fertiges Ergebnis zu lesen ist viel weniger wirksam."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "KI als Lernpartner",
+      "text": "Gute Lernstrategien mit KI:\n\nErklären lassen – „Erkläre mir Ableitungen mit einem Alltagsbeispiel.“ Abfragen lassen – „Stell mir 5 Fragen zur Weimarer Republik und warte jeweils auf meine Antwort.“ Feedback holen – „Hier ist meine Lösung. Wo liegt mein Fehler? Verrate noch nicht die richtige Lösung.“",
+      "tip": "Erklären, abfragen, Feedback – die KI als Tutor, nicht als Lösungsautomat."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Welche Prompts fördern das Lernen? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "„Stell mir 5 Fragen zum Thema und warte auf meine Antworten.“",
+        "„Löse alle Aufgaben auf dem Arbeitsblatt.“",
+        "„Hier ist meine Lösung – wo liegt der Fehler? Verrate die Lösung noch nicht.“",
+        "„Erkläre mir das Thema mit einem Alltagsbeispiel.“",
+        "„Schreib meinen Aufsatz, damit er nach mir klingt.“"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Bei diesen drei bleibt die Denkarbeit bei dir. Die anderen beiden ersetzen sie."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Du verstehst eine Matheaufgabe nicht. Welcher Prompt hilft dir beim Lernen am meisten?",
+      "options": [
+        "„Gib mir einen Hinweis für den ersten Schritt, aber nicht die Lösung.“",
+        "„Löse die Aufgabe.“",
+        "„Ist das Ergebnis 42?“",
+        "„Schreib mir die Lösung so, dass sie nach meiner Handschrift aussieht.“"
+      ],
+      "answer": 0,
+      "explanation": "Ein Hinweis lässt dich den nächsten Schritt selbst gehen – genau das baut Verständnis auf."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Regeln und Ehrlichkeit",
+      "text": "Schulen legen fest, wann KI erlaubt ist. Gilt keine klare Regel, frag die Lehrkraft.\n\nWo KI erlaubt ist, gehört Ehrlichkeit dazu: Kennzeichne, wofür du sie genutzt hast (etwa „Gliederung mit KI-Unterstützung erstellt“). KI-Text als eigene Leistung abzugeben, ist eine Täuschung – wie abschreiben.",
+      "tip": "Schulregeln beachten, KI-Nutzung offenlegen, nichts als Eigenleistung ausgeben."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Wenn du KI für eine Arbeit nutzen darfst, solltest du die Nutzung ___.",
+      "answers": [
+        "kennzeichnen"
+      ],
+      "distractors": [
+        "verheimlichen",
+        "löschen",
+        "übersetzen"
+      ],
+      "explanation": "Kennzeichnung macht transparent, was deine eigene Leistung ist."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "In deiner Schule gibt es keine klare Regel zur KI-Nutzung bei Hausarbeiten. Was tust du?",
+      "options": [
+        "die Lehrkraft fragen",
+        "KI heimlich nutzen",
+        "davon ausgehen, dass alles erlaubt ist",
+        "davon ausgehen, dass Lernen mit KI immer verboten ist"
+      ],
+      "answer": 0,
+      "explanation": "Nachfragen vermeidet Missverständnisse – und zeigt, dass du verantwortungsvoll damit umgehst."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "KI-Detektoren",
+      "text": "Programme, die KI-Texte „erkennen“ sollen, sind unzuverlässig: Sie halten oft menschliche Texte für KI-Texte und übersehen KI-Texte. Besonders häufig trifft es Menschen, die nicht in ihrer Muttersprache schreiben.\n\nDarum ist ehrliches Offenlegen besser als die Hoffnung, nicht entdeckt zu werden.",
+      "tip": "KI-Detektoren irren sich häufig in beide Richtungen."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "KI-Detektoren erkennen zuverlässig, ob ein Text von einer KI stammt.",
+      "answer": false,
+      "explanation": "Sie machen viele Fehler in beide Richtungen. Ein Ergebnis eines Detektors ist kein Beweis."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Bringe einen sinnvollen Lernablauf mit KI in die richtige Reihenfolge.",
+      "items": [
+        "Thema erklären lassen",
+        "Aufgaben selbst lösen",
+        "eigene Lösung von der KI kommentieren lassen",
+        "sich zum Schluss abfragen lassen"
+      ],
+      "explanation": "Erst verstehen, dann selbst üben, dann Feedback, dann festigen – die KI begleitet jeden Schritt, ersetzt aber keinen."
+    }
+  ]
+}

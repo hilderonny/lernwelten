@@ -1,0 +1,146 @@
+{
+  "id": "review-learning",
+  "title": "Wiederholung: Wie Maschinen lernen",
+  "intro": "Du wiederholst alles aus diesem Gebiet an neuen Beispielen.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Von Daten zum Modell",
+      "text": "KI ist ein Sammelbegriff; heute steckt meist maschinelles Lernen dahinter. Aus Trainingsdaten entsteht durch Training ein Modell.\n\nÜberwachtes Lernen nutzt Labels (Klassifikation oder Regression), unüberwachtes Lernen findet Gruppen ohne Labels (Clustering), bestärkendes Lernen lernt durch Belohnung. Neuronale Netze lernen, indem sie ihre Gewichte anpassen.",
+      "tip": "Daten → Training → Modell; drei Lernarten; Netze passen Gewichte an."
+    },
+    {
+      "id": "e1",
+      "type": "order",
+      "prompt": "Bringe den Weg zum fertigen Modell in die richtige Reihenfolge.",
+      "items": [
+        "Daten sammeln und beschriften",
+        "Daten aufteilen",
+        "Modell trainieren",
+        "mit Testdaten prüfen",
+        "Modell einsetzen"
+      ],
+      "explanation": "Jeder Schritt baut auf dem vorigen auf. Fehlt der Test, weiß niemand, ob das Modell verallgemeinert."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Ordne die Begriffe zu.",
+      "pairs": [
+        {
+          "left": "Label",
+          "right": "richtige Antwort zu einem Beispiel"
+        },
+        {
+          "left": "Modell",
+          "right": "Ergebnis des Trainings"
+        },
+        {
+          "left": "Clustering",
+          "right": "Gruppen ohne Labels finden"
+        },
+        {
+          "left": "Gewicht",
+          "right": "Zahl, die im Training angepasst wird"
+        }
+      ],
+      "explanation": "Diese vier Begriffe begegnen dir auch bei Sprachmodellen im nächsten Gebiet wieder."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Eine Software lernt ein Computerspiel, indem sie für erreichte Punkte belohnt wird. Welche Lernart ist das?",
+      "options": [
+        "bestärkendes Lernen",
+        "überwachtes Lernen",
+        "unüberwachtes Lernen",
+        "Regression"
+      ],
+      "answer": 0,
+      "explanation": "Es gibt keine richtigen Antworten pro Beispiel, sondern Belohnungen für gute Aktionen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Gut oder nur auswendig?",
+      "text": "Getestet wird mit unbekannten Testdaten. Die Genauigkeit ist der Anteil richtiger Vorhersagen.\n\nIst das Modell im Training viel besser als im Test, ist es überangepasst. Und die Daten entscheiden: Einseitige oder falsch beschriftete Daten führen zu einseitigen oder falschen Modellen.",
+      "tip": "Unbekannte Testdaten, Genauigkeit, Überanpassung, Datenqualität."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Von 300 Testbeispielen sind 240 richtig vorhergesagt. Wie hoch ist die Genauigkeit in Prozent? (nur die Zahl)",
+      "answers": [
+        "80",
+        "80 %",
+        "80%"
+      ],
+      "explanation": "240 ÷ 300 = 0,8, also 80 %."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Ein Modell erreicht im Training 98 % und im Test 61 %. Was liegt vermutlich vor?",
+      "options": [
+        "Überanpassung",
+        "Unteranpassung",
+        "gute Verallgemeinerung",
+        "ein Fehler in der Genauigkeitsformel"
+      ],
+      "answer": 0,
+      "explanation": "Der große Abstand zeigt: Das Modell hat die Trainingsdaten auswendig gelernt, statt allgemeine Muster zu finden."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Aussagen über Trainingsdaten stimmen? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Falsche Labels verschlechtern das Modell.",
+        "Daten sollten repräsentativ sein.",
+        "Je einseitiger die Daten, desto fairer das Modell.",
+        "In alten Daten können alte Ungerechtigkeiten stecken.",
+        "Die Herkunft der Daten ist egal."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Einseitige Daten und unbekannte Herkunft sind genau die Ursachen, die man vermeiden will."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Grenzen",
+      "text": "Ein Modell findet Muster – es versteht nicht wie ein Mensch. Auch ein sehr gutes Modell liegt manchmal falsch, und bei großen neuronalen Netzen ist schwer nachzuvollziehen, warum.\n\nAlle heutigen Systeme sind schwache KI. Ob ihre Muster sinnvoll sind, müssen Menschen prüfen.",
+      "tip": "Muster sind kein Verstehen – Menschen prüfen die Ergebnisse."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "Ein Modell mit 95 % Genauigkeit im Test liegt bei jedem neuen Fall richtig.",
+      "answer": false,
+      "explanation": "95 % heißt: Etwa jeder zwanzigste Fall ist falsch – und welcher das ist, sieht man dem Ergebnis nicht an."
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Ein lernendes System findet ___ in Daten; ob sie sinnvoll sind, müssen ___ prüfen.",
+      "answers": [
+        "Muster",
+        "Menschen"
+      ],
+      "distractors": [
+        "Gefühle",
+        "Computer"
+      ],
+      "explanation": "Das Modell kann nicht unterscheiden, ob ein Muster sinnvoll ist (Kuh) oder zufällig (Wiese)."
+    }
+  ]
+}

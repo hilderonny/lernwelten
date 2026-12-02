@@ -1,0 +1,129 @@
+{
+  "id": "deepfakes",
+  "title": "Deepfakes und Desinformation",
+  "intro": "Du lernst, was Deepfakes sind, welche Risiken sie bergen und wie du verdächtige Inhalte prüfst.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Was ein Deepfake ist",
+      "text": "Ein Deepfake ist ein mit KI erzeugtes oder verändertes Bild, Video oder Tonstück, das echt wirkt – etwa ein Video, in dem jemand etwas sagt, das er nie gesagt hat. Der Name verbindet Deep Learning und „fake“ (Fälschung).\n\nNicht jeder KI-Inhalt ist ein Deepfake: Gemeint sind Fälschungen, die echte Personen oder Ereignisse vortäuschen.",
+      "tip": "Deepfake = KI-Fälschung, die echte Personen oder Ereignisse vortäuscht."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was ist ein Deepfake?",
+      "options": [
+        "ein mit KI gefälschtes Bild, Video oder Tonstück, das echt wirkt",
+        "jedes Bild, das mit dem Handy bearbeitet wurde",
+        "ein besonders tiefes Foto",
+        "ein Virus, der Videos löscht"
+      ],
+      "answer": 0,
+      "explanation": "Entscheidend ist die Täuschung: Es soll aussehen oder klingen, als sei etwas Echtes passiert."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Risiken",
+      "text": "Deepfakes werden missbraucht: für Betrug (eine geklonte Stimme ruft an und bittet um Geld), für Desinformation (gefälschte Aussagen von Politikern vor einer Wahl) und für Bloßstellung und Mobbing einzelner Menschen.\n\nEin weiterer Effekt: Wenn alles gefälscht sein könnte, behaupten manche, echte Aufnahmen seien Fälschungen.",
+      "tip": "Betrug, Desinformation, Mobbing – und echte Belege werden angezweifelt."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Wofür werden Deepfakes missbraucht? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Betrug mit geklonten Stimmen",
+        "gefälschte Aussagen von Politikern",
+        "Bloßstellung einzelner Menschen",
+        "Verbesserung der Akkulaufzeit",
+        "Übersetzung von Bedienungsanleitungen"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Wer einen Deepfake über eine reale Person verbreitet, kann ihr großen Schaden zufügen – und sich strafbar machen."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Weil es Deepfakes gibt, kann man auch echte Aufnahmen leichter als „Fälschung“ abtun.",
+      "answer": true,
+      "explanation": "Fachleute nennen das die „Lügendividende“: Schon die Möglichkeit der Fälschung untergräbt das Vertrauen in echte Belege."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Prüfen statt raten",
+      "text": "Mit bloßem Hinsehen lassen sich gute Deepfakes kaum noch erkennen. Wirksamer ist, den Kontext zu prüfen: Wer hat das zuerst veröffentlicht? Berichten seriöse Medien darüber? Gibt es das Bild in einer Rückwärtssuche schon in anderem Zusammenhang?\n\nUnd: Inhalte, die starke Gefühle auslösen sollen, erst prüfen, dann teilen.",
+      "tip": "Herkunft, Berichterstattung, Rückwärtssuche – erst prüfen, dann teilen."
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "prompt": "Bringe die Prüfschritte bei einem verdächtigen Video in eine sinnvolle Reihenfolge.",
+      "items": [
+        "nicht sofort teilen",
+        "die ursprüngliche Quelle suchen",
+        "prüfen, ob seriöse Medien berichten",
+        "erst dann entscheiden, ob du es teilst"
+      ],
+      "explanation": "Teilen verbreitet eine Fälschung weiter. Wer zuerst prüft, unterbricht die Kette."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Wie erkennst du einen gut gemachten Deepfake am zuverlässigsten?",
+      "options": [
+        "indem du Herkunft und Berichterstattung prüfst",
+        "indem du genau auf das Blinzeln achtest",
+        "indem du die Lautstärke erhöhst",
+        "indem du schaust, wie oft es geteilt wurde"
+      ],
+      "answer": 0,
+      "explanation": "Sichtbare Fehler werden seltener. Der Kontext – wer, wo, wann – lässt sich dagegen prüfen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Kennzeichnung",
+      "text": "In der EU müssen Deepfakes nach der KI-Verordnung als KI-erzeugt gekennzeichnet werden. Manche Anbieter versehen KI-Bilder außerdem mit unsichtbaren Wasserzeichen oder Herkunftsdaten.\n\nDas hilft – aber Kennzeichnungen lassen sich entfernen, und Fälscher halten sich nicht an Regeln. Eigenes Prüfen bleibt nötig.",
+      "tip": "Kennzeichnung hilft, ersetzt aber das eigene Prüfen nicht."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Inhalte, die starke Gefühle auslösen sollen, solltest du erst ___ und dann teilen.",
+      "answers": [
+        "prüfen"
+      ],
+      "distractors": [
+        "liken",
+        "kommentieren",
+        "speichern"
+      ],
+      "explanation": "Desinformation setzt auf Empörung, weil empörte Menschen schneller teilen."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Wie heißt eine KI-Fälschung, die echte Personen oder Ereignisse vortäuscht?",
+      "answers": [
+        "Deepfake",
+        "Deep Fake",
+        "Deep-Fake",
+        "Deepfakes"
+      ],
+      "explanation": "Deep Learning + fake: Ohne tiefe neuronale Netze wären so echte Fälschungen nicht möglich."
+    }
+  ]
+}
