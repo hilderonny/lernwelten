@@ -1,0 +1,176 @@
+{
+  "id": "complexity",
+  "title": "Wie schnell ist das?",
+  "intro": "Du lernst, Laufzeiten über Schrittzahlen zu vergleichen und Code den Klassen O(1), O(log n), O(n) und O(n²) zuzuordnen.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Schritte statt Sekunden",
+      "text": "Wie schnell ein Algorithmus ist, misst man nicht in Sekunden (die hängen vom Rechner ab), sondern daran, wie die **Schrittzahl mit der Eingabegröße n wächst**. Dafür gibt es die **O-Notation**:\n- `O(1)`: konstant, unabhängig von n\n- `O(log n)`: logarithmisch – doppeltes n, ein Schritt mehr\n- `O(n)`: linear – doppeltes n, doppelte Schritte\n- `O(n²)`: quadratisch – doppeltes n, vierfache Schritte",
+      "tip": "O beschreibt das Wachstum, nicht die genaue Zeit."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne jeder Laufzeitklasse ihr Verhalten zu.",
+      "pairs": [
+        {
+          "left": "O(1)",
+          "right": "unabhängig von n"
+        },
+        {
+          "left": "O(log n)",
+          "right": "doppeltes n: ein Schritt mehr"
+        },
+        {
+          "left": "O(n)",
+          "right": "doppeltes n: doppelt so viele Schritte"
+        },
+        {
+          "left": "O(n²)",
+          "right": "doppeltes n: viermal so viele Schritte"
+        }
+      ],
+      "explanation": "Bei n² wird aus (2n)² = 4n², deshalb vervierfacht sich der Aufwand. log n wächst dagegen kaum."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Code einordnen",
+      "text": "Typische Muster:\n- Ein Zugriff wie `liste[0]` oder `d[k]`: **O(1)**\n- Eine Schleife, die den Bereich halbiert (binäre Suche): **O(log n)**\n- Eine Schleife über alle n Elemente (lineare Suche, Maximum): **O(n)**\n- Zwei **verschachtelte** Schleifen über alle Elemente: **O(n²)**",
+      "code": "n = 4\nzaehler = 0\nfor i in range(n):\n    for j in range(n):\n        zaehler += 1\nprint(zaehler)   # n * n = 16",
+      "tip": "Verschachtelte Schleifen über n: n · n Schritte."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Ordne jedem Code die passende Laufzeitklasse zu.",
+      "pairs": [
+        {
+          "left": "liste[0]",
+          "right": "O(1)"
+        },
+        {
+          "left": "while n > 1: n = n // 2",
+          "right": "O(log n)"
+        },
+        {
+          "left": "for x in liste: print(x)",
+          "right": "O(n)"
+        },
+        {
+          "left": "for a in l: for b in l: ...",
+          "right": "O(n²)"
+        }
+      ],
+      "explanation": "Ein einzelner Zugriff hängt nicht von n ab. Halbieren braucht log n Schritte, eine Schleife n, zwei verschachtelte n · n.",
+      "format": "code"
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Welche Laufzeitklasse hat dieser Code?",
+      "options": [
+        "O(n²)",
+        "O(n)",
+        "O(log n)",
+        "O(1)"
+      ],
+      "answer": 0,
+      "explanation": "Für jedes der n Elemente läuft die innere Schleife wieder über n Elemente: n · n Vergleiche.",
+      "code": "def hat_doppelte(liste):\n    for i in range(len(liste)):\n        for j in range(len(liste)):\n            if i != j and liste[i] == liste[j]:\n                return True\n    return False",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Wie oft wird `print` ausgeführt? Antworte mit einer Zahl.",
+      "answers": [
+        "16"
+      ],
+      "explanation": "Die äußere Schleife läuft 4-mal, die innere jeweils 4-mal: 4 · 4 = 16.",
+      "code": "for i in range(4):\n    for j in range(4):\n        print(i, j)"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Abschätzen",
+      "text": "Mit der Klasse kannst du abschätzen, was bei größerer Eingabe passiert. Verdoppelt sich n, dann gilt ungefähr:\n- O(1): gleiche Zeit\n- O(log n): fast gleiche Zeit (ein Schritt mehr)\n- O(n): doppelte Zeit\n- O(n²): vierfache Zeit\n\nBei zehnfachem n braucht O(n²) sogar hundertmal so lange.",
+      "tip": "O(n²): doppeltes n → vierfache Zeit."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Ein O(n²)-Algorithmus braucht für 1000 Elemente 1 Sekunde. Wie lange braucht er ungefähr für 2000?",
+      "options": [
+        "4 Sekunden",
+        "2 Sekunden",
+        "1 Sekunde",
+        "8 Sekunden"
+      ],
+      "answer": 0,
+      "explanation": "Doppeltes n bei quadratischem Wachstum: 2² = 4, also etwa viermal so lange."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Ein O(n)-Algorithmus braucht für 1 Million Elemente 3 Sekunden. Wie viele Sekunden braucht er ungefähr für 2 Millionen?",
+      "answers": [
+        "6",
+        "6 s",
+        "6 Sekunden",
+        "sechs"
+      ],
+      "explanation": "Linear heißt: doppelte Eingabe, doppelte Zeit. 2 · 3 = 6 Sekunden."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "Ein O(log n)-Algorithmus braucht bei doppelter Eingabe ungefähr doppelt so lange.",
+      "answer": false,
+      "explanation": "Bei O(log n) kommt durch Verdoppeln nur ein Schritt hinzu, die Zeit steigt also kaum."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Nur das Wachstum zählt",
+      "text": "In der O-Notation zählt nur der **am schnellsten wachsende Teil**, Konstanten fallen weg: `3n + 5` Schritte sind O(n), `n² + n` Schritte sind O(n²). Man betrachtet meist den **schlechtesten Fall**.\n\nPraktisch wichtig: `x in liste` ist O(n), weil linear gesucht wird. `x in menge` und `d[k]` sind im Durchschnitt O(1).",
+      "tip": "Konstanten weglassen, größten Term behalten."
+    },
+    {
+      "id": "e8",
+      "type": "multi",
+      "prompt": "Welche Aussagen stimmen? (Mehrere Antworten möglich)",
+      "options": [
+        "3n + 5 Schritte gehören zu O(n).",
+        "n² + n Schritte gehören zu O(n²).",
+        "O(n) ist bei großem n langsamer als O(n²).",
+        "`x in liste` ist O(n).",
+        "Ein Zugriff `d[k]` auf ein dict ist im Durchschnitt O(n)."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Konstanten und kleinere Terme fallen weg. O(n) wächst langsamer als O(n²), ist also schneller. dict-Zugriffe sind im Durchschnitt O(1)."
+    },
+    {
+      "id": "e9",
+      "type": "order",
+      "prompt": "Ordne die Laufzeitklassen von langsamstem zu schnellstem Wachstum.",
+      "items": [
+        "O(1)",
+        "O(log n)",
+        "O(n)",
+        "O(n²)"
+      ],
+      "explanation": "Konstant wächst gar nicht, logarithmisch kaum, linear proportional und quadratisch am stärksten."
+    }
+  ]
+}

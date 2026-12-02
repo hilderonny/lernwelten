@@ -1,0 +1,149 @@
+{
+  "id": "while-loops",
+  "title": "while-Schleifen",
+  "intro": "Du lernst, wie `while` Code wiederholt, wie du Durchläufe zählst und Endlosschleifen erkennst.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "while",
+      "text": "`while bedingung:` wiederholt den eingerückten Block, **solange** die Bedingung True ist. Die Bedingung wird **vor jedem Durchlauf** geprüft. Ist sie schon am Anfang False, läuft der Block kein einziges Mal.\n\nMeist ändert der Block eine Variable, die in der Bedingung vorkommt – sonst endet die Schleife nie.",
+      "code": "i = 1\nwhile i <= 3:\n    print(i)\n    i = i + 1\nprint(\"fertig\")",
+      "tip": "Erst prüfen, dann ausführen – bei False geht es nach der Schleife weiter."
+    },
+    {
+      "id": "e1",
+      "type": "input",
+      "prompt": "Wie oft gibt dieses Programm „Hallo“ aus? Antworte mit einer Zahl.",
+      "answers": [
+        "4",
+        "vier"
+      ],
+      "explanation": "i nimmt die Werte 0, 1, 2, 3 an. Bei i = 4 ist i < 4 False und die Schleife endet. Das sind 4 Durchläufe.",
+      "code": "i = 0\nwhile i < 4:\n    print(\"Hallo\")\n    i = i + 1"
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Ein while-Block läuft mindestens einmal, auch wenn die Bedingung von Anfang an False ist.",
+      "answer": false,
+      "explanation": "Die Bedingung wird vor dem ersten Durchlauf geprüft. Ist sie False, wird der Block übersprungen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Kurzschreibweise",
+      "text": "`i += 1` ist eine Abkürzung für `i = i + 1`. Genauso gibt es `-=`, `*=`, `//=` usw.\n\nUm eine Schleife zu verfolgen, notiere nach jedem Durchlauf die Werte der Variablen (eine **Trace-Tabelle**). Die Schleife endet, sobald die Bedingung beim Prüfen False ist – den Wert danach gibt ein print nach der Schleife aus.",
+      "code": "n = 10\nwhile n > 0:\n    n -= 4\nprint(n)  # 10 -> 6 -> 2 -> -2",
+      "tip": "x += 1 bedeutet x = x + 1."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "-2",
+        "1",
+        "0",
+        "-3"
+      ],
+      "answer": 0,
+      "explanation": "n läuft 10, 7, 4, 1, -2. Bei 1 ist n > 0 noch True, also wird noch einmal 3 abgezogen. Erst bei -2 endet die Schleife.",
+      "code": "n = 10\nwhile n > 0:\n    n -= 3\nprint(n)",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "81"
+      ],
+      "explanation": "x wird 1, 3, 9, 27, 81. Bei 27 ist 27 < 50 noch True, also wird noch einmal verdreifacht.",
+      "code": "x = 1\nwhile x < 50:\n    x *= 3\nprint(x)",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Endlosschleifen",
+      "text": "Wird die Bedingung **nie** False, läuft die Schleife endlos – das Programm hängt. Typische Ursachen: Die Variable wird im Block gar nicht verändert, sie läuft in die falsche Richtung, oder sie springt über den Zielwert hinweg (z. B. bei `!=`).",
+      "code": "i = 10\nwhile i != 0:\n    i -= 3   # 10, 7, 4, 1, -2, ... nie 0",
+      "tip": "Prüfe: Wird die Bedingung irgendwann sicher False?"
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Welche dieser Schleifen laufen endlos? (Mehrere Antworten möglich)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "A ändert i nie. C zählt i nach oben, obwohl i > 0 abbrechen soll. D springt von 1 auf -2 und trifft die 0 nie. Nur B endet.",
+      "code": "# A\ni = 0\nwhile i < 5:\n    print(i)\n\n# B\ni = 0\nwhile i < 5:\n    i += 1\n\n# C\ni = 10\nwhile i > 0:\n    i += 1\n\n# D\ni = 10\nwhile i != 0:\n    i -= 3"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "break",
+      "text": "`break` beendet die Schleife **sofort**, egal was die Bedingung sagt. Python macht mit der ersten Zeile nach der Schleife weiter.\n\nEin häufiges Muster ist `while True:` – eine Schleife, die nur durch `break` endet.",
+      "code": "zahl = 1\nwhile True:\n    zahl *= 2\n    if zahl > 20:\n        break\nprint(zahl)",
+      "tip": "break springt sofort hinter die Schleife."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "32"
+      ],
+      "explanation": "zahl wird 2, 4, 8, 16, 32. Erst 32 > 20 ist True, dann beendet break die Schleife.",
+      "code": "zahl = 1\nwhile True:\n    zahl *= 2\n    if zahl > 20:\n        break\nprint(zahl)",
+      "format": "code"
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze, damit `5 4 3 2 1` ausgegeben wird.",
+      "text": "n = 5\nwhile n ___ 0:\n    print(n, end=\" \")\n    n -= 1",
+      "answers": [
+        ">"
+      ],
+      "distractors": [
+        ">=",
+        "<",
+        "=="
+      ],
+      "explanation": "Die Schleife soll bei n = 1 noch laufen und bei n = 0 stoppen. n > 0 leistet genau das. Mit >= würde auch 0 ausgegeben.",
+      "format": "code"
+    },
+    {
+      "id": "e8",
+      "type": "order",
+      "prompt": "Welche Werte nimmt `n` nacheinander an? Bringe sie in die richtige Reihenfolge.",
+      "items": [
+        "10",
+        "5",
+        "16",
+        "8",
+        "4",
+        "2",
+        "1"
+      ],
+      "explanation": "Gerade Zahlen werden halbiert, ungerade mit 3 multipliziert plus 1. Bei 1 ist n != 1 False und die Schleife endet.",
+      "code": "n = 10\nwhile n != 1:\n    if n % 2 == 0:\n        n = n // 2\n    else:\n        n = 3 * n + 1",
+      "format": "code"
+    }
+  ]
+}

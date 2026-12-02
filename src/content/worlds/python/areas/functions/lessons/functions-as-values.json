@@ -1,0 +1,175 @@
+{
+  "id": "functions-as-values",
+  "title": "Funktionen als Werte",
+  "intro": "Du lernst, Funktionen wie Werte zu übergeben, mit `sorted` und `key` zu sortieren und `lambda` zu lesen.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Funktionen sind Werte",
+      "text": "Der Name einer Funktion **ohne** Klammern steht für die Funktion selbst. Du kannst sie einer Variablen zuweisen: `g = doppelt`. Danach ruft `g(5)` dieselbe Funktion auf.\n\nMit Klammern (`doppelt(5)`) wird sie dagegen **aufgerufen**, und es zählt ihr Rückgabewert.",
+      "code": "def doppelt(x):\n    return x * 2\n\ng = doppelt\nprint(g(5))",
+      "tip": "doppelt ist die Funktion, doppelt(5) ihr Ergebnis."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "10",
+        "5",
+        "doppelt",
+        "Fehler"
+      ],
+      "answer": 0,
+      "explanation": "g und doppelt meinen dieselbe Funktion. g(5) liefert 5 * 2 = 10.",
+      "code": "def doppelt(x):\n    return x * 2\n\ng = doppelt\nprint(g(5))",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "`g = doppelt` ruft die Funktion `doppelt` auf.",
+      "answer": false,
+      "explanation": "Ohne Klammern wird nichts aufgerufen. g bekommt nur die Funktion selbst und kann sie später aufrufen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Funktionen übergeben",
+      "text": "Weil Funktionen Werte sind, kannst du sie als **Argument** übergeben. Die empfangende Funktion ruft sie dann über ihren Parameter auf.",
+      "code": "def doppelt(x):\n    return x * 2\n\ndef anwenden(f, x):\n    return f(x)\n\nprint(anwenden(doppelt, 3))",
+      "tip": "Übergeben ohne Klammern, aufrufen über den Parameter."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "12"
+      ],
+      "explanation": "f ist doppelt. Zuerst f(3) = 6, dann f(6) = 12.",
+      "code": "def doppelt(x):\n    return x * 2\n\ndef zweimal(f, x):\n    return f(f(x))\n\nprint(zweimal(doppelt, 3))",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze, damit `8` ausgegeben wird.",
+      "text": "def doppelt(x):\n    return x * 2\n\ndef anwenden(f, x):\n    return f(x)\n\nprint(anwenden(___, 4))",
+      "answers": [
+        "doppelt"
+      ],
+      "distractors": [
+        "doppelt()",
+        "doppelt(4)",
+        "\"doppelt\""
+      ],
+      "explanation": "Übergeben wird die Funktion selbst, also ohne Klammern. doppelt(4) wäre schon die Zahl 8, und eine Zahl kann man nicht aufrufen.",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "sorted mit key",
+      "text": "Eine **Liste** `[\"Kiwi\", \"Ei\"]` speichert mehrere Werte; `sorted(liste)` gibt eine neue, sortierte Liste zurück. Strings werden dabei alphabetisch sortiert.\n\nMit `key=funktion` sortiert `sorted` nach dem **Ergebnis** dieser Funktion für jedes Element: `key=len` sortiert nach Länge. Die Elemente selbst bleiben unverändert. Bei gleichem Ergebnis bleibt die ursprüngliche Reihenfolge erhalten.",
+      "code": "woerter = [\"Kiwi\", \"Apfel\", \"Ei\"]\nprint(sorted(woerter))\nprint(sorted(woerter, key=len))",
+      "tip": "key bestimmt, wonach verglichen wird."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "['Ei', 'Kiwi', 'Apfel']",
+        "['Apfel', 'Ei', 'Kiwi']",
+        "[2, 4, 5]",
+        "['Apfel', 'Kiwi', 'Ei']"
+      ],
+      "answer": 0,
+      "explanation": "Sortiert wird nach der Länge: Ei (2), Kiwi (4), Apfel (5). Ausgegeben werden aber die Wörter, nicht die Längen.",
+      "code": "print(sorted([\"Kiwi\", \"Apfel\", \"Ei\"], key=len))",
+      "format": "code"
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "In welcher Reihenfolge stehen die Namen nach dem Sortieren?",
+      "items": [
+        "Mia",
+        "Tom",
+        "Ben"
+      ],
+      "explanation": "Verglichen werden die letzten Buchstaben: a (Mia), m (Tom), n (Ben). Alphabetisch kommt a vor m vor n.",
+      "code": "def letzter(w):\n    return w[-1]\n\nnamen = [\"Tom\", \"Mia\", \"Ben\"]\nprint(sorted(namen, key=letzter))",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "lambda",
+      "text": "Für kurze Funktionen gibt es `lambda`: `lambda x: x * 2` ist eine Funktion ohne Namen mit Parameter x, die `x * 2` zurückgibt. Nach dem Doppelpunkt steht **ein einziger Ausdruck**, kein `return`.\n\nTypisch ist lambda als `key`: `sorted(woerter, key=lambda w: w[-1])`.",
+      "code": "doppelt = lambda x: x * 2\nprint(doppelt(4))\nprint(sorted([\"b3\", \"a9\"], key=lambda s: s[1]))",
+      "tip": "lambda parameter: ausdruck – das Ergebnis wird zurückgegeben."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Ordne jedem Ausdruck sein Ergebnis zu.",
+      "pairs": [
+        {
+          "left": "(lambda x: x + 1)(2)",
+          "right": "3"
+        },
+        {
+          "left": "(lambda x, y: x * y)(3, 4)",
+          "right": "12"
+        },
+        {
+          "left": "(lambda s: s[0])(\"Hallo\")",
+          "right": "H"
+        },
+        {
+          "left": "(lambda: 5)()",
+          "right": "5"
+        }
+      ],
+      "explanation": "Die lambda-Funktion wird sofort mit den Argumenten in den zweiten Klammern aufgerufen. Ohne Parameter braucht der Aufruf leere Klammern.",
+      "format": "code"
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "['c1', 'b3', 'a9']",
+        "['c1','b3','a9']"
+      ],
+      "explanation": "Sortiert wird nach dem zweiten Zeichen: 1, 3, 9. Die Buchstaben davor spielen keine Rolle.",
+      "code": "print(sorted([\"b3\", \"a9\", \"c1\"], key=lambda s: s[1]))",
+      "format": "code"
+    },
+    {
+      "id": "e9",
+      "type": "multi",
+      "prompt": "Welche Ausdrücke verhalten sich wie `def f(x): return x * x`? (Mehrere Antworten möglich)",
+      "options": [
+        "lambda x: x * x",
+        "lambda x: return x * x",
+        "lambda: x * x",
+        "lambda y: y * y",
+        "lambda x: print(x * x)"
+      ],
+      "answers": [
+        0,
+        3
+      ],
+      "explanation": "Der Parametername ist egal. return ist in lambda nicht erlaubt, ohne Parameter fehlt x, und print gibt nur aus und liefert None.",
+      "format": "code"
+    }
+  ]
+}

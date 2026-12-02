@@ -1,0 +1,190 @@
+{
+  "id": "dicts",
+  "title": "Dictionaries",
+  "intro": "Du lernst, Werte in Dictionaries über Schlüssel zu speichern, zu lesen und zu durchlaufen.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Schlüssel und Werte",
+      "text": "Ein **Dictionary** (`dict`) speichert **Schlüssel-Wert-Paare**: `{\"Mia\": 16, \"Tom\": 17}`. Statt über einen Index greifst du über den Schlüssel zu: `alter[\"Tom\"]`.\n\nJeder Schlüssel kommt nur **einmal** vor. Kommt er im Code doppelt vor, gilt der letzte Wert.",
+      "code": "alter = {\"Mia\": 16, \"Tom\": 17}\nprint(alter[\"Tom\"])\nprint(len(alter))\nprint({\"a\": 1, \"a\": 2})",
+      "tip": "Zugriff über den Schlüssel; Schlüssel sind eindeutig."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "17",
+        "16",
+        "Tom",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "alter[\"Tom\"] liefert den Wert zum Schlüssel \"Tom\".",
+      "code": "alter = {\"Mia\": 16, \"Tom\": 17}\nprint(alter[\"Tom\"])",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Dieser Code gibt `{'a': 2}` aus.",
+      "answer": true,
+      "explanation": "Der Schlüssel \"a\" kann nur einmal existieren. Der zweite Wert überschreibt den ersten.",
+      "code": "d = {\"a\": 1, \"a\": 2}\nprint(d)",
+      "format": "code"
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Ändern und hinzufügen",
+      "text": "`d[schluessel] = wert` **ändert** den Wert, wenn der Schlüssel existiert, und **fügt** sonst ein neues Paar hinzu. `del d[schluessel]` entfernt ein Paar.\n\n`x in d` prüft nur die **Schlüssel**, nicht die Werte.",
+      "code": "lager = {\"Äpfel\": 5}\nlager[\"Birnen\"] = 3\nlager[\"Äpfel\"] += 2\nprint(lager)\nprint(\"Birnen\" in lager, 3 in lager)",
+      "tip": "in prüft Schlüssel, nicht Werte."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "10"
+      ],
+      "explanation": "Birnen kommt neu hinzu (3), Äpfel wird von 5 auf 7 erhöht. 7 + 3 = 10.",
+      "code": "lager = {\"Äpfel\": 5}\nlager[\"Birnen\"] = 3\nlager[\"Äpfel\"] += 2\nprint(lager[\"Äpfel\"] + lager[\"Birnen\"])",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "`d = {\"rot\": 1, \"blau\": 2}`. Welche Ausdrücke sind True? (Mehrere Antworten möglich)",
+      "options": [
+        "\"rot\" in d",
+        "1 in d",
+        "\"grün\" in d",
+        "\"blau\" in d"
+      ],
+      "answers": [
+        0,
+        3
+      ],
+      "explanation": "in prüft nur die Schlüssel. 1 ist ein Wert, kein Schlüssel. \"grün\" kommt gar nicht vor.",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "KeyError und get",
+      "text": "Fehlt ein Schlüssel, löst `d[\"x\"]` einen **KeyError** aus. Sicherer ist `d.get(\"x\")`: Es liefert dann `None` statt eines Fehlers. Mit `d.get(\"x\", 0)` bekommst du stattdessen einen Standardwert.\n\nDas ist praktisch zum Zählen: `zaehler[w] = zaehler.get(w, 0) + 1`.",
+      "code": "d = {\"a\": 1}\nprint(d.get(\"b\"))\nprint(d.get(\"b\", 5))\n# d[\"b\"]  -> KeyError",
+      "tip": "d[k] scheitert bei fehlendem Schlüssel, d.get(k, standard) nicht."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "0",
+        "None",
+        "KeyError",
+        "grün"
+      ],
+      "answer": 0,
+      "explanation": "\"grün\" ist kein Schlüssel. get liefert deshalb den angegebenen Standardwert 0.",
+      "code": "d = {\"rot\": 1, \"blau\": 2}\nprint(d.get(\"grün\", 0))",
+      "format": "code"
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "`d = {\"a\": 1}`. Ordne jedem Ausdruck sein Ergebnis zu.",
+      "pairs": [
+        {
+          "left": "d[\"a\"]",
+          "right": "1"
+        },
+        {
+          "left": "d.get(\"b\")",
+          "right": "None"
+        },
+        {
+          "left": "d.get(\"b\", 5)",
+          "right": "5"
+        },
+        {
+          "left": "d[\"b\"]",
+          "right": "KeyError"
+        }
+      ],
+      "explanation": "Nur der Zugriff mit eckigen Klammern auf einen fehlenden Schlüssel löst einen Fehler aus. get liefert None oder den Standardwert.",
+      "format": "code"
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze, damit `{'a': 2, 'b': 1}` ausgegeben wird.",
+      "text": "zaehler = {}\nfor w in [\"a\", \"b\", \"a\"]:\n    zaehler[w] = zaehler.get(w, ___) + 1\nprint(zaehler)",
+      "answers": [
+        "0"
+      ],
+      "distractors": [
+        "1",
+        "None",
+        "w"
+      ],
+      "explanation": "Beim ersten Auftreten fehlt der Schlüssel, get liefert 0 und es wird 1 gespeichert. Danach wird hochgezählt.",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Durchlaufen",
+      "text": "`for k in d:` durchläuft die **Schlüssel**. `d.items()` liefert Paare aus Schlüssel und Wert, die du direkt entpackst: `for k, v in d.items():`. `d.values()` liefert nur die Werte.\n\nDie Reihenfolge ist die, in der die Paare **eingefügt** wurden.",
+      "code": "preise = {\"Brot\": 3, \"Milch\": 1}\nfor name, p in preise.items():\n    print(name, p)",
+      "tip": "for über ein dict liefert Schlüssel; items() liefert Paare."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "4"
+      ],
+      "explanation": "items() liefert die Paare; summiert werden die Werte 3 und 1.",
+      "code": "preise = {\"Brot\": 3, \"Milch\": 1}\nsumme = 0\nfor name, p in preise.items():\n    summe += p\nprint(summe)",
+      "format": "code"
+    },
+    {
+      "id": "e9",
+      "type": "order",
+      "prompt": "Bringe die Ausgabezeilen in die richtige Reihenfolge.",
+      "items": [
+        "b 2",
+        "a 1",
+        "c 3"
+      ],
+      "explanation": "Ein dict merkt sich die Einfügereihenfolge. Es wird nicht nach Schlüsseln sortiert.",
+      "code": "d = {\"b\": 2, \"a\": 1, \"c\": 3}\nfor k, v in d.items():\n    print(k, v)",
+      "format": "code"
+    },
+    {
+      "id": "e10",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "x y",
+        "1 2",
+        "x 1 y 2",
+        "('x', 1) ('y', 2)"
+      ],
+      "answer": 0,
+      "explanation": "Eine for-Schleife direkt über ein dict liefert nur die Schlüssel.",
+      "code": "for k in {\"x\": 1, \"y\": 2}:\n    print(k, end=\" \")",
+      "format": "code"
+    }
+  ]
+}

@@ -15,5 +15,16 @@
       "python/functions"
     ]
   },
-  "lessons": []
+  "lessons": [
+    "what-is-algorithm",
+    "linear-search",
+    "binary-search",
+    "complexity",
+    "bubble-sort",
+    "selection-insertion",
+    "recursion",
+    "recursive-thinking",
+    "merge-sort",
+    "review-algorithms"
+  ]
 }

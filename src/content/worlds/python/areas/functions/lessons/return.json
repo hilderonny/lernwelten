@@ -1,0 +1,168 @@
+{
+  "id": "return",
+  "title": "Rückgabewerte",
+  "intro": "Du lernst, wie `return` einen Wert zurückgibt, was es von `print` unterscheidet und wann `None` entsteht.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "return",
+      "text": "`return wert` gibt einen Wert an die Stelle des Aufrufs **zurück**. Der Aufruf steht dann für diesen Wert: Du kannst ihn speichern, damit rechnen oder ausgeben.",
+      "code": "def quadrat(x):\n    return x * x\n\nergebnis = quadrat(4)\nprint(ergebnis)\nprint(quadrat(3) + 1)",
+      "tip": "Der Aufruf wird durch den Rückgabewert ersetzt."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "10",
+        "9",
+        "16",
+        "Fehler"
+      ],
+      "answer": 0,
+      "explanation": "quadrat(3) liefert 9. Danach wird 9 + 1 = 10 ausgegeben.",
+      "code": "def quadrat(x):\n    return x * x\n\nprint(quadrat(3) + 1)",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "16"
+      ],
+      "explanation": "Erst quadrat(2) = 4, dann quadrat(4) = 16. Der Rückgabewert wird jeweils in ergebnis gespeichert.",
+      "code": "def quadrat(x):\n    return x * x\n\nergebnis = quadrat(2)\nergebnis = quadrat(ergebnis)\nprint(ergebnis)",
+      "format": "code"
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "return beendet",
+      "text": "`return` beendet die Funktion **sofort**. Code danach im selben Aufruf wird nicht mehr ausgeführt.\n\nDeshalb kann eine Funktion mehrere `return` in verschiedenen Zweigen haben: Das erste, das erreicht wird, gilt.",
+      "code": "def vorzeichen(x):\n    if x > 0:\n        return \"positiv\"\n    if x < 0:\n        return \"negativ\"\n    return \"null\"\n\nprint(vorzeichen(0))",
+      "tip": "Nach return ist der Aufruf zu Ende."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Dieser Code gibt `nach return` aus.",
+      "answer": false,
+      "explanation": "return beendet die Funktion sofort, die print-Zeile danach wird nie erreicht.",
+      "code": "def f():\n    return 1\n    print(\"nach return\")\n\nf()",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "negativ",
+        "positiv",
+        "null",
+        "negativ, dann null"
+      ],
+      "answer": 0,
+      "explanation": "-5 > 0 ist False, -5 < 0 ist True: Die Funktion gibt \"negativ\" zurück und endet. Das letzte return wird nicht erreicht.",
+      "code": "def vorzeichen(x):\n    if x > 0:\n        return \"positiv\"\n    if x < 0:\n        return \"negativ\"\n    return \"null\"\n\nprint(vorzeichen(-5))",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "print oder return?",
+      "text": "`print` **zeigt** einen Wert an – das Programm kann damit nicht weiterrechnen. `return` **liefert** den Wert zurück – angezeigt wird er nur, wenn du ihn ausgibst.\n\nEine Funktion **ohne** `return` (oder mit leerem `return`) gibt den besonderen Wert `None` zurück: „nichts“.",
+      "code": "def r():\n    return 5\n\ndef p():\n    print(5)\n\nx = r()     # zeigt nichts an\ny = p()     # zeigt 5 an\nprint(x, y)",
+      "tip": "Ohne return liefert eine Funktion None."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Mit den Funktionen `r` und `p` von oben: Welche Zeilen geben etwas aus? (Jede Zeile einzeln, mehrere Antworten möglich)",
+      "options": [
+        "r()",
+        "print(r())",
+        "p()",
+        "x = r()",
+        "x = p()"
+      ],
+      "answers": [
+        1,
+        2,
+        4
+      ],
+      "explanation": "r gibt nur zurück; angezeigt wird das erst mit print. p ruft selbst print auf, egal ob das Ergebnis gespeichert wird.",
+      "format": "code",
+      "code": "def r():\n    return 5\n\ndef p():\n    print(5)"
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Was steht in der **zweiten** Zeile der Ausgabe?",
+      "answers": [
+        "None"
+      ],
+      "explanation": "p() gibt Hi aus, hat aber kein return. x bekommt deshalb None.",
+      "code": "def p():\n    print(\"Hi\")\n\nx = p()\nprint(x)",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Die None-Falle",
+      "text": "Ein häufiger Fehler: Die Funktion gibt das Ergebnis mit `print` aus, statt es mit `return` zurückzugeben. Wer mit dem Aufruf weiterrechnet, rechnet dann mit `None` – und bekommt einen `TypeError`.",
+      "code": "def summe(a, b):\n    print(a + b)   # sollte return sein\n\n# summe(1, 2) * 2 -> TypeError",
+      "tip": "Wer weiterrechnen will, braucht return."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Was passiert in der letzten Zeile?",
+      "options": [
+        "TypeError",
+        "x wird 6",
+        "x wird 3",
+        "x wird None"
+      ],
+      "answer": 0,
+      "explanation": "summe gibt 3 aus, liefert aber None zurück. None * 2 ist nicht erlaubt.",
+      "code": "def summe(a, b):\n    print(a + b)\n\nx = summe(1, 2) * 2",
+      "format": "code"
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Ergänze, damit `7` ausgegeben wird.",
+      "text": "def maximum(a, b):\n    if a > b:\n        ___ a\n    return b\n\nprint(maximum(7, 4))",
+      "answers": [
+        "return"
+      ],
+      "distractors": [
+        "print",
+        "break",
+        "None"
+      ],
+      "explanation": "return a beendet die Funktion mit dem Wert 7. Mit print würde 7 nur angezeigt und danach trotzdem 4 zurückgegeben.",
+      "format": "code"
+    },
+    {
+      "id": "e9",
+      "type": "order",
+      "prompt": "Bringe die Zeilen in die richtige Reihenfolge, sodass `3.5` ausgegeben wird.",
+      "items": [
+        "def mittel(a, b):",
+        "    summe = a + b",
+        "    return summe / 2",
+        "print(mittel(3, 4))"
+      ],
+      "explanation": "Erst die Definition mit ihrem eingerückten Block, das return als letzte Zeile des Blocks, danach der Aufruf.",
+      "format": "code"
+    }
+  ]
+}

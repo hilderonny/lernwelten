@@ -1,0 +1,173 @@
+{
+  "id": "recursive-thinking",
+  "title": "Rekursiv denken",
+  "intro": "Du lernst, Probleme rekursiv zu zerlegen, und siehst, warum naives Fibonacci so langsam ist.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Rekursiv über Listen",
+      "text": "Viele Aufgaben über Listen lassen sich rekursiv lösen: Das Ergebnis für die ganze Liste setzt sich aus dem **ersten Element** und dem Ergebnis für den **Rest** `liste[1:]` zusammen.\n\nBasisfall ist meist die **leere** Liste.",
+      "code": "def summe(liste):\n    if liste == []:\n        return 0\n    return liste[0] + summe(liste[1:])\n\nprint(summe([1, 2]))",
+      "tip": "Erstes Element plus Ergebnis für den Rest."
+    },
+    {
+      "id": "e1",
+      "type": "input",
+      "prompt": "Was liefert `summe([3, 4, 5])`?",
+      "answers": [
+        "12"
+      ],
+      "explanation": "3 + summe([4, 5]) = 3 + 4 + summe([5]) = 3 + 4 + 5 + summe([]) = 12.",
+      "code": "def summe(liste):\n    if liste == []:\n        return 0\n    return liste[0] + summe(liste[1:])",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Was liefert `f([2, 5, 1])`?",
+      "options": [
+        "5",
+        "2",
+        "1",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "f liefert das Maximum: f([1]) = 1, f([5, 1]) = 5, f([2, 5, 1]) vergleicht 2 mit 5 und liefert 5.",
+      "code": "def f(l):\n    if len(l) == 1:\n        return l[0]\n    m = f(l[1:])\n    if l[0] > m:\n        return l[0]\n    return m",
+      "format": "code"
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Das Rezept",
+      "text": "So entwirfst du eine rekursive Lösung:\n1. **Basisfall**: Für welche kleinste Eingabe kenne ich die Antwort direkt?\n2. **Vertrauen**: Ich nehme an, die Funktion liefert für die kleinere Eingabe schon das richtige Ergebnis.\n3. **Kombinieren**: Wie mache ich daraus das Ergebnis für die ganze Eingabe?\n\nWichtig: Jeder Aufruf muss das Problem **verkleinern**, sonst wird der Basisfall nie erreicht.",
+      "code": "def umdrehen(s):\n    if s == \"\":\n        return \"\"\n    return umdrehen(s[1:]) + s[0]\n\nprint(umdrehen(\"abc\"))",
+      "tip": "Basisfall, Vertrauen in den kleineren Fall, kombinieren."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze, damit `umdrehen(\"abc\")` den String `cba` liefert.",
+      "text": "def umdrehen(s):\n    if s == \"\":\n        return \"\"\n    return umdrehen(s[1:]) + ___\n\nprint(umdrehen(\"abc\"))",
+      "answers": [
+        "s[0]"
+      ],
+      "distractors": [
+        "s",
+        "s[-1]",
+        "s[1:]"
+      ],
+      "explanation": "Der umgedrehte Rest kommt zuerst, das erste Zeichen hängt hinten an: umdrehen(\"bc\") + \"a\" = \"cb\" + \"a\".",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Jeder rekursive Aufruf muss das Problem verkleinern, damit der Basisfall erreicht wird.",
+      "answer": true,
+      "explanation": "Bleibt die Eingabe gleich groß, ruft sich die Funktion endlos auf und es kommt zum RecursionError."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Fibonacci",
+      "text": "Die **Fibonacci-Zahlen** beginnen mit 0 und 1; jede weitere ist die Summe der beiden vorherigen: 0, 1, 1, 2, 3, 5, 8, 13, …\n\nRekursiv: `fib(0) = 0`, `fib(1) = 1`, sonst `fib(n) = fib(n − 1) + fib(n − 2)`. Neu ist: Der Rekursionsschritt ruft die Funktion **zweimal** auf.",
+      "code": "def fib(n):\n    if n < 2:\n        return n\n    return fib(n - 1) + fib(n - 2)\n\nprint(fib(6))",
+      "tip": "fib(n) = fib(n − 1) + fib(n − 2), zwei Aufrufe pro Schritt."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne jedem Aufruf sein Ergebnis zu.",
+      "pairs": [
+        {
+          "left": "fib(2)",
+          "right": "1"
+        },
+        {
+          "left": "fib(5)",
+          "right": "5"
+        },
+        {
+          "left": "fib(6)",
+          "right": "8"
+        },
+        {
+          "left": "fib(7)",
+          "right": "13"
+        }
+      ],
+      "explanation": "Die Folge lautet 0, 1, 1, 2, 3, 5, 8, 13 für n = 0 bis 7.",
+      "format": "code"
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Wie oft wird `fib` insgesamt aufgerufen, wenn du `fib(4)` berechnest? Antworte mit einer Zahl.",
+      "answers": [
+        "9",
+        "neun"
+      ],
+      "explanation": "fib(4) ruft fib(3) und fib(2) auf; fib(3) braucht 5 Aufrufe, fib(2) braucht 3. Mit fib(4) selbst: 1 + 5 + 3 = 9.",
+      "code": "def fib(n):\n    if n < 2:\n        return n\n    return fib(n - 1) + fib(n - 2)",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Warum naives Fibonacci langsam ist",
+      "text": "Weil jeder Aufruf zwei neue startet, **verdoppelt** sich die Arbeit fast mit jedem Schritt: Die Zahl der Aufrufe wächst **exponentiell** (etwa um den Faktor 1,6 pro n). Für `fib(30)` sind es schon über 1,6 Millionen Aufrufe.\n\nDer Grund: **Dieselben Werte** werden immer wieder neu berechnet. Abhilfe schafft ein Merkzettel (dict mit schon berechneten Werten) oder eine Schleife, die von unten hochzählt (`_` ist ein üblicher Name für eine Schleifenvariable, die nicht gebraucht wird).",
+      "code": "def fib_schnell(n):\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a\n\nprint(fib_schnell(30))",
+      "tip": "Doppelte Aufrufe berechnen dieselben Werte immer wieder."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Wie oft wird `fib(2)` berechnet, wenn du `fib(5)` aufrufst?",
+      "options": [
+        "3-mal",
+        "1-mal",
+        "2-mal",
+        "5-mal"
+      ],
+      "answer": 0,
+      "explanation": "fib(5) braucht fib(4) und fib(3). fib(4) braucht fib(3) und fib(2). Jedes fib(3) braucht ein fib(2). Insgesamt: 2 aus den beiden fib(3) plus 1 aus fib(4) = 3.",
+      "code": "def fib(n):\n    if n < 2:\n        return n\n    return fib(n - 1) + fib(n - 2)",
+      "format": "code"
+    },
+    {
+      "id": "e8",
+      "type": "multi",
+      "prompt": "Warum ist die naive rekursive Fibonacci-Funktion langsam? (Mehrere Antworten möglich)",
+      "options": [
+        "Dieselben Werte werden immer wieder neu berechnet.",
+        "Die Zahl der Aufrufe wächst exponentiell mit n.",
+        "Python kann große Zahlen nicht addieren.",
+        "Jeder Aufruf startet zwei weitere, bis der Basisfall erreicht ist.",
+        "Rekursion ist grundsätzlich immer langsam."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Das Problem liegt in den doppelten Aufrufen, nicht in der Rekursion an sich. fak ruft sich nur einmal pro Schritt auf und ist schnell."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Was gibt `print(fib_schnell(10))` aus?",
+      "answers": [
+        "55"
+      ],
+      "explanation": "Die Schleife zählt die Folge 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55 hoch, ohne etwas doppelt zu berechnen.",
+      "code": "def fib_schnell(n):\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a",
+      "format": "code"
+    }
+  ]
+}

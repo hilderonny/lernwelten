@@ -1,0 +1,153 @@
+{
+  "id": "aliasing",
+  "title": "Kopie oder Alias?",
+  "intro": "Du lernst, wann zwei Namen dieselbe Liste meinen und wie du eine echte Kopie anlegst.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Zwei Namen, eine Liste",
+      "text": "Eine Variable speichert bei Listen keine eigene Kopie, sondern **verweist** auf die Liste. `b = a` lässt `b` auf **dieselbe** Liste zeigen wie `a`. Man sagt: `b` ist ein **Alias** von `a`.\n\nÄnderst du die Liste über `b` (z. B. mit `append`), siehst du die Änderung auch über `a`.",
+      "code": "a = [1, 2]\nb = a\nb.append(3)\nprint(a)",
+      "tip": "b = a kopiert keine Liste – beide Namen zeigen auf dieselbe."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "[1, 2, 3]",
+        "[1, 2]",
+        "[3]",
+        "Fehler"
+      ],
+      "answer": 0,
+      "explanation": "a und b sind zwei Namen für dieselbe Liste. append über b verändert genau diese Liste.",
+      "code": "a = [1, 2]\nb = a\nb.append(3)\nprint(a)",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Nach diesem Code hat `a` den Wert `[9]`.",
+      "answer": false,
+      "explanation": "b = [9] erzeugt eine neue Liste und lässt nur b darauf zeigen. a zeigt weiter auf [1, 2].",
+      "code": "a = [1, 2]\nb = a\nb = [9]",
+      "format": "code"
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Verändern oder neu zuweisen",
+      "text": "Entscheidend ist, ob die Liste **verändert** wird oder ein Name eine **neue** Liste bekommt:\n- Verändern: `b.append(x)`, `b.pop()`, `b[0] = x`, `b.sort()` – über beide Namen sichtbar.\n- Neu zuweisen: `b = [5]` oder `b = b + [3]` – `+` erzeugt eine neue Liste, `a` bleibt unverändert.",
+      "code": "a = [1, 2]\nb = a\nb = b + [3]\nprint(a, b)",
+      "tip": "Methoden und Index-Zuweisung verändern, = mit neuer Liste trennt die Namen."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "`a = [1, 2]` und `b = a`. Nach welchen Zeilen zeigt `print(a)` etwas anderes als `[1, 2]`? (Jede Zeile einzeln, mehrere Antworten möglich)",
+      "options": [
+        "b.append(3)",
+        "b = b + [3]",
+        "b[0] = 5",
+        "b = [5, 2]",
+        "b.pop()"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "append, Index-Zuweisung und pop verändern die gemeinsame Liste. b = b + [3] und b = [5, 2] erzeugen neue Listen nur für b.",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "3",
+        "drei"
+      ],
+      "explanation": "b = b + [4] erzeugt eine neue Liste für b. Ab da ist b kein Alias mehr, und append verändert nur die neue Liste.",
+      "code": "a = [1, 2, 3]\nb = a\nb = b + [4]\nb.append(5)\nprint(len(a))",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Echte Kopie",
+      "text": "Eine echte Kopie erzeugst du mit `a.copy()`, mit dem Slice `a[:]` oder mit `list(a)`. Danach sind es zwei unabhängige Listen.\n\n`==` prüft, ob zwei Listen den **gleichen Inhalt** haben. `is` prüft, ob zwei Namen auf **dieselbe** Liste zeigen.",
+      "code": "a = [1, 2]\nb = a.copy()\nb.append(3)\nprint(a, b)\nprint(a == a[:], a is a[:])",
+      "tip": "copy(), [:] und list() kopieren; is prüft auf dieselbe Liste."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze, damit `a` unverändert `[1, 2]` bleibt.",
+      "text": "a = [1, 2]\nb = a.___()\nb.append(3)\nprint(a)",
+      "answers": [
+        "copy"
+      ],
+      "distractors": [
+        "append",
+        "sort",
+        "pop"
+      ],
+      "explanation": "a.copy() erzeugt eine neue Liste mit demselben Inhalt. append über b verändert dann nur die Kopie.",
+      "format": "code"
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "True False",
+        "True True",
+        "False False",
+        "False True"
+      ],
+      "answer": 0,
+      "explanation": "c hat denselben Inhalt wie a, also ist a == c True. c ist aber eine eigene Liste, deshalb ist a is c False.",
+      "code": "a = [1, 2]\nc = a[:]\nprint(a == c, a is c)",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Listen in Listen",
+      "text": "Listen können Listen enthalten: `[[1], [2]]`. `copy()` kopiert nur die **äußere** Liste; die inneren Listen werden geteilt (flache Kopie).\n\nÄhnlich bei `*`: `[[0] * 2] * 2` legt **zweimal dieselbe** innere Liste in die äußere. Eine Änderung in einer Zeile erscheint dann in beiden.",
+      "code": "a = [[1], [2]]\nb = a.copy()\nb[0].append(9)\nprint(a)",
+      "tip": "copy() ist flach: innere Listen bleiben geteilt."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "[[1, 9], [2]]",
+        "[[1], [2]]",
+        "[[1], [2], [9]]",
+        "[[9], [2]]"
+      ],
+      "answer": 0,
+      "explanation": "b ist eine neue äußere Liste, aber b[0] ist dieselbe innere Liste wie a[0]. append verändert sie für beide.",
+      "code": "a = [[1], [2]]\nb = a.copy()\nb[0].append(9)\nprint(a)",
+      "format": "code"
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "Dieser Code gibt `[[1, 0], [0, 0]]` aus.",
+      "answer": false,
+      "explanation": "Beide Zeilen sind dieselbe innere Liste. Die Änderung erscheint deshalb zweimal: [[1, 0], [1, 0]].",
+      "code": "grid = [[0] * 2] * 2\ngrid[0][0] = 1\nprint(grid)",
+      "format": "code"
+    }
+  ]
+}

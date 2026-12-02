@@ -1,0 +1,160 @@
+{
+  "id": "recursion",
+  "title": "Rekursion",
+  "intro": "Du lernst, wie sich eine Funktion selbst aufruft, und verfolgst den Aufrufstapel einer rekursiven Fakultät.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Eine Funktion ruft sich selbst",
+      "text": "Eine **rekursive** Funktion ruft sich selbst auf – mit einem **kleineren** Problem. Damit das endet, braucht sie zwei Teile:\n- **Basisfall**: ein einfacher Fall, der direkt gelöst wird, ohne neuen Aufruf.\n- **Rekursionsschritt**: Der Aufruf mit kleinerem Argument, der sich dem Basisfall nähert.\n\nFehlt der Basisfall oder wird er nie erreicht, bricht Python nach etwa 1000 Ebenen mit einem `RecursionError` ab.",
+      "code": "def countdown(n):\n    if n == 0:\n        print(\"Start!\")\n    else:\n        print(n)\n        countdown(n - 1)\n\ncountdown(2)",
+      "tip": "Basisfall stoppt, Rekursionsschritt verkleinert."
+    },
+    {
+      "id": "e1",
+      "type": "order",
+      "prompt": "Bringe die Ausgabe von `countdown(3)` in die richtige Reihenfolge.",
+      "items": [
+        "3",
+        "2",
+        "1",
+        "Start!"
+      ],
+      "explanation": "Jeder Aufruf gibt erst n aus und ruft sich dann mit n − 1 auf. Bei 0 greift der Basisfall.",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Eine rekursive Funktion ohne Basisfall endet irgendwann von selbst mit dem richtigen Ergebnis.",
+      "answer": false,
+      "explanation": "Ohne Basisfall ruft sie sich immer weiter auf, bis Python mit einem RecursionError abbricht."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Fakultät",
+      "text": "Die **Fakultät** n! ist das Produkt 1 · 2 · … · n, z. B. 4! = 24. Es gilt n! = n · (n − 1)! und 0! = 1.\n\nDas lässt sich direkt rekursiv schreiben: Der Basisfall ist n == 0, der Rekursionsschritt multipliziert n mit der Fakultät von n − 1.",
+      "code": "def fak(n):\n    if n == 0:\n        return 1\n    return n * fak(n - 1)\n\nprint(fak(3))",
+      "tip": "fak(n) = n · fak(n − 1), fak(0) = 1."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jeder Zeile ihre Rolle zu.",
+      "pairs": [
+        {
+          "left": "if n == 0: return 1",
+          "right": "Basisfall"
+        },
+        {
+          "left": "return n * fak(n - 1)",
+          "right": "Rekursionsschritt"
+        },
+        {
+          "left": "print(fak(4))",
+          "right": "erster Aufruf"
+        }
+      ],
+      "explanation": "Der Basisfall liefert ohne weiteren Aufruf ein Ergebnis. Der Rekursionsschritt ruft fak mit kleinerem Argument auf.",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Was liefert `fak(4)`?",
+      "answers": [
+        "24"
+      ],
+      "explanation": "4 · 3 · 2 · 1 · 1 = 24. Der letzte Faktor 1 kommt aus dem Basisfall fak(0).",
+      "code": "def fak(n):\n    if n == 0:\n        return 1\n    return n * fak(n - 1)",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Der Aufrufstapel",
+      "text": "Jeder Aufruf **wartet**, bis der innere Aufruf ein Ergebnis liefert. Python legt die wartenden Aufrufe auf einen **Stapel**:\n`fak(3)` wartet auf `fak(2)`, das auf `fak(1)`, das auf `fak(0)`.\n\n`fak(0)` gibt 1 zurück. Dann wird der Stapel **von oben abgebaut**: fak(1) = 1 · 1 = 1, fak(2) = 2 · 1 = 2, fak(3) = 3 · 2 = 6.",
+      "tip": "Erst hinab bis zum Basisfall, dann rückwärts zurückrechnen."
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "prompt": "In welcher Reihenfolge geben die Aufrufe bei `fak(3)` ihren Wert zurück?",
+      "items": [
+        "fak(0) gibt 1 zurück",
+        "fak(1) gibt 1 zurück",
+        "fak(2) gibt 2 zurück",
+        "fak(3) gibt 6 zurück"
+      ],
+      "explanation": "Der innerste Aufruf ist zuerst fertig. Jeder äußere Aufruf rechnet erst weiter, wenn er das Ergebnis des inneren hat.",
+      "format": "code"
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Wie oft wird `fak` insgesamt aufgerufen, wenn du `fak(5)` berechnest?",
+      "options": [
+        "6-mal",
+        "5-mal",
+        "4-mal",
+        "120-mal"
+      ],
+      "answer": 0,
+      "explanation": "Aufgerufen wird fak(5), fak(4), fak(3), fak(2), fak(1) und fak(0) – sechs Aufrufe inklusive Basisfall."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze den Basisfall, damit `summe(4)` den Wert 4 + 3 + 2 + 1 = `10` liefert.",
+      "text": "def summe(n):\n    if n == 0:\n        return ___\n    return n + summe(n - 1)\n\nprint(summe(4))",
+      "answers": [
+        "0"
+      ],
+      "distractors": [
+        "1",
+        "n",
+        "summe(0)"
+      ],
+      "explanation": "Die Summe bis 0 ist 0. Mit 1 käme 11 heraus, und summe(0) würde sich endlos selbst aufrufen.",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Vor oder nach dem Aufruf",
+      "text": "Wo eine Anweisung relativ zum rekursiven Aufruf steht, bestimmt die Reihenfolge:\n- **vor** dem Aufruf: wird auf dem Weg **hinab** ausgeführt (n, n − 1, …).\n- **nach** dem Aufruf: wird erst auf dem Weg **zurück** ausgeführt, also in umgekehrter Reihenfolge.",
+      "code": "def f(n):\n    if n == 0:\n        return\n    print(\"hinab\", n)\n    f(n - 1)\n    print(\"zurück\", n)\n\nf(2)",
+      "tip": "Nach dem Aufruf = rückwärts."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Was gibt `g(3)` aus?",
+      "options": [
+        "0 1 2 3",
+        "3 2 1 0",
+        "3 2 1",
+        "1 2 3"
+      ],
+      "answer": 0,
+      "explanation": "print steht nach dem rekursiven Aufruf. g(3) wartet auf g(2), das auf g(1) und g(0). Zuerst gibt g(0) seine 0 aus, dann die anderen auf dem Rückweg.",
+      "code": "def g(n):\n    if n > 0:\n        g(n - 1)\n    print(n, end=\" \")",
+      "format": "code"
+    },
+    {
+      "id": "e9",
+      "type": "truefalse",
+      "statement": "`fak(-1)` liefert 1.",
+      "answer": false,
+      "explanation": "Von -1 aus wird n immer kleiner und erreicht nie 0. Der Basisfall greift nie, Python bricht mit einem RecursionError ab.",
+      "code": "def fak(n):\n    if n == 0:\n        return 1\n    return n * fak(n - 1)",
+      "format": "code"
+    }
+  ]
+}

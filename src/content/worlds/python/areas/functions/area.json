@@ -14,5 +14,15 @@
       "python/basics"
     ]
   },
-  "lessons": []
+  "lessons": [
+    "def-call",
+    "return",
+    "arguments",
+    "scope",
+    "mutability-traps",
+    "decomposition",
+    "debugging",
+    "functions-as-values",
+    "review-functions"
+  ]
 }

@@ -100,6 +100,8 @@ The curriculum of an area lives in `areas/<area>/outline.json` (schema `Outline`
   | Comparison | yes/no question, answered with the light switch |
   | `and` / `or` / `not` | pool only with sun *and* holidays / ice cream if strawberry *or* chocolate / flip the switch |
   | `if` / `else` / `elif` | bouncer (Türsteher) / second door / several doors, the first that opens |
+  | Binary search | looking up a word in a dictionary (Wörterbuch): open in the middle, discard one half |
+  | Bubble sort / insertion sort | largest element rises like a bubble / sorting playing cards in your hand |
 
 ### HTML and CSS (world `html`)
 - HTML5 and plain CSS only; no JavaScript, no frameworks. Learners **read, complete and predict** markup („Was zeigt der Browser?“); they never need an editor.
