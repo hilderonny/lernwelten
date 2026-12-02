@@ -1,0 +1,145 @@
+{
+  "id": "review-origins",
+  "title": "Wiederholung: Wölfin und Könige",
+  "intro": "Du wiederholst, was du über die Gründung und die Königszeit Roms weißt.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Rückblick: Ort und Sagen",
+      "text": "Rom liegt in Latium am Tiber, auf sieben Hügeln. Eine Furt an der Tiberinsel und die Salzstraße machten den Ort günstig.\n\nDie Sagen erzählen: Aeneas floh aus Troja nach Latium. Seine Nachkommen herrschten in Alba Longa. Von dort stammten Romulus und Remus. Romulus gründete Rom – nach der Sage 753 v. Chr.",
+      "tip": "Sagen: Aeneas → Alba Longa → Romulus und Remus → Rom (753 v. Chr.)."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Warum war die Stelle an der Tiberinsel so wichtig?",
+      "options": [
+        "Dort konnte man den Fluss durchqueren.",
+        "Dort lag eine Goldmine.",
+        "Dort wohnte die Wölfin.",
+        "Dort endete das Meer."
+      ],
+      "answer": 0,
+      "explanation": "An der Furt kreuzten sich Wege. Händler kamen vorbei, und Rom konnte wachsen."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Ordne die Personen zu.",
+      "pairs": [
+        {
+          "left": "Aeneas",
+          "right": "floh aus Troja nach Latium"
+        },
+        {
+          "left": "Romulus",
+          "right": "erster König der Sage"
+        },
+        {
+          "left": "Tarquinius Superbus",
+          "right": "letzter König"
+        },
+        {
+          "left": "Brutus",
+          "right": "führte die Vertreibung an"
+        }
+      ],
+      "explanation": "Aeneas und Romulus kennt man nur aus Sagen. Auch über die letzten Könige berichtet nur die spätere Überlieferung."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Rückblick: Funde und Nachbarn",
+      "text": "Archäologen fanden auf dem Palatin Pfostenlöcher von Hütten aus dem 8. Jahrhundert v. Chr. Hüttenurnen zeigen, wie die Hütten aussahen. Rom wuchs langsam aus Dörfern zusammen.\n\nVon den Etruskern im Norden übernahmen die Römer das Deuten von Götterzeichen und das Rutenbündel. Unter den etruskischen Königen entstand das Forum.",
+      "tip": "Befunde: Pfostenlöcher, Hüttenurnen, langsames Wachsen. Nachbarn: die Etrusker."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Welche Aussagen sind durch Funde belegt? Mehrere Antworten sind richtig.",
+      "options": [
+        "Auf dem Palatin standen im 8. Jh. v. Chr. Hütten.",
+        "Aeneas kam aus Troja nach Latium.",
+        "Die Hütten hatten Wände aus Ästen und Lehm.",
+        "Romulus sah mehr Vögel als Remus.",
+        "Im 6. Jh. v. Chr. gab es in Rom eine Inschrift mit dem Wort rex."
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Aeneas und der Vogelstreit stammen aus Sagen. Hütten und Inschrift sind Befunde."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Dass eine Wölfin Romulus und Remus säugte, beweisen Knochenfunde auf dem Palatin.",
+      "answer": false,
+      "explanation": "Falsch. Die Wölfin gehört zur Sage. Kein Fund beweist sie."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Wie heißt das Volk nördlich von Rom, von dem die Römer das Rutenbündel übernahmen?",
+      "answers": [
+        "Etrusker",
+        "die Etrusker"
+      ],
+      "explanation": "Die Etrusker lebten in Etrurien, der heutigen Toskana."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Rückblick: Zeitleiste",
+      "text": "Schon vor 1000 v. Chr. lebten Menschen in der Gegend von Rom. Im 8. Jahrhundert v. Chr. standen Hütten auf dem Palatin. Im 7. und 6. Jahrhundert v. Chr. entstanden ein gepflasterter Marktplatz und Tempel.\n\n509 v. Chr. vertrieben die Römer nach der Überlieferung ihren letzten König. Dann begann die Republik.",
+      "tip": "Erst Dörfer, dann Stadt, dann Ende der Königszeit 509 v. Chr."
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Ordne die Ereignisse nach der Zeit.",
+      "items": [
+        "Menschen leben in der Gegend von Rom (vor 1000 v. Chr.).",
+        "Hütten stehen auf dem Palatin (8. Jh. v. Chr.).",
+        "Forum und Tempel entstehen (7./6. Jh. v. Chr.).",
+        "Der letzte König wird vertrieben (509 v. Chr.)."
+      ],
+      "explanation": "Rom wuchs über Jahrhunderte. Ein einzelnes Gründungsjahr gibt es nur in der Sage."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze die Lücken.",
+      "text": "Das Jahr 753 v. Chr. stammt aus der ___. Die Pfostenlöcher auf dem Palatin sind ein archäologischer ___.",
+      "answers": [
+        "Sage",
+        "Befund"
+      ],
+      "distractors": [
+        "Urkunde",
+        "Brief",
+        "Vertrag"
+      ],
+      "explanation": "Sage und Befund zu unterscheiden ist die wichtigste Fähigkeit beim Blick auf die Anfänge Roms."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Welche Aussage ist am besten belegt?",
+      "options": [
+        "Rom wuchs langsam aus Dörfern auf Hügeln.",
+        "Rom wurde am Gründungstag 753 v. Chr. fertig.",
+        "Trojaner bauten die ersten Hütten.",
+        "Romulus regierte 37 Jahre lang."
+      ],
+      "answer": 0,
+      "explanation": "Die Funde zeigen ein langsames Wachsen. Die anderen Aussagen stammen aus Sagen und Überlieferung."
+    }
+  ]
+}

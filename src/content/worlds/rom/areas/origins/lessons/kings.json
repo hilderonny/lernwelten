@@ -1,0 +1,159 @@
+{
+  "id": "kings",
+  "title": "Die Königszeit",
+  "intro": "Du lernst, wie Rom von Königen regiert wurde und warum die Römer keinen König mehr wollten.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Sieben Könige",
+      "text": "Nach der Überlieferung regierten in Rom nacheinander sieben Könige: zuerst Romulus, zuletzt Tarquinius Superbus. Die Königszeit dauerte von 753 bis 509 v. Chr.\n\nEin König herrschte auf Lebenszeit. Ein Rat aus den Ältesten der vornehmen Familien beriet ihn: der Senat. Das Wort kommt von senex, „alter Mann“.",
+      "tip": "Königszeit nach der Überlieferung: 753 bis 509 v. Chr., sieben Könige."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wie viele Könige hatte Rom nach der Überlieferung?",
+      "options": [
+        "Sieben",
+        "Drei",
+        "Zwölf",
+        "Zwanzig"
+      ],
+      "answer": 0,
+      "explanation": "Sieben Könige – so wie Rom sieben Hügel hat. Die Zahl stammt aus der römischen Überlieferung."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Wie hieß der Rat der Ältesten, der den König beriet?",
+      "answers": [
+        "Senat",
+        "der Senat"
+      ],
+      "explanation": "Senat kommt von senex, „alter Mann“. Den Senat gab es auch später noch, in der Republik und in der Kaiserzeit."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Wie sicher ist das?",
+      "text": "Die Namen und Jahre der Könige schrieben Römer erst Jahrhunderte später auf. Schon der erste König, Romulus, stammt aus der Sage. Sieben Könige in 244 Jahren – das wären über 30 Jahre pro König. Forscher finden das ungewöhnlich lang.\n\nDass es Könige gab, ist aber wahrscheinlich: Auf dem Forum fand man eine Inschrift aus dem 6. Jahrhundert v. Chr. Darin steht eine Form des Wortes rex, „König“.",
+      "tip": "Die Königsliste ist unsicher. Dass es Könige gab, ist wahrscheinlich."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Eine alte Inschrift vom Forum spricht dafür, dass es in Rom wirklich Könige gab.",
+      "answer": true,
+      "explanation": "Richtig. Die Inschrift ist ein Befund. Sie bestätigt aber nicht die Namen oder die Jahre der Überlieferung."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Was spricht dafür, dass die Königsliste unsicher ist? Mehrere Antworten sind richtig.",
+      "options": [
+        "Sie wurde erst Jahrhunderte später aufgeschrieben.",
+        "Über 30 Jahre pro König sind ungewöhnlich lang.",
+        "Eine Inschrift enthält das Wort rex.",
+        "Die Könige schrieben keine Tagebücher.",
+        "Die Liste beginnt mit Romulus aus der Sage."
+      ],
+      "answers": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "Die Inschrift mit rex spricht eher für die Könige. Tagebücher sind kein Argument – die gab es damals sowieso nicht."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Der Hochmütige",
+      "text": "Der letzte König war Tarquinius Superbus. Superbus heißt „der Hochmütige“.\n\nDie Überlieferung erzählt: Er herrschte grausam und fragte den Senat nicht mehr um Rat. Nach einem schweren Verbrechen seines Sohnes erhoben sich die vornehmen Römer. Angeführt von Lucius Iunius Brutus vertrieben sie den König im Jahr 509 v. Chr.",
+      "tip": "509 v. Chr.: Vertreibung des Tarquinius Superbus – das Ende der Königszeit."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze die Lücken.",
+      "text": "Der letzte König hieß Tarquinius ___. Die Römer vertrieben ihn im Jahr ___ v. Chr.",
+      "answers": [
+        "Superbus",
+        "509"
+      ],
+      "distractors": [
+        "Brutus",
+        "753",
+        "1000"
+      ],
+      "explanation": "Mit der Vertreibung 509 v. Chr. endet nach der Überlieferung die Königszeit."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "Der Beiname Superbus bedeutet „der Gute“.",
+      "answer": false,
+      "explanation": "Falsch. Superbus heißt „der Hochmütige“. Der Beiname zeigt, wie die Römer später über ihn dachten."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Nie wieder ein König",
+      "text": "Stell dir vor, deine Klasse hätte einen Klassensprecher auf Lebenszeit, der alles allein bestimmt. So etwas wollten die Römer nicht mehr.\n\nStatt eines Königs wählten sie jedes Jahr zwei Konsuln. Nach einem Jahr kamen neue. Zwei, damit keiner allein herrschen konnte. Diese Staatsform hieß Republik, von res publica, „die öffentliche Sache“. Das Wort rex blieb in Rom lange verhasst.",
+      "tip": "Republik: zwei Konsuln, jedes Jahr neu gewählt – kein König mehr."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Warum gab es in der Republik zwei Konsuln statt eines Königs?",
+      "options": [
+        "Damit keiner allein herrschen konnte",
+        "Weil Rom zwei Hauptstädte hatte",
+        "Weil Romulus und Remus Zwillinge waren",
+        "Damit einer schlafen konnte"
+      ],
+      "answer": 0,
+      "explanation": "Zwei Konsuln mussten sich einigen und nach einem Jahr abtreten. So sollte niemand zu mächtig werden."
+    },
+    {
+      "id": "e8",
+      "type": "match",
+      "prompt": "Ordne jedem Begriff seine Bedeutung zu.",
+      "pairs": [
+        {
+          "left": "rex",
+          "right": "König"
+        },
+        {
+          "left": "Senat",
+          "right": "Rat der Ältesten"
+        },
+        {
+          "left": "Konsul",
+          "right": "für ein Jahr gewählter Leiter"
+        },
+        {
+          "left": "res publica",
+          "right": "die öffentliche Sache"
+        }
+      ],
+      "explanation": "Diese Begriffe brauchst du auch für die Zeit der Republik."
+    },
+    {
+      "id": "e9",
+      "type": "order",
+      "prompt": "Bringe die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "Romulus wird erster König.",
+        "Die Tarquinier herrschen in Rom.",
+        "Tarquinius Superbus wird vertrieben.",
+        "Rom wählt jedes Jahr zwei Konsuln."
+      ],
+      "explanation": "Erst Könige, zuletzt die etruskischen Tarquinier, dann die Vertreibung 509 v. Chr. und die Republik."
+    }
+  ]
+}
