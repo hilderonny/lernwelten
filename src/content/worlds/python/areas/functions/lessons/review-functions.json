@@ -1,0 +1,183 @@
+{
+  "id": "review-functions",
+  "title": "Wiederholung: Bausteine",
+  "intro": "Du wiederholst Funktionen an Aufrufketten und findest und behebst typische Fehler.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Rückblick: Aufruf und Rückgabe",
+      "text": "Argumente werden nach Position, dann nach Namen zugeordnet, fehlende bekommen ihren Standardwert. `return` liefert einen Wert und beendet die Funktion; ohne `return` kommt `None` zurück.\n\nBei verschachtelten Aufrufen wie `b(a(1))` wird **von innen nach außen** ausgewertet.",
+      "code": "def a(x):\n    return x + 1\n\nprint(a(a(1)))   # a(1) = 2, a(2) = 3",
+      "tip": "Verschachtelte Aufrufe: innen zuerst."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "6",
+        "4",
+        "8",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "Innen zuerst: a(1) = 2. Dann b(2) = a(2) * 2 = 3 * 2 = 6.",
+      "code": "def a(x):\n    return x + 1\n\ndef b(x):\n    return a(x) * 2\n\nprint(b(a(1)))",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "17"
+      ],
+      "explanation": "f(3) nutzt y = 2: 3 ** 2 = 9. f(2, y=3) ist 2 ** 3 = 8. 9 + 8 = 17.",
+      "code": "def f(x, y=2):\n    return x ** y\n\nprint(f(3) + f(2, y=3))",
+      "format": "code"
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Rückblick: Gültigkeit und Listen",
+      "text": "Eine Zuweisung in einer Funktion macht den Namen **in der ganzen Funktion** lokal; vorheriges Lesen gibt einen `UnboundLocalError`. Globale Variablen ändert man nur mit `global` – besser über Parameter und return.\n\nListen werden nicht kopiert: `append` in einer Funktion verändert die Liste des Aufrufers. Veränderliche Standardwerte sind eine Falle.",
+      "tip": "Zuweisung macht lokal; Listen werden geteilt."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Der Aufruf `g()` gibt `5` aus.",
+      "answer": false,
+      "explanation": "Weil x in g zugewiesen wird, ist x in ganz g lokal. Das print davor will die lokale x lesen, die noch keinen Wert hat: UnboundLocalError.",
+      "code": "x = 5\n\ndef g():\n    print(x)\n    x = 3\n\ng()",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "[7, 1, 2]",
+        "[7]",
+        "[7, 1, 1]",
+        "[7, 0, 1]"
+      ],
+      "answer": 0,
+      "explanation": "Beide Aufrufe verändern dieselbe Liste. Beim ersten ist len 1, beim zweiten schon 2.",
+      "code": "def h(liste):\n    liste.append(len(liste))\n\na = [7]\nh(a)\nh(a)\nprint(a)",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Aufrufketten verfolgen",
+      "text": "Ruft eine Funktion eine andere auf, **wartet** sie, bis diese zurückkehrt, und macht dann genau hinter dem Aufruf weiter. Notiere bei jedem Aufruf die Parameterwerte und bei jedem return den Wert, der zurückgeht.",
+      "code": "def innen():\n    print(\"innen\")\n\ndef aussen():\n    print(\"aussen start\")\n    innen()\n    print(\"aussen ende\")\n\naussen()",
+      "tip": "Der Aufrufer wartet, bis die aufgerufene Funktion fertig ist."
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "prompt": "Bringe die Ausgabezeilen in die richtige Reihenfolge.",
+      "items": [
+        "A1",
+        "B",
+        "C",
+        "A2"
+      ],
+      "explanation": "a startet und gibt A1 aus, ruft b auf. b gibt B aus und ruft c auf. Erst wenn beide zurückgekehrt sind, gibt a A2 aus.",
+      "code": "def c():\n    print(\"C\")\n\ndef b():\n    print(\"B\")\n    c()\n\ndef a():\n    print(\"A1\")\n    b()\n    print(\"A2\")\n\na()",
+      "format": "code"
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze, damit `14` (1 + 4 + 9) ausgegeben wird.",
+      "text": "def quadrat(x):\n    return x * x\n\ndef summe_quadrate(n):\n    s = 0\n    for i in range(1, n + 1):\n        s += ___(i)\n    return s\n\nprint(summe_quadrate(3))",
+      "answers": [
+        "quadrat"
+      ],
+      "distractors": [
+        "print",
+        "summe_quadrate",
+        "return"
+      ],
+      "explanation": "Für jedes i wird quadrat(i) addiert: 1 + 4 + 9. print liefert None, summe_quadrate würde sich selbst endlos aufrufen.",
+      "format": "code"
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "[2, 3, -5]",
+        "[2,3,-5]"
+      ],
+      "explanation": "Sortiert wird nach dem Quadrat: 4, 9, 25. Ausgegeben werden die ursprünglichen Zahlen.",
+      "code": "print(sorted([3, -5, 2], key=lambda z: z * z))",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Fehler in Funktionen",
+      "text": "Häufige Fehler:\n- `print` statt `return` → der Aufrufer bekommt `None`.\n- Ein Zweig ohne `return` → in diesem Fall kommt `None` zurück.\n- `zaehler += 1` ohne `global` → `UnboundLocalError`.\n- `def f(x, liste=[])` → die Liste wächst über Aufrufe.\n- Zu wenige Argumente → `TypeError`.",
+      "tip": "Prüfe jeden Weg durch die Funktion: Endet er mit return?"
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Was gibt `print(ist_gerade(3))` aus?",
+      "options": [
+        "None",
+        "False",
+        "True",
+        "Fehler"
+      ],
+      "answer": 0,
+      "explanation": "Für 3 ist die Bedingung False, und danach kommt kein return mehr. Die Funktion liefert deshalb None, nicht False.",
+      "code": "def ist_gerade(n):\n    if n % 2 == 0:\n        return True",
+      "format": "code"
+    },
+    {
+      "id": "e9",
+      "type": "match",
+      "prompt": "Ordne jedem Fehler die passende Behebung zu.",
+      "pairs": [
+        {
+          "left": "Funktion liefert None statt des Ergebnisses",
+          "right": "print durch return ersetzen"
+        },
+        {
+          "left": "UnboundLocalError bei zaehler += 1",
+          "right": "global ergänzen oder Parameter nutzen"
+        },
+        {
+          "left": "Standardliste wächst bei jedem Aufruf",
+          "right": "None als Standardwert verwenden"
+        },
+        {
+          "left": "TypeError: missing 1 required positional argument",
+          "right": "fehlendes Argument übergeben"
+        }
+      ],
+      "explanation": "Jeder dieser Fehler hat eine typische Ursache. Die Meldung oder das Symptom verrät meist schon, wo du suchen musst."
+    },
+    {
+      "id": "e10",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "4"
+      ],
+      "explanation": "Mit Standardwert werden die kleinen a gezählt: 3. Mit zeichen=\"B\" das große B: 1. 3 + 1 = 4.",
+      "code": "def zaehle(text, zeichen=\"a\"):\n    n = 0\n    for c in text:\n        if c == zeichen:\n            n += 1\n    return n\n\nprint(zaehle(\"Banana\") + zaehle(\"Banana\", zeichen=\"B\"))",
+      "format": "code"
+    }
+  ]
+}

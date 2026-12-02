@@ -1,0 +1,174 @@
+{
+  "id": "debugging",
+  "title": "Fehler finden",
+  "intro": "Du lernst, Tracebacks zu lesen und die häufigsten Fehlertypen vorherzusagen.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Tracebacks lesen",
+      "text": "Bei einem Fehler zeigt Python einen **Traceback**. Lies ihn **von unten**:\n- Die **letzte Zeile** nennt Fehlertyp und Meldung.\n- Der **unterste** `File`-Eintrag nennt die Zeile, in der der Fehler passiert ist.\n- Die Einträge darüber zeigen, welche Aufrufe dorthin geführt haben.",
+      "code": "Traceback (most recent call last):\n  File \"spiel.py\", line 7, in <module>\n    punkte = berechne(10, 4)\n  File \"spiel.py\", line 3, in berechne\n    return summe / anzahl + bonus\nNameError: name 'bonus' is not defined",
+      "tip": "Von unten lesen: Fehlertyp, dann Zeile."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "In welcher Zeile von `spiel.py` tritt der Fehler auf?",
+      "options": [
+        "Zeile 3",
+        "Zeile 7",
+        "Zeile 1",
+        "In <module>"
+      ],
+      "answer": 0,
+      "explanation": "Der unterste File-Eintrag zeigt Zeile 3 in berechne. Zeile 7 ist nur der Aufruf, der dorthin geführt hat.",
+      "code": "Traceback (most recent call last):\n  File \"spiel.py\", line 7, in <module>\n    punkte = berechne(10, 4)\n  File \"spiel.py\", line 3, in berechne\n    return summe / anzahl + bonus\nNameError: name 'bonus' is not defined"
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Welcher Name ist laut Traceback nicht definiert?",
+      "answers": [
+        "bonus"
+      ],
+      "explanation": "Die letzte Zeile sagt: name 'bonus' is not defined.",
+      "code": "Traceback (most recent call last):\n  File \"spiel.py\", line 7, in <module>\n    punkte = berechne(10, 4)\n  File \"spiel.py\", line 3, in berechne\n    return summe / anzahl + bonus\nNameError: name 'bonus' is not defined"
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "NameError und TypeError",
+      "text": "**NameError**: Ein Name ist unbekannt – Tippfehler, Variable noch nicht zugewiesen oder eine lokale Variable außerhalb ihrer Funktion benutzt.\n\n**TypeError**: Eine Operation passt nicht zum Typ, z. B. `\"5\" + 5` oder `len(5)` (eine Zahl hat keine Länge), oder eine Funktion bekommt zu viele oder zu wenige Argumente.",
+      "code": "# print(zahl)  -> NameError: name 'zahl' is not defined\n# \"5\" + 5      -> TypeError\n# len(5)       -> TypeError",
+      "tip": "NameError: Name unbekannt. TypeError: Typ passt nicht."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jeder Zeile den Fehler zu, den sie auslöst (keine Variable ist vorher definiert).",
+      "pairs": [
+        {
+          "left": "print(zahl)",
+          "right": "NameError"
+        },
+        {
+          "left": "\"5\" + 5",
+          "right": "TypeError"
+        },
+        {
+          "left": "int(\"fünf\")",
+          "right": "ValueError"
+        },
+        {
+          "left": "\"abc\"[5]",
+          "right": "IndexError"
+        }
+      ],
+      "explanation": "Unbekannter Name: NameError. str + int: TypeError. Text, der keine Zahl ist: ValueError. Index außerhalb: IndexError.",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "IndexError und ValueError",
+      "text": "**IndexError**: Ein Index liegt außerhalb. Bei `s = \"Hallo\"` sind 0 bis 4 gültig, `s[len(s)]` ist schon zu weit – der letzte Index ist `len(s) - 1`.\n\n**ValueError**: Der Typ stimmt, aber der **Wert** passt nicht, z. B. `int(\"3.5\")` oder `int(\"drei\")`.",
+      "code": "s = \"Hallo\"\nprint(s[len(s) - 1])\n# s[len(s)]   -> IndexError\n# int(\"3.5\")  -> ValueError",
+      "tip": "Letzter gültiger Index: len(s) − 1."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Welchen Fehler löst dieser Code aus?",
+      "options": [
+        "IndexError",
+        "ValueError",
+        "NameError",
+        "Keinen, er gibt o aus"
+      ],
+      "answer": 0,
+      "explanation": "\"Hallo\" hat 5 Zeichen, gültig sind die Indizes 0 bis 4. len(s) ist 5 und damit eins zu viel.",
+      "code": "s = \"Hallo\"\nprint(s[len(s)])",
+      "format": "code"
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "`int(\"3.5\")` löst einen TypeError aus.",
+      "answer": false,
+      "explanation": "Der Typ (str) ist für int() erlaubt, nur der Wert passt nicht. Das ist ein ValueError."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Vorgehen beim Debuggen",
+      "text": "1. Letzte Zeile lesen: Welcher Fehler, welche Meldung?\n2. Zur Zeile im untersten `File`-Eintrag gehen.\n3. Werte der beteiligten Variablen prüfen, z. B. mit einem zusätzlichen `print`.\n4. Beheben und erneut testen.\n\nManche Fehler erzeugen gar keinen Traceback: Das Programm läuft, liefert aber ein falsches Ergebnis. Dann hilft nur Nachrechnen.",
+      "tip": "Nicht jeder Fehler wirft eine Meldung – Ergebnisse immer prüfen."
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Bringe die Schritte beim Debuggen in die richtige Reihenfolge.",
+      "items": [
+        "Letzte Zeile lesen: Fehlertyp und Meldung",
+        "Zeile im untersten File-Eintrag aufsuchen",
+        "Werte der Variablen prüfen, z. B. mit print",
+        "Fehler beheben und erneut testen"
+      ],
+      "explanation": "Erst verstehen, was passiert ist und wo, dann die Ursache prüfen, zuletzt beheben und testen."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Die Funktion soll den Mittelwert berechnen, liefert für (4, 6) aber 7.0. Wie lautet die richtige Zeile?",
+      "options": [
+        "return (a + b) / 2",
+        "return a + (b / 2)",
+        "return a + b // 2",
+        "return a / 2 + b"
+      ],
+      "answer": 0,
+      "explanation": "/ bindet stärker als +, also rechnet der Code 4 + 3.0 = 7.0. Klammern sorgen dafür, dass zuerst addiert wird: (4 + 6) / 2 = 5.0.",
+      "code": "def mittel(a, b):\n    return a + b / 2\n\nprint(mittel(4, 6))",
+      "format": "code"
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Ergänze, damit der letzte Buchstabe `e` ohne IndexError ausgegeben wird.",
+      "text": "wort = \"Code\"\nletzter = wort[len(wort) ___ 1]\nprint(letzter)",
+      "answers": [
+        "-"
+      ],
+      "distractors": [
+        "+",
+        "*",
+        "//"
+      ],
+      "explanation": "Der letzte gültige Index ist len(wort) - 1 = 3. Alle anderen Varianten ergeben 4 oder 5 und damit einen IndexError.",
+      "format": "code"
+    },
+    {
+      "id": "e9",
+      "type": "multi",
+      "prompt": "Welche Zeilen lösen einen TypeError aus? (Mehrere Antworten möglich)",
+      "options": [
+        "len(5)",
+        "\"ab\" * 2",
+        "3 + \"4\"",
+        "int(\"x\")",
+        "\"ab\"[1]"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Eine Zahl hat keine Länge, und int + str geht nicht. int(\"x\") ist ein ValueError, die anderen beiden funktionieren.",
+      "format": "code"
+    }
+  ]
+}

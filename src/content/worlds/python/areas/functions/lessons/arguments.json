@@ -1,0 +1,176 @@
+{
+  "id": "arguments",
+  "title": "Standardwerte und Schlüsselwörter",
+  "intro": "Du lernst, Parametern Standardwerte zu geben und Argumente über ihren Namen zu übergeben.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Standardwerte",
+      "text": "Ein Parameter kann einen **Standardwert** haben: `def gruss(name, text=\"Hallo\"):`. Gibst du beim Aufruf kein Argument dafür an, gilt der Standardwert; sonst der übergebene Wert.",
+      "code": "def gruss(name, text=\"Hallo\"):\n    print(text, name)\n\ngruss(\"Mia\")\ngruss(\"Tom\", \"Moin\")",
+      "tip": "Ohne Argument gilt der Standardwert."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "Hallo Mia",
+        "Mia Hallo",
+        "Mia",
+        "Fehler"
+      ],
+      "answer": 0,
+      "explanation": "Für text wird kein Argument übergeben, also gilt \"Hallo\". Ausgegeben wird text vor name.",
+      "code": "def gruss(name, text=\"Hallo\"):\n    print(text, name)\n\ngruss(\"Mia\")",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "Moin Tom"
+      ],
+      "explanation": "Das zweite Argument ersetzt den Standardwert.",
+      "code": "def gruss(name, text=\"Hallo\"):\n    print(text, name)\n\ngruss(\"Tom\", \"Moin\")",
+      "format": "code"
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Schlüsselwortargumente",
+      "text": "Du kannst Argumente auch **mit Namen** übergeben: `box(hoehe=2, breite=5)`. Dann ist die Reihenfolge egal, die Zuordnung geht über den Namen.\n\nDu kennst das schon von `print(..., sep=\"-\")`. Gemischt gilt: erst Argumente nach Position, dann die mit Namen.",
+      "code": "def box(breite, hoehe):\n    print(breite, \"x\", hoehe)\n\nbox(hoehe=2, breite=5)\nbox(5, hoehe=2)",
+      "tip": "Mit Namen ist die Reihenfolge egal."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "5 x 2",
+        "2 x 5",
+        "Fehler",
+        "breite x hoehe"
+      ],
+      "answer": 0,
+      "explanation": "Die Namen bestimmen die Zuordnung: breite = 5 und hoehe = 2, egal in welcher Reihenfolge sie im Aufruf stehen.",
+      "code": "def box(breite, hoehe):\n    print(breite, \"x\", hoehe)\n\nbox(hoehe=2, breite=5)",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "In `print(1, 2, sep=\"-\")` ist `sep=\"-\"` ein Schlüsselwortargument.",
+      "answer": true,
+      "explanation": "sep wird über seinen Namen übergeben. Ohne Angabe gilt der Standardwert, ein Leerzeichen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Ungültige Aufrufe",
+      "text": "Diese Regeln musst du kennen:\n- Parameter mit Standardwert stehen **hinter** denen ohne: `def f(a=1, b):` ist ein `SyntaxError`.\n- Im Aufruf stehen Positionsargumente **vor** Namensargumenten.\n- Fehlt ein Parameter ohne Standardwert, bekommt einer zwei Werte oder gibt es einen unbekannten Namen: `TypeError`.",
+      "code": "def f(a, b=2):\n    return a + b\n\nprint(f(1), f(1, 3), f(a=1, b=3))\n# f(b=3)     -> TypeError: a fehlt\n# f(1, a=1)  -> TypeError: a doppelt",
+      "tip": "Erst ohne, dann mit Standardwert – erst Position, dann Name."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "`def f(a, b=2):`. Welche Aufrufe sind gültig? (Mehrere Antworten möglich)",
+      "options": [
+        "f(1)",
+        "f(1, 3)",
+        "f(b=3)",
+        "f(a=1, b=3)",
+        "f(1, a=1)"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "f(b=3) lässt a ohne Wert. Bei f(1, a=1) bekommt a zwei Werte – einmal nach Position, einmal nach Namen.",
+      "format": "code"
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Welchen Fehler meldet Python bei dieser Definition?",
+      "options": [
+        "SyntaxError",
+        "TypeError",
+        "NameError",
+        "Keinen"
+      ],
+      "answer": 0,
+      "explanation": "Ein Parameter ohne Standardwert darf nicht nach einem mit Standardwert stehen. Das ist schon beim Lesen des Codes ein Fehler.",
+      "code": "def f(a=1, b):\n    return a + b",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Aufrufe auswerten",
+      "text": "So bestimmst du die Parameterwerte eines Aufrufs:\n1. Positionsargumente von links nach rechts zuordnen.\n2. Namensargumente nach Namen zuordnen.\n3. Für alle übrigen Parameter gilt der Standardwert.",
+      "code": "def rechne(a, b=10, c=100):\n    return a + b + c\n\nprint(rechne(1, c=5))   # a=1, b=10, c=5",
+      "tip": "Position → Name → Standardwert."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze, damit `106` ausgegeben wird.",
+      "text": "def rechne(a, b=10, c=100):\n    return a + b + c\n\nprint(rechne(1, ___=5))",
+      "answers": [
+        "b"
+      ],
+      "distractors": [
+        "c",
+        "a"
+      ],
+      "explanation": "Mit b=5 gilt a = 1, b = 5 und c = 100 (Standard): 106. Mit c=5 käme 16 heraus, a=5 gäbe einen TypeError.",
+      "format": "code"
+    },
+    {
+      "id": "e8",
+      "type": "match",
+      "prompt": "`def rechne(a, b=10, c=100): return a + b + c`. Ordne jedem Aufruf sein Ergebnis zu.",
+      "pairs": [
+        {
+          "left": "rechne(1)",
+          "right": "111"
+        },
+        {
+          "left": "rechne(1, 2)",
+          "right": "103"
+        },
+        {
+          "left": "rechne(1, c=2)",
+          "right": "13"
+        },
+        {
+          "left": "rechne(1, 2, 3)",
+          "right": "6"
+        }
+      ],
+      "explanation": "Fehlende Argumente werden durch Standardwerte ersetzt. Nach Position füllt das zweite Argument b, das dritte c.",
+      "format": "code"
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "ab+ab+"
+      ],
+      "explanation": "mal bleibt beim Standardwert 2, trenner wird \"+\". (\"ab\" + \"+\") * 2 ergibt ab+ab+.",
+      "code": "def text(wort, mal=2, trenner=\"-\"):\n    return (wort + trenner) * mal\n\nprint(text(\"ab\", trenner=\"+\"))",
+      "format": "code"
+    }
+  ]
+}

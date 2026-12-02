@@ -1,0 +1,163 @@
+{
+  "id": "scope",
+  "title": "Gültigkeitsbereiche",
+  "intro": "Du lernst, welche Variable ein Name in einer Funktion meint und warum lokale Variablen außerhalb nicht existieren.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Lokale Variablen",
+      "text": "Variablen, die **in** einer Funktion entstehen, sind **lokal**: Sie existieren nur während des Aufrufs. Danach sind sie weg; ein Zugriff von außen gibt einen `NameError`.\n\nAuch **Parameter** sind lokale Variablen. Jeder Aufruf hat seine eigenen.",
+      "code": "def f():\n    x = 5\n    print(x)\n\nf()\n# print(x)  -> NameError",
+      "tip": "Was in der Funktion entsteht, bleibt in der Funktion."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was passiert in der letzten Zeile?",
+      "options": [
+        "NameError",
+        "Es gibt 5 aus",
+        "Es gibt None aus",
+        "Es gibt 0 aus"
+      ],
+      "answer": 0,
+      "explanation": "x ist lokal in f und existiert nach dem Aufruf nicht mehr. Außerhalb ist der Name x unbekannt.",
+      "code": "def f():\n    x = 5\n\nf()\nprint(x)",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Parameter einer Funktion sind lokale Variablen.",
+      "answer": true,
+      "explanation": "Parameter bekommen beim Aufruf ihren Wert und existieren nur innerhalb dieses Aufrufs."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Globale Variablen lesen",
+      "text": "Variablen außerhalb aller Funktionen sind **global**. Eine Funktion darf sie **lesen**, wenn sie keine eigene lokale Variable mit demselben Namen hat. Gelesen wird der Wert zum Zeitpunkt des **Aufrufs**.\n\nWeist die Funktion dem Namen aber einen Wert zu, entsteht eine **neue lokale** Variable, die die globale verdeckt. Die globale bleibt unverändert.",
+      "code": "x = 1\n\ndef f():\n    x = 2   # neue lokale Variable\n    print(x)\n\nf()\nprint(x)",
+      "tip": "Zuweisung in der Funktion erzeugt eine lokale Variable."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "blau"
+      ],
+      "explanation": "Die Funktion liest farbe erst beim Aufruf. Zu dem Zeitpunkt ist der Wert schon \"blau\".",
+      "code": "farbe = \"rot\"\n\ndef zeige():\n    print(farbe)\n\nfarbe = \"blau\"\nzeige()",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "2, dann 1",
+        "2, dann 2",
+        "1, dann 1",
+        "1, dann 2"
+      ],
+      "answer": 0,
+      "explanation": "x = 2 in f erzeugt eine lokale Variable, die nur in f gilt. Die globale x behält den Wert 1.",
+      "code": "x = 1\n\ndef f():\n    x = 2\n    print(x)\n\nf()\nprint(x)"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "global",
+      "text": "Python entscheidet **pro Funktion**: Wird ein Name irgendwo in der Funktion zugewiesen (auch mit `+=`), ist er in der **ganzen** Funktion lokal. `zaehler += 1` liest dann eine lokale Variable, die noch keinen Wert hat: `UnboundLocalError`.\n\nMit `global zaehler` am Anfang der Funktion sagst du: Dieser Name meint die globale Variable.",
+      "code": "zaehler = 0\n\ndef plus():\n    global zaehler\n    zaehler += 1\n\nplus()\nprint(zaehler)",
+      "tip": "Globale Variable ändern: nur mit global."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Welchen Fehler löst der Aufruf `plus()` aus?",
+      "options": [
+        "UnboundLocalError",
+        "NameError",
+        "TypeError",
+        "Keinen, zaehler wird 1"
+      ],
+      "answer": 0,
+      "explanation": "Wegen der Zuweisung ist zaehler in plus lokal. += will den lokalen Wert lesen, der noch nicht existiert.",
+      "code": "zaehler = 0\n\ndef plus():\n    zaehler += 1\n\nplus()",
+      "format": "code"
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze, damit `2` ausgegeben wird.",
+      "text": "zaehler = 0\n\ndef plus():\n    ___ zaehler\n    zaehler += 1\n\nplus()\nplus()\nprint(zaehler)",
+      "answers": [
+        "global"
+      ],
+      "distractors": [
+        "local",
+        "return",
+        "def"
+      ],
+      "explanation": "global zaehler verbindet den Namen mit der globalen Variable. Jeder Aufruf erhöht sie um 1.",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Besser: Parameter und return",
+      "text": "`global` macht Programme schwer zu verfolgen, weil jede Funktion überall etwas ändern kann. Besser: Werte **über Parameter hinein** und **mit return heraus** geben. Dann sieht man am Aufruf, was passiert.",
+      "code": "def plus(z):\n    return z + 1\n\nz = 0\nz = plus(z)\nprint(z)",
+      "tip": "Hinein mit Parametern, heraus mit return."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "2"
+      ],
+      "explanation": "plus gibt den neuen Wert zurück, der jeweils in z gespeichert wird: 0 → 1 → 2.",
+      "code": "def plus(z):\n    return z + 1\n\nz = 0\nz = plus(z)\nz = plus(z)\nprint(z)",
+      "format": "code"
+    },
+    {
+      "id": "e8",
+      "type": "multi",
+      "prompt": "Welche Aussagen stimmen? (Mehrere Antworten möglich)",
+      "options": [
+        "Eine lokale Variable existiert nach dem Aufruf nicht mehr.",
+        "Eine Funktion kann globale Variablen lesen.",
+        "Ohne global ändert `x = 5` in einer Funktion die globale Variable x.",
+        "Parameter sind lokale Variablen.",
+        "global braucht man schon, um eine globale Variable zu lesen."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Lesen geht ohne global. Eine Zuweisung ohne global erzeugt eine lokale Variable und lässt die globale unverändert."
+    },
+    {
+      "id": "e9",
+      "type": "order",
+      "prompt": "Bringe die Ausgabezeilen in die richtige Reihenfolge.",
+      "items": [
+        "11",
+        "10",
+        "6"
+      ],
+      "explanation": "Der Parameter x ist lokal: f(x) erhöht nur die lokale Kopie auf 11. Die globale x bleibt 10. f(5) gibt 6 aus.",
+      "code": "x = 10\n\ndef f(x):\n    x = x + 1\n    print(x)\n\nf(x)\nprint(x)\nf(5)",
+      "format": "code"
+    }
+  ]
+}

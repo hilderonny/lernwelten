@@ -1,0 +1,171 @@
+{
+  "id": "decomposition",
+  "title": "Probleme zerlegen",
+  "intro": "Du lernst, große Aufgaben in kleine Funktionen mit guten Namen und Docstrings zu zerlegen.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Warum zerlegen?",
+      "text": "Große Aufgaben werden übersichtlich, wenn du sie in **kleine Funktionen** zerlegst, die jeweils **eine** Aufgabe erledigen.\n\nVorteile: Code muss nicht mehrfach geschrieben werden, jeder Teilschritt hat einen Namen, und du kannst jede Funktion einzeln testen. Schneller läuft ein Programm dadurch nicht.",
+      "tip": "Eine Funktion, eine Aufgabe."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Welche Vorteile hat das Zerlegen in Funktionen? (Mehrere Antworten möglich)",
+      "options": [
+        "Code muss nicht mehrfach geschrieben werden.",
+        "Teilschritte bekommen einen Namen.",
+        "Das Programm läuft automatisch schneller.",
+        "Jede Funktion kann einzeln getestet werden.",
+        "Man braucht keine Variablen mehr."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Funktionen machen Code lesbar, wiederverwendbar und testbar. An der Geschwindigkeit oder am Bedarf an Variablen ändern sie nichts."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Eine gute Funktion erledigt möglichst viele verschiedene Aufgaben auf einmal.",
+      "answer": false,
+      "explanation": "Eine Funktion mit nur einer klaren Aufgabe ist leichter zu verstehen, zu testen und wiederzuverwenden."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Gute Namen",
+      "text": "Der Name sagt, **was** die Funktion tut:\n- Aktionen mit Verb: `berechne_mittelwert`, `zeige_menue`.\n- Funktionen, die True/False liefern, oft mit `ist_` oder `hat_`: `ist_gerade`.\n- Kleinbuchstaben mit Unterstrichen (snake_case).\n\nSchlecht sind nichtssagende Namen wie `f`, `mach` oder `daten2`.",
+      "code": "def ist_gerade(n):\n    return n % 2 == 0\n\nprint(ist_gerade(4))",
+      "tip": "Der Name beschreibt die Aufgabe."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Eine Funktion gibt True zurück, wenn eine Zahl gerade ist. Welcher Name passt am besten?",
+      "options": [
+        "ist_gerade",
+        "zahl",
+        "f2",
+        "pruefe_und_drucke"
+      ],
+      "answer": 0,
+      "explanation": "ist_gerade beschreibt genau, was zurückkommt: eine Ja-Nein-Antwort. Die anderen Namen sagen nichts oder etwas Falsches.",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne jedem Funktionsnamen zu, was die Funktion vermutlich tut.",
+      "pairs": [
+        {
+          "left": "berechne_mittelwert",
+          "right": "gibt einen Durchschnitt zurück"
+        },
+        {
+          "left": "ist_volljaehrig",
+          "right": "gibt True oder False zurück"
+        },
+        {
+          "left": "zeige_menue",
+          "right": "gibt etwas auf dem Bildschirm aus"
+        },
+        {
+          "left": "lies_zahl",
+          "right": "fragt eine Eingabe ab"
+        }
+      ],
+      "explanation": "Gute Namen verraten die Aufgabe, ohne dass man den Code lesen muss. ist_ deutet auf einen Wahrheitswert hin.",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Docstrings",
+      "text": "Ein **Docstring** ist ein String in dreifachen Anführungszeichen `\"\"\"...\"\"\"` als **erste Zeile** im Funktionsblock. Er beschreibt, was die Funktion tut, was sie erwartet und was sie zurückgibt.\n\nAnders als ein Kommentar mit `#` gehört er zur Funktion: `help(flaeche)` zeigt ihn an.",
+      "code": "def flaeche(breite, hoehe):\n    \"\"\"Gibt die Fläche eines Rechtecks zurück.\"\"\"\n    return breite * hoehe\n\nprint(flaeche(3, 4))",
+      "tip": "Docstring: erste Zeile im Block, in \"\"\"...\"\"\"."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Docstring.",
+      "text": "def flaeche(breite, hoehe):\n    ___Gibt die Fläche eines Rechtecks zurück.___\n    return breite * hoehe\n\nprint(flaeche(3, 4))",
+      "answers": [
+        "\"\"\"",
+        "\"\"\""
+      ],
+      "distractors": [
+        "#",
+        "//"
+      ],
+      "explanation": "Docstrings stehen in dreifachen Anführungszeichen. Ein # wäre nur ein Kommentar und würde hinter dem Text nicht abgeschlossen.",
+      "format": "code"
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Wo steht der Docstring einer Funktion?",
+      "options": [
+        "als erste Zeile im Funktionsblock",
+        "direkt über der def-Zeile",
+        "als letzte Zeile im Funktionsblock",
+        "hinter dem return"
+      ],
+      "answer": 0,
+      "explanation": "Nur ein String direkt als erste Anweisung im Block gilt als Docstring der Funktion."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Zerlegen am Beispiel",
+      "text": "Ein Programm soll eine Temperatur von °C in °F umrechnen und bewerten. Zerlegt:\n`c_zu_f` rechnet um, `bewerte` liefert ein Urteil, `bericht` setzt beides zusammen.\n\nDie Funktionen bauen aufeinander auf: Erst kommen die Teilschritte, die oberste Funktion ruft sie in der richtigen Reihenfolge auf.",
+      "code": "def c_zu_f(c):\n    return c * 9 / 5 + 32\n\ndef bewerte(f):\n    if f >= 86:\n        return \"heiß\"\n    return \"angenehm\"\n\ndef bericht(c):\n    f = c_zu_f(c)\n    return f\"{c} °C = {f} °F: {bewerte(f)}\"\n\nprint(bericht(20))",
+      "tip": "Kleine Teilfunktionen, eine oberste Funktion verbindet sie."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Ein Programm soll aus eingegebenen Punkten eine Note bestimmen. Bringe die Teilschritte in die richtige Reihenfolge.",
+      "items": [
+        "Punkte einlesen",
+        "Durchschnitt berechnen",
+        "Note aus dem Durchschnitt bestimmen",
+        "Note ausgeben"
+      ],
+      "explanation": "Jeder Schritt braucht das Ergebnis des vorigen. Jeder dieser Schritte ist ein guter Kandidat für eine eigene Funktion."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Was gibt `print(c_zu_f(100))` mit der Funktion von oben aus?",
+      "answers": [
+        "212.0"
+      ],
+      "explanation": "100 * 9 = 900, 900 / 5 = 180.0 (float wegen /), plus 32 ergibt 212.0.",
+      "code": "def c_zu_f(c):\n    return c * 9 / 5 + 32",
+      "format": "code"
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": "Ein Passwort soll mindestens 8 Zeichen und eine Ziffer haben. Welche Zerlegung ist am besten?",
+      "options": [
+        "lang_genug(pw), hat_ziffer(pw) und ist_sicher(pw), das beide nutzt",
+        "eine Funktion pruefe_alles(pw) mit allem darin",
+        "f1(pw), f2(pw) und f3(pw)",
+        "eine eigene Funktion für jedes Zeichen des Passworts"
+      ],
+      "answer": 0,
+      "explanation": "Jede Regel bekommt eine eigene, gut benannte Funktion; ist_sicher kombiniert sie. So lässt sich jede Regel einzeln testen und später leicht ergänzen."
+    }
+  ]
+}

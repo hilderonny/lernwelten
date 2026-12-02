@@ -1,0 +1,165 @@
+{
+  "id": "mutability-traps",
+  "title": "Fallen mit veränderlichen Werten",
+  "intro": "Du lernst, wann eine Funktion eine übergebene Liste verändert und warum `def f(x=[])` eine Falle ist.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Listen an Funktionen übergeben",
+      "text": "Kurz zu Listen: `[1, 2]` speichert mehrere Werte; `liste.append(x)` hängt x an, `liste.pop()` entfernt das letzte Element, `liste[0] = x` ersetzt das erste. Listen sind also **veränderlich**, Zahlen und Strings nicht.\n\nBeim Aufruf bekommt der Parameter **dasselbe Objekt** wie das Argument, keine Kopie. Verändert die Funktion die Liste, sieht der Aufrufer die Änderung.",
+      "code": "def anhaengen(liste):\n    liste.append(3)\n\na = [1, 2]\nanhaengen(a)\nprint(a)",
+      "tip": "Der Parameter zeigt auf dieselbe Liste wie das Argument."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "[1, 2, 3]",
+        "[1, 2]",
+        "[3]",
+        "None"
+      ],
+      "answer": 0,
+      "explanation": "liste und a zeigen auf dieselbe Liste. append in der Funktion verändert genau diese Liste.",
+      "code": "def add(liste):\n    liste.append(3)\n\na = [1, 2]\nadd(a)\nprint(a)",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Nach diesem Code hat `n` den Wert 6.",
+      "answer": false,
+      "explanation": "Zahlen sind unveränderlich. x += 1 erzeugt einen neuen Wert für die lokale Variable x; n bleibt 5.",
+      "code": "def plus(x):\n    x += 1\n\nn = 5\nplus(n)",
+      "format": "code"
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Verändern oder neu zuweisen",
+      "text": "Entscheidend ist, was die Funktion mit dem Parameter tut:\n- **Verändern** (`append`, `pop`, `liste[0] = ...`): wirkt auf die Liste des Aufrufers.\n- **Neu zuweisen** (`liste = []` oder `liste = liste + [1]`): Der Parameter zeigt danach auf eine neue Liste; die des Aufrufers bleibt unverändert.",
+      "code": "def leeren(liste):\n    liste = []\n\na = [1, 2]\nleeren(a)\nprint(a)",
+      "tip": "Methoden verändern das Original, = trennt den Parameter davon."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Welche Funktionskörper verändern die übergebene Liste des Aufrufers? (Mehrere Antworten möglich)",
+      "options": [
+        "liste.append(0)",
+        "liste = []",
+        "liste[0] = 9",
+        "liste = liste + [1]",
+        "liste.pop()"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "append, Index-Zuweisung und pop verändern die gemeinsame Liste. Die beiden Zuweisungen mit = lassen nur den Parameter auf eine neue Liste zeigen.",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "2"
+      ],
+      "explanation": "liste = [] gibt nur dem Parameter eine neue, leere Liste. a enthält weiter 1 und 2.",
+      "code": "def leeren(liste):\n    liste = []\n\na = [1, 2]\nleeren(a)\nprint(len(a))",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die Standardwert-Falle",
+      "text": "Ein Standardwert wird **nur einmal** erzeugt – beim Ausführen der `def`-Zeile, nicht bei jedem Aufruf. Ist er eine Liste, teilen sich **alle Aufrufe** dieselbe Liste. Jedes `append` bleibt darin für den nächsten Aufruf erhalten.",
+      "code": "def sammle(x, liste=[]):\n    liste.append(x)\n    return liste\n\nprint(sammle(1))\nprint(sammle(2))   # [1, 2] – nicht [2]!",
+      "tip": "Standardwerte entstehen einmal bei def."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "[1, 2]",
+        "[2]",
+        "[1]",
+        "[2, 1]"
+      ],
+      "answer": 0,
+      "explanation": "Beide Aufrufe verwenden dieselbe Standardliste. Der erste hat die 1 schon hineingelegt.",
+      "code": "def f(x, liste=[]):\n    liste.append(x)\n    return liste\n\nf(1)\nprint(f(2))",
+      "format": "code"
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Bringe die Ausgabezeilen in die richtige Reihenfolge.",
+      "items": [
+        "[1]",
+        "[1, 2]",
+        "[1, 2, 3]"
+      ],
+      "explanation": "Die Standardliste wächst mit jedem Aufruf, weil alle Aufrufe dieselbe Liste benutzen.",
+      "code": "def f(x, liste=[]):\n    liste.append(x)\n    return liste\n\nprint(f(1))\nprint(f(2))\nprint(f(3))",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "So geht es richtig",
+      "text": "Nimm `None` als Standardwert und erzeuge die Liste **im Funktionsblock**. Dann bekommt jeder Aufruf eine neue. `liste is None` prüft, ob kein Argument übergeben wurde.\n\nSoll eine Funktion eine übergebene Liste nicht verändern, arbeite mit einer Kopie: `liste = liste.copy()`.",
+      "code": "def sammle(x, liste=None):\n    if liste is None:\n        liste = []\n    liste.append(x)\n    return liste\n\nsammle(1)\nprint(sammle(2))",
+      "tip": "Veränderliche Standardwerte: None verwenden."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze, damit `[2]` ausgegeben wird.",
+      "text": "def f(x, liste=___):\n    if liste is None:\n        liste = []\n    liste.append(x)\n    return liste\n\nf(1)\nprint(f(2))",
+      "answers": [
+        "None"
+      ],
+      "distractors": [
+        "[]",
+        "0",
+        "list"
+      ],
+      "explanation": "Mit None wird bei jedem Aufruf ohne Liste eine neue, leere Liste angelegt. Mit [] wäre wieder die gemeinsame Liste im Spiel.",
+      "format": "code"
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Warum gibt `f(2)` bei `def f(x, liste=[])` die Liste `[1, 2]` zurück, wenn vorher `f(1)` aufgerufen wurde?",
+      "options": [
+        "Der Standardwert wird einmal bei def erzeugt und von allen Aufrufen geteilt.",
+        "Python speichert alle Rückgabewerte in einer gemeinsamen Liste.",
+        "append fügt bei Standardwerten immer zwei Elemente hinzu.",
+        "Beim zweiten Aufruf wird der erste automatisch wiederholt."
+      ],
+      "answer": 0,
+      "explanation": "Die Liste entsteht nur einmal. Jeder Aufruf ohne eigenes Argument arbeitet mit genau diesem Objekt weiter."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "1 2"
+      ],
+      "explanation": "In sicher wird zuerst eine Kopie angelegt. append verändert nur die Kopie, a behält ein Element.",
+      "code": "def sicher(liste):\n    liste = liste.copy()\n    liste.append(0)\n    return liste\n\na = [5]\nb = sicher(a)\nprint(len(a), len(b))",
+      "format": "code"
+    }
+  ]
+}
