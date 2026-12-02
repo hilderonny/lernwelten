@@ -1,0 +1,140 @@
+{
+  "id": "legacy-language",
+  "title": "Erbe: Sprache und Schrift",
+  "intro": "Du lernst, wie Latein in heutigen Sprachen, Wörtern und Buchstaben weiterlebt.",
+  "audience": {
+    "minAge": 14,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die romanischen Sprachen",
+      "text": "In vielen Provinzen sprachen die Menschen Latein. Es veränderte sich über Jahrhunderte in jeder Gegend anders. Daraus entstanden die romanischen Sprachen – „romanisch“ wie Roma.\n\nDazu gehören Italienisch, Spanisch, Portugiesisch, Französisch und Rumänisch. Beispiel: Aus luna (Mond) wurde luna, lua, lune und lună.",
+      "tip": "Romanische Sprachen stammen vom Latein ab: Italienisch, Spanisch, Portugiesisch, Französisch, Rumänisch."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Welche Sprachen sind romanische Sprachen? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Italienisch",
+        "Spanisch",
+        "Rumänisch",
+        "Englisch",
+        "Polnisch"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Englisch hat viele lateinische Wörter übernommen, ist aber wie Deutsch eine germanische Sprache. Polnisch ist eine slawische Sprache."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Französisch hat sich aus dem Latein entwickelt.",
+      "answer": true,
+      "explanation": "In Gallien sprach man nach der Eroberung Latein. Daraus wurde über Jahrhunderte das Französische."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Lehnwörter aus der Römerzeit",
+      "text": "Auch das Deutsche ist keine romanische Sprache, hat aber viele Wörter aus dem Latein übernommen. Solche Wörter heißen Lehnwörter.\n\nViele kamen mit neuen Dingen, die Germanen bei den Römern an Rhein und Donau kennenlernten: Mauer (murus), Fenster (fenestra), Ziegel (tegula), Keller (cellarium), Straße (strata), Wein (vinum).",
+      "tip": "Lehnwort = ein Wort, das eine Sprache aus einer anderen übernommen hat."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Welches deutsche Wort stammt von welchem lateinischen Wort?",
+      "pairs": [
+        {
+          "left": "murus",
+          "right": "Mauer"
+        },
+        {
+          "left": "fenestra",
+          "right": "Fenster"
+        },
+        {
+          "left": "tegula",
+          "right": "Ziegel"
+        },
+        {
+          "left": "vinum",
+          "right": "Wein"
+        },
+        {
+          "left": "cellarium",
+          "right": "Keller"
+        }
+      ],
+      "explanation": "Die Wörter kamen zusammen mit der Sache: Steinbau und Weinbau waren für die Germanen neu."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Aus welchem lateinischen Wort entstand das deutsche Wort „Straße“?",
+      "answers": [
+        "strata",
+        "via strata"
+      ],
+      "explanation": "Via strata hieß „gepflasterter Weg“. Gepflasterte Straßen lernten die Germanen bei den Römern kennen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Wörter aus Kirche und Kloster",
+      "text": "Später kamen weitere Wörter über Kirche und Klöster ins Deutsche, denn dort wurde jahrhundertelang Latein geschrieben.\n\nBeispiele: Schule (schola), Tafel (tabula), schreiben (scribere), Kloster (claustrum).",
+      "tip": "Viele Lehnwörter für Schreiben und Lernen kamen über Kirche und Klöster."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Das deutsche Wort „Schule“ stammt vom lateinischen Wort ___.",
+      "answers": [
+        "schola"
+      ],
+      "distractors": [
+        "murus",
+        "vinum",
+        "luna"
+      ],
+      "explanation": "Klöster waren im Mittelalter die wichtigsten Orte des Lernens. Darum stammen viele Schulwörter aus dem Latein."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Das lateinische Alphabet",
+      "text": "Die Buchstaben, mit denen du gerade liest, sind lateinische Buchstaben. Die Römer hatten ihr Alphabet von Etruskern und Griechen übernommen.\n\nHeute schreiben Deutsch, Englisch, Französisch und viele andere Sprachen damit – es ist die meistgenutzte Schrift der Welt. Auch römische Zahlen siehst du noch, etwa auf Uhren: I = 1, V = 5, X = 10.",
+      "tip": "Unser Alphabet ist das lateinische Alphabet."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Welche Schrift verwendet das Deutsche?",
+      "options": [
+        "das lateinische Alphabet",
+        "das griechische Alphabet",
+        "Keilschrift",
+        "Hieroglyphen"
+      ],
+      "answer": 0,
+      "explanation": "Deutsch wird mit lateinischen Buchstaben geschrieben, ergänzt um ä, ö, ü und ß."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Welche Zahl bedeutet die römische Zahl X?",
+      "answers": [
+        "10",
+        "zehn"
+      ],
+      "explanation": "X steht für 10. Römische Zahlen findest du heute noch auf Uhren, an Gebäuden oder bei Kapitelnummern."
+    }
+  ]
+}

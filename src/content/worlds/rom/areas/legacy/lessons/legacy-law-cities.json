@@ -1,0 +1,139 @@
+{
+  "id": "legacy-law-cities",
+  "title": "Erbe: Recht, Bauten, Kalender",
+  "intro": "Du lernst, wo uns römisches Recht, römische Bauten und der römische Kalender heute noch begegnen.",
+  "audience": {
+    "minAge": 14,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Römisches Recht",
+      "text": "Römische Juristen dachten genau über Verträge, Eigentum und Erbschaften nach. Kaiser Justinian ließ ihr Wissen im 6. Jahrhundert im Corpus iuris civilis sammeln.\n\nIm Mittelalter wurde diese Sammlung in Bologna wiederentdeckt und an Universitäten gelehrt. Sie prägte viele Rechtsordnungen in Europa, auch das deutsche Bürgerliche Gesetzbuch (BGB) von 1900.",
+      "tip": "Das römische Recht prägt bis heute viele Gesetze in Europa, auch in Deutschland."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Das römische Recht beeinflusste das deutsche Bürgerliche Gesetzbuch.",
+      "answer": true,
+      "explanation": "Viele Grundideen zu Verträgen und Eigentum gehen auf römische Juristen zurück."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Wo wurde das Corpus iuris civilis im Mittelalter wiederentdeckt und gelehrt?",
+      "options": [
+        "in Bologna",
+        "in Karthago",
+        "in Konstantinopel",
+        "in Kalkriese"
+      ],
+      "answer": 0,
+      "explanation": "Die Universität Bologna wurde zum Zentrum des Rechtsstudiums. Von dort verbreitete sich das römische Recht in Europa."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Städte und Straßen",
+      "text": "Viele Städte gehen auf römische Gründungen zurück: Köln, Trier, Augsburg, aber auch London (Londinium) und Wien (Vindobona).\n\nManche heutigen Straßen folgen noch alten Römerstraßen, und in manchen Altstädten erkennt man noch den römischen Stadtplan.",
+      "tip": "Viele Städte Europas haben römische Wurzeln."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne die heutigen Städte ihren römischen Namen zu.",
+      "pairs": [
+        {
+          "left": "London",
+          "right": "Londinium"
+        },
+        {
+          "left": "Wien",
+          "right": "Vindobona"
+        },
+        {
+          "left": "Köln",
+          "right": "Colonia"
+        },
+        {
+          "left": "Trier",
+          "right": "Augusta Treverorum"
+        }
+      ],
+      "explanation": "In vielen heutigen Namen steckt der römische Name noch: Londinium – London, Colonia – Köln."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Bauen wie die Römer",
+      "text": "Die Römer bauten mit Beton (opus caementicium) und beherrschten den Rundbogen. So konnten sie große Kuppeln, Brücken und Wasserleitungen (Aquädukte) errichten.\n\nDas Pantheon in Rom, unter Hadrian gebaut, hat bis heute die größte Kuppel aus unbewehrtem Beton der Welt. Das Wort „Zement“ kommt von caementum.",
+      "tip": "Beton und Bogen: Römische Bautechnik wirkt bis heute."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Das Wort „Zement“ stammt vom lateinischen Wort ___.",
+      "answers": [
+        "caementum"
+      ],
+      "distractors": [
+        "tegula",
+        "murus",
+        "fenestra"
+      ],
+      "explanation": "Tegula wurde zu Ziegel, murus zu Mauer, fenestra zu Fenster – caementum zu Zement."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Unser Kalender",
+      "text": "Caesar führte 45 v. Chr. einen neuen Kalender ein: 365 Tage, alle vier Jahre ein Schalttag. Dieser Julianische Kalender ist die Grundlage unseres Kalenders; 1582 wurde er nur leicht verbessert.\n\nDer Monat Quintilis wurde zu Ehren Caesars in Iulius umbenannt – daher Juli. Der August ist nach Augustus benannt. September heißt „der siebte“ (septem), weil das römische Jahr früher im März begann.",
+      "tip": "Juli nach Iulius Caesar, August nach Augustus."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Warum heißt der Juli Juli?",
+      "options": [
+        "Er wurde zu Ehren von Gaius Iulius Caesar benannt.",
+        "Iuli war der römische Gott des Sommers.",
+        "Im Juli wurde Rom gegründet.",
+        "Iulius heißt auf Latein „heiß“."
+      ],
+      "answer": 0,
+      "explanation": "Caesar hatte den Kalender reformiert. Zum Dank wurde sein Geburtsmonat nach ihm benannt."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Was geht auf die Römer zurück? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "der Schalttag alle vier Jahre",
+        "die Monatsnamen Juli und August",
+        "viele Grundideen unseres Rechts",
+        "die Erfindung des Buchdrucks",
+        "die Entdeckung Amerikas"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Buchdruck (um 1450) und die Entdeckung Amerikas (1492) gehören in eine viel spätere Zeit."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Nach welchem Kaiser ist der Monat August benannt?",
+      "answers": [
+        "Augustus",
+        "Kaiser Augustus"
+      ],
+      "explanation": "Der Monat Sextilis („der sechste“) wurde zu Ehren des ersten Kaisers in Augustus umbenannt."
+    }
+  ]
+}

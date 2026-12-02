@@ -1,0 +1,133 @@
+{
+  "id": "east-rome",
+  "title": "Ostrom lebt weiter",
+  "intro": "Du lernst, dass das Römische Reich im Osten noch fast tausend Jahre weiterbestand.",
+  "audience": {
+    "minAge": 14,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ostrom übersteht die Krise",
+      "text": "Als Westrom 476 endete, bestand Ostrom weiter. Es war reicher, hatte mehr große Städte und konnte mehr Steuern einnehmen.\n\nSeine Hauptstadt Konstantinopel war durch das Meer und gewaltige Landmauern geschützt. Angreifer scheiterten dort viele Jahrhunderte lang.",
+      "tip": "Ostrom überstand das 5. Jahrhundert – reich und gut geschützt."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Mit dem Jahr 476 endete das ganze Römische Reich.",
+      "answer": false,
+      "explanation": "476 endete nur Westrom. Im Osten regierten weiter römische Kaiser in Konstantinopel."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Warum überstand Ostrom das 5. Jahrhundert besser als Westrom?",
+      "options": [
+        "Es war reicher und seine Hauptstadt war stark befestigt.",
+        "Es hatte keine Grenzen zu anderen Völkern.",
+        "Es lag in Nordafrika.",
+        "Es hatte gar kein Heer."
+      ],
+      "answer": 0,
+      "explanation": "Mit mehr Geld konnte Ostrom Truppen bezahlen, und Konstantinopel war kaum einzunehmen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Justinian",
+      "text": "Kaiser Justinian (527–565) wollte das alte Reich wiederherstellen. Seine Heere eroberten Nordafrika und Italien zurück, konnten sie aber nicht auf Dauer halten.\n\nIn Konstantinopel ließ er die Kirche Hagia Sophia bauen (eingeweiht 537). Außerdem ließ er das römische Recht in einer großen Sammlung zusammenfassen, dem Corpus iuris civilis.",
+      "tip": "Justinian (527–565): Hagia Sophia und Sammlung des römischen Rechts."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "Justinian",
+          "right": "Kaiser von 527 bis 565"
+        },
+        {
+          "left": "Hagia Sophia",
+          "right": "große Kirche in Konstantinopel"
+        },
+        {
+          "left": "Corpus iuris civilis",
+          "right": "Sammlung des römischen Rechts"
+        },
+        {
+          "left": "Konstantinopel",
+          "right": "Hauptstadt Ostroms"
+        }
+      ],
+      "explanation": "Unter Justinian erlebte Ostrom einen Höhepunkt. Seine Rechtssammlung wirkt bis heute nach."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Griechisch und „byzantinisch“",
+      "text": "Im Osten sprachen die meisten Menschen Griechisch, und mit der Zeit wurde Griechisch auch die Sprache des Staates.\n\nHeutige Historiker nennen das Reich oft Byzantinisches Reich, nach dem alten Namen Byzantion. Die Menschen selbst nannten sich aber bis zuletzt Römer.",
+      "tip": "Ostrom = Byzantinisches Reich. Seine Bewohner nannten sich selbst Römer."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Historiker nennen Ostrom oft das ___ Reich.",
+      "answers": [
+        "Byzantinische"
+      ],
+      "distractors": [
+        "Germanische",
+        "Etruskische",
+        "Karthagische"
+      ],
+      "explanation": "Der Name kommt von Byzantion, der Stadt, an deren Stelle Konstantinopel gebaut wurde."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Das Ende 1453",
+      "text": "Ostrom wurde über die Jahrhunderte kleiner. 1453 eroberten die Osmanen unter Sultan Mehmed II. Konstantinopel. Damit endete das Oströmische Reich.\n\nGezählt ab der Teilung 395 bestand Ostrom über 1000 Jahre, nach dem Ende Westroms 476 noch fast 1000 Jahre.",
+      "tip": "1453: Eroberung Konstantinopels durch die Osmanen – Ende Ostroms."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "In welchem Jahr eroberten die Osmanen Konstantinopel?",
+      "answers": [
+        "1453",
+        "1453 n. Chr."
+      ],
+      "explanation": "Damit endete das letzte Römische Reich – fast 1000 Jahre nach dem Ende Westroms."
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Bringe die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "395: Teilung des Reiches",
+        "476: Ende Westroms",
+        "537: Einweihung der Hagia Sophia",
+        "1453: Eroberung Konstantinopels"
+      ],
+      "explanation": "Zwischen dem Ende Westroms und dem Ende Ostroms liegen 977 Jahre."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Wie lange bestand Ostrom nach dem Ende Westroms noch ungefähr?",
+      "options": [
+        "fast 1000 Jahre",
+        "etwa 10 Jahre",
+        "etwa 100 Jahre",
+        "bis heute"
+      ],
+      "answer": 0,
+      "explanation": "1453 minus 476 ergibt 977 Jahre – also fast tausend Jahre."
+    }
+  ]
+}
