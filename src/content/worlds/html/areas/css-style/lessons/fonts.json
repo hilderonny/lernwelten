@@ -1,0 +1,159 @@
+{
+  "id": "fonts",
+  "title": "Schrift",
+  "intro": "Du lernst, wie du Größe, Art, Dicke und Ausrichtung von Schrift festlegst.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Schriftgröße",
+      "text": "Mit `font-size` legst du die Größe der Schrift fest. Font heißt Schrift, size heißt Größe.\n\nDer Wert ist oft eine Zahl mit `px`. Das steht für Pixel, die winzigen Bildpunkte auf dem Bildschirm. Je größer die Zahl, desto größer die Schrift.",
+      "code": "p {\n  font-size: 20px;\n}",
+      "tip": "font-size legt die Schriftgröße fest; größere Zahl = größere Schrift."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welche Angabe macht die Schrift am größten?",
+      "format": "code",
+      "options": [
+        "font-size: 30px;",
+        "font-size: 12px;",
+        "font-size: 20px;"
+      ],
+      "answer": 0,
+      "explanation": "Je größer die Zahl vor px, desto größer die Schrift. 30px ist hier am größten."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Mit font-size: 10px; wird Text größer als mit font-size: 20px;",
+      "answer": false,
+      "explanation": "10 Pixel sind weniger als 20 Pixel. Darum ist 10px die kleinere Schrift."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Schriftart",
+      "text": "Mit `font-family` wählst du die Schriftart. Es gibt drei einfache Werte:\n\n`serif` ist eine Schrift mit kleinen Füßchen an den Buchstaben, wie in vielen Büchern. `sans-serif` ist eine Schrift ohne Füßchen. `monospace` ist eine Schrift, in der alle Buchstaben gleich breit sind, wie hier im Code.",
+      "code": "h1 {\n  font-family: sans-serif;\n}",
+      "tip": "font-family wählt die Schriftart."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jeder Schriftart zu, wie sie aussieht.",
+      "format": "code",
+      "pairs": [
+        {
+          "left": "serif",
+          "right": "mit kleinen Füßchen"
+        },
+        {
+          "left": "sans-serif",
+          "right": "ohne Füßchen"
+        },
+        {
+          "left": "monospace",
+          "right": "alle Buchstaben gleich breit"
+        }
+      ],
+      "explanation": "„sans“ ist Französisch für „ohne“: sans-serif heißt also „ohne Füßchen“."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Die Überschrift soll eine Schrift ohne Füßchen bekommen. Ergänze die Eigenschaft.",
+      "format": "code",
+      "text": "h1 {\n  ___: sans-serif;\n}",
+      "answers": [
+        "font-family"
+      ],
+      "distractors": [
+        "font-size",
+        "font-weight",
+        "text-align"
+      ],
+      "explanation": "Die Schriftart legst du mit font-family fest. font-size wäre die Größe."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Fett mit font-weight",
+      "text": "Mit `font-weight` machst du Schrift dicker. Weight heißt Gewicht. Der Wert `bold` macht sie fett, `normal` wieder normal.\n\nDas ändert nur das Aussehen. Ist ein Wort wirklich wichtig, nimmst du in HTML weiter `strong`.",
+      "code": "p {\n  font-weight: bold;\n}",
+      "tip": "font-weight: bold; macht Schrift fett."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Wie sieht der Text mit dieser Regel aus?",
+      "code": "p {\n  font-weight: bold;\n}",
+      "options": [
+        "fett",
+        "kursiv",
+        "größer",
+        "rot"
+      ],
+      "answer": 0,
+      "explanation": "bold heißt fett. Die Größe und die Farbe ändert font-weight nicht."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Ausrichtung",
+      "text": "Mit `text-align` richtest du Text aus, wie in einem Schreibprogramm.\n\n`left` heißt links (so steht Text normalerweise). `center` heißt in der Mitte. `right` heißt rechts.",
+      "code": "h1 {\n  text-align: center;\n}",
+      "tip": "text-align: left, center oder right."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Welcher Wert von text-align setzt Text in die Mitte?",
+      "format": "code",
+      "answers": [
+        "center"
+      ],
+      "explanation": "center heißt Mitte. Achtung: CSS nutzt die amerikanische Schreibweise center."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Was stimmt für die Überschrift? Mehrere Antworten sind richtig.",
+      "code": "h1 {\n  font-size: 40px;\n  text-align: center;\n  font-family: serif;\n}",
+      "options": [
+        "Sie steht in der Mitte.",
+        "Ihre Schrift hat kleine Füßchen.",
+        "Ihre Schrift ist 40px groß.",
+        "Sie ist rot."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Die Regel setzt Größe, Ausrichtung und Schriftart. Eine Farbe wird nicht gesetzt."
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Der Absatz soll fett sein und rechts stehen. Ergänze die Werte.",
+      "format": "code",
+      "text": "p {\n  font-weight: ___;\n  text-align: ___;\n}",
+      "answers": [
+        "bold",
+        "right"
+      ],
+      "distractors": [
+        "center",
+        "left",
+        "big"
+      ],
+      "explanation": "bold macht die Schrift fett, right richtet den Text rechts aus."
+    }
+  ]
+}

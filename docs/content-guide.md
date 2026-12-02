@@ -121,6 +121,12 @@ The curriculum of an area lives in `areas/<area>/outline.json` (schema `Outline`
   | Image link (`img` in `a`) | a window that is also a door |
   | `alt` text | describing the picture to a friend on the phone |
   | Table (`table`, `tr`, `td`) | school timetable (Stundenplan): rows, columns, boxes |
+  | CSS rule (selector, property, value) | an order to the painter: which parts / what to change / how |
+  | Hex colour `#rrggbb` | three paint pots red, green, blue: `00` = nothing, `ff` = full (screen mixes light, so all full = white) |
+  | Class (`class`, `.name`) | a sticker on the box; the painter only paints boxes with that sticker |
+  | Box model (`padding`, `border`, `margin`) | a parcel: padding inside, cardboard wall, space to the next parcel on the shelf |
+  | `%` widths | pizza: 100 % whole, 50 % half, 25 % quarter of the surrounding box |
+  | Cascade (later rule wins) | painting a wall twice: the last coat is on top; a more exact order (sticker) beats a general one |
 
 ### Python, area ages 15+
 - The world `python` targets ages 15–18: state rules directly, compare cases, analogies optional (the table below is for younger audiences). Faster pace: one lesson may cover a small group of related ideas (e.g. `while` and `for`).

@@ -1,0 +1,153 @@
+{
+  "id": "what-is-css",
+  "title": "Was ist CSS?",
+  "intro": "Du lernst, wie eine CSS-Regel aufgebaut ist.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Farbe fürs Haus",
+      "text": "HTML ist das Gerüst deines Hauses. CSS ist die Farbe und die Möbel: Es legt fest, wie die Seite aussieht.\n\nCSS steht für „Cascading Style Sheets“. Du schreibst es in das Element `style`. Das steht im `head` der Seite.",
+      "code": "<head>\n  <title>Mein Baumhaus</title>\n  <style>\n    h1 {\n      color: blue;\n    }\n  </style>\n</head>",
+      "tip": "HTML = Gerüst, CSS = Aussehen. CSS steht im style-Element."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was macht CSS?",
+      "options": [
+        "Es legt fest, wie die Seite aussieht.",
+        "Es legt fest, welche Texte auf der Seite stehen.",
+        "Es öffnet die Seite im Browser."
+      ],
+      "answer": 0,
+      "explanation": "Die Inhalte kommen aus dem HTML-Gerüst. CSS ist die Farbe: Es bestimmt das Aussehen."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "CSS schreibst du in das Element style im head der Seite.",
+      "answer": true,
+      "explanation": "Das style-Element steht im head. Darin stehen alle CSS-Regeln der Seite."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Der Selektor: Wen streichen wir?",
+      "text": "Eine CSS-Regel ist wie ein Auftrag an einen Maler. Zuerst sagst du, welche Teile des Hauses er streichen soll.\n\nDas ist der Selektor. Er steht ganz vorne. `h1` trifft alle Überschriften `h1`, `p` trifft alle Absätze.",
+      "code": "p {\n  color: green;\n}",
+      "tip": "Der Selektor wählt aus, welche Elemente die Regel trifft."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Welche Elemente trifft diese Regel?",
+      "code": "p {\n  color: green;\n}",
+      "options": [
+        "alle Absätze",
+        "nur den ersten Absatz",
+        "alle Überschriften",
+        "die ganze Seite"
+      ],
+      "answer": 0,
+      "explanation": "Der Selektor p trifft jedes p-Element der Seite, also alle Absätze."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Eigenschaft und Wert",
+      "text": "In der Regel steht auch, was der Maler tun soll. Die Eigenschaft sagt, was geändert wird, zum Beispiel `color` für die Textfarbe.\n\nDer Wert sagt, wie es werden soll, zum Beispiel `blue`. Die Wörter in CSS sind Englisch: color heißt Farbe, blue heißt blau.",
+      "code": "h1 {\n  color: blue;\n}",
+      "tip": "Eigenschaft = was geändert wird, Wert = wie es wird."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne die Teile dieser Regel zu.",
+      "format": "code",
+      "code": "h1 {\n  color: blue;\n}",
+      "pairs": [
+        {
+          "left": "h1",
+          "right": "Selektor"
+        },
+        {
+          "left": "color",
+          "right": "Eigenschaft"
+        },
+        {
+          "left": "blue",
+          "right": "Wert"
+        }
+      ],
+      "explanation": "h1 wählt die Elemente aus, color ist das, was geändert wird, und blue ist der neue Wert."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Wie heißt in dieser Regel der Wert?",
+      "format": "code",
+      "code": "h2 {\n  color: red;\n}",
+      "answers": [
+        "red"
+      ],
+      "explanation": "Der Wert steht nach dem Doppelpunkt: red. color ist die Eigenschaft, h2 der Selektor."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Die Satzzeichen",
+      "text": "Nach dem Selektor kommen geschweifte Klammern `{ }`. Darin stehen die Angaben.\n\nZwischen Eigenschaft und Wert steht ein Doppelpunkt `:`. Am Ende jeder Angabe steht ein Semikolon `;`. Jede Angabe schreibst du in eine eigene Zeile.",
+      "code": "p {\n  color: green;\n}",
+      "tip": "{ } um die Angaben, : zwischen Eigenschaft und Wert, ; am Ende."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze die fehlenden Zeichen.",
+      "format": "code",
+      "text": "p {\n  color___ green___\n}",
+      "answers": [
+        ":",
+        ";"
+      ],
+      "distractors": [
+        "=",
+        ","
+      ],
+      "explanation": "Nach der Eigenschaft kommt ein Doppelpunkt, nach dem Wert ein Semikolon."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Welche Regel ist richtig geschrieben?",
+      "format": "code",
+      "options": [
+        "h1 { color: blue; }",
+        "h1 ( color: blue; )",
+        "h1 { color = blue; }",
+        "h1 { blue: color; }"
+      ],
+      "answer": 0,
+      "explanation": "Geschweifte Klammern, erst die Eigenschaft, dann ein Doppelpunkt, dann der Wert und ein Semikolon."
+    },
+    {
+      "id": "e8",
+      "type": "order",
+      "prompt": "Bring die Zeilen in die richtige Reihenfolge.",
+      "format": "code",
+      "items": [
+        "<style>",
+        "p {",
+        "color: green;",
+        "}",
+        "</style>"
+      ],
+      "explanation": "Die Regel steckt im style-Element: Selektor mit {, die Angabe, dann } und zum Schluss </style>."
+    }
+  ]
+}

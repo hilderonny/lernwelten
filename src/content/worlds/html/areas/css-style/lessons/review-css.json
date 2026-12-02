@@ -1,0 +1,152 @@
+{
+  "id": "review-css",
+  "title": "Wiederholung: Farbe drauf!",
+  "intro": "Du wiederholst, wie du ein ganzes Stylesheet liest und Fehler darin findest.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ein ganzes Stylesheet",
+      "text": "Alle Regeln im `style`-Element zusammen nennt man Stylesheet. Lies es Regel für Regel.\n\nFrag dich jedes Mal: Wen trifft der Selektor? Welche Eigenschaft ändert sich, und wie?",
+      "code": "body {\n  font-family: sans-serif;\n}\nh1 {\n  color: #0000ff;\n  text-align: center;\n}\n.tipp {\n  border: 2px dashed green;\n  padding: 10px;\n}",
+      "tip": "Lies jede Regel: Wen trifft sie, was ändert sie?"
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Was stimmt für die Seite? Mehrere Antworten sind richtig.",
+      "code": "body {\n  font-family: sans-serif;\n}\nh1 {\n  color: #0000ff;\n  text-align: center;\n}\n.tipp {\n  border: 2px dashed green;\n  padding: 10px;\n}",
+      "options": [
+        "Die Überschrift h1 ist blau.",
+        "Die Überschrift steht in der Mitte.",
+        "Elemente mit class=\"tipp\" haben einen grünen, gestrichelten Rahmen.",
+        "Alle Absätze haben einen Rahmen.",
+        "Die Schrift hat kleine Füßchen."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "#0000ff ist Blau, center heißt Mitte. Den Rahmen haben nur Elemente mit der Klasse tipp, und sans-serif heißt „ohne Füßchen“."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Wie viel Innenabstand haben Elemente mit der Klasse tipp? Schreib die Zahl mit Einheit.",
+      "format": "code",
+      "code": ".tipp {\n  border: 2px dashed green;\n  padding: 10px;\n}",
+      "answers": [
+        "10px",
+        "10 px"
+      ],
+      "explanation": "Der Innenabstand ist padding: 10px. Die 2px gehören zum Rahmen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Fehler finden",
+      "text": "Findet der Browser einen Fehler in einer Angabe, lässt er sie einfach weg. Darum lohnt es sich, genau hinzuschauen.\n\nHäufige Fehler: Doppelpunkt vergessen, `=` statt `:`, runde statt geschweifter Klammern, Punkt vor der Klasse vergessen oder ein Wort falsch geschrieben, etwa `colour` statt `color`.",
+      "tip": "Prüfe { } : ; den Punkt vor Klassen und die Schreibweise."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Was ist an dieser Regel falsch?",
+      "code": "h1 {\n  color blue;\n}",
+      "options": [
+        "Der Doppelpunkt nach color fehlt.",
+        "Das Semikolon fehlt.",
+        "Vor h1 fehlt ein Punkt."
+      ],
+      "answer": 0,
+      "explanation": "Zwischen Eigenschaft und Wert muss ein Doppelpunkt stehen: color: blue;"
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Jede Regel hat einen Fehler. Ordne den passenden Fehler zu.",
+      "format": "code",
+      "pairs": [
+        {
+          "left": "p ( color: red; )",
+          "right": "runde statt geschweifte Klammern"
+        },
+        {
+          "left": "p { color = red; }",
+          "right": "= statt Doppelpunkt"
+        },
+        {
+          "left": "p { colour: red; }",
+          "right": "Eigenschaft falsch geschrieben"
+        },
+        {
+          "left": "tipp { color: red; }",
+          "right": "Punkt vor der Klasse fehlt"
+        }
+      ],
+      "explanation": "Jeder dieser Fehler sorgt dafür, dass der Browser die Angabe nicht versteht und weglässt."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Schreibst du colour statt color, lässt der Browser die Angabe weg.",
+      "answer": true,
+      "explanation": "Der Browser kennt nur die Schreibweise color. Eine unbekannte Eigenschaft ignoriert er."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Wer gewinnt, und wie groß?",
+      "text": "Treffen zwei Regeln dieselbe Eigenschaft, gewinnt die genauere: Klasse vor Tag. Bei Gleichstand gewinnt die spätere.\n\nBreiten in `%` richten sich nach der äußeren Kiste. `padding` ist innen, `margin` außen.",
+      "tip": "Klasse vor Tag, bei Gleichstand die spätere."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Im HTML steht: <p class=\"leise\">Psst</p>. Welche Farbe hat „Psst“?",
+      "code": "p {\n  color: red;\n}\n.leise {\n  color: gray;\n}\np {\n  color: black;\n}",
+      "options": [
+        "grau",
+        "schwarz",
+        "rot"
+      ],
+      "answer": 0,
+      "explanation": "Die Klasse .leise ist genauer als p. Darum gewinnt gray, auch wenn danach noch eine p-Regel kommt."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Die Karte soll halb so breit sein wie die äußere Kiste und außen 20px Abstand haben. Ergänze.",
+      "format": "code",
+      "text": ".karte {\n  width: ___;\n  ___: 20px;\n}",
+      "answers": [
+        "50%",
+        "margin"
+      ],
+      "distractors": [
+        "50px",
+        "padding"
+      ],
+      "explanation": "Die Hälfte der äußeren Kiste ist 50%. Der Abstand nach außen ist margin."
+    },
+    {
+      "id": "e8",
+      "type": "order",
+      "prompt": "Bring die Teile der Regel in die richtige Reihenfolge.",
+      "format": "code",
+      "items": [
+        "h2 {",
+        "color",
+        ":",
+        "green;",
+        "}"
+      ],
+      "explanation": "Selektor mit {, dann Eigenschaft, Doppelpunkt, Wert mit Semikolon und zum Schluss }."
+    }
+  ]
+}

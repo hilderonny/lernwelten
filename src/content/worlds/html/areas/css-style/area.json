@@ -14,5 +14,14 @@
       "html/links-images"
     ]
   },
-  "lessons": []
+  "lessons": [
+    "what-is-css",
+    "colors",
+    "fonts",
+    "classes",
+    "box-model",
+    "sizes",
+    "cascade",
+    "review-css"
+  ]
 }

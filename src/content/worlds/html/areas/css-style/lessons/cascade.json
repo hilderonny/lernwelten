@@ -1,0 +1,133 @@
+{
+  "id": "cascade",
+  "title": "Wer gewinnt?",
+  "intro": "Du lernst, welche Regel gewinnt, wenn zwei Regeln dasselbe Element treffen.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Zwei Aufträge, ein Element",
+      "text": "Manchmal treffen zwei Regeln dasselbe Element. Ändern sie verschiedene Eigenschaften, gelten einfach beide.\n\nStreit gibt es nur, wenn beide dieselbe Eigenschaft ändern, zum Beispiel beide `color`. Dann kann nur eine gewinnen.",
+      "code": "p {\n  color: blue;\n}\np {\n  font-size: 20px;\n}",
+      "tip": "Nur bei derselben Eigenschaft gibt es Streit."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Mit diesen Regeln wird der Absatz blau und 20px groß.",
+      "code": "p {\n  color: blue;\n}\np {\n  font-size: 20px;\n}",
+      "answer": true,
+      "explanation": "Die Regeln ändern verschiedene Eigenschaften. Darum gelten beide."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Gleichstand: die spätere gewinnt",
+      "text": "Sind beide Selektoren gleich genau, zum Beispiel beide `p`, gewinnt die Regel, die weiter unten steht.\n\nDas ist wie beim Streichen: Malst du eine Wand erst blau und dann rot, ist sie am Ende rot. Der letzte Anstrich liegt oben.",
+      "code": "p {\n  color: blue;\n}\np {\n  color: red;\n}",
+      "tip": "Bei gleichen Selektoren gewinnt die spätere Regel."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welche Farbe hat der Absatz?",
+      "code": "p {\n  color: blue;\n}\np {\n  color: red;\n}",
+      "options": [
+        "rot",
+        "blau",
+        "lila"
+      ],
+      "answer": 0,
+      "explanation": "Beide Selektoren sind p, also gleich genau. Die spätere Regel mit red gewinnt."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Welche Farbe hat die Überschrift? Schreib den CSS-Wert.",
+      "format": "code",
+      "code": "h1 {\n  color: green;\n}\nh1 {\n  color: orange;\n}",
+      "answers": [
+        "orange"
+      ],
+      "explanation": "Gleicher Selektor h1, also gewinnt die untere Regel: orange."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die genauere Regel gewinnt",
+      "text": "Ein Klassen-Selektor ist genauer als ein Tag: `p` meint alle Absätze, `.tipp` nur die mit dem Aufkleber.\n\nDie genauere Regel gewinnt, auch wenn sie weiter oben steht. So wie der Auftrag „Die Wand mit dem Aufkleber gelb streichen“ genauer ist als „Alle Wände weiß“.",
+      "code": ".tipp {\n  color: green;\n}\np {\n  color: blue;\n}",
+      "tip": "Klasse schlägt Tag, egal wo sie steht."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Im HTML steht: <p class=\"tipp\">Hallo</p>. Welche Farbe hat „Hallo“?",
+      "code": ".tipp {\n  color: green;\n}\np {\n  color: blue;\n}",
+      "options": [
+        "grün",
+        "blau",
+        "schwarz"
+      ],
+      "answer": 0,
+      "explanation": ".tipp ist genauer als p. Darum gewinnt green, obwohl die p-Regel später kommt."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Was stimmt? Mehrere Antworten sind richtig.",
+      "options": [
+        "Eine Klassen-Regel ist genauer als eine Tag-Regel.",
+        "Bei gleich genauen Regeln gewinnt die spätere.",
+        "Die erste Regel gewinnt immer.",
+        "Eine Tag-Regel schlägt eine Klassen-Regel."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Zuerst zählt, wie genau eine Regel ist. Nur bei Gleichstand entscheidet die Reihenfolge."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Das Element ist <p class=\"x\">. Welche Farbe gewinnt? Ordne zu.",
+      "format": "code",
+      "pairs": [
+        {
+          "left": "p { color: red; }  p { color: blue; }",
+          "right": "blue"
+        },
+        {
+          "left": ".x { color: green; }  p { color: yellow; }",
+          "right": "green"
+        },
+        {
+          "left": "p { color: purple; }  .x { color: orange; }",
+          "right": "orange"
+        }
+      ],
+      "explanation": "Bei zwei p-Regeln gewinnt die spätere. Ist eine Klasse dabei, gewinnt die Klasse, egal ob sie vorne oder hinten steht."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Der Absatz <p class=\"hinweis\"> soll grau werden, obwohl danach noch eine p-Regel kommt. Ergänze den Selektor.",
+      "format": "code",
+      "text": "___ {\n  color: gray;\n}\np {\n  color: black;\n}",
+      "answers": [
+        ".hinweis"
+      ],
+      "distractors": [
+        "p",
+        "hinweis",
+        ".p"
+      ],
+      "explanation": "Mit dem Klassen-Selektor .hinweis ist die Regel genauer als p und gewinnt."
+    }
+  ]
+}
