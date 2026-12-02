@@ -1,0 +1,146 @@
+{
+  "id": "res-publica",
+  "title": "Eine Sache des Volkes",
+  "intro": "Du lernst, was res publica bedeutet und wie sich die Republik von der Königszeit unterschied.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Rom ohne König",
+      "text": "Nach der römischen Überlieferung vertrieben die Römer 509 v. Chr. ihren letzten König Tarquinius Superbus.\n\nDanach sollte nie wieder ein Einzelner allein und für immer herrschen. Stattdessen wählten die Bürger jedes Jahr neue Leiter für den Staat: die Beamten.",
+      "tip": "Ab 509 v. Chr. (Überlieferung) regierten in Rom gewählte Beamte statt Könige."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wer leitete Rom nach der Vertreibung des letzten Königs?",
+      "options": [
+        "gewählte Beamte",
+        "ein neuer König",
+        "die Etrusker",
+        "die Priester allein"
+      ],
+      "answer": 0,
+      "explanation": "Die Römer wollten keinen Alleinherrscher mehr. Deshalb wählten sie Beamte, die nur eine begrenzte Zeit regierten."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Die Jahreszahl 509 v. Chr. stammt aus der römischen Überlieferung.",
+      "answer": true,
+      "explanation": "Römische Geschichtsschreiber nannten dieses Jahr erst Jahrhunderte später. Forscher halten es für ungefähr richtig, ganz sicher ist es aber nicht."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "res publica",
+      "text": "Die Römer nannten ihren Staat res publica. Das ist Latein und heißt „die öffentliche Sache“ oder „die Sache des Volkes“.\n\nGemeint ist: Der Staat gehört nicht einem König, sondern allen Bürgern gemeinsam. Aus res publica wurde unser Wort „Republik“.",
+      "tip": "res publica = öffentliche Sache, Sache des Volkes → Republik"
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Welches deutsche Wort ist aus res publica entstanden?",
+      "answers": [
+        "Republik",
+        "die Republik"
+      ],
+      "explanation": "Res publica wurde zu „Republik“. So nennt man bis heute Staaten ohne König, zum Beispiel die Bundesrepublik Deutschland."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze die Übersetzung.",
+      "text": "Res publica heißt „die ___ Sache“.",
+      "answers": [
+        "öffentliche"
+      ],
+      "distractors": [
+        "königliche",
+        "geheime",
+        "heilige"
+      ],
+      "explanation": "Publicus heißt „öffentlich, das Volk betreffend“. Der Staat sollte eine Angelegenheit aller Bürger sein."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Wie eine Klassensprecherwahl",
+      "text": "In deiner Klasse wählt ihr eine Klassensprecherin oder einen Klassensprecher – für ein Schuljahr, nicht für immer.\n\nSo ähnlich war es in Rom: Die Bürger wählten ihre Beamten, und nach einem Jahr kamen neue. Ein König dagegen herrschte, bis er starb, und gab seine Macht oft an seinen Sohn weiter.",
+      "tip": "König: auf Lebenszeit, oft vererbt. Beamte der Republik: gewählt und nur auf Zeit."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "König",
+          "right": "herrscht bis zu seinem Tod"
+        },
+        {
+          "left": "Beamter der Republik",
+          "right": "wird für ein Jahr gewählt"
+        },
+        {
+          "left": "res publica",
+          "right": "Sache des Volkes"
+        },
+        {
+          "left": "509 v. Chr.",
+          "right": "Vertreibung des letzten Königs"
+        }
+      ],
+      "explanation": "Der große Unterschied: Ein König herrschte auf Lebenszeit, Beamte der Republik nur für kurze Zeit."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Aussagen passen zur Römischen Republik? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Die Beamten werden gewählt.",
+        "Ein Amt gilt nur für begrenzte Zeit.",
+        "Der Herrscher vererbt sein Amt an den Sohn.",
+        "Der Staat gilt als Sache aller Bürger.",
+        "Ein Einzelner entscheidet allein über alles."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Wahl, begrenzte Amtszeit und der Staat als gemeinsame Sache gehören zur Republik. Vererbte Alleinherrschaft gehört zum Königtum."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Wer durfte mitbestimmen?",
+      "text": "Wählen durften nur erwachsene Männer mit römischem Bürgerrecht. Frauen, Sklaven und Fremde durften nicht wählen.\n\nAußerdem hatten reiche Familien viel mehr Einfluss als arme. Die Republik war also keine Demokratie wie heute, in der alle Erwachsenen gleich wählen.",
+      "tip": "In der Republik wählten nur erwachsene männliche Bürger – und Reiche hatten mehr Einfluss."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Wer durfte in der Römischen Republik wählen?",
+      "options": [
+        "nur erwachsene männliche Bürger",
+        "alle Menschen, die in Rom lebten",
+        "alle erwachsenen Frauen und Männer",
+        "nur die Sklaven der Reichen"
+      ],
+      "answer": 0,
+      "explanation": "Frauen, Sklaven und Fremde waren von den Wahlen ausgeschlossen. Mitbestimmen konnte nur ein Teil der Bevölkerung."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "Die Römische Republik war eine Demokratie wie Deutschland heute, in der alle Erwachsenen gleich wählen.",
+      "answer": false,
+      "explanation": "Viele Menschen durften gar nicht wählen, und die Stimmen der Reichen zählten mehr. Trotzdem war die Republik ein großer Schritt weg von der Alleinherrschaft."
+    }
+  ]
+}
