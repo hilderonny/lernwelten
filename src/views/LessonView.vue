@@ -8,7 +8,7 @@ import { loadLesson, getWorld, getArea, areaTheme } from '../content/index.js'
 import { exercisesOf } from '../content/schema.js'
 import { useGameStore } from '../stores/game.js'
 import { grade, solutionText } from '../lib/grade.js'
-import { MAX_HEARTS, HEART_REGEN_STREAK } from '../lib/progression.js'
+import { MAX_HEARTS, HEART_REGEN_RUN } from '../lib/progression.js'
 import ExerciseView from '../components/exercises/ExerciseView.vue'
 import LearnCard from '../components/LearnCard.vue'
 
@@ -47,7 +47,7 @@ function check() {
   const correct = grade(ex, response.value)
   if (correct) {
     run.value++
-    if (run.value % HEART_REGEN_STREAK === 0 && hearts.value < MAX_HEARTS) hearts.value++
+    if (run.value % HEART_REGEN_RUN === 0 && hearts.value < MAX_HEARTS) hearts.value++
   } else {
     run.value = 0
     mistakes.value++

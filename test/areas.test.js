@@ -40,18 +40,24 @@ describe('save migration', () => {
     completed: { 'python/print': { stars: 3 } },
     avatar: { skin: '#f5d0b0', equipped: { shirt: 'shirt-blue', hat: 'cap', accessory: null } },
   }
-  it('loads a v1 save, keeps profile, xp, streak and avatar, drops progress', () => {
+  it('loads a v1 save, keeps profile, xp and avatar, drops progress and streak', () => {
     const s = migrateSave(structuredClone(v1))
     expect(s.version).toBe(SAVE_VERSION)
     expect(s.completed).toEqual({})
     expect(s.profile).toEqual(v1.profile)
     expect(s.xp).toBe(340)
-    expect(s.streak).toEqual(v1.streak)
+    expect(s).not.toHaveProperty('streak')
     expect(s.avatar).toEqual(v1.avatar)
   })
+  it('loads a v2 save and drops the streak', () => {
+    const v2 = { ...structuredClone(v1), version: 2, completed: { 'python/basics/print': { stars: 2 } } }
+    const { streak, ...rest } = v2
+    expect(migrateSave(structuredClone(v2))).toEqual({ ...rest, version: SAVE_VERSION })
+  })
   it('keeps a current save unchanged', () => {
-    const v2 = { ...structuredClone(v1), version: SAVE_VERSION, completed: { 'python/basics/print': { stars: 2 } } }
-    expect(migrateSave(structuredClone(v2))).toEqual(v2)
+    const { streak, ...rest } = structuredClone(v1)
+    const v3 = { ...rest, version: SAVE_VERSION, completed: { 'python/basics/print': { stars: 2 } } }
+    expect(migrateSave(structuredClone(v3))).toEqual(v3)
   })
   it('rejects garbage', () => {
     expect(() => migrateSave({ version: 1 })).toThrow()

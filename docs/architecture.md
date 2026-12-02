@@ -48,15 +48,15 @@
 ### Progression (`progression.js`)
 - XP (`lessonXp`): only for the **first** successful completion of a lesson: 10 per exercise, +20 if flawless. Replays earn no XP (assumption 16); they can still improve stars.
 - Level from total XP: `xpForLevel(n) = 50·(n−1)·n` (L2 = 100, L3 = 300, L4 = 600 …).
-- Streak: counts learning days; a gap of one missed day keeps it; displayed as 0 once lapsed; `best` is kept.
 
 ### Profile and avatar (`ProfileView`, `AvatarFigure`, `items.js`)
 - One profile: name, optional age (only for recommendations), skin tone, equipped item per slot (`hat`, `shirt`, `accessory`).
 - Items are SVG fragments unlocked by level.
+- Wardrobe shows unlocked items plus only the rewards of the **next** level that unlocks something, labelled „???“ with 🔒 and the level (surprise); later levels stay hidden. Rule `visibleRewards(items, level)` in `progression.js`, exposed as `game.visibleItems`.
 
 ### Save game (`stores/game.js`)
-- Shape (`SAVE_VERSION` 2): `{ version, profile, xp, streak, completed{"world/area/lesson": {stars}}, avatar }`, Zod-validated on load/import.
-- `migrateSave` runs on load and import: v1 → v2 keeps profile, XP, streak and avatar and drops `completed` (content was rebuilt in M2c).
+- Shape (`SAVE_VERSION` 3): `{ version, profile, xp, completed{"world/area/lesson": {stars}}, avatar }`, Zod-validated on load/import.
+- `migrateSave` runs on load and import: v1 → v2 keeps profile, XP and avatar and drops `completed` (content was rebuilt in M2c); v2 → v3 drops `streak` (streaks removed).
 - Persisted to `localStorage` key `lernwelten.save` on every change. Export downloads JSON; import replaces the state after validation. Reset asks for confirmation.
 
 ### Content tooling

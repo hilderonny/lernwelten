@@ -34,7 +34,7 @@ Review all content on the dev server at `#/review?world=<id>&area=<id>` (not par
 src/content/schema.js        Zod schemas (shared by app + scripts)
 src/content/worlds/<w>/      world.json + areas/<a>/{area.json, outline.json, lessons/<lessonId>.json}
 src/content/items.js         cosmetic avatar items (SVG fragments)
-src/lib/progression.js       XP, levels, hearts, streak rules
+src/lib/progression.js       XP, levels, hearts, rewards, area unlocks
 src/lib/grade.js             answer checking
 src/stores/game.js           single-profile save game (localStorage, export/import)
 src/views/, src/components/  UI
@@ -45,7 +45,6 @@ scripts/                     content generation + validation
 - **XP & levels:** 10 XP per correct answer, +20 for a perfect lesson. Levels can unlock areas and avatar items.
 - **Hearts:** 5 per lesson. Wrong answer −1, 5 correct in a row +1. At 0 the lesson restarts — no timers, no purchases.
 - **Wrong answers** are re-queued at the end of the lesson.
-- **Streak:** days learned in a row; one missed day is forgiven.
 - **Structure:** world (subject) → area (learning path, may require other areas) → lessons.
 - **Age:** areas/lessons carry a recommended age range. It is advisory only, never a lock.
 - **Exercise types:** choice, multi, truefalse, gap (word bank), order, match, input — each optionally with a code block.
