@@ -87,6 +87,8 @@ if (response.stop_reason === 'refusal') throw new Error(`Refused: ${JSON.stringi
 if (response.stop_reason === 'max_tokens') throw new Error('Output truncated (max_tokens)')
 
 const lesson = Lesson.parse({ ...response.parsed_output, id: args.id })
+// The generator cannot draw illustrations: drop any image reference (see content guide).
+for (const step of lesson.steps) delete step.image
 for (const msg of checkLesson(lesson)) console.warn(`⚠ ${msg}`)
 await mkdir(join(areaDir, 'lessons'), { recursive: true })
 await writeFile(outPath, JSON.stringify(lesson, null, 2) + '\n')

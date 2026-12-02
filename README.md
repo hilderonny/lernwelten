@@ -36,7 +36,8 @@ Lernwelten verzichtet bewusst auf die üblichen Tricks von Spiele-Apps:
 Insgesamt über 200 Lektionen. Jede Lektion wechselt zwischen **Lernkarten**
 (erst erklären) und **Übungen** (dann üben): Auswahl, Mehrfachauswahl,
 Wahr/Falsch, Lückentext, Reihenfolge, Zuordnen und Freitext – auf Wunsch mit
-Code-Beispielen.
+Code-Beispielen. Lernkarten können eine Pixel-Illustration zeigen. Ton gibt es
+bewusst nicht: alles funktioniert auch unterwegs ohne Kopfhörer.
 
 ## Spielregeln
 
@@ -95,7 +96,7 @@ als statisches JSON ausgeliefert – die App selbst ruft keine KI auf:
 Alle Inhalte werden vor der Veröffentlichung geprüft, im Entwicklungsserver
 unter `#/review?world=<id>&area=<id>`. Optional erzeugt
 `npm run generate` Lektionen direkt über die Anthropic-API
-(benötigt `ANTHROPIC_API_KEY`). Pixel-Art (Biome, Gegenstände, Icons) entsteht
+(benötigt `ANTHROPIC_API_KEY`). Pixel-Art (Biome, Gegenstände, Icons, Illustrationen) entsteht
 mit `/pixel-art`, Vorschau unter `#/styleguide`. Anleitung: [`docs/inhalte-erstellen.md`](docs/inhalte-erstellen.md).
 
 ## Dokumentation

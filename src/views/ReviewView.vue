@@ -9,6 +9,7 @@ import { checkLesson, checkOutline } from '../content/checks.js'
 import LearnCard from '../components/LearnCard.vue'
 import InlineText from '../components/InlineText.vue'
 import { solutionText } from '../lib/grade.js'
+import { loadIllustration } from '../pixel/illustrations.js'
 
 const route = useRoute()
 const filter = computed(() => route.query.world || null)
@@ -18,6 +19,8 @@ const shownAreas = (w) => areasOf(w).filter((a) => !areaFilter.value || a.id ===
 
 // "world/area/lesson" -> { lesson } | { error }
 const lessons = ref({})
+// illustration ids referenced by a learn card but not found
+const missingImages = ref({})
 const key = (w, a, l) => `${w.id}/${a.id}/${l}`
 
 function outlineLessons(w, a) {
@@ -37,7 +40,13 @@ watch([shown, areaFilter], async () => {
   for (const w of shown.value) for (const a of shownAreas(w)) for (const l of outlineLessons(w, a)) {
     const k = key(w, a, l.id)
     if (lessons.value[k] || !hasLesson(w.id, a.id, l.id)) continue
-    try { lessons.value[k] = { lesson: await loadLesson(w.id, a.id, l.id) } }
+    try {
+      const lesson = await loadLesson(w.id, a.id, l.id)
+      lessons.value[k] = { lesson }
+      for (const step of lesson.steps) {
+        if (step.image && !(await loadIllustration(step.image.sprite))) missingImages.value[step.image.sprite] = true
+      }
+    }
     catch (e) { lessons.value[k] = { error: e.message } }
   }
 }, { immediate: true })
@@ -91,6 +100,8 @@ watch([shown, areaFilter], async () => {
               <li v-for="ex in lessons[key(w, a, l.id)].lesson.steps" :key="ex.id" :class="{ 'fmt-code': ex.format === 'code' }">
                 <template v-if="ex.type === 'learn'">
                   <p><code>{{ ex.id }}</code> · Lernkarte</p>
+                  <p v-if="ex.image">Bild: <code>{{ ex.image.sprite }}</code> – Alt-Text: „{{ ex.image.alt }}“</p>
+                  <p v-if="ex.image && missingImages[ex.image.sprite]" class="warn-box">⚠ Illustration „{{ ex.image.sprite }}“ fehlt</p>
                   <LearnCard :step="ex" />
                 </template>
                 <template v-else>

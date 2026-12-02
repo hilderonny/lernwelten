@@ -115,3 +115,27 @@ describe('checkContent lesson steps', () => {
     expect(p).toMatch(/duplicate step ids/)
   })
 })
+
+describe('checkContent with learn card images', () => {
+  const sprite = (id, w = 64, h = 48) => ({ id, w, h, frames: [Array(h).fill('.'.repeat(w))] })
+  const image = (spriteId) => variant(({ edit }) => edit('areas/basics/lessons/a.json', (l) => { l.steps[0].image = { sprite: spriteId, alt: 'Ein Bild' } }))
+
+  it('accepts an existing illustration of the own world and warns about unused ones', async () => {
+    const { problems, warnings } = await checkContent(OK)
+    expect(problems).toEqual([])
+    expect(warnings.join()).toMatch(/"ill-demo-tree" is not used/)
+    expect(warnings.join()).not.toMatch(/ill-demo-castle/)
+  })
+
+  it('rejects an unknown illustration', async () => {
+    expect((await problemsOf(image('ill-demo-nope'))).join()).toMatch(/l1: unknown illustration "ill-demo-nope"/)
+  })
+
+  it('rejects an illustration of another world and a wrong size', async () => {
+    const illustrations = new Map([['demo', [sprite('ill-demo-small', 32, 32)]], ['rom', [sprite('ill-rom-x')]]])
+    const foreign = (await checkContent(image('ill-rom-x'), { illustrations })).problems.join()
+    expect(foreign).toMatch(/illustration "ill-rom-x" belongs to world "rom", not "demo"/)
+    const small = (await checkContent(image('ill-demo-small'), { illustrations })).problems.join()
+    expect(small).toMatch(/is 32×32, expected 64×48/)
+  })
+})

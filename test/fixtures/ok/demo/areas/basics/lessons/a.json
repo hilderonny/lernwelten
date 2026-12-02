@@ -6,7 +6,8 @@
     {
       "id": "l1",
       "type": "learn",
-      "text": "Lernen."
+      "text": "Lernen.",
+      "image": { "sprite": "ill-demo-castle", "alt": "Eine Burg" }
     },
     {
       "id": "e1",

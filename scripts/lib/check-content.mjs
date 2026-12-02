@@ -5,6 +5,8 @@ import { existsSync } from 'node:fs'
 import { join } from 'node:path'
 import { World, Area, Lesson, Outline } from '../../src/content/schema.js'
 import { checkExercise, checkLesson, checkOutline, checkAreaGraph } from '../../src/content/checks.js'
+import { ILLUSTRATION_W, ILLUSTRATION_H } from '../../src/pixel/schema.js'
+import { illustrationsByWorld } from './illustrations.mjs'
 
 export { checkExercise }
 export const WORLDS_DIR = new URL('../../src/content/worlds/', import.meta.url).pathname
@@ -17,8 +19,31 @@ const jsonIds = async (p) => existsSync(p)
   ? (await readdir(p)).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5))
   : []
 
-export async function checkContent(root = WORLDS_DIR) {
+// Learn card images: the sprite exists in the lesson's own world module and is 64×48.
+function checkImages(lesson, worldId, illustrations, used) {
+  const msgs = []
+  for (const step of lesson.steps) {
+    if (step.type !== 'learn' || !step.image) continue
+    const id = step.image.sprite
+    used.add(id)
+    const s = (illustrations.get(worldId) ?? []).find((x) => x.id === id)
+    if (!s) {
+      const other = [...illustrations].find(([, list]) => list.some((x) => x.id === id))?.[0]
+      msgs.push(other
+        ? `${step.id}: illustration "${id}" belongs to world "${other}", not "${worldId}"`
+        : `${step.id}: unknown illustration "${id}"`)
+    } else if (s.w !== ILLUSTRATION_W || s.h !== ILLUSTRATION_H) {
+      msgs.push(`${step.id}: illustration "${id}" is ${s.w}×${s.h}, expected ${ILLUSTRATION_W}×${ILLUSTRATION_H}`)
+    }
+  }
+  return msgs
+}
+
+export async function checkContent(root = WORLDS_DIR, { illustrations } = {}) {
+  illustrations ??= await illustrationsByWorld()
   const problems = []
+  const warnings = []
+  const used = new Set()
   const add = (where, msg) => problems.push(`${where}: ${msg}`)
   const worldIds = new Set()
   const graph = [] // { ref, unlock } of every valid area
@@ -53,6 +78,7 @@ export async function checkContent(root = WORLDS_DIR) {
         if (!l.success) { add(p, l.error.message); continue }
         if (l.data.id !== id) add(p, `id "${l.data.id}" must match file name`)
         for (const msg of checkLesson(l.data)) add(p, msg)
+        for (const msg of checkImages(l.data, dir, illustrations, used)) add(p, msg)
       }
 
       const outlinePath = join(areaDir, 'outline.json')
@@ -65,5 +91,8 @@ export async function checkContent(root = WORLDS_DIR) {
     }
   }
   for (const msg of checkAreaGraph(graph)) add(root, msg)
-  return { problems, worldIds }
+  for (const w of worldIds) for (const s of illustrations.get(w) ?? []) {
+    if (!used.has(s.id)) warnings.push(`illustration "${s.id}" is not used by any lesson`)
+  }
+  return { problems, warnings, worldIds }
 }

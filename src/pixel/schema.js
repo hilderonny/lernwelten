@@ -3,6 +3,10 @@
 import { z } from 'zod'
 import { palette, TRANSPARENT } from './palette.js'
 
+// Size of a learn card illustration (sprites/illustrations/<worldId>.js).
+export const ILLUSTRATION_W = 64
+export const ILLUSTRATION_H = 48
+
 const allowed = new Set([...Object.keys(palette), TRANSPARENT])
 
 export const Sprite = z.object({
