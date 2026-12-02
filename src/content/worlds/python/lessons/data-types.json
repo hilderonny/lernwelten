@@ -1,0 +1,25 @@
+{
+  "id": "data-types",
+  "title": "Datentypen",
+  "intro": "Du lernst die vier Datentypen int, float, str und bool kennen.",
+  "audience": { "minAge": 11, "maxAge": 14 },
+  "steps": [
+    { "id": "l1", "type": "learn", "title": "Ganze Zahlen und Kommazahlen", "text": "Jeder Wert in Python hat einen Datentyp. Ganze Zahlen wie `7` oder `-3` haben den Typ `int` (von integer, ganze Zahl).\n\nKommazahlen haben den Typ `float`. Python schreibt sie mit einem Punkt statt Komma: `2.5`. Auch `3.0` ist ein `float`, weil es einen Punkt hat.", "code": "tore = 3\ngroesse = 1.62", "tip": "`int` = ganze Zahl, `float` = Zahl mit Punkt, z. B. `2.5`." },
+    { "id": "e1", "type": "choice", "prompt": "Welcher Wert ist ein float?", "format": "code", "options": ["4", "4.0", "-4"], "answer": 1, "explanation": "4.0 hat einen Punkt und ist darum ein float. 4 und -4 sind ganze Zahlen, also int." },
+    { "id": "e2", "type": "truefalse", "statement": "In Python schreibst du Kommazahlen mit Komma, zum Beispiel 2,5.", "answer": false, "explanation": "Python nutzt wie das Englische einen Punkt: 2.5." },
+    { "id": "l2", "type": "learn", "title": "Text: str", "text": "Text hat den Typ `str` (von string, Zeichenkette). Alles in Anführungszeichen ist ein `str`.\n\nDas gilt auch für Ziffern: `5` ist eine Zahl, `\"5\"` ist Text. Die Anführungszeichen entscheiden über den Typ.", "code": "zahl = 5\ntext = \"5\"", "tip": "In Anführungszeichen = `str`, auch wenn Ziffern darin stehen." },
+    { "id": "e3", "type": "choice", "prompt": "Welchen Datentyp hat dieser Wert?", "code": "\"5\"", "format": "code", "options": ["str", "int", "float"], "answer": 0, "explanation": "Die Anführungszeichen machen \"5\" zu Text, also zu einem str." },
+    { "id": "e4", "type": "truefalse", "statement": "5 und \"5\" sind in Python derselbe Wert.", "format": "code", "answer": false, "explanation": "5 ist eine Zahl (int), \"5\" ist Text (str). Für Python sind das verschiedene Werte." },
+    { "id": "l3", "type": "learn", "title": "Wahr oder falsch: bool", "text": "Der Typ `bool` hat nur zwei Werte: `True` (wahr) und `False` (falsch). Du brauchst sie später, wenn ein Programm Entscheidungen trifft.\n\nSie stehen ohne Anführungszeichen und beginnen mit einem Großbuchstaben. `\"True\"` in Anführungszeichen wäre Text.", "code": "regen = True\nsonne = False", "tip": "`True` und `False`: großgeschrieben, ohne Anführungszeichen." },
+    { "id": "e5", "type": "multi", "prompt": "Welche Werte haben den Typ bool? Mehrere Antworten sind richtig.", "format": "code", "options": ["True", "False", "\"True\"", "true", "1"], "answers": [0, 1], "explanation": "Nur True und False sind bool. \"True\" ist Text, true ist kleingeschrieben und damit kein bool, 1 ist ein int." },
+    { "id": "e6", "type": "match", "prompt": "Ordne jedem Wert seinen Datentyp zu.", "format": "code", "pairs": [
+      { "left": "42", "right": "int" },
+      { "left": "4.2", "right": "float" },
+      { "left": "\"42\"", "right": "str" },
+      { "left": "False", "right": "bool" }
+    ], "explanation": "Ganze Zahl = int, Zahl mit Punkt = float, Anführungszeichen = str, True/False = bool." },
+    { "id": "l4", "type": "learn", "title": "Den Typ abfragen", "text": "Mit `type()` fragst du Python nach dem Typ eines Werts. Mit `print` zeigst du das Ergebnis an.\n\nDie Ausgabe sieht etwas ungewohnt aus: `<class 'int'>`. Wichtig ist der Name in den einfachen Anführungszeichen.", "code": "print(type(7))\n# Ausgabe: <class 'int'>", "tip": "`print(type(Wert))` zeigt den Datentyp an." },
+    { "id": "e7", "type": "choice", "prompt": "Was gibt dieses Programm aus?", "code": "print(type(3.0))", "format": "code", "options": ["<class 'float'>", "<class 'int'>", "<class 'str'>"], "answer": 0, "explanation": "3.0 hat einen Punkt und ist darum ein float – auch wenn hinter dem Punkt nur eine 0 steht." },
+    { "id": "e8", "type": "input", "prompt": "Welcher Datentyp steht in der Ausgabe? Gib nur den Namen ein, z. B. int.", "code": "x = \"12\"\nprint(type(x))", "format": "code", "answers": ["str"], "explanation": "In x steht \"12\" mit Anführungszeichen, also Text. Die Ausgabe ist <class 'str'>." }
+  ]
+}

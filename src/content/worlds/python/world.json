@@ -7,7 +7,7 @@
   "theme": { "primary": "#3b6e1f", "accent": "#e0b000", "background": "#eef7d8", "icon": "🐍" },
   "unlock": {},
   "units": [
-    { "id": "u1", "title": "Erste Schritte", "lessons": [] },
+    { "id": "u1", "title": "Erste Schritte", "lessons": ["print", "variables", "data-types", "arithmetic"] },
     { "id": "u2", "title": "Entscheidungen", "lessons": [] }
   ]
 }
