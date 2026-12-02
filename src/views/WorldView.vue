@@ -6,6 +6,7 @@ import { themeStyle } from '../pixel/theme.js'
 import { useGameStore } from '../stores/game.js'
 import PixelSprite from '../components/pixel/PixelSprite.vue'
 import MapPreview from '../components/pixel/MapPreview.vue'
+import PixelBadge from '../components/pixel/PixelBadge.vue'
 
 const props = defineProps({ worldId: String })
 const game = useGameStore()
@@ -38,6 +39,9 @@ function lockReason(area) {
           <div class="tags">
             <span class="tag" :class="{ warn: game.fitsAge(a.audience) === false }"><template v-if="game.fitsAge(a.audience) === false">Empfohlen: </template>{{ a.audience.minAge }}–{{ a.audience.maxAge }} J.</span>
             <span class="tag">{{ game.doneCount(world.id, a) }}/{{ a.lessons.length }} Lektionen</span>
+            <span v-if="game.hasBadge(`${world.id}/${a.id}`)" class="tag badge-tag">
+              <PixelBadge :theme="areaTheme(world, a)" :title="a.title" :scale="1" /> Abzeichen
+            </span>
           </div>
           <p v-if="!game.isAreaUnlocked(a)" class="lock"><PixelSprite sprite="lock" /> Gesperrt: {{ lockReason(a) }}</p>
         </div>

@@ -63,3 +63,8 @@ export function areaLabel(ref) {
   const [worldId, areaId] = ref.split('/')
   return `${getWorld(worldId)?.title ?? worldId} · ${getArea(worldId, areaId)?.title ?? areaId}`
 }
+
+/** Refs ("world/area") of all areas of all worlds, in display order. */
+export function allAreaRefs() {
+  return worlds.flatMap((w) => areasOf(w).map((a) => `${w.id}/${a.id}`))
+}

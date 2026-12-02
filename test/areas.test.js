@@ -1,8 +1,9 @@
 // Area unlocking, theme overrides and save migration.
 import { describe, it, expect } from 'vitest'
-import { isAreaUnlocked } from '../src/lib/progression.js'
-import { areaTheme } from '../src/content/index.js'
-import { migrateSave, SAVE_VERSION } from '../src/stores/game.js'
+import { isAreaUnlocked, newBadges } from '../src/lib/progression.js'
+import { areaTheme, getArea } from '../src/content/index.js'
+import { setActivePinia, createPinia } from 'pinia'
+import { migrateSave, SAVE_VERSION, useGameStore } from '../src/stores/game.js'
 import { defaultAvatar } from '../src/content/items.js'
 
 describe('isAreaUnlocked', () => {
@@ -76,11 +77,70 @@ describe('save migration', () => {
     }
   })
   it('keeps a current save unchanged', () => {
-    const v4 = { ...structuredClone(v3), version: SAVE_VERSION, avatar: pixelAvatar({ hairColor: 'blond', equipped: { hair: 'hair-curly' } }) }
-    expect(migrateSave(structuredClone(v4))).toEqual(v4)
+    const v5 = { ...structuredClone(v3), version: SAVE_VERSION, badges: { 'python/basics': { earnedAt: '2026-12-01T10:00:00.000Z', seen: false } },
+      avatar: pixelAvatar({ hairColor: 'blond', equipped: { hair: 'hair-curly' } }) }
+    expect(migrateSave(structuredClone(v5))).toEqual(v5)
   })
   it('rejects garbage', () => {
     expect(() => migrateSave({ version: 1 })).toThrow()
     expect(() => migrateSave({ ...structuredClone(v3), version: 4 })).toThrow()
+  })
+  it('gives a v4 save seen badges for areas it has already finished', () => {
+    const basics = getArea('python', 'basics')
+    const completed = Object.fromEntries(basics.lessons.map((l) => [`python/basics/${l}`, { stars: 1 }]))
+    completed['python/functions/' + getArea('python', 'functions').lessons[0]] = { stars: 3 }
+    const v4 = { ...structuredClone(v3), version: 4, completed, avatar: defaultAvatar() }
+    const s = migrateSave(v4)
+    expect(s.version).toBe(SAVE_VERSION)
+    expect(Object.keys(s.badges)).toEqual(['python/basics'])
+    expect(s.badges['python/basics'].seen).toBe(true)
+  })
+  it('rejects invalid badges', () => {
+    const base = { ...structuredClone(v3), version: SAVE_VERSION, avatar: defaultAvatar() }
+    expect(() => migrateSave({ ...base, badges: { python: { earnedAt: '2026-12-01T10:00:00.000Z', seen: true } } })).toThrow()
+    expect(() => migrateSave({ ...base, badges: { 'python/basics': { earnedAt: 'gestern', seen: true } } })).toThrow()
+    expect(() => migrateSave({ ...base, badges: { 'python/basics': { seen: true } } })).toThrow()
+  })
+})
+
+describe('newBadges', () => {
+  const done = (...refs) => (ref) => refs.includes(ref)
+  const areas = ['a/x', 'a/y', 'b/z']
+  it('returns done areas without a badge', () => {
+    expect(newBadges({ areas, isAreaDone: done(), badges: {} })).toEqual([])
+    expect(newBadges({ areas, isAreaDone: done('a/y', 'b/z'), badges: {} })).toEqual(['a/y', 'b/z'])
+  })
+  it('skips areas that already have a badge', () => {
+    expect(newBadges({ areas, isAreaDone: done('a/y'), badges: { 'a/y': { seen: true } } })).toEqual([])
+  })
+  it('keeps nothing for areas that are not done (badges are never taken away elsewhere)', () => {
+    expect(newBadges({ areas: ['a/x'], isAreaDone: done(), badges: { 'a/x': { seen: true } } })).toEqual([])
+  })
+})
+
+describe('store: area badges', () => {
+  const finishAll = (game, worldId, areaId, mistakes = 3) => {
+    for (const l of getArea(worldId, areaId).lessons) game.finishLesson(worldId, areaId, l, { exercises: 5, mistakes })
+  }
+  it('earns an unseen badge with the last lesson, regardless of stars', () => {
+    setActivePinia(createPinia())
+    const game = useGameStore()
+    const lessons = getArea('python', 'basics').lessons
+    for (const l of lessons.slice(0, -1)) game.finishLesson('python', 'basics', l, { exercises: 5, mistakes: 4 })
+    expect(game.hasBadge('python/basics')).toBe(false)
+    game.finishLesson('python', 'basics', lessons.at(-1), { exercises: 5, mistakes: 4 })
+    expect(game.hasBadge('python/basics')).toBe(true)
+    expect(game.unseenBadge('python/basics')).toBe(true)
+  })
+  it('shows the celebration once; replays change nothing', () => {
+    setActivePinia(createPinia())
+    const game = useGameStore()
+    finishAll(game, 'python', 'basics')
+    const { earnedAt } = game.badges['python/basics']
+    game.markBadgeSeen('python/basics')
+    expect(game.unseenBadge('python/basics')).toBe(false)
+    finishAll(game, 'python', 'basics', 0)
+    expect(game.badges['python/basics']).toEqual({ earnedAt, seen: true })
+    expect(game.badgeCount).toBe(1)
   })
 })

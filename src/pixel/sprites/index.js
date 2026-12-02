@@ -2,8 +2,9 @@
 import { icons } from './icons.js'
 import { avatarSprites } from './avatar.js'
 import { biomes, biomeSprites } from '../biomes/index.js'
+import { badgeSprites } from './badges.js'
 
-export const allSprites = [...icons, ...avatarSprites, ...Object.values(biomes).flatMap(biomeSprites)]
+export const allSprites = [...icons, ...avatarSprites, ...badgeSprites, ...Object.values(biomes).flatMap(biomeSprites)]
 const byId = new Map(allSprites.map((s) => [s.id, s]))
 
 export function getSprite(id) {

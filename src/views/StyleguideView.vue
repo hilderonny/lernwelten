@@ -10,6 +10,9 @@ import { items, SLOTS, OPTIONAL_SLOTS, skinTones, hairColors } from '../content/
 import PixelSprite from '../components/pixel/PixelSprite.vue'
 import PixelAvatar from '../components/pixel/PixelAvatar.vue'
 import MapCanvas from '../components/pixel/MapCanvas.vue'
+import PixelBadge from '../components/pixel/PixelBadge.vue'
+import BadgeDialog from '../components/BadgeDialog.vue'
+import { worlds, areasOf, areaTheme } from '../content/index.js'
 
 const pick = (arr) => arr[Math.floor(Math.random() * arr.length)]
 function randomAvatar() {
@@ -23,6 +26,8 @@ function randomAvatar() {
 const avatars = ref([])
 const reroll = () => { avatars.value = Array.from({ length: 8 }, randomAvatar) }
 reroll()
+const badges = worlds.flatMap((w) => areasOf(w).map((a) => ({ key: `${w.id}/${a.id}`, theme: areaTheme(w, a), title: a.title })))
+const dialog = ref(false)
 const maps = Object.values(biomes).map((b) => ({ biome: b, map: generateMap({ lessonCount: 4, biome: b, seed: `styleguide/${b.id}` }) }))
 </script>
 
@@ -65,6 +70,20 @@ const maps = Object.values(biomes).map((b) => ({ biome: b, map: generateMap({ le
         <figcaption><code>{{ m.biome.id }}</code> – {{ m.biome.name }}</figcaption>
       </figure>
     </div>
+
+    <h2>Abzeichen</h2>
+    <div class="sg-sprites">
+      <figure v-for="b in badges" :key="b.key">
+        <PixelBadge :theme="b.theme" :title="b.title" :scale="3" />
+        <figcaption><code>{{ b.key }}</code></figcaption>
+      </figure>
+      <figure>
+        <PixelBadge :theme="badges[0].theme" title="Beispiel" :earned="false" :scale="3" />
+        <figcaption>noch nicht verdient</figcaption>
+      </figure>
+    </div>
+    <button @click="dialog = true">Feier-Dialog zeigen</button>
+    <BadgeDialog v-if="dialog" :theme="badges[0].theme" :title="badges[0].title" @close="dialog = false" />
 
     <h2>UI</h2>
     <div class="card">

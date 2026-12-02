@@ -45,6 +45,7 @@ Code-Beispielen.
 - **Fehler** werden am Ende der Lektion noch einmal gestellt.
 - **Sterne:** fehlerfrei 3, bis zu 2 Fehler 2, sonst 1 – Wiederholen verbessert die Sterne, bringt aber keine XP.
 - **Karte:** Lektionen liegen als Stationen auf einem Weg und werden nacheinander freigeschaltet; am Ende wartet ein Wahrzeichen.
+- **Abzeichen:** Wer alle Lektionen eines Gebiets abschließt, bekommt dessen Abzeichen (einmalig, mit kleiner Feier auf der Karte). Sterne spielen dafür keine Rolle. Alle Abzeichen stehen im Profil.
 - **Spielstand übertragen:** per Export/Import einer JSON-Datei.
 
 ## Entwicklung
@@ -69,9 +70,9 @@ Ein Push auf `main` veröffentlicht die App automatisch über GitHub Pages.
 src/content/schema.js        Zod-Schemas (gemeinsam für App und Skripte)
 src/content/worlds/<w>/      world.json + areas/<a>/{area.json, outline.json, lessons/*.json}
 src/content/items.js         Avatar-Gegenstände (verweisen auf Pixel-Sprites)
-src/pixel/                   Palette, Sprites als Text, Biome, Rasterisierer, Avatar
+src/pixel/                   Palette, Sprites als Text, Biome, Rasterisierer, Avatar, Abzeichen
 src/map/                     Kartengenerator und -zeichnung
-src/lib/progression.js       Spielregeln: XP, Level, Herzen, Freischaltungen
+src/lib/progression.js       Spielregeln: XP, Level, Herzen, Freischaltungen, Abzeichen
 src/lib/grade.js             Antwortprüfung
 src/stores/game.js           Spielstand (localStorage, Export/Import)
 src/views/, src/components/  Oberfläche

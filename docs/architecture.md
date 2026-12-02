@@ -9,7 +9,7 @@
 | M2c Worlds and areas: world = subject, area = learning path; old content removed | ✔ | `plans/M2c-areas.md` |
 | — Start worlds via skills: `python` (39 lessons), `latein` (32), `rom` (48), `html` (33), `ki` (AI literacy, ages 16–19, 28), `tierschutz` (animal welfare, ages 10–16, 22) | ✔ | `docs/inhalte-erstellen.md` |
 | M3 Pixel-art look + area maps (whole UI, avatar and items as pixel art, four biomes) | ✔ | `plans/M3-pixel-map.md` |
-| M3b Area badges: badge + celebration for a completed area | open | `plans/M3b-area-badges.md` |
+| M3b Area badges: badge + celebration for a completed area | ✔ | `plans/M3b-area-badges.md` |
 | M4 Practice & review (mistake pool, spaced repetition light) | open | |
 | M5 Rewards: currency (anti-farming), shop for cosmetics, achievements, level-up | open | |
 | M6 Media exercises (pixel illustrations, speech synthesis for listening) | open | |
@@ -29,6 +29,7 @@
 - `generateMap({ lessonCount, biome, seed: "world/area" })` (pure, seeded mulberry32): grid 8 tiles wide, height `2·n + 4`. Node i sits on row `H−2−2i` at a random column (≥ 2 columns from the previous one); the row between two nodes carries the horizontal connection, so the path winds from the bottom (start) to the top. After the last node the path leads to the landmark anchor (32×32 sprite centred on it). Ground variants, small ponds (water) and decorations are random but never on the path, the landmark area or the cells above nodes (where the avatar stands). Same input → same map.
 - `drawMap` (`render.js`) paints ground, water, the auto-tiled path (8 px band, arms towards the previous/next cell, 1 px `pathEdge`), decorations and the landmark onto one canvas (`MapCanvas.vue`, integer scale × device pixel ratio, smoothing off).
 - `AreaMap.vue`: scale = ⌊width / 128⌋ clamped to 2–4. Nodes are real `<button>`s over the canvas (≥ 44 px, node sprite open/done/locked, number, stars or lock; `aria-label` „Lektion 3: <Titel> – abgeschlossen, 2 Sterne“ / „offen“ / „gesperrt“). The avatar stands above the current node; tapping an available node walks the avatar along the path (250 ms per tile, max ~3 s, `prefers-reduced-motion` → jump) and opens the lesson; a locked node shows a hint in an `aria-live` line. The page scrolls the current node into view.
+- **Area badge** (M3b): finishing the last lesson of an area earns its badge (stored in the save, never taken away, stars irrelevant). When the map opens with an unseen badge, the landmark sparkles (`.map-landmark`, after the unlock walk), then `BadgeDialog.vue` (native modal `<dialog>`, Esc/„Weiter“ close) shows „Gebiet abgeschlossen!“; closing sets `seen`. Reduced motion → dialog without sparkle. Earned badges show in the area view progress line, as a tag on the world view card and in the profile section „Abzeichen“ (all areas with lessons, grouped by world, unearned grey with lock + „noch nicht verdient“, count „n/m verdient“).
 - Unlock animation: „Zurück zur Karte“ goes to `#/world/<w>/<a>?done=<lessonId>`; if the next node is now the current one it reveals with fog + sparkle and the avatar walks there (reduced motion → none). No save change.
 - Lesson titles: `lessonTitle()` in `content/index.js` reads `lesson.json?title` modules (Vite plugin `lesson-titles` in `vite.config.js` exports only `title`), so lessons stay lazy chunks.
 
@@ -58,6 +59,7 @@
 
 ### Progression (`progression.js`)
 - XP (`lessonXp`): only for the **first** successful completion of a lesson: 10 per exercise, +20 if flawless. Replays earn no XP (assumption 16); they can still improve stars.
+- Area badges (`newBadges({ areas, isAreaDone, badges })`): refs of areas that are done and have no badge yet. Called by the store after every finished lesson (for that area) and by the v4 → v5 migration (for all areas).
 - Level from total XP: `xpForLevel(n) = 50·(n−1)·n` (L2 = 100, L3 = 300, L4 = 600 …).
 
 ### Profile and avatar (`ProfileView`, `PixelAvatar`, `items.js`)
@@ -67,8 +69,8 @@
 - Wardrobe shows unlocked items plus only the rewards of the **next** level that unlocks something, labelled „???“ with 🔒 and the level (surprise); later levels stay hidden. Rule `visibleRewards(items, level)` in `progression.js`, exposed as `game.visibleItems`.
 
 ### Save game (`stores/game.js`)
-- Shape (`SAVE_VERSION` 4): `{ version, profile, xp, completed{"world/area/lesson": {stars}}, avatar{skin, hairColor, equipped{hair, top, bottom, hat, accessory}} }`, Zod-validated on load/import.
-- `migrateSave` runs on load and import: v1 → v2 keeps profile, XP and avatar and drops `completed` (content was rebuilt in M2c); v2 → v3 drops `streak` (streaks removed); v3 → v4 maps the SVG avatar (`migrateAvatar`: hex skin → skin key, `shirt-*` → `tee-*`, `cap`/`cap-red`/`wizard-hat`/`crown` → hats, `glasses` → accessory, unknown → defaults).
+- Shape (`SAVE_VERSION` 5): `{ version, profile, xp, completed{"world/area/lesson": {stars}}, badges{"world/area": {earnedAt (ISO), seen}}, avatar{skin, hairColor, equipped{hair, top, bottom, hat, accessory}} }`, Zod-validated on load/import.
+- `migrateSave` runs on load and import: v1 → v2 keeps profile, XP and avatar and drops `completed` (content was rebuilt in M2c); v2 → v3 drops `streak` (streaks removed); v3 → v4 maps the SVG avatar (`migrateAvatar`: hex skin → skin key, `shirt-*` → `tee-*`, `cap`/`cap-red`/`wizard-hat`/`crown` → hats, `glasses` → accessory, unknown → defaults); v4 → v5 adds `badges` for every area already done, `seen: true` (no celebration for old progress). Getters `isAreaDone` (via `areaDoneIn(completed)`), `hasBadge`, `unseenBadge`, `badgeCount`; action `markBadgeSeen`.
 - Persisted to `localStorage` key `lernwelten.save` on every change. Export downloads JSON; import replaces the state after validation. Reset asks for confirmation.
 
 ### Content tooling
@@ -82,19 +84,20 @@
 
 ### Pixel system (`src/pixel/`)
 - **Palette** (`palette.js`): 32 own colours, one character key each (`.` = transparent); UI tokens (`ui`), allowed theme keys (`PRIMARY_KEYS` for white text, `ACCENT_KEYS` for dark text), `TEXT_PAIRS` checked for WCAG AA by a test. `css.js` exposes them as CSS variables (`--c-<key>`, `--ink`, `--paper`, …); `style.css` contains no colour values.
-- **Sprites as text** (`schema.js`): `{ id, w, h, frames: string[][], fps? }`, schema `Sprite` checks rows, widths and palette chars. Helpers `sprite(id, ...frames)`, `recolor(sprite, swap, id)`. Modules: `sprites/icons.js` (8×8 UI icons: heart, star, lock, check, cross, flame, coin placeholder, arrows, book, sparkle), `sprites/avatar.js` (32×32 layers), `biomes/<id>.js`. Registry `sprites/index.js` (`allSprites`, `getSprite`).
+- **Sprites as text** (`schema.js`): `{ id, w, h, frames: string[][], fps? }`, schema `Sprite` checks rows, widths and palette chars. Helpers `sprite(id, ...frames)`, `recolor(sprite, swap, id)`. Modules: `sprites/icons.js` (8×8 UI icons: heart, star, lock, check, cross, flame, coin placeholder, arrows, book, sparkle), `sprites/avatar.js` (32×32 layers), `sprites/badges.js` (32×32 badge frame with placeholder keys `V` primary, `Y` accent, `S` inner field), `biomes/<id>.js`. Registry `sprites/index.js` (`allSprites`, `getSprite`).
 - **Rasteriser** (`raster.js`): `pixels()` (pure) → cached canvas per sprite/frame/swap → data URL (`spriteUrl`) or `drawSprite(ctx, …)`. `PixelSprite.vue` shows an `<img>` at integer scale (`image-rendering: pixelated`), animates frames by `fps` unless reduced motion; decorative unless `alt` is given.
+- **Badges** (`badge.js`, pure): `badgeSprite(theme, { earned })` fills the frame with the area theme's `primary`/`accent` and the biome background and puts the biome landmark, halved by `downscale2` (majority per 2×2 block) and clipped to the inner field, in the middle; unearned = grey frame without landmark. Shown by `PixelBadge.vue` (lock overlay when unearned, `aria-label` „Abzeichen <Gebiet>[ – noch nicht verdient]“).
 - **Biomes** (`biomes/`): `{ id, name, background, pathEdge, tiles: { ground[≥3], path, water, decorations[≥4], landmark (32×32), node { open, done, locked } } }`, tiles 16×16. Ids in `BIOMES` (`content/schema.js`): `jungle` (temple), `roman` (temple with columns), `desert` (pyramid), `tech` (tower).
 - **Fonts:** Jersey 10 (headings, brand, exercise prompts, feedback titles), Handjet (400/700, body text) and JetBrains Mono (code), self-hosted via `@fontsource/*` (latin subset incl. ä ö ü ß „“, precached). All three under the SIL Open Font License 1.1. Chosen by the owner (assumption 43).
 - **UI style** (`style.css`): pixel frames via stepped `box-shadow` (corners left open), hard bottom edge on buttons, no `border-radius`/gradients/blur; body text 20 px (Handjet is narrow), nothing below 16 px; no dark mode. All animations stop under `prefers-reduced-motion`.
-- **Style guide** `#/styleguide` (`StyleguideView.vue`, dev only like `#/review`): palette with keys, fonts, every sprite and frame ×4, random avatars, one sample map per biome, UI components.
+- **Style guide** `#/styleguide` (`StyleguideView.vue`, dev only like `#/review`): palette with keys, fonts, every sprite and frame ×4, random avatars, one sample map per biome, the badge of every area (+ unearned) with a button for the celebration dialog, UI components.
 
 ### Deployment
 - `.github/workflows/deploy.yml`: push to `main` (or manual run) → `npm ci`, `npm test`, `npm run validate`, `npm run build` → `actions/upload-pages-artifact` + `actions/deploy-pages`. Repository setting: Pages source "GitHub Actions".
 
 ## Cross-cutting mechanisms
 - **Schema-first:** every content shape lives in `schema.js`; the same schema drives generation, validation and runtime parsing.
-- **Wiring tests:** `test/content.test.js` checks that every exercise type is rendered and graded, accepts `code`/`format`, that content is valid, that the review route is dev-only and that map titles match the lessons. `test/pixel.test.js` checks palette size and contrast, every sprite against the schema, every biome tileset against `BIOMES`, every world/area biome, items ↔ sprites and the starter set, the map generator (deterministic, connected ordered path, landmark at the end, no decoration on path/water; 1–40 lessons) and that the style guide is dev-only. `test/check-content.test.js` covers area, outline and lesson rules with fixtures (`test/fixtures/ok`: one world, two areas). `test/areas.test.js` covers area unlocking, theme override and save migration.
+- **Wiring tests:** `test/content.test.js` checks that every exercise type is rendered and graded, accepts `code`/`format`, that content is valid, that the review route is dev-only and that map titles match the lessons. `test/pixel.test.js` checks palette size and contrast, every sprite against the schema, every biome tileset against `BIOMES`, every world/area biome, items ↔ sprites and the starter set, the map generator (deterministic, connected ordered path, landmark at the end, no decoration on path/water; 1–40 lessons) and that the style guide is dev-only. `test/check-content.test.js` covers area, outline and lesson rules with fixtures (`test/fixtures/ok`: one world, two areas). `test/areas.test.js` covers area unlocking, theme override, save migration (incl. v4 → v5 badges), `newBadges` and badge earning in the store. `test/pixel.test.js` also checks that every area's badge is a valid 32×32 sprite.
 - **PWA/offline:** `vite-plugin-pwa` precaches all built assets including lesson chunks and fonts (`woff2`); `registerType: autoUpdate`. Hash routing, relative `base` → deployable to any static host.
 - **Theming:** world theme (with area overrides on area and lesson pages) sets `--primary`, `--accent` and `--bg` (biome background) via `themeStyle`; colours only from the palette; one fixed look (no dark mode).
 
@@ -112,7 +115,7 @@ src/
   lib/progression.js     game rules (pure)
   lib/grade.js           answer checking (pure)
   stores/game.js         save game
-  components/            LearnCard, exercises/ExerciseView, pixel/ (PixelSprite, PixelAvatar, MapCanvas, MapPreview, AreaMap)
+  components/            LearnCard, BadgeDialog, exercises/ExerciseView, pixel/ (PixelSprite, PixelAvatar, PixelBadge, MapCanvas, MapPreview, AreaMap)
   views/                 Home, World, Area, Lesson, Profile, Review + Styleguide (dev only)
 scripts/                 generate-lesson, validate-content, lib/check-content
 test/                    vitest (+ fixtures/)
@@ -156,3 +159,7 @@ plans/                   milestone plans (English)
 - Dark mode removed (assumption 23); theme colours are palette keys, the page background comes from the biome (assumption 35).
 - Avatar rebuilt as 32×32 layers with palette swaps; save v3 → v4 maps the old SVG avatar (assumption 34).
 - Lesson titles via a tiny Vite plugin so lessons stay code-split (assumption 40).
+
+### M3b
+- Reward for a completed area: a badge + one-time celebration, no XP, items or currency (`plans/M3b-area-badges.md`). Badges are stored (save v5) so adding lessons later never takes one away; unlock rules still use `isAreaDone`.
+- Badge art is composed from one frame sprite, the area theme colours and the biome landmark instead of one drawing per area (assumption 44).

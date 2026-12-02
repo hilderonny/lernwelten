@@ -1,4 +1,4 @@
-// Pure game rules: XP, levels, hearts, rewards, area unlocks.
+// Pure game rules: XP, levels, hearts, rewards, area unlocks, area badges.
 
 export const XP_PER_CORRECT = 10
 export const XP_PERFECT_BONUS = 20
@@ -57,4 +57,13 @@ export function isAreaUnlocked(area, { level, isAreaDone }) {
   const { minLevel, after = [] } = area.unlock ?? {}
   if (minLevel && level < minLevel) return false
   return after.every((ref) => isAreaDone(ref))
+}
+
+/**
+ * Area badges earned now: refs ("world/area") of areas that are done
+ * (`isAreaDone(ref)`, injected) and have no badge in `badges` yet.
+ * Stars do not matter; a badge, once earned, is never taken away.
+ */
+export function newBadges({ areas, isAreaDone, badges }) {
+  return areas.filter((ref) => !badges[ref] && isAreaDone(ref))
 }
