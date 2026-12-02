@@ -1,50 +1,97 @@
 # Lernwelten
 
-A gamified learning PWA (German UI) with themed worlds for programming, school
-subjects, languages, AI literacy and more. Lessons are written by Claude Code
-sessions (project skills), reviewed and shipped as static JSON — no API key in
-the app, works offline. Deployed to GitHub Pages on push to `main`.
+**Lernwelten** ist eine spielerische Lern-App (Progressive Web App) für Kinder,
+Jugendliche und alle, die gern Neues lernen. In thematischen **Welten** –
+Programmieren, Schulfächer, Sprachen, KI-Kompetenz und mehr – folgst du
+**Lernpfaden** aus kurzen Lektionen, sammelst Erfahrungspunkte, steigst Level
+auf und schaltest Kleidung für deinen Avatar frei.
 
-## Stack
-Vue 3 · Vite · Pinia · Vue Router · vite-plugin-pwa · Zod
+Die App läuft komplett im Browser, auch offline, ohne Anmeldung und ohne
+Server. Dein Spielstand bleibt auf deinem Gerät.
 
-## Commands
+## Fair spielen – ohne Druck
+
+Lernwelten verzichtet bewusst auf die üblichen Tricks von Spiele-Apps:
+
+- keine Käufe, keine Werbung, kein Konto
+- keine Tageslimits, keine Wartezeiten, keine Streaks
+- Herzen gelten nur innerhalb einer Lektion und füllen sich durch richtiges Antworten wieder auf
+- Altersangaben sind Empfehlungen, niemals Sperren
+- Pausieren wird nie bestraft
+
+## Welten
+
+| Welt | Lernpfade |
+|---|---|
+| 🐍 **Python-Labor** | Grundlagen, Datenstrukturen, Funktionen, Algorithmen |
+| 🌐 **Web-Werkstatt** (HTML/CSS) | Erste Seite, Links & Bilder, CSS, eigene Website |
+| 🏛️ **Rom – vom Dorf zum Weltreich** | Ursprünge, Alltag, Republik, Kaiserzeit, Erbe, Inschriften |
+| 📜 **Salve! Latein mit Quintus und Livia** | Salve, Forum, Thermen, Fabulae |
+| 🤖 **KI verstehen** | Wie KI lernt, Sprachmodelle, Arbeiten mit KI, KI und Gesellschaft |
+| 🐾 **Tierschutz** | Grundlagen, Alltag, Gesellschaft |
+
+Insgesamt über 200 Lektionen. Jede Lektion wechselt zwischen **Lernkarten**
+(erst erklären) und **Übungen** (dann üben): Auswahl, Mehrfachauswahl,
+Wahr/Falsch, Lückentext, Reihenfolge, Zuordnen und Freitext – auf Wunsch mit
+Code-Beispielen.
+
+## Spielregeln
+
+- **XP & Level:** 10 XP pro richtiger Antwort, +20 für eine fehlerfreie Lektion. Level schalten Lernpfade und Avatar-Gegenstände frei.
+- **Herzen:** 5 pro Lektion. Falsche Antwort −1, fünf richtige in Folge +1. Bei 0 beginnt die Lektion einfach neu.
+- **Fehler** werden am Ende der Lektion noch einmal gestellt.
+- **Spielstand übertragen:** per Export/Import einer JSON-Datei.
+
+## Entwicklung
+
+Voraussetzung: Node.js ≥ 22.
+
 ```bash
 npm install
-npm run dev        # dev server
-npm run build      # production build (dist/)
-npm test           # vitest
-npm run validate   # validate all content against the schemas
-npm run generate -- --world <worldId> --area <areaId> --id <lessonId> --topic "<topic>" [--age 12-14] [--exercises 8] [--add]
-```
-`generate` is optional and needs `ANTHROPIC_API_KEY`. Normal authoring uses the skills (see `docs/inhalte-erstellen.md`).
-Review all content on the dev server at `#/review?world=<id>&area=<id>` (not part of the production build).
-
-## Documentation
-- `CLAUDE.md` – conventions and workflow for Claude Code sessions
-- `docs/architecture.md` – modules, mechanisms, decisions, progress
-- `docs/assumptions.md` – numbered assumptions
-- `docs/content-guide.md` – rules for lesson content (also the generator's instructions)
-- `docs/inhalte-erstellen.md` – how to have worlds and lessons created (German)
-- `.claude/skills/` – authoring skills `/welt-gliedern`, `/gebiet-gliedern`, `/lektionen-erstellen`
-- `plans/` – milestone plans (English), one fresh session per plan
-
-## Structure
-```
-src/content/schema.js        Zod schemas (shared by app + scripts)
-src/content/worlds/<w>/      world.json + areas/<a>/{area.json, outline.json, lessons/<lessonId>.json}
-src/content/items.js         cosmetic avatar items (SVG fragments)
-src/lib/progression.js       XP, levels, hearts, rewards, area unlocks
-src/lib/grade.js             answer checking
-src/stores/game.js           single-profile save game (localStorage, export/import)
-src/views/, src/components/  UI
-scripts/                     content generation + validation
+npm run dev        # Entwicklungsserver
+npm run build      # Produktions-Build nach dist/
+npm test           # Tests (Vitest)
+npm run validate   # alle Inhalte gegen die Schemas prüfen
 ```
 
-## Game rules
-- **XP & levels:** 10 XP per correct answer, +20 for a perfect lesson. Levels can unlock areas and avatar items.
-- **Hearts:** 5 per lesson. Wrong answer −1, 5 correct in a row +1. At 0 the lesson restarts — no timers, no purchases.
-- **Wrong answers** are re-queued at the end of the lesson.
-- **Structure:** world (subject) → area (learning path, may require other areas) → lessons.
-- **Age:** areas/lessons carry a recommended age range. It is advisory only, never a lock.
-- **Exercise types:** choice, multi, truefalse, gap (word bank), order, match, input — each optionally with a code block.
+Technik: Vue 3 · Vite · Pinia · Vue Router · vite-plugin-pwa · Zod · Vitest.
+Ein Push auf `main` veröffentlicht die App automatisch über GitHub Pages.
+
+### Projektstruktur
+
+```
+src/content/schema.js        Zod-Schemas (gemeinsam für App und Skripte)
+src/content/worlds/<w>/      world.json + areas/<a>/{area.json, outline.json, lessons/*.json}
+src/content/items.js         Avatar-Gegenstände (SVG)
+src/lib/progression.js       Spielregeln: XP, Level, Herzen, Freischaltungen
+src/lib/grade.js             Antwortprüfung
+src/stores/game.js           Spielstand (localStorage, Export/Import)
+src/views/, src/components/  Oberfläche
+scripts/                     Inhaltsgenerierung und -validierung
+```
+
+## Inhalte erstellen
+
+Lektionen werden in Claude-Code-Sitzungen mit Projekt-Skills geschrieben und
+als statisches JSON ausgeliefert – die App selbst ruft keine KI auf:
+
+1. `/welt-gliedern <welt>` – Welt und Lernpfade anlegen
+2. `/gebiet-gliedern <welt> <pfad>` – Lehrplan eines Lernpfads
+3. `/lektionen-erstellen <welt> <pfad>` – Lektionen schreiben und validieren
+
+Alle Inhalte werden vor der Veröffentlichung geprüft, im Entwicklungsserver
+unter `#/review?world=<id>&area=<id>`. Optional erzeugt
+`npm run generate` Lektionen direkt über die Anthropic-API
+(benötigt `ANTHROPIC_API_KEY`). Anleitung: [`docs/inhalte-erstellen.md`](docs/inhalte-erstellen.md).
+
+## Dokumentation
+
+- [`docs/architecture.md`](docs/architecture.md) – Module, Mechanismen, Entscheidungen, Fortschritt
+- [`docs/content-guide.md`](docs/content-guide.md) – Regeln für Lektionsinhalte
+- [`docs/assumptions.md`](docs/assumptions.md) – nummerierte Annahmen
+- [`plans/`](plans/) – Meilensteinpläne
+- [`CLAUDE.md`](CLAUDE.md) – Konventionen für Claude-Code-Sitzungen
+
+## Lizenz
+
+[0BSD](LICENSE) – frei nutzbar, veränderbar und weitergebbar, ohne Bedingungen.
