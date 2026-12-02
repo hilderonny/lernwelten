@@ -1,0 +1,97 @@
+{
+  "worldId": "python",
+  "areaId": "data-structures",
+  "lessons": [
+    {
+      "id": "lists",
+      "title": "Listen",
+      "topic": "Listen speichern geordnete Werte; Zugriff über positive und negative Indizes.",
+      "goals": [
+        "Du kannst auf Listenelemente mit Index zugreifen.",
+        "Du kannst append und len anwenden."
+      ]
+    },
+    {
+      "id": "list-methods",
+      "title": "Listen verändern",
+      "topic": "insert, remove, pop, sort und der Unterschied zwischen sort() und sorted().",
+      "goals": [
+        "Du kannst den Inhalt einer Liste nach mehreren Methodenaufrufen bestimmen.",
+        "Du kannst sort() und sorted() unterscheiden."
+      ]
+    },
+    {
+      "id": "slicing-iteration",
+      "title": "Slicing und Iteration",
+      "topic": "Listen-Slices, for über Listen und enumerate.",
+      "goals": [
+        "Du kannst Slices von Listen bestimmen.",
+        "Du kannst enumerate-Ausgaben vorhersagen."
+      ]
+    },
+    {
+      "id": "aliasing",
+      "title": "Kopie oder Alias?",
+      "topic": "Listen sind veränderlich; b = a erzeugt keine Kopie, copy() oder Slicing schon.",
+      "goals": [
+        "Du kannst vorhersagen, wann eine Änderung über einen zweiten Namen sichtbar ist.",
+        "Du kannst eine echte Kopie anlegen."
+      ]
+    },
+    {
+      "id": "tuples",
+      "title": "Tupel",
+      "topic": "Tupel sind unveränderliche Folgen; Entpacken und Vertauschen von Variablen.",
+      "goals": [
+        "Du kannst Tupel und Listen unterscheiden.",
+        "Du kannst Entpacken und a, b = b, a nachvollziehen."
+      ]
+    },
+    {
+      "id": "dicts",
+      "title": "Dictionaries",
+      "topic": "Schlüssel-Wert-Paare, Zugriff, get, in, items und Iteration.",
+      "goals": [
+        "Du kannst Werte über Schlüssel lesen und ändern.",
+        "Du kannst Ausgaben von Schleifen über items() vorhersagen.",
+        "Du kannst KeyError und get() unterscheiden."
+      ]
+    },
+    {
+      "id": "sets",
+      "title": "Mengen",
+      "topic": "Mengen ohne Duplikate und Mengenoperationen.",
+      "goals": [
+        "Du kannst Duplikate mit set entfernen.",
+        "Du kannst Ergebnisse von |, & und - bestimmen."
+      ]
+    },
+    {
+      "id": "comprehensions",
+      "title": "Comprehensions",
+      "topic": "List- und Dict-Comprehensions mit optionaler Bedingung.",
+      "goals": [
+        "Du kannst eine Schleife in eine Comprehension übersetzen.",
+        "Du kannst das Ergebnis einer Comprehension vorhersagen."
+      ]
+    },
+    {
+      "id": "choosing",
+      "title": "Die richtige Struktur",
+      "topic": "Welche Datenstruktur passt zu welchem Problem?",
+      "goals": [
+        "Du kannst für ein Problem Liste, Tupel, Dict oder Set begründet wählen.",
+        "Du kannst verschachtelte Strukturen wie Listen von Dicts lesen."
+      ]
+    },
+    {
+      "id": "review-data",
+      "title": "Wiederholung: Datenspeicher",
+      "topic": "Programme, die Daten mit allen Strukturen verarbeiten.",
+      "goals": [
+        "Du kannst Datenverarbeitung über mehrere Schritte verfolgen.",
+        "Du kannst typische Fehler mit Datenstrukturen finden."
+      ]
+    }
+  ]
+}

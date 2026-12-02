@@ -1,0 +1,78 @@
+{
+  "worldId": "latein",
+  "areaId": "thermae",
+  "lessons": [
+    {
+      "id": "dative",
+      "title": "Wem? Der Dativ",
+      "topic": "Dativ Singular und Plural der a- und o-Deklination.",
+      "goals": [
+        "Du kannst Dativformen erkennen.",
+        "Du kannst Sätze mit Dativobjekt übersetzen."
+      ]
+    },
+    {
+      "id": "genitive",
+      "title": "Wessen? Der Genitiv",
+      "topic": "Genitiv Singular und Plural: -ae/-i, -arum/-orum.",
+      "goals": [
+        "Du kannst Genitivformen erkennen.",
+        "Du kannst Besitz mit dem Genitiv übersetzen."
+      ]
+    },
+    {
+      "id": "ablative",
+      "title": "Womit? Der Ablativ",
+      "topic": "Ablativ als Mittel: -a, -o, -is.",
+      "goals": [
+        "Du kannst Ablativformen erkennen.",
+        "Du kannst den Ablativ mit „mit“ oder „durch“ übersetzen."
+      ]
+    },
+    {
+      "id": "prep-acc",
+      "title": "Wohin? Präpositionen mit Akkusativ",
+      "topic": "in, ad, per mit Akkusativ für Richtung.",
+      "goals": [
+        "Du kannst Präpositionen mit Akkusativ übersetzen.",
+        "Du kannst „wohin?“ im Satz erkennen."
+      ]
+    },
+    {
+      "id": "prep-abl",
+      "title": "Wo? Präpositionen mit Ablativ",
+      "topic": "in, cum, e/ex, a/ab, de mit Ablativ.",
+      "goals": [
+        "Du kannst Präpositionen mit Ablativ übersetzen.",
+        "Du kannst in mit Akkusativ und in mit Ablativ unterscheiden."
+      ]
+    },
+    {
+      "id": "i-cons-conjugation",
+      "title": "Neue Verbgruppen",
+      "topic": "Präsens von audire und currere (i- und konsonantische Konjugation).",
+      "goals": [
+        "Du kannst Formen von audire und currere übersetzen.",
+        "Du kannst die Verbgruppe eines Verbs erkennen."
+      ]
+    },
+    {
+      "id": "case-table",
+      "title": "Alle Fälle auf einen Blick",
+      "topic": "Die vollständigen Tabellen der a- und o-Deklination.",
+      "goals": [
+        "Du kannst eine Form nach Fall und Zahl bestimmen.",
+        "Du kannst mehrdeutige Endungen im Satzzusammenhang klären."
+      ]
+    },
+    {
+      "id": "review-thermae",
+      "title": "Ein Nachmittag in den Thermen",
+      "topic": "Texte über einen Besuch in den Thermen.",
+      "goals": [
+        "Du kannst einen Text mit allen Fällen übersetzen.",
+        "Du kannst Präpositionen und Fälle sicher anwenden."
+      ]
+    }
+  ]
+}

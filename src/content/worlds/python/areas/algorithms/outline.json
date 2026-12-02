@@ -1,0 +1,96 @@
+{
+  "worldId": "python",
+  "areaId": "algorithms",
+  "lessons": [
+    {
+      "id": "what-is-algorithm",
+      "title": "Was ist ein Algorithmus?",
+      "topic": "Eine eindeutige, endliche Schrittfolge; Beispiel: Maximum finden.",
+      "goals": [
+        "Du kannst die Eigenschaften eines Algorithmus nennen.",
+        "Du kannst einen Maximum-Algorithmus Schritt für Schritt verfolgen."
+      ]
+    },
+    {
+      "id": "linear-search",
+      "title": "Lineare Suche",
+      "topic": "Element für Element durchsuchen, Rückgabe des Index oder -1.",
+      "goals": [
+        "Du kannst die Anzahl der Vergleiche einer linearen Suche bestimmen.",
+        "Du kannst den Code einer linearen Suche vervollständigen."
+      ]
+    },
+    {
+      "id": "binary-search",
+      "title": "Binäre Suche",
+      "topic": "In sortierten Listen den Suchbereich halbieren.",
+      "goals": [
+        "Du kannst die Schritte einer binären Suche verfolgen.",
+        "Du kannst erklären, warum die Liste sortiert sein muss."
+      ]
+    },
+    {
+      "id": "complexity",
+      "title": "Wie schnell ist das?",
+      "topic": "Laufzeit über Schrittzahlen: O(1), O(log n), O(n), O(n²) anschaulich.",
+      "goals": [
+        "Du kannst Codebeispiele der passenden Laufzeitklasse zuordnen.",
+        "Du kannst abschätzen, wie sich die Laufzeit bei doppelter Eingabe ändert."
+      ]
+    },
+    {
+      "id": "bubble-sort",
+      "title": "Bubble Sort",
+      "topic": "Benachbarte Elemente vertauschen, bis alles sortiert ist.",
+      "goals": [
+        "Du kannst die Liste nach einem Durchlauf Bubble Sort bestimmen.",
+        "Du kannst die Laufzeit von Bubble Sort einordnen."
+      ]
+    },
+    {
+      "id": "selection-insertion",
+      "title": "Selection und Insertion Sort",
+      "topic": "Kleinstes Element auswählen bzw. Elemente einsortieren.",
+      "goals": [
+        "Du kannst Zwischenstände beider Verfahren bestimmen.",
+        "Du kannst die beiden Verfahren unterscheiden."
+      ]
+    },
+    {
+      "id": "recursion",
+      "title": "Rekursion",
+      "topic": "Eine Funktion ruft sich selbst auf; Basisfall und Rekursionsschritt.",
+      "goals": [
+        "Du kannst Basisfall und Rekursionsschritt benennen.",
+        "Du kannst den Aufrufstapel einer rekursiven Fakultät verfolgen."
+      ]
+    },
+    {
+      "id": "recursive-thinking",
+      "title": "Rekursiv denken",
+      "topic": "Rekursive Summe, Fibonacci und die Kosten doppelter Aufrufe.",
+      "goals": [
+        "Du kannst die Ausgabe rekursiver Funktionen vorhersagen.",
+        "Du kannst erkennen, warum naives Fibonacci langsam ist."
+      ]
+    },
+    {
+      "id": "merge-sort",
+      "title": "Merge Sort",
+      "topic": "Teile und herrsche: halbieren, sortieren, zusammenführen.",
+      "goals": [
+        "Du kannst das Zusammenführen zweier sortierter Listen verfolgen.",
+        "Du kannst die Laufzeit von Merge Sort mit Bubble Sort vergleichen."
+      ]
+    },
+    {
+      "id": "review-algorithms",
+      "title": "Wiederholung: Algorithmen-Arena",
+      "topic": "Gemischte Aufgaben zu Suchen, Sortieren und Rekursion.",
+      "goals": [
+        "Du kannst den passenden Algorithmus für ein Problem wählen.",
+        "Du kannst Algorithmen-Code verfolgen und Fehler finden."
+      ]
+    }
+  ]
+}

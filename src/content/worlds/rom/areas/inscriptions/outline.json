@@ -1,0 +1,69 @@
+{
+  "worldId": "rom",
+  "areaId": "inscriptions",
+  "lessons": [
+    {
+      "id": "letters",
+      "title": "Römische Buchstaben",
+      "topic": "Großbuchstaben, V statt U, I statt J und Punkte zwischen Wörtern.",
+      "goals": [
+        "Du kannst Wörter in römischer Schreibweise lesen.",
+        "Du kannst erklären, warum IVLIVS für Iulius steht."
+      ]
+    },
+    {
+      "id": "numerals",
+      "title": "Römische Zahlen",
+      "topic": "I, V, X, L, C, D, M und die Subtraktionsregel.",
+      "goals": [
+        "Du kannst römische Zahlen lesen.",
+        "Du kannst Jahreszahlen in römische Zahlen umwandeln."
+      ]
+    },
+    {
+      "id": "abbreviations",
+      "title": "SPQR und andere Abkürzungen",
+      "topic": "SPQR, IMP, COS, AVG und Vornamen-Kürzel wie M. oder C.",
+      "goals": [
+        "Du kannst häufige Abkürzungen auflösen.",
+        "Du kannst SPQR übersetzen."
+      ]
+    },
+    {
+      "id": "tombstones",
+      "title": "Grabsteine lesen",
+      "topic": "Formeln wie D M, VIXIT ANNOS und H S E.",
+      "goals": [
+        "Du kannst die Formeln auf Grabsteinen auflösen.",
+        "Du kannst Name und Alter von einem Grabstein ablesen."
+      ]
+    },
+    {
+      "id": "milestones",
+      "title": "Meilensteine",
+      "topic": "Meilensteine nennen Kaiser und Entfernung in Meilen (M P).",
+      "goals": [
+        "Du kannst die Entfernung auf einem Meilenstein ablesen.",
+        "Du kannst erklären, wozu Meilensteine dienten."
+      ]
+    },
+    {
+      "id": "buildings",
+      "title": "Bauinschriften",
+      "topic": "Bauinschriften wie am Pantheon: wer etwas gebaut hat (FECIT).",
+      "goals": [
+        "Du kannst eine Bauinschrift übersetzen.",
+        "Du kannst Erbauer und Amt aus einer Inschrift ablesen."
+      ]
+    },
+    {
+      "id": "review-inscriptions",
+      "title": "Wiederholung: Steine erzählen",
+      "topic": "Unbekannte Inschriften mit allem Gelernten entziffern.",
+      "goals": [
+        "Du kannst eine unbekannte kurze Inschrift entziffern.",
+        "Du kannst Zahlen und Abkürzungen sicher auflösen."
+      ]
+    }
+  ]
+}

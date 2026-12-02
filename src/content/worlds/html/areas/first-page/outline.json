@@ -1,0 +1,91 @@
+{
+  "worldId": "html",
+  "areaId": "first-page",
+  "lessons": [
+    {
+      "id": "what-is-html",
+      "title": "Was ist eine Webseite?",
+      "topic": "Eine Webseite ist eine Textdatei mit HTML, die der Browser liest und als Seite anzeigt.",
+      "goals": [
+        "Du kannst erklären, dass der Browser eine HTML-Datei liest und daraus die Seite baut.",
+        "Du kannst einen Tag an den spitzen Klammern erkennen."
+      ]
+    },
+    {
+      "id": "tags",
+      "title": "Tags: Kisten mit Deckel",
+      "topic": "Ein Element besteht aus Start-Tag, Inhalt und End-Tag mit Schrägstrich.",
+      "goals": [
+        "Du kannst Start-Tag und End-Tag unterscheiden.",
+        "Du kannst einen fehlenden End-Tag ergänzen.",
+        "Du kannst sagen, welcher Text zum Inhalt eines Elements gehört."
+      ]
+    },
+    {
+      "id": "headings",
+      "title": "Überschriften",
+      "topic": "Die Tags h1 bis h6 erzeugen Überschriften in sechs Stufen.",
+      "goals": [
+        "Du kannst erklären, dass h1 die wichtigste und größte Überschrift ist.",
+        "Du kannst für Haupt- und Unterüberschriften die passende Stufe wählen."
+      ]
+    },
+    {
+      "id": "paragraphs",
+      "title": "Absätze und Zeilenumbrüche",
+      "topic": "Mit p entstehen Absätze, mit br Zeilenumbrüche; mehrere Leerzeichen und Umbrüche im Code zeigt der Browser als ein Leerzeichen.",
+      "goals": [
+        "Du kannst Text mit p in Absätze teilen.",
+        "Du kannst vorhersagen, dass Leerzeichen und Zeilenumbrüche im Code zusammengefasst werden.",
+        "Du kannst br als leeres Element ohne End-Tag einsetzen."
+      ]
+    },
+    {
+      "id": "emphasis",
+      "title": "Fett und betont",
+      "topic": "strong hebt wichtige Wörter hervor, em betont sie.",
+      "goals": [
+        "Du kannst strong und em richtig einsetzen.",
+        "Du kannst vorhersagen, wie hervorgehobener Text im Browser aussieht."
+      ]
+    },
+    {
+      "id": "lists",
+      "title": "Listen",
+      "topic": "ul erzeugt Aufzählungen mit Punkten, ol nummerierte Listen, li ist ein Listenpunkt.",
+      "goals": [
+        "Du kannst ul und ol unterscheiden.",
+        "Du kannst eine Liste aus li-Elementen zusammensetzen.",
+        "Du kannst vorhersagen, wie eine nummerierte Liste angezeigt wird."
+      ]
+    },
+    {
+      "id": "nesting",
+      "title": "Kisten in Kisten",
+      "topic": "Elemente können in anderen stecken; die innere Kiste wird zuerst geschlossen.",
+      "goals": [
+        "Du kannst richtig und falsch verschachtelten Code unterscheiden.",
+        "Du kannst End-Tags in die richtige Reihenfolge bringen."
+      ]
+    },
+    {
+      "id": "page-skeleton",
+      "title": "Das Grundgerüst",
+      "topic": "Jede Seite hat das Gerüst aus doctype, html, head mit title und body.",
+      "goals": [
+        "Du kannst die Teile des Grundgerüsts in die richtige Reihenfolge bringen.",
+        "Du kannst erklären, was in head und was in body gehört.",
+        "Du kannst sagen, wo der Text aus title erscheint."
+      ]
+    },
+    {
+      "id": "review-foundation",
+      "title": "Wiederholung: Das Fundament",
+      "topic": "Alle Bausteine des Fundaments zusammen in kleinen Seiten.",
+      "goals": [
+        "Du kannst eine kleine Seite mit Überschrift, Absatz und Liste lesen und ihre Anzeige beschreiben.",
+        "Du kannst Fehler in Tags und Verschachtelung finden."
+      ]
+    }
+  ]
+}

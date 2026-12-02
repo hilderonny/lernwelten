@@ -1,0 +1,87 @@
+{
+  "worldId": "python",
+  "areaId": "functions",
+  "lessons": [
+    {
+      "id": "def-call",
+      "title": "Funktionen definieren",
+      "topic": "def, Parameter, Argumente und Aufruf.",
+      "goals": [
+        "Du kannst Parameter und Argumente unterscheiden.",
+        "Du kannst die Ausgabe eines Funktionsaufrufs vorhersagen."
+      ]
+    },
+    {
+      "id": "return",
+      "title": "Rückgabewerte",
+      "topic": "return liefert einen Wert zurück; ohne return ist das Ergebnis None.",
+      "goals": [
+        "Du kannst return und print unterscheiden.",
+        "Du kannst erkennen, wann eine Funktion None zurückgibt."
+      ]
+    },
+    {
+      "id": "arguments",
+      "title": "Standardwerte und Schlüsselwörter",
+      "topic": "Standardwerte für Parameter und Schlüsselwortargumente.",
+      "goals": [
+        "Du kannst Aufrufe mit Standardwerten und Schlüsselwortargumenten auswerten.",
+        "Du kannst ungültige Aufrufe erkennen."
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "Gültigkeitsbereiche",
+      "topic": "Lokale und globale Variablen und das Schlüsselwort global.",
+      "goals": [
+        "Du kannst vorhersagen, welche Variable ein Name in einer Funktion meint.",
+        "Du kannst erklären, warum lokale Variablen außerhalb nicht existieren."
+      ]
+    },
+    {
+      "id": "mutability-traps",
+      "title": "Fallen mit veränderlichen Werten",
+      "topic": "Listen als Argumente und veränderliche Standardwerte.",
+      "goals": [
+        "Du kannst vorhersagen, wann eine Funktion eine übergebene Liste verändert.",
+        "Du kannst die Falle mit def f(x=[]) erklären."
+      ]
+    },
+    {
+      "id": "decomposition",
+      "title": "Probleme zerlegen",
+      "topic": "Große Aufgaben in kleine Funktionen zerlegen, mit guten Namen und Docstrings.",
+      "goals": [
+        "Du kannst ein Problem in sinnvolle Teilfunktionen zerlegen.",
+        "Du kannst gute und schlechte Funktionsnamen unterscheiden."
+      ]
+    },
+    {
+      "id": "debugging",
+      "title": "Fehler finden",
+      "topic": "Tracebacks lesen; NameError, TypeError, IndexError, ValueError.",
+      "goals": [
+        "Du kannst den Fehlertyp eines kaputten Programms vorhersagen.",
+        "Du kannst die fehlerhafte Zeile aus einem Traceback ablesen."
+      ]
+    },
+    {
+      "id": "functions-as-values",
+      "title": "Funktionen als Werte",
+      "topic": "Funktionen übergeben, sorted mit key und lambda.",
+      "goals": [
+        "Du kannst sorted mit key-Funktion auswerten.",
+        "Du kannst einfache lambda-Ausdrücke lesen."
+      ]
+    },
+    {
+      "id": "review-functions",
+      "title": "Wiederholung: Bausteine",
+      "topic": "Programme aus mehreren Funktionen verfolgen.",
+      "goals": [
+        "Du kannst Aufrufketten mehrerer Funktionen verfolgen.",
+        "Du kannst Fehler in Funktionen finden und beheben."
+      ]
+    }
+  ]
+}

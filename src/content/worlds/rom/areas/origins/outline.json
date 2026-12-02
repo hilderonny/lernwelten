@@ -1,0 +1,69 @@
+{
+  "worldId": "rom",
+  "areaId": "origins",
+  "lessons": [
+    {
+      "id": "seven-hills",
+      "title": "Sieben Hügel am Tiber",
+      "topic": "Die Lage Roms: Hügel, Fluss, Furt und Handelswege.",
+      "goals": [
+        "Du kannst erklären, warum die Lage am Tiber günstig war.",
+        "Du kannst Rom auf einer Karte Italiens einordnen."
+      ]
+    },
+    {
+      "id": "romulus-legend",
+      "title": "Romulus und Remus",
+      "topic": "Die Gründungssage mit der Wölfin und dem Datum 753 v. Chr.",
+      "goals": [
+        "Du kannst die Gründungssage nacherzählen.",
+        "Du kannst erklären, dass 753 v. Chr. ein Datum aus der Sage ist."
+      ]
+    },
+    {
+      "id": "archaeology",
+      "title": "Was die Funde sagen",
+      "topic": "Archäologen fanden Hüttenreste auf dem Palatin aus dem 8. Jahrhundert v. Chr.",
+      "goals": [
+        "Du kannst Sage und archäologischen Befund unterscheiden.",
+        "Du kannst erklären, wie Archäologen arbeiten."
+      ]
+    },
+    {
+      "id": "aeneas",
+      "title": "Aeneas aus Troja",
+      "topic": "Die Sage vom Trojaner Aeneas als Vorfahr der Römer.",
+      "goals": [
+        "Du kannst die Aeneas-Sage mit der Romulus-Sage verbinden.",
+        "Du kannst erklären, warum Römer eine berühmte Herkunft wollten."
+      ]
+    },
+    {
+      "id": "etruscans",
+      "title": "Die Etrusker",
+      "topic": "Die Nachbarn im Norden und was die Römer von ihnen übernahmen.",
+      "goals": [
+        "Du kannst etruskische Einflüsse auf Rom nennen.",
+        "Du kannst die Etrusker auf der Karte verorten."
+      ]
+    },
+    {
+      "id": "kings",
+      "title": "Die Königszeit",
+      "topic": "Die überlieferten sieben Könige und die Vertreibung des Tarquinius Superbus 509 v. Chr.",
+      "goals": [
+        "Du kannst die Königszeit zeitlich einordnen.",
+        "Du kannst erklären, warum die Römer keinen König mehr wollten."
+      ]
+    },
+    {
+      "id": "review-origins",
+      "title": "Wiederholung: Wölfin und Könige",
+      "topic": "Gemischte Aufgaben zu Gründung und Königszeit.",
+      "goals": [
+        "Du kannst Ereignisse der Frühzeit ordnen.",
+        "Du kannst Sage und Fakten sicher unterscheiden."
+      ]
+    }
+  ]
+}

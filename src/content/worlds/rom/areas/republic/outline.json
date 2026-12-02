@@ -1,0 +1,78 @@
+{
+  "worldId": "rom",
+  "areaId": "republic",
+  "lessons": [
+    {
+      "id": "res-publica",
+      "title": "Eine Sache des Volkes",
+      "topic": "Nach 509 v. Chr. regierten gewählte Beamte statt Könige.",
+      "goals": [
+        "Du kannst den Begriff res publica erklären.",
+        "Du kannst Königszeit und Republik vergleichen."
+      ]
+    },
+    {
+      "id": "magistrates",
+      "title": "Konsuln und Ämter",
+      "topic": "Zwei Konsuln, Ämterlaufbahn, Jahres- und Doppelbesetzung.",
+      "goals": [
+        "Du kannst Annuität und Kollegialität erklären.",
+        "Du kannst Ämter der Ämterlaufbahn ordnen."
+      ]
+    },
+    {
+      "id": "senate",
+      "title": "Der Senat",
+      "topic": "Zusammensetzung und Macht des Senats.",
+      "goals": [
+        "Du kannst erklären, wer im Senat saß.",
+        "Du kannst die Rolle des Senats beschreiben."
+      ]
+    },
+    {
+      "id": "orders",
+      "title": "Patrizier und Plebejer",
+      "topic": "Ständekämpfe, Volkstribune und das Zwölftafelgesetz.",
+      "goals": [
+        "Du kannst Patrizier und Plebejer unterscheiden.",
+        "Du kannst Ergebnisse der Ständekämpfe nennen."
+      ]
+    },
+    {
+      "id": "italy",
+      "title": "Rom erobert Italien",
+      "topic": "Kriege, Bundesgenossen und Straßen wie die Via Appia.",
+      "goals": [
+        "Du kannst erklären, wie Rom Italien beherrschte.",
+        "Du kannst die Bedeutung der Straßen beschreiben."
+      ]
+    },
+    {
+      "id": "army",
+      "title": "Die Legion",
+      "topic": "Aufbau, Ausrüstung und Lager der Legion.",
+      "goals": [
+        "Du kannst den Aufbau einer Legion beschreiben.",
+        "Du kannst erklären, warum das römische Heer so erfolgreich war."
+      ]
+    },
+    {
+      "id": "punic-wars",
+      "title": "Rom gegen Karthago",
+      "topic": "Die drei Punischen Kriege, Hannibal und die Zerstörung Karthagos 146 v. Chr.",
+      "goals": [
+        "Du kannst die Punischen Kriege zeitlich ordnen.",
+        "Du kannst Hannibals Zug über die Alpen einordnen."
+      ]
+    },
+    {
+      "id": "review-republic",
+      "title": "Wiederholung: Senat und Volk",
+      "topic": "Gemischte Aufgaben zur Republik.",
+      "goals": [
+        "Du kannst die Verfassung der Republik beschreiben.",
+        "Du kannst Ereignisse der Republik ordnen."
+      ]
+    }
+  ]
+}

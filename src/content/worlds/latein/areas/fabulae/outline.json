@@ -1,0 +1,78 @@
+{
+  "worldId": "latein",
+  "areaId": "fabulae",
+  "lessons": [
+    {
+      "id": "perfect-v",
+      "title": "Was geschah? Perfekt mit -v-",
+      "topic": "Das Perfekt der a-Konjugation: vocavit, laboraverunt.",
+      "goals": [
+        "Du kannst Perfektformen mit -v- erkennen.",
+        "Du kannst Präsens und Perfekt unterscheiden und übersetzen."
+      ]
+    },
+    {
+      "id": "perfect-endings",
+      "title": "Die Perfekt-Endungen",
+      "topic": "Alle Personen: -i, -isti, -it, -imus, -istis, -erunt.",
+      "goals": [
+        "Du kannst die Person im Perfekt bestimmen.",
+        "Du kannst Perfektformen übersetzen."
+      ]
+    },
+    {
+      "id": "perfect-other",
+      "title": "Andere Perfektformen",
+      "topic": "Perfekt mit -u- (monuit), Dehnung (venit), Verdopplung (dedit) und fuit.",
+      "goals": [
+        "Du kannst unregelmäßige Perfektformen ihrem Infinitiv zuordnen.",
+        "Du kannst Sätze im Perfekt übersetzen."
+      ]
+    },
+    {
+      "id": "imperfect",
+      "title": "Es war einmal: Imperfekt",
+      "topic": "Imperfekt mit -ba- für Hintergrund und Wiederholung.",
+      "goals": [
+        "Du kannst Imperfektformen erkennen.",
+        "Du kannst Imperfekt und Perfekt im Text unterscheiden."
+      ]
+    },
+    {
+      "id": "gods",
+      "title": "Die Götter",
+      "topic": "Die wichtigsten römischen Götter und ihre Zuständigkeiten.",
+      "goals": [
+        "Du kannst Götter ihren Bereichen zuordnen.",
+        "Du kannst kurze Sätze über Götter übersetzen."
+      ]
+    },
+    {
+      "id": "hercules",
+      "title": "Herkules",
+      "topic": "Ein Text über Herkules und seine Aufgaben.",
+      "goals": [
+        "Du kannst einen Erzähltext mit Perfekt und Imperfekt übersetzen.",
+        "Du kannst Vokabeln aus dem Text anwenden."
+      ]
+    },
+    {
+      "id": "polyphemus",
+      "title": "Odysseus und der Kyklop",
+      "topic": "Ein Text über Ulixes und Polyphemus.",
+      "goals": [
+        "Du kannst einen längeren Text Satz für Satz verstehen.",
+        "Du kannst Formen im Text bestimmen."
+      ]
+    },
+    {
+      "id": "review-fabulae",
+      "title": "Sagenhafte Wiederholung",
+      "topic": "Gemischte Aufgaben zu Zeiten und Sagen.",
+      "goals": [
+        "Du kannst Tempora sicher bestimmen.",
+        "Du kannst einen unbekannten kurzen Sagentext übersetzen."
+      ]
+    }
+  ]
+}

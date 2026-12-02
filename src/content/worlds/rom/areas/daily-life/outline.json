@@ -1,0 +1,97 @@
+{
+  "worldId": "rom",
+  "areaId": "daily-life",
+  "lessons": [
+    {
+      "id": "housing",
+      "title": "Domus und Insula",
+      "topic": "Wohnen im Stadthaus der Reichen und im Mietshaus der Armen.",
+      "goals": [
+        "Du kannst Domus und Insula vergleichen.",
+        "Du kannst Räume einer Domus benennen."
+      ]
+    },
+    {
+      "id": "family",
+      "title": "Die römische Familie",
+      "topic": "Der pater familias, Rolle der Frauen und Kinder.",
+      "goals": [
+        "Du kannst die Macht des pater familias beschreiben.",
+        "Du kannst die Rolle von Frauen in Rom einordnen."
+      ]
+    },
+    {
+      "id": "school",
+      "title": "Kindheit und Schule",
+      "topic": "Spielzeug, Schulen, Wachstafeln und Griffel.",
+      "goals": [
+        "Du kannst den Schulalltag römischer Kinder beschreiben.",
+        "Du kannst erklären, wer zur Schule gehen konnte."
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Essen und Trinken",
+      "topic": "Getreidebrei, Brot, Garum und das Gastmahl im Liegen.",
+      "goals": [
+        "Du kannst typische Speisen nennen.",
+        "Du kannst Essen von Armen und Reichen vergleichen."
+      ]
+    },
+    {
+      "id": "clothing",
+      "title": "Tunika und Toga",
+      "topic": "Tunika, Toga und Stola und was Kleidung über den Stand verriet.",
+      "goals": [
+        "Du kannst Kleidungsstücke zuordnen.",
+        "Du kannst erklären, wer eine Toga tragen durfte."
+      ]
+    },
+    {
+      "id": "baths",
+      "title": "In den Thermen",
+      "topic": "Aufbau und Bedeutung der Thermen.",
+      "goals": [
+        "Du kannst Caldarium, Tepidarium und Frigidarium unterscheiden.",
+        "Du kannst erklären, warum Thermen Treffpunkte waren."
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Circus und Arena",
+      "topic": "Wagenrennen im Circus Maximus und Gladiatorenkämpfe im Kolosseum.",
+      "goals": [
+        "Du kannst Circus und Amphitheater unterscheiden.",
+        "Du kannst erklären, warum Herrscher Spiele bezahlten."
+      ]
+    },
+    {
+      "id": "slavery",
+      "title": "Sklaverei",
+      "topic": "Wie Menschen versklavt wurden, wie sie lebten und wie Freilassung möglich war.",
+      "goals": [
+        "Du kannst Wege in die Sklaverei nennen.",
+        "Du kannst die Lebensbedingungen Versklavter sachlich beschreiben.",
+        "Du kannst erklären, was ein Freigelassener war."
+      ]
+    },
+    {
+      "id": "religion",
+      "title": "Götter und Feste",
+      "topic": "Hausgötter, Tempel, Opfer und Feste.",
+      "goals": [
+        "Du kannst Laren und Penaten erklären.",
+        "Du kannst römische Götter ihren Bereichen zuordnen."
+      ]
+    },
+    {
+      "id": "review-daily",
+      "title": "Wiederholung: Alltag in Rom",
+      "topic": "Gemischte Aufgaben zum römischen Alltag.",
+      "goals": [
+        "Du kannst den Alltag verschiedener Menschen in Rom vergleichen.",
+        "Du kannst Begriffe des Alltags sicher zuordnen."
+      ]
+    }
+  ]
+}

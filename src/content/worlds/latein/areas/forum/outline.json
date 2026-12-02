@@ -1,0 +1,78 @@
+{
+  "worldId": "latein",
+  "areaId": "forum",
+  "lessons": [
+    {
+      "id": "accusative-a",
+      "title": "Wen oder was? -am",
+      "topic": "Akkusativ Singular der a-Deklination als Objekt.",
+      "goals": [
+        "Du kannst Nominativ und Akkusativ auf -a/-am unterscheiden.",
+        "Du kannst Sätze mit Objekt übersetzen."
+      ]
+    },
+    {
+      "id": "accusative-o",
+      "title": "Akkusativ auf -um, -as und -os",
+      "topic": "Akkusativ Singular -um sowie Plural -as und -os.",
+      "goals": [
+        "Du kannst Akkusativformen bilden.",
+        "Du kannst Subjekt und Objekt in Sätzen bestimmen."
+      ]
+    },
+    {
+      "id": "neuter",
+      "title": "Sächliche Wörter auf -um",
+      "topic": "Neutra wie forum, templum: Nominativ gleich Akkusativ, Plural auf -a.",
+      "goals": [
+        "Du kannst Neutra erkennen und übersetzen.",
+        "Du kannst die Plural-Endung -a der Neutra von der a-Deklination unterscheiden."
+      ]
+    },
+    {
+      "id": "persons-a",
+      "title": "Ich, du, wir: Personalendungen",
+      "topic": "Alle Personen der a-Konjugation: -o, -s, -t, -mus, -tis, -nt.",
+      "goals": [
+        "Du kannst die Person an der Endung erkennen.",
+        "Du kannst Verbformen wie vocamus übersetzen."
+      ]
+    },
+    {
+      "id": "e-conjugation",
+      "title": "Die e-Konjugation",
+      "topic": "Verben wie videre, tacere im Präsens.",
+      "goals": [
+        "Du kannst Formen der e-Konjugation übersetzen.",
+        "Du kannst a- und e-Konjugation unterscheiden."
+      ]
+    },
+    {
+      "id": "esse-full",
+      "title": "sum, es, est …",
+      "topic": "Alle Präsensformen von esse.",
+      "goals": [
+        "Du kannst alle Formen von esse übersetzen.",
+        "Du kannst die passende Form von esse einsetzen."
+      ]
+    },
+    {
+      "id": "questions-commands",
+      "title": "Fragen und Befehle",
+      "topic": "Fragewörter (quis, quid, cur, ubi), die Fragepartikel -ne und der Imperativ.",
+      "goals": [
+        "Du kannst lateinische Fragen übersetzen.",
+        "Du kannst Befehle im Singular und Plural erkennen."
+      ]
+    },
+    {
+      "id": "review-forum",
+      "title": "Einkauf auf dem Forum",
+      "topic": "Texte über einen Einkauf auf dem Forum.",
+      "goals": [
+        "Du kannst einen Text mit Subjekt, Objekt und allen Personen übersetzen.",
+        "Du kannst Formen sicher bestimmen."
+      ]
+    }
+  ]
+}

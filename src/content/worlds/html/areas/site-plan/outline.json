@@ -1,0 +1,77 @@
+{
+  "worldId": "html",
+  "areaId": "site-plan",
+  "lessons": [
+    {
+      "id": "semantic",
+      "title": "Räume mit Namen",
+      "topic": "header, main und footer teilen eine Seite in Räume mit klarer Aufgabe.",
+      "goals": [
+        "Du kannst header, main und footer ihrer Aufgabe zuordnen.",
+        "Du kannst erklären, warum benannte Räume besser sind als namenlose Kisten."
+      ]
+    },
+    {
+      "id": "nav",
+      "title": "Der Flur: Navigation",
+      "topic": "nav enthält die Hauptlinks einer Website, meist als Liste.",
+      "goals": [
+        "Du kannst eine Navigation aus nav, ul, li und a zusammensetzen."
+      ]
+    },
+    {
+      "id": "sections",
+      "title": "Zimmer: Abschnitte",
+      "topic": "section gliedert Themen, article enthält eigenständige Beiträge.",
+      "goals": [
+        "Du kannst section und article passend einsetzen.",
+        "Du kannst die Überschriften-Stufen in Abschnitten richtig wählen."
+      ]
+    },
+    {
+      "id": "forms",
+      "title": "Der Briefkasten: Formulare",
+      "topic": "form, input, label und button sammeln Eingaben von Besuchern.",
+      "goals": [
+        "Du kannst ein einfaches Formular lesen.",
+        "Du kannst erklären, warum jedes Feld ein label braucht."
+      ]
+    },
+    {
+      "id": "input-types",
+      "title": "Verschiedene Eingabefelder",
+      "topic": "type bestimmt das Feld: text, email, number, checkbox, radio.",
+      "goals": [
+        "Du kannst den passenden Feldtyp wählen.",
+        "Du kannst radio und checkbox unterscheiden."
+      ]
+    },
+    {
+      "id": "more-fields",
+      "title": "Mehr Felder",
+      "topic": "textarea für lange Texte, select mit option für Auswahllisten.",
+      "goals": [
+        "Du kannst textarea und select einsetzen.",
+        "Du kannst eine Auswahlliste vervollständigen."
+      ]
+    },
+    {
+      "id": "accessibility",
+      "title": "Für alle bauen",
+      "topic": "Barrierefreiheit: Alt-Texte, Labels, sinnvolle Überschriften-Reihenfolge und guter Kontrast.",
+      "goals": [
+        "Du kannst Barrieren in einer Seite erkennen.",
+        "Du kannst einfache Verbesserungen für Barrierefreiheit nennen."
+      ]
+    },
+    {
+      "id": "review-plan",
+      "title": "Dein Bauplan",
+      "topic": "Eine komplette Website-Seite mit allen Räumen lesen.",
+      "goals": [
+        "Du kannst den Aufbau einer ganzen Seite beschreiben.",
+        "Du kannst Fehler im Bauplan einer Seite finden."
+      ]
+    }
+  ]
+}

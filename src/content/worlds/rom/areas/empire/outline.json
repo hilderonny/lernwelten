@@ -1,0 +1,78 @@
+{
+  "worldId": "rom",
+  "areaId": "empire",
+  "lessons": [
+    {
+      "id": "crisis",
+      "title": "Die Republik in der Krise",
+      "topic": "Reformversuche der Gracchen, Heeresreform des Marius und Bürgerkriege.",
+      "goals": [
+        "Du kannst Ursachen der Krise nennen.",
+        "Du kannst erklären, warum Soldaten ihren Feldherren folgten."
+      ]
+    },
+    {
+      "id": "caesar",
+      "title": "Gaius Iulius Caesar",
+      "topic": "Eroberung Galliens, Rubikon 49 v. Chr., Diktatur und Ermordung 44 v. Chr.",
+      "goals": [
+        "Du kannst Caesars Aufstieg zeitlich ordnen.",
+        "Du kannst erklären, warum Caesar ermordet wurde."
+      ]
+    },
+    {
+      "id": "augustus",
+      "title": "Augustus",
+      "topic": "Sieg 31 v. Chr., Prinzipat ab 27 v. Chr.: Kaiser, der nicht König heißen wollte.",
+      "goals": [
+        "Du kannst das Prinzipat erklären.",
+        "Du kannst die Herrschaft des Augustus einordnen."
+      ]
+    },
+    {
+      "id": "pax-romana",
+      "title": "Pax Romana",
+      "topic": "Frieden, Handel, Straßen und Provinzen in der frühen Kaiserzeit.",
+      "goals": [
+        "Du kannst Merkmale der Pax Romana nennen.",
+        "Du kannst erklären, wie Provinzen verwaltet wurden."
+      ]
+    },
+    {
+      "id": "emperors",
+      "title": "Kaiser und ihr Ruf",
+      "topic": "Nero, Vespasian, Trajan und Hadrian; größte Ausdehnung um 117 n. Chr.",
+      "goals": [
+        "Du kannst Kaiser ihren Taten zuordnen.",
+        "Du kannst erklären, warum Quellen über Kaiser parteiisch sein können."
+      ]
+    },
+    {
+      "id": "germania",
+      "title": "Rom und Germanien",
+      "topic": "Die Varusschlacht 9 n. Chr. und der Limes.",
+      "goals": [
+        "Du kannst die Varusschlacht einordnen.",
+        "Du kannst die Aufgabe des Limes erklären."
+      ]
+    },
+    {
+      "id": "romanization",
+      "title": "Römer an Rhein und Donau",
+      "topic": "Römische Städte in Deutschland wie Köln, Trier, Mainz und Augsburg.",
+      "goals": [
+        "Du kannst römische Gründungen in Deutschland nennen.",
+        "Du kannst erklären, was Romanisierung bedeutet."
+      ]
+    },
+    {
+      "id": "review-empire",
+      "title": "Wiederholung: Caesar und die Kaiser",
+      "topic": "Gemischte Aufgaben zur frühen Kaiserzeit.",
+      "goals": [
+        "Du kannst Ereignisse von Caesar bis Hadrian ordnen.",
+        "Du kannst Republik und Prinzipat vergleichen."
+      ]
+    }
+  ]
+}
