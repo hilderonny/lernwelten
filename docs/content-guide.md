@@ -18,7 +18,7 @@ Write for the **lower end** of the world's age range. What the learner can be ex
 | 8–10 | Concrete; abstract terms need something tangible. | One idea per card, sentences ≤ 12 words. Every new concept gets an everyday **analogy** (box, note, light switch). Avoid symbols and jargon beyond what is taught. |
 | 11–13 | Starts handling abstractions when anchored in something familiar. | Introduce every abstract concept (type, condition, case, tense) with an analogy, then the exact term. Name where a word comes from as a memory aid. Hide technical noise (e.g. explain `<class 'int'>` as „nur das Wort zählt“). |
 | 14+ | Abstract reasoning, rules and exceptions. | Analogies optional; may state rules directly and compare cases. |
-- **Analogies:** taken from the learner's everyday life (school, sport, kitchen, games), not from adult work life. One analogy per concept and **reuse it** across lessons of the world (e.g. variable = Kiste, `str` = Zettel); never switch images for the same thing. Say where the analogy stops if that matters for the exercises.
+- **Analogies:** list them per world under „Subject rules“. Taken from the learner's everyday life (school, sport, kitchen, games), not from adult work life. One analogy per concept and **reuse it** across lessons of the world (e.g. variable = Kiste, `str` = Zettel); never switch images for the same thing. Say where the analogy stops if that matters for the exercises.
 - **Cognitive load:** at most one new term per card; new symbols or syntax always next to an example. Exercises on a new idea start with recognising (`choice`, `truefalse`) before recall (`input`, `gap`).
 - **Prior knowledge:** assume only what earlier lessons taught and what the school curriculum gives by that age (e.g. no negative numbers, percentages or English grammar terms at 10).
 - **Abstract output or notation** (error messages, technical formats, grammar tables) is shown once and explained in plain words; exercises ask for the essential part only.
@@ -87,6 +87,18 @@ The curriculum of a world lives in `outline.json` (schema `Outline`) and is appr
 - Start with `print`, variables and data types (`int`, `float`, `str`, `bool`); then operators, input/strings, conditions, loops, lists, functions.
 - Use `code` + `format: "code"` for all code and outputs. Use German example values (names, words) but English Python keywords and built-ins.
 - Typical tasks: predict output (`choice`/`input`), find the bug, complete code (`gap`), order lines (`order`), match code to output (`match`).
+- Run every snippet without `input` in a real Python 3 interpreter and compare with the stated output.
+- **Analogies in use** (world `python`; reuse them, add new ones here):
+  | Concept | Analogy |
+  |---|---|
+  | Program | recipe (Rezept), executed top to bottom |
+  | Variable | box with a name tag (Kiste mit Namensschild); a new value replaces the old one; `b = a` puts a copy in `b` |
+  | `int` / `float` / `str` / `bool` | counting apples / weighing flour / a note with text (Zettel) / a light switch |
+  | `//` and `%` | sharing 7 biscuits between 2 children: 3 each, 1 left over |
+  | `input` / `int()` | the answer arrives as a note; you can't calculate with a note |
+  | Comparison | yes/no question, answered with the light switch |
+  | `and` / `or` / `not` | pool only with sun *and* holidays / ice cream if strawberry *or* chocolate / flip the switch |
+  | `if` / `else` / `elif` | bouncer (Türsteher) / second door / several doors, the first that opens |
 
 ### Latin
 - School Latin, first year of learning (vocabulary and grammar as in common German textbooks for year 1). No macrons (write `amare`, not `amāre`).

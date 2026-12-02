@@ -16,10 +16,10 @@ npm run validate   # schema + cross-reference check of all content
 npm run generate -- --world <id> --id <lessonId> --topic "<topic>" [--age 10-12] [--exercises 8] [--add-to <unitId>]
 ```
 Content review: `npm run dev` → `#/review?world=<id>` (dev server only). Deployment: push to `main` → GitHub Pages (`.github/workflows/deploy.yml`).
-Content authoring: skills `/welt-gliedern <id>` (outline) and `/lektionen-erstellen <id>` (lessons) in `.claude/skills/`; owner guide `docs/inhalte-erstellen.md`, developer guide `docs/content-workflow.md`. `generate` (Anthropic API, needs `ANTHROPIC_API_KEY`) is optional. All content is reviewed by the owner before publishing.
+Content authoring: skills `/welt-gliedern <id>` (outline) and `/lektionen-erstellen <id>` (lessons) in `.claude/skills/`; guide `docs/inhalte-erstellen.md`. `generate` (Anthropic API, needs `ANTHROPIC_API_KEY`) is optional. All content is reviewed by the owner before publishing.
 
 ## Conventions
-- **Language:** UI German with informal **„du“**. Code, identifiers, comments, commits and `docs/` in English. Plans in `plans/` and skills in English (they are instructions for sessions); owner-facing guides (`docs/inhalte-erstellen.md`) in German.
+- **Language:** UI German with informal **„du“**. Code, identifiers, comments, commits and `docs/` in English. Plans in `plans/` and skills in English (they are instructions for sessions); guides written for humans (`docs/inhalte-erstellen.md`) in German.
 - **Schemas are the single source of truth** for content shape: `src/content/schema.js` (Zod), used by the app, the generator (structured output) and the validator. New field → schema first, then `docs/architecture.md`.
 - **Game rules only in `src/lib/progression.js`** (pure, deterministic, tested; "today" is injectable). Components never compute XP, levels, hearts or streaks themselves.
 - **Answer checking only in `src/lib/grade.js`.** New exercise type → schema + `ExerciseView.vue` + `grade.js` (`grade` and `solutionText`) + `docs/content-guide.md` + test sample in `test/grade.test.js`. `test/content.test.js` fails if a place is missing.

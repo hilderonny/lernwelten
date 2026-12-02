@@ -13,7 +13,9 @@ Diese Anleitung richtet sich an dich als Owner (deshalb auf Deutsch). Alle Inhal
 4. Zusammenführen            → Branch nach main, GitHub Pages veröffentlicht
 ```
 
-Jeder Schritt in einer **eigenen, neuen Sitzung**. So bleibt jede Sitzung klein und konzentriert; alles Nötige steht in `CLAUDE.md`, im Content-Guide und in den Skills.
+**Warum zwei Skills?** `/welt-gliedern` legt fest, *was* gelernt wird (`world.json`: Name, Farben, Alter, Abschnitte; `outline.json`: Lektionen mit Thema und Lernzielen). `/lektionen-erstellen` schreibt danach die Inhalte (`lessons/<id>.json`: Lernkarten und Aufgaben) und trägt sie in `world.json` ein – erst dann erscheinen sie in der App. Die Gliederung ist schnell geändert, Lektionen nicht; deshalb gibst du zuerst die Gliederung frei.
+
+Eine **neue Sitzung pro Schritt** ist empfohlen, aber nicht nötig: Sie hält den Kontext klein und spart Tokens. Ist die Sitzung noch kurz, kannst du einfach weitermachen.
 
 ## 1. Neue Welt gliedern
 
@@ -70,6 +72,19 @@ Rückmeldungen gibst du in derselben Sitzung (oder einer neuen) ganz normal: „
 
 Wenn alles passt, den Arbeitsbranch nach `main` zusammenführen (Pull Request). GitHub Actions (`.github/workflows/deploy.yml`) testet, prüft die Inhalte, baut und veröffentlicht auf GitHub Pages. Schlägt ein Schritt fehl, wird nichts veröffentlicht.
 
+## Bestehende Welten erweitern
+
+Gleicher Ablauf wie bei einer neuen Welt – du sagst nur dazu, was neu kommen soll:
+
+| Ziel | Vorgehen |
+|---|---|
+| Neuer Abschnitt | `/welt-gliedern python – neuer Abschnitt Schleifen, 4 Lektionen` → freigeben → `/lektionen-erstellen python u3` |
+| Lektion einfügen | `/welt-gliedern python – in u2 nach comparisons eine Lektion zu Strings vergleichen` → freigeben → `/lektionen-erstellen python <neue-id>` |
+| Lektion überarbeiten | `/lektionen-erstellen python if-else – bitte neu schreiben, …` (ID bleibt gleich) |
+| Folgewelt | `/welt-gliedern python-2` – sie wird erst nach `python` freigeschaltet (`unlock.afterWorld`) |
+
+Ohne weitere Angabe schreibt `/lektionen-erstellen <welt>` nur Lektionen, die noch keine Datei haben – nach einer Erweiterung also genau die neuen. Bestehende Lektionen behalten ID und Position.
+
 ## Weitere Aufträge (ohne eigenen Skill)
 
 Diese kannst du einer Sitzung einfach in Worten geben:
@@ -80,8 +95,8 @@ Diese kannst du einer Sitzung einfach in Worten geben:
 
 ## Gut zu wissen
 
-- **IDs bleiben stabil.** Spielstände merken sich Lektionen über ihre ID. Umbenennen oder Löschen fertiger Lektionen nur, wenn du es ausdrücklich willst.
+- **IDs bleiben stabil.** Der Name beim Skill (`python`) ist die **Welt-ID**: Ordnername und Schlüssel im Spielstand, kurz, klein, englisch, mit Bindestrichen. Lektions-IDs (`if-else`) sind Dateinamen, Abschnitte heißen `u1`, `u2`, … Spielstände merken sich Welt und Lektionen über ihre ID, deshalb fertige Lektionen nur umbenennen oder löschen, wenn du es ausdrücklich willst. Den angezeigten Namen (`title`) kannst du jederzeit ändern.
 - **Altersangaben** sind nur Empfehlungen; jeder darf alles spielen.
-- **Altersgerecht:** Die Sitzungen schreiben für das untere Ende der Altersspanne. Unter 14 bekommt jeder abstrakte Begriff eine Alltags-Analogie (z. B. Variable = Kiste), die in der ganzen Welt gleich bleibt. Regeln: `docs/content-guide.md` → „Age-appropriate teaching“.
+- **Altersgerecht:** Die Sitzungen schreiben für das untere Ende der Altersspanne. Unter 14 bekommt jeder abstrakte Begriff eine Alltags-Analogie (z. B. Variable = Kiste), die in der ganzen Welt gleich bleibt. Regeln: `docs/content-guide.md` → „Age-appropriate teaching“; die Analogien jeder Welt stehen dort unter „Subject rules“.
 - **Qualität:** Die KI prüft ihre Antworten selbst, trotzdem gilt: Lektionen vor dem Veröffentlichen ansehen, besonders Fakten (Geschichte) und Grammatik (Latein).
 - **Optional mit API-Key:** `npm run generate` erzeugt einzelne Lektionen über die Anthropic-API (kostet nach Verbrauch). Für den normalen Ablauf nicht nötig.
