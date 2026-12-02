@@ -1,6 +1,7 @@
 // Content schemas shared by the app (runtime validation) and the
 // build scripts (AI generation + validation).
 import { z } from 'zod'
+import { PRIMARY_KEYS, ACCENT_KEYS } from '../pixel/palette.js'
 
 const base = {
   id: z.string().describe('Unique id within the lesson, e.g. "e1"'),
@@ -98,11 +99,14 @@ export const Lesson = z.object({
   steps: z.array(Step).min(5).describe('Learn cards and exercises in play order; starts with a learn card'),
 })
 
+// Map tilesets (src/pixel/biomes/<id>.js). New biome → tileset first, then add it here.
+export const BIOMES = ['jungle', 'roman', 'desert', 'tech']
+
 const Theme = z.object({
-  primary: z.string(),
-  accent: z.string(),
-  background: z.string(),
-  icon: z.string().describe('Emoji or inline SVG markup'),
+  primary: z.enum(PRIMARY_KEYS).describe('Palette key; buttons with white text'),
+  accent: z.enum(ACCENT_KEYS).describe('Palette key; bars and highlights with dark text'),
+  biome: z.enum(BIOMES).describe('Map tileset; also sets the page background'),
+  icon: z.string().describe('Emoji'),
 })
 
 // A world is a subject area (e.g. Python, Geschichte). Worlds are always open.

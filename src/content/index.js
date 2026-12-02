@@ -5,6 +5,8 @@ import { World, Area, Lesson } from './schema.js'
 const worldFiles = import.meta.glob('./worlds/*/world.json', { eager: true, import: 'default' })
 const areaFiles = import.meta.glob('./worlds/*/areas/*/area.json', { eager: true, import: 'default' })
 const lessonFiles = import.meta.glob('./worlds/*/areas/*/lessons/*.json', { import: 'default' })
+// Only the titles are bundled eagerly (for the map); the lessons stay lazy.
+const lessonTitles = import.meta.glob('./worlds/*/areas/*/lessons/*.json', { eager: true, import: 'title', query: '?title' })
 
 export const worlds = Object.values(worldFiles).map((w) => World.parse(w))
 
@@ -44,6 +46,10 @@ export function hasLesson(worldId, areaId, lessonId) {
 export function lessonFileIds(worldId, areaId) {
   const prefix = `./worlds/${worldId}/areas/${areaId}/lessons/`
   return Object.keys(lessonFiles).filter((p) => p.startsWith(prefix)).map((p) => p.slice(prefix.length, -5))
+}
+
+export function lessonTitle(worldId, areaId, lessonId) {
+  return lessonTitles[lessonPath(worldId, areaId, lessonId)] ?? lessonId
 }
 
 export async function loadLesson(worldId, areaId, lessonId) {

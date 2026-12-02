@@ -1,8 +1,11 @@
-<!-- A world lists its areas (learning paths). Areas may be locked by level or prerequisites. -->
+<!-- A world lists its areas (learning paths) as pixel cards. Areas may be locked by level or prerequisites. -->
 <script setup>
 import { computed } from 'vue'
 import { getWorld, areasOf, areaTheme, areaLabel } from '../content/index.js'
+import { themeStyle } from '../pixel/theme.js'
 import { useGameStore } from '../stores/game.js'
+import PixelSprite from '../components/pixel/PixelSprite.vue'
+import MapPreview from '../components/pixel/MapPreview.vue'
 
 const props = defineProps({ worldId: String })
 const game = useGameStore()
@@ -17,26 +20,27 @@ function lockReason(area) {
 </script>
 
 <template>
-  <main v-if="world" class="page world" :style="{ background: world.theme.background, '--primary': world.theme.primary, '--accent': world.theme.accent }">
-    <RouterLink to="/" class="back">← Welten</RouterLink>
-    <h1><span v-html="world.theme.icon" /> {{ world.title }}</h1>
+  <main v-if="world" class="page themed" :style="themeStyle(world.theme)">
+    <RouterLink to="/" class="back"><PixelSprite sprite="arrow-left" /> Welten</RouterLink>
+    <h1>{{ world.theme.icon }} {{ world.title }}</h1>
     <p>{{ world.description }}</p>
     <p v-if="!areasOf(world).length" class="note">Hier entstehen gerade die ersten Gebiete.</p>
     <div class="world-grid">
       <component
         :is="game.isAreaUnlocked(a) ? 'RouterLink' : 'div'"
         v-for="a in areasOf(world)" :key="a.id" :to="`/world/${world.id}/${a.id}`"
-        class="world-card" :class="{ locked: !game.isAreaUnlocked(a) }"
-        :style="{ background: areaTheme(world, a).background, '--primary': areaTheme(world, a).primary }"
+        class="world-card" :class="{ locked: !game.isAreaUnlocked(a) }" :style="themeStyle(areaTheme(world, a))"
       >
-        <span class="world-icon" v-html="areaTheme(world, a).icon" />
-        <h2>{{ a.title }}</h2>
-        <p>{{ a.description }}</p>
-        <div class="tags">
-          <span class="tag" :class="{ warn: game.fitsAge(a.audience) === false }">{{ a.audience.minAge }}–{{ a.audience.maxAge }} J.</span>
-          <span class="tag">{{ game.doneCount(world.id, a) }}/{{ a.lessons.length }} Lektionen</span>
+        <MapPreview :world-id="world.id" :area="a" :biome="areaTheme(world, a).biome" />
+        <div class="world-card-body">
+          <h2>{{ areaTheme(world, a).icon }} {{ a.title }}</h2>
+          <p>{{ a.description }}</p>
+          <div class="tags">
+            <span class="tag" :class="{ warn: game.fitsAge(a.audience) === false }"><template v-if="game.fitsAge(a.audience) === false">Empfohlen: </template>{{ a.audience.minAge }}–{{ a.audience.maxAge }} J.</span>
+            <span class="tag">{{ game.doneCount(world.id, a) }}/{{ a.lessons.length }} Lektionen</span>
+          </div>
+          <p v-if="!game.isAreaUnlocked(a)" class="lock"><PixelSprite sprite="lock" /> Gesperrt: {{ lockReason(a) }}</p>
         </div>
-        <p v-if="!game.isAreaUnlocked(a)" class="lock">🔒 {{ lockReason(a) }}</p>
       </component>
     </div>
   </main>

@@ -3,6 +3,7 @@
      Rendered as plain text nodes only, so content can never inject markup. -->
 <script setup>
 import { computed } from 'vue'
+import PixelSprite from './pixel/PixelSprite.vue'
 
 const props = defineProps({ step: Object })
 
@@ -14,7 +15,7 @@ const tip = computed(() => (props.step.tip ? inline(props.step.tip) : null))
 
 <template>
   <div class="learn">
-    <p class="learn-label">📖 Lernen</p>
+    <p class="learn-label"><PixelSprite sprite="book" :scale="3" /> Lernen</p>
     <h2 v-if="step.title">{{ step.title }}</h2>
     <p v-for="(parts, i) in paragraphs" :key="i">
       <template v-for="(p, j) in parts" :key="j"><code v-if="p.code" class="mono">{{ p.text }}</code><template v-else>{{ p.text }}</template></template>

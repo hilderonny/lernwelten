@@ -3,7 +3,7 @@
   "title": "Fortgeschritten",
   "description": "Baut auf Einsteiger auf",
   "audience": { "minAge": 12, "maxAge": 15 },
-  "theme": { "accent": "#10b981" },
+  "theme": { "accent": "G", "biome": "desert" },
   "unlock": { "after": ["demo/basics"] },
   "lessons": []
 }

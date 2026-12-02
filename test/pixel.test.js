@@ -1,0 +1,160 @@
+// Pixel system: sprites, palette contrast, map generator, biome/item wiring.
+import { describe, it, expect } from 'vitest'
+import { readFileSync } from 'node:fs'
+import { Sprite } from '../src/pixel/schema.js'
+import { palette, hex, contrast, TEXT_PAIRS, PRIMARY_KEYS, ACCENT_KEYS, ui } from '../src/pixel/palette.js'
+import { allSprites, getSprite } from '../src/pixel/sprites/index.js'
+import { biomes } from '../src/pixel/biomes/index.js'
+import { BIOMES } from '../src/content/schema.js'
+import { items, SLOTS, skinTones, hairColors } from '../src/content/items.js'
+import { worlds, areasOf, areaTheme } from '../src/content/index.js'
+import { generateMap, WIDTH } from '../src/map/generate.js'
+import { pathRects } from '../src/map/render.js'
+import { composeAvatar } from '../src/pixel/avatar.js'
+import { pixels } from '../src/pixel/raster.js'
+
+const src = (p) => readFileSync(new URL(`../${p}`, import.meta.url), 'utf8')
+
+describe('palette', () => {
+  it('has 24–32 colours with single-char keys', () => {
+    const keys = Object.keys(palette)
+    expect(keys.length).toBeGreaterThanOrEqual(24)
+    expect(keys.length).toBeLessThanOrEqual(32)
+    for (const k of keys) expect(k).toHaveLength(1)
+    expect(keys).not.toContain('.')
+    expect(new Set(Object.values(palette)).size).toBe(keys.length)
+  })
+  for (const [fg, bg, label] of TEXT_PAIRS) {
+    it(`${label} meets WCAG AA`, () => expect(contrast(hex(fg), hex(bg))).toBeGreaterThanOrEqual(4.5))
+  }
+  it('primary colours carry white text, accents dark text, biome backgrounds dark text', () => {
+    for (const k of PRIMARY_KEYS) expect(contrast(hex(ui.paper), hex(k)), k).toBeGreaterThanOrEqual(4.5)
+    for (const k of ACCENT_KEYS) expect(contrast(hex(ui.ink), hex(k)), k).toBeGreaterThanOrEqual(4.5)
+    for (const b of Object.values(biomes)) expect(contrast(hex(ui.ink), hex(b.background)), b.id).toBeGreaterThanOrEqual(4.5)
+  })
+})
+
+describe('sprites', () => {
+  it('are all valid (size, frames, palette chars)', () => {
+    for (const s of allSprites) {
+      const r = Sprite.safeParse(s)
+      expect(r.success, r.success ? s.id : r.error.issues.map((i) => i.message).join('\n')).toBe(true)
+    }
+  })
+  it('have unique ids', () => {
+    expect(new Set(allSprites.map((s) => s.id)).size).toBe(allSprites.length)
+  })
+  it('rasterise with colour swaps', () => {
+    const s = { id: 't', w: 2, h: 1, frames: [['a.']] }
+    expect(pixels(s, 0, { a: 'E' })).toEqual([[palette.E, null]])
+  })
+})
+
+describe('biomes', () => {
+  it('every biome in the schema has a complete tileset', () => {
+    expect(Object.keys(biomes).sort()).toEqual([...BIOMES].sort())
+    for (const id of BIOMES) {
+      const b = biomes[id]
+      expect(b.id).toBe(id)
+      expect(palette[b.background]).toBeTruthy()
+      expect(palette[b.pathEdge]).toBeTruthy()
+      const t = b.tiles
+      expect(t.ground.length).toBeGreaterThanOrEqual(3)
+      expect(t.decorations.length).toBeGreaterThanOrEqual(4)
+      for (const s of [...t.ground, t.path, t.water, ...t.decorations, t.node.open, t.node.done, t.node.locked]) {
+        expect([s.w, s.h], s.id).toEqual([16, 16])
+      }
+      expect([t.landmark.w, t.landmark.h]).toEqual([32, 32])
+    }
+  })
+  it('every world and area override uses a valid biome', () => {
+    for (const w of worlds) {
+      expect(BIOMES).toContain(w.theme.biome)
+      for (const a of areasOf(w)) expect(BIOMES).toContain(areaTheme(w, a).biome)
+    }
+  })
+})
+
+describe('avatar items', () => {
+  it('reference existing sprites of the right size', () => {
+    for (const i of items) {
+      expect(SLOTS).toContain(i.slot)
+      const s = getSprite(i.sprite)
+      expect(s, i.id).toBeTruthy()
+      expect([s.w, s.h]).toEqual([32, 32])
+    }
+  })
+  it('starter set and unlockables match the plan', () => {
+    const at = (slot, lvl) => items.filter((i) => i.slot === slot && (lvl === 1 ? i.minLevel === 1 : i.minLevel > 1))
+    expect(Object.keys(skinTones)).toHaveLength(4)
+    expect(Object.keys(hairColors)).toHaveLength(4)
+    expect(at('hair', 1)).toHaveLength(3)
+    expect(at('top', 1)).toHaveLength(2)
+    expect(at('bottom', 1)).toHaveLength(2)
+    expect(at('hat', 2).length).toBeGreaterThanOrEqual(3)
+    expect(at('accessory', 2).length).toBeGreaterThanOrEqual(3)
+    expect(at('top', 2).length).toBeGreaterThanOrEqual(2)
+  })
+  it('compose into a valid 2-frame 32×32 sprite', () => {
+    const s = composeAvatar({ skin: 'dark', hairColor: 'red', equipped: { hair: 'hair-long', top: 'toga', bottom: 'skirt-red', hat: 'crown', accessory: 'glasses' } })
+    expect(Sprite.safeParse({ ...s, id: 'avatar-test' }).success).toBe(true)
+    expect(s.frames).toHaveLength(2)
+  })
+  it('AvatarFigure (SVG) is gone', () => {
+    expect(() => src('src/components/AvatarFigure.vue')).toThrow()
+  })
+})
+
+describe('map generator', () => {
+  const biome = biomes.jungle
+  const gen = (n, seed = 'python/basics') => generateMap({ lessonCount: n, biome, seed })
+  const key = (p) => `${p.x},${p.y}`
+
+  it('is deterministic', () => {
+    expect(gen(12)).toEqual(gen(12))
+    expect(gen(12, 'a/b')).not.toEqual(gen(12, 'c/d'))
+  })
+  for (const n of [1, 2, 7, 40]) {
+    it(`builds a connected path with ${n} node(s) in order and the landmark at the end`, () => {
+      const m = gen(n)
+      expect(m.width).toBe(WIDTH)
+      expect(m.nodes).toHaveLength(n)
+      for (let i = 1; i < m.path.length; i++) {
+        const [a, b] = [m.path[i - 1], m.path[i]]
+        expect(Math.abs(a.x - b.x) + Math.abs(a.y - b.y)).toBe(1)
+      }
+      expect(new Set(m.path.map(key)).size).toBe(m.path.length)
+      for (const p of m.path) {
+        expect(p.x).toBeGreaterThanOrEqual(0); expect(p.x).toBeLessThan(m.width)
+        expect(p.y).toBeGreaterThanOrEqual(0); expect(p.y).toBeLessThan(m.height)
+      }
+      m.nodes.forEach((nd, i) => {
+        expect(m.path[nd.pathIndex]).toEqual({ x: nd.x, y: nd.y })
+        if (i > 0) expect(nd.pathIndex).toBeGreaterThan(m.nodes[i - 1].pathIndex)
+      })
+      expect(m.path[0]).toEqual({ x: m.nodes[0].x, y: m.nodes[0].y })
+      expect(m.path.at(-1)).toEqual(m.landmark)
+      expect(m.landmark.y).toBeGreaterThanOrEqual(1)
+      const onPath = new Set(m.path.map(key))
+      for (const d of m.decorations) {
+        expect(onPath.has(key(d))).toBe(false)
+        expect(m.water[d.y][d.x]).toBe(false)
+        expect(d.kind).toBeLessThan(biome.tiles.decorations.length)
+      }
+      for (const p of m.path) expect(m.water[p.y][p.x]).toBe(false)
+    })
+  }
+  it('path rects connect neighbouring cells', () => {
+    const path = [{ x: 0, y: 1 }, { x: 0, y: 0 }, { x: 1, y: 0 }]
+    expect(pathRects(path, 1)).toHaveLength(3)
+  })
+})
+
+describe('dev-only routes', () => {
+  it('styleguide and review are registered only on the dev server', () => {
+    const main = src('src/main.js')
+    const devBlock = main.split('if (import.meta.env.DEV) {')[1].split('\n}')[0]
+    expect(devBlock).toContain("path: '/styleguide'")
+    expect(main.match(/StyleguideView/g)).toHaveLength(1)
+  })
+})

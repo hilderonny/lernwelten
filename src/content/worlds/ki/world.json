@@ -4,9 +4,9 @@
   "category": "ai",
   "description": "Wie lernen Maschinen, wie funktionieren Sprachmodelle – und wie nutzt du sie klug, kritisch und verantwortungsvoll? Für alle, die hinter die Kulissen schauen wollen.",
   "theme": {
-    "primary": "#0f766e",
-    "accent": "#7c3aed",
-    "background": "#f0fdfa",
+    "primary": "t",
+    "accent": "l",
+    "biome": "tech",
     "icon": "🤖"
   },
   "areas": [

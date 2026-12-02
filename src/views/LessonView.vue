@@ -2,15 +2,17 @@
      wrong answers are re-queued, a run of correct answers restores a heart.
      No timers, no paywalls. -->
 <script setup>
-import { ref, computed, onMounted } from 'vue'
+import { ref, computed, onMounted, watch } from 'vue'
 import { useRouter } from 'vue-router'
 import { loadLesson, getWorld, getArea, areaTheme } from '../content/index.js'
 import { exercisesOf } from '../content/schema.js'
 import { useGameStore } from '../stores/game.js'
 import { grade, solutionText } from '../lib/grade.js'
-import { MAX_HEARTS, HEART_REGEN_RUN } from '../lib/progression.js'
+import { MAX_HEARTS, HEART_REGEN_RUN, lessonStars } from '../lib/progression.js'
 import ExerciseView from '../components/exercises/ExerciseView.vue'
 import LearnCard from '../components/LearnCard.vue'
+import PixelSprite from '../components/pixel/PixelSprite.vue'
+import { themeStyle } from '../pixel/theme.js'
 
 const props = defineProps({ worldId: String, areaId: String, lessonId: String })
 const router = useRouter()
@@ -29,8 +31,11 @@ const response = ref(null)
 const feedback = ref(null) // { correct, text }
 const state = ref('intro') // intro | play | failed | done
 const xpGained = ref(0)
+const lostHeart = ref(-1) // index of the heart that just broke (animation)
+watch(hearts, (now, before) => { lostHeart.value = now < before ? now : -1 })
 
 const current = computed(() => queue.value[0])
+const stars = computed(() => lessonStars(mistakes.value))
 const progress = computed(() => (total.value ? solved.value / total.value : 0))
 
 async function start() {
@@ -85,11 +90,16 @@ onMounted(async () => { lesson.value = await loadLesson(props.worldId, props.are
 </script>
 
 <template>
-  <div class="lesson" :style="{ '--primary': theme.primary, '--accent': theme.accent }">
+  <div class="lesson themed" :style="themeStyle(theme)">
     <header class="lesson-bar">
-      <button class="icon-btn" aria-label="Lektion verlassen" @click="router.push(areaPath)">✕</button>
-      <div class="progress"><div :style="{ width: progress * 100 + '%' }" /></div>
-      <span class="hearts" :aria-label="`${hearts} Herzen`">❤️ {{ hearts }}</span>
+      <button class="icon-btn" aria-label="Lektion verlassen" @click="router.push(areaPath)"><PixelSprite sprite="cross" :scale="3" /></button>
+      <div class="progress" role="progressbar" :aria-valuenow="Math.round(progress * 100)" aria-valuemin="0" aria-valuemax="100" aria-label="Fortschritt">
+        <div :style="{ width: progress * 100 + '%' }" />
+      </div>
+      <span class="hearts" role="img" :aria-label="`${hearts} von ${MAX_HEARTS} Herzen`">
+        <PixelSprite v-for="i in MAX_HEARTS" :key="i" :sprite="i <= hearts ? 'heart' : 'heart-empty'" :scale="2"
+          :class="{ 'heart-lost': i - 1 === lostHeart }" />
+      </span>
     </header>
 
     <section v-if="state === 'intro' && lesson" class="card center">
@@ -98,15 +108,21 @@ onMounted(async () => { lesson.value = await loadLesson(props.worldId, props.are
       <button class="primary" @click="start">Los geht's</button>
     </section>
 
-    <section v-else-if="state === 'play' && current?.type === 'learn'" class="card">
+    <section v-else-if="state === 'play' && current?.type === 'learn'" :key="current.id" class="card">
       <LearnCard :step="current" />
       <button class="primary" @click="advance">Verstanden</button>
     </section>
 
-    <section v-else-if="state === 'play' && current" class="card">
+    <section v-else-if="state === 'play' && current" class="card" :class="{ shake: feedback && !feedback.correct }">
       <ExerciseView :exercise="current" :locked="!!feedback" @change="response = $event" />
-      <div v-if="feedback" class="feedback" :class="feedback.correct ? 'ok' : 'bad'">
-        <strong>{{ feedback.correct ? 'Richtig!' : 'Leider falsch.' }}</strong>
+      <div v-if="feedback" class="feedback" :class="feedback.correct ? 'ok' : 'bad'" role="status">
+        <strong class="feedback-title">
+          <PixelSprite :sprite="feedback.correct ? 'check' : 'cross'" :scale="3" />
+          {{ feedback.correct ? 'Richtig!' : 'Leider falsch.' }}
+          <span v-if="feedback.correct" class="sparkles" aria-hidden="true">
+            <PixelSprite v-for="k in 3" :key="k" sprite="sparkle" :scale="3" />
+          </span>
+        </strong>
         <p v-if="!feedback.correct">Lösung: {{ feedback.solution }}</p>
         <p>{{ feedback.explanation }}</p>
         <button class="primary" @click="next">Weiter</button>
@@ -121,9 +137,12 @@ onMounted(async () => { lesson.value = await loadLesson(props.worldId, props.are
     </section>
 
     <section v-else-if="state === 'done'" class="card center">
-      <h1>Geschafft! 🎉</h1>
+      <h1>Geschafft!</h1>
+      <p class="result-stars" role="img" :aria-label="`${stars} von 3 Sternen`">
+        <PixelSprite v-for="k in 3" :key="k" :sprite="k <= stars ? 'star' : 'star-empty'" :scale="5" />
+      </p>
       <p>{{ xpGained ? `+${xpGained} XP` : 'Wiederholt – keine neuen XP' }} · {{ mistakes === 0 ? 'Fehlerfrei!' : `${mistakes} Fehler` }}</p>
-      <button class="primary" @click="router.push(areaPath)">Zurück zur Karte</button>
+      <button class="primary" @click="router.push(`${areaPath}?done=${lessonId}`)">Zurück zur Karte</button>
     </section>
   </div>
 </template>

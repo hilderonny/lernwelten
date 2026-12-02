@@ -1,0 +1,11 @@
+// Registry of every sprite (icons, avatar layers, biome tiles) by id.
+import { icons } from './icons.js'
+import { avatarSprites } from './avatar.js'
+import { biomes, biomeSprites } from '../biomes/index.js'
+
+export const allSprites = [...icons, ...avatarSprites, ...Object.values(biomes).flatMap(biomeSprites)]
+const byId = new Map(allSprites.map((s) => [s.id, s]))
+
+export function getSprite(id) {
+  return byId.get(id)
+}

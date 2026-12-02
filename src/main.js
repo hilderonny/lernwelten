@@ -3,7 +3,12 @@ import { createPinia } from 'pinia'
 import { createRouter, createWebHashHistory } from 'vue-router'
 import App from './App.vue'
 import { useGameStore, persistGameStore } from './stores/game.js'
+import '@fontsource/jersey-10/latin-400.css'
+import '@fontsource/handjet/latin-400.css'
+import '@fontsource/handjet/latin-700.css'
+import '@fontsource/jetbrains-mono/latin-400.css'
 import './style.css'
+import { applyPaletteVars } from './pixel/css.js'
 
 const router = createRouter({
   // Hash history works on any static host without rewrite rules.
@@ -19,11 +24,13 @@ const router = createRouter({
   ],
 })
 
-// Content review page for authors: dev server only, never in the production bundle.
+// Content review page and style guide for authors: dev server only, never in the production bundle.
 if (import.meta.env.DEV) {
   router.addRoute({ path: '/review', component: () => import('./views/ReviewView.vue') })
+  router.addRoute({ path: '/styleguide', component: () => import('./views/StyleguideView.vue') })
 }
 
+applyPaletteVars(document.documentElement)
 const app = createApp(App).use(createPinia()).use(router)
 persistGameStore(useGameStore())
 app.mount('#app')

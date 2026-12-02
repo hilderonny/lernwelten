@@ -14,6 +14,11 @@ export function lessonXp({ exercises, mistakes, firstClear }) {
   return exercises * XP_PER_CORRECT + (mistakes === 0 ? XP_PERFECT_BONUS : 0)
 }
 
+/** Stars for a finished lesson: 0 mistakes = 3, ≤ 2 = 2, else 1. */
+export function lessonStars(mistakes) {
+  return mistakes === 0 ? 3 : mistakes <= 2 ? 2 : 1
+}
+
 /** Total XP needed to reach `level` (level 1 = 0 XP). */
 export function xpForLevel(level) {
   return 50 * (level - 1) * level

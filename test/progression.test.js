@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { lessonXp, xpForLevel, levelFromXp, levelProgress, visibleRewards } from '../src/lib/progression.js'
+import { lessonXp, lessonStars, xpForLevel, levelFromXp, levelProgress, visibleRewards } from '../src/lib/progression.js'
 
 describe('levels', () => {
   it('starts at level 1 with 0 XP', () => {
@@ -38,5 +38,11 @@ describe('visibleRewards', () => {
   })
   it('shows nothing locked once everything is unlocked', () => {
     expect(view(8)).toEqual(['a', 'b', 'c', 'd', 'e'])
+  })
+})
+
+describe('lessonStars', () => {
+  it('0 mistakes = 3, up to 2 = 2, more = 1', () => {
+    expect([0, 1, 2, 3, 9].map(lessonStars)).toEqual([3, 2, 2, 1, 1])
   })
 })
