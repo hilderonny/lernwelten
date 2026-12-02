@@ -1,0 +1,153 @@
+{
+  "id": "abbreviations",
+  "title": "SPQR und andere Abkürzungen",
+  "intro": "Du lernst, häufige Abkürzungen auf römischen Inschriften aufzulösen.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Platz sparen",
+      "text": "Buchstaben in Stein zu hauen war mühsam und teuer. Darum kürzten die Römer häufige Wörter ab.\n\nWer Latein konnte, wusste, was gemeint war – so wie du heute „usw.“ oder „z. B.“ sofort verstehst.",
+      "tip": "Häufige Wörter wurden abgekürzt, weil Meißeln mühsam war."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Die Römer kürzten Wörter ab, weil das Meißeln mühsam und teuer war.",
+      "answer": true,
+      "explanation": "Richtig. Jeder Buchstabe kostete Zeit und Geld. Darum war Kürze wichtig."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "SPQR",
+      "text": "SPQR steht für Senatus Populusque Romanus.\n\nSenatus = der Senat. Populus = das Volk. Die Silbe -que hängt man an ein Wort an, sie heißt „und“. Romanus = römisch. Zusammen: „Der Senat und das Volk von Rom“.\n\nSPQR stand auf Bauten und Feldzeichen. In Rom steht es bis heute sogar auf Kanaldeckeln.",
+      "tip": "SPQR = Senatus Populusque Romanus = Der Senat und das Volk von Rom."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Übersetze SPQR (Senatus Populusque Romanus) ins Deutsche.",
+      "answers": [
+        "Der Senat und das Volk von Rom",
+        "Senat und Volk von Rom",
+        "Der Senat und das römische Volk",
+        "Senat und römisches Volk",
+        "Senat und Volk Roms",
+        "Der Senat und das Volk Roms"
+      ],
+      "explanation": "-que heißt „und“ und hängt an populus. Romanus heißt wörtlich „römisch“."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Am Titusbogen in Rom steht diese Zeile ausgeschrieben. Welche Abkürzung kennst du dafür?",
+      "options": [
+        "SPQR",
+        "IMP",
+        "COS",
+        "AVG"
+      ],
+      "answer": 0,
+      "explanation": "S-enatus P-opulus-Q-ue R-omanus: Die Anfangsbuchstaben ergeben SPQR.",
+      "code": "SENATVS·POPVLVSQVE·ROMANVS"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Titel von Herrschern",
+      "text": "Auch Titel wurden abgekürzt:\n\nIMP = Imperator: siegreicher Feldherr, später Titel der Kaiser.\nCAES = Caesar, AVG = Augustus („der Erhabene“): Namen, die zu Kaisertiteln wurden.\nCOS = Consul.\n\nSteht nach COS eine Zahl, zeigt sie, zum wievielten Mal jemand Konsul war: COS III = zum dritten Mal Konsul.",
+      "tip": "IMP = Imperator, CAES = Caesar, AVG = Augustus, COS = Consul."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne jeder Abkürzung das volle Wort zu.",
+      "pairs": [
+        {
+          "left": "IMP",
+          "right": "Imperator"
+        },
+        {
+          "left": "COS",
+          "right": "Consul"
+        },
+        {
+          "left": "AVG",
+          "right": "Augustus"
+        },
+        {
+          "left": "CAES",
+          "right": "Caesar"
+        }
+      ],
+      "explanation": "Diese Titel findest du auf vielen Inschriften und Münzen der Kaiserzeit."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze die Lücke.",
+      "text": "COS IV bedeutet: zum ___ Mal Konsul.",
+      "answers": [
+        "vierten"
+      ],
+      "distractors": [
+        "sechsten",
+        "fünften",
+        "dritten"
+      ],
+      "explanation": "IV = 4 (5 − 1). Also: zum vierten Mal Konsul."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Vornamen",
+      "text": "Römische Männer hatten nur wenige Vornamen. Man kürzte sie ab:\n\nM. = Marcus, Q. = Quintus, L. = Lucius, T. = Titus, P. = Publius.\nC. = Gaius: In alter Zeit stand das C auch für den Laut G.\n\nDanach kam der Familienname: M. TVLLIVS = Marcus Tullius.",
+      "tip": "Vornamen: M. Marcus, Q. Quintus, L. Lucius, T. Titus, P. Publius, C. Gaius."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Wofür steht C. vor einem römischen Männernamen?",
+      "options": [
+        "Gaius",
+        "Caesar",
+        "Cornelia",
+        "Centum"
+      ],
+      "answer": 0,
+      "explanation": "C. steht für Gaius. Früher schrieb man den Laut G mit C – die Abkürzung blieb."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Auflösungen sind richtig? Mehrere Antworten sind richtig.",
+      "options": [
+        "M. = Marcus",
+        "Q. = Quintus",
+        "C. = Cornelius",
+        "L. = Lucius",
+        "T. = Tiberius"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "C. steht für Gaius, T. für Titus."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Löse die Abkürzung IMP auf.",
+      "answers": [
+        "Imperator"
+      ],
+      "explanation": "Imperator hieß zuerst „siegreicher Feldherr“. Von diesem Wort kommt das französische und englische Wort für Kaiser: empereur, emperor."
+    }
+  ]
+}

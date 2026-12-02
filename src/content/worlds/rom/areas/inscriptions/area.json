@@ -15,5 +15,13 @@
       "latein/salve"
     ]
   },
-  "lessons": []
+  "lessons": [
+    "letters",
+    "numerals",
+    "abbreviations",
+    "tombstones",
+    "milestones",
+    "buildings",
+    "review-inscriptions"
+  ]
 }
