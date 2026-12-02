@@ -9,6 +9,7 @@
 | M2c Worlds and areas: world = subject, area = learning path; old content removed | ✔ | `plans/M2c-areas.md` |
 | — Start worlds via skills: `python` (39 lessons), `latein` (32), `rom` (48), `html` (33), `ki` (AI literacy, ages 16–19, 28), `tierschutz` (animal welfare, ages 10–16, 22) | ✔ | `docs/inhalte-erstellen.md` |
 | M3 Pixel-art look + area maps (whole UI, avatar and items as pixel art, four biomes) | ✔ | `plans/M3-pixel-map.md` |
+| M3b Area badges: badge + celebration for a completed area | open | `plans/M3b-area-badges.md` |
 | M4 Practice & review (mistake pool, spaced repetition light) | open | |
 | M5 Rewards: currency (anti-farming), shop for cosmetics, achievements, level-up | open | |
 | M6 Media exercises (pixel illustrations, speech synthesis for listening) | open | |
