@@ -19,7 +19,7 @@ Content review: `npm run dev` → `#/review?world=<id>&area=<id>` (dev server on
 Content authoring: skills `/welt-gliedern <world>` (world + areas), `/gebiet-gliedern <world> <area>` (outline) and `/lektionen-erstellen <world> <area>` (lessons) in `.claude/skills/`; guide `docs/inhalte-erstellen.md`. `generate` (Anthropic API, needs `ANTHROPIC_API_KEY`) is optional. All content is reviewed by the owner before publishing.
 
 ## Conventions
-- **Language:** UI German with informal **„du“**. Code, identifiers, comments, commits and `docs/` in English. Plans in `plans/` and skills in English (they are instructions for sessions); guides written for humans (`docs/inhalte-erstellen.md`) in German.
+- **Language:** UI German with informal **„du“**. Code, identifiers, comments, commits and `docs/` in English. Plans in `plans/` and skills in English (they are instructions for sessions); guides written for humans (`docs/inhalte-erstellen.md`) and `README.md` in German.
 - **Schemas are the single source of truth** for content shape: `src/content/schema.js` (Zod), used by the app, the generator (structured output) and the validator. New field → schema first, then `docs/architecture.md`.
 - **Game rules only in `src/lib/progression.js`** (pure, deterministic, tested). Components never compute XP, levels, hearts or reward visibility themselves.
 - **Answer checking only in `src/lib/grade.js`.** New exercise type → schema + `ExerciseView.vue` + `grade.js` (`grade` and `solutionText`) + `docs/content-guide.md` + test sample in `test/grade.test.js`. `test/content.test.js` fails if a place is missing.
@@ -34,10 +34,10 @@ Content authoring: skills `/welt-gliedern <world>` (world + areas), `/gebiet-gli
 - **Accessibility/mobile:** works at 360 px width, touch targets ≥ 44 px, buttons have text or `aria-label`.
 
 ## Orientation
-For the current state or how something works, read **`docs/architecture.md` first** (sections "Modules" and "Cross-cutting mechanisms"), then the code. Assumptions are numbered in `docs/assumptions.md` (append, never renumber). When fields, rules or modules change, update these docs **in the same commit**.
+For the current state or how something works, read **`docs/architecture.md` first** (sections "Modules" and "Cross-cutting mechanisms"), then the code. Assumptions are numbered in `docs/assumptions.md` (append, never renumber). When fields, rules or modules change, update these docs **in the same commit**. Also check whether `README.md` (German, user-facing: worlds, game rules, commands, structure) is affected and update it in the same commit.
 
 ## Workflow
-Features are planned in discussion and written to `plans/Mx-<name>.md` (template: `plans/README.md`). A fresh session implements a plan with "Setze `plans/Mx-….md` um" without further questions (the owner may phrase requests in German). At the end of a milestone: tests + validate + build green, docs updated, status below and "Progress" in `docs/architecture.md` updated.
+Features are planned in discussion and written to `plans/Mx-<name>.md` (template: `plans/README.md`). A fresh session implements a plan with "Setze `plans/Mx-….md` um" without further questions (the owner may phrase requests in German). At the end of a milestone: tests + validate + build green, docs and `README.md` updated, status below and "Progress" in `docs/architecture.md` updated.
 
 ## Status / milestones
 M1 Scaffold ✔ · M2 Content tooling ✔ · M2b Learn cards ✔ · M2c Worlds and areas ✔ · Start worlds ✔ (`python`, `latein`, `rom`, `html`, `ki`, `tierschutz`; 202 lessons, owner review pending for `ki` and `tierschutz`) · next: M3 pixel art (`plans/M3-pixel-map.md`) (see `docs/architecture.md` → Progress for the roadmap).
