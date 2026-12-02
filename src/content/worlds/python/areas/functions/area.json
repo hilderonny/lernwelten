@@ -1,0 +1,18 @@
+{
+  "id": "functions",
+  "title": "Bausteine",
+  "description": "Du zerlegst Probleme in Funktionen, verstehst Parameter, Rückgabewerte und Gültigkeitsbereiche und findest typische Fehler.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "theme": {
+    "icon": "🧩"
+  },
+  "unlock": {
+    "after": [
+      "python/basics"
+    ]
+  },
+  "lessons": []
+}

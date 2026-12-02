@@ -1,0 +1,18 @@
+{
+  "id": "site-plan",
+  "title": "Der Bauplan",
+  "description": "Du planst eine ganze Website: Kopf, Navigation, Hauptteil, Fußzeile und ein Formular für Besucher.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "theme": {
+    "icon": "📐"
+  },
+  "unlock": {
+    "after": [
+      "html/links-images"
+    ]
+  },
+  "lessons": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "thermae",
+  "title": "In den Thermen",
+  "description": "Dativ, Ablativ und Präpositionen: Du beschreibst, wem etwas gehört, womit und wo etwas passiert.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "theme": {
+    "icon": "♨️"
+  },
+  "unlock": {
+    "after": [
+      "latein/forum"
+    ]
+  },
+  "lessons": []
+}

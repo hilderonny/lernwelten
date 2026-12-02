@@ -1,0 +1,18 @@
+{
+  "id": "links-images",
+  "title": "Türen und Fenster",
+  "description": "Du verbindest Seiten mit Links, baust Bilder ein und ordnest Inhalte in Tabellen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "theme": {
+    "icon": "🚪"
+  },
+  "unlock": {
+    "after": [
+      "html/first-page"
+    ]
+  },
+  "lessons": []
+}

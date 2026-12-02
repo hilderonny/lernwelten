@@ -1,0 +1,14 @@
+{
+  "id": "basics",
+  "title": "Startrampe",
+  "description": "Variablen, Datentypen, Bedingungen und Schleifen im Schnelldurchlauf: Danach kannst du kurze Programme lesen und ihre Ausgabe exakt vorhersagen.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "theme": {
+    "icon": "🚀"
+  },
+  "unlock": {},
+  "lessons": []
+}

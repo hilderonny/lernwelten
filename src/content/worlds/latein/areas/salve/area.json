@@ -1,0 +1,14 @@
+{
+  "id": "salve",
+  "title": "Salve, Roma!",
+  "description": "Du begrüßt Leute auf Latein, kennst die ersten Wörter und übersetzt einfache Sätze mit „esse“ und Nominativ.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "theme": {
+    "icon": "👋"
+  },
+  "unlock": {},
+  "lessons": []
+}

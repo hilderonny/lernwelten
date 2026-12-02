@@ -1,0 +1,14 @@
+{
+  "id": "daily-life",
+  "title": "Alltag in Rom",
+  "description": "Wohnen, Essen, Schule, Thermen und Spiele: Du erfährst, wie Kinder, Frauen, Sklaven und Bürger in Rom lebten.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "theme": {
+    "icon": "🍇"
+  },
+  "unlock": {},
+  "lessons": []
+}

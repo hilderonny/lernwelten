@@ -1,0 +1,14 @@
+{
+  "id": "origins",
+  "title": "Wölfin und Könige",
+  "description": "Sage oder Wahrheit? Du vergleichst die Gründungssage mit den Funden der Archäologen und lernst die Königszeit kennen.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "theme": {
+    "icon": "🐺"
+  },
+  "unlock": {},
+  "lessons": []
+}

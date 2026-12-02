@@ -1,0 +1,18 @@
+{
+  "id": "legacy",
+  "title": "Untergang und Erbe",
+  "description": "Krisen, Teilung und das Ende Westroms – und was von Rom bis heute in Sprache, Recht, Städten und Straßen steckt.",
+  "audience": {
+    "minAge": 14,
+    "maxAge": 16
+  },
+  "theme": {
+    "icon": "🧭"
+  },
+  "unlock": {
+    "after": [
+      "rom/empire"
+    ]
+  },
+  "lessons": []
+}

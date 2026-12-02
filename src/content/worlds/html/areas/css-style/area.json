@@ -1,0 +1,18 @@
+{
+  "id": "css-style",
+  "title": "Farbe drauf!",
+  "description": "Mit CSS gibst du deiner Seite Farben, Schriften, Abstände und Rahmen – ganz nach deinem Geschmack.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "theme": {
+    "icon": "🎨"
+  },
+  "unlock": {
+    "after": [
+      "html/links-images"
+    ]
+  },
+  "lessons": []
+}

@@ -101,13 +101,32 @@ The curriculum of an area lives in `areas/<area>/outline.json` (schema `Outline`
   | `and` / `or` / `not` | pool only with sun *and* holidays / ice cream if strawberry *or* chocolate / flip the switch |
   | `if` / `else` / `elif` | bouncer (Türsteher) / second door / several doors, the first that opens |
 
+### HTML and CSS (world `html`)
+- HTML5 and plain CSS only; no JavaScript, no frameworks. Learners **read, complete and predict** markup („Was zeigt der Browser?“); they never need an editor.
+- Use `code` + `format: "code"` for all markup. Lowercase tags, double-quoted attributes, 2-space indentation, valid nesting; German example texts.
+- Teach semantic tags (`header`, `nav`, `main`, `footer`) instead of `div` soup; images always with a meaningful `alt`.
+- Describe browser output in words or as a short text sketch; never claim pixel-exact rendering.
+- Running image: **building a house** – HTML is the frame/walls (Gerüst), tags are building blocks with an opening and a closing part, links are doors, images are windows, CSS is paint and furniture, the site plan is the floor plan (Bauplan).
+- **Analogies in use** (reuse them, add new ones here):
+  | Concept | Analogy |
+  |---|---|
+  | Tag pair | box with lid: `<p>` opens, `</p>` closes |
+  | Nesting | boxes inside boxes; the inner one must close first |
+  | Attribute | label on the box with extra information |
+
+### Python, area ages 15+
+- The world `python` targets ages 15–18: state rules directly, compare cases, analogies optional (the table below is for younger audiences). Faster pace: one lesson may cover a small group of related ideas (e.g. `while` and `for`).
+- Include typical pitfalls as exercises: mutable default values, integer vs float division, off-by-one in `range`, aliasing of lists.
+
 ### Latin
+- World `latein`: lessons follow the invented siblings **Quintus and Livia** (about 12 years old) and their family in Rome around 100 n. Chr.; their parents are **Marcus** and **Cornelia**, the slave **Syrus**, the dog **Ferox**. Example sentences use these characters where it fits. Never take characters or texts from published textbooks.
 - School Latin, first year of learning (vocabulary and grammar as in common German textbooks for year 1). No macrons (write `amare`, not `amāre`).
 - Translations are `input` exercises with **several accepted variants** in `answers` (synonyms, word order, with/without article: "der Sklave", "Sklave").
 - Grammar terms in German school terminology (Nominativ, Akkusativ, a-Deklination, Infinitiv …).
 - Introduce every word before testing it; repeat vocabulary from earlier lessons.
 
 ### History
+- World `rom` (ancient Rome, ages 12–16): areas are chronological (`origins` → `republic` → `empire` → `legacy`) plus the parallel `daily-life`. Clearly separate **legend** (Romulus and Remus, Aeneas) from **archaeological evidence**. Slavery, violence and war are treated factually and without glorification (see Safety). Area `inscriptions` uses only Latin taught in area `latein/salve` plus abbreviations taught on its learn cards; quote real inscriptions only with exact, verified wording (e.g. SPQR, D M = Dis Manibus).
 - German curriculum, grades 6/7. Start with early civilisations (Stone Age to early advanced civilisations, Egypt) and Ancient Greece; Rome comes later.
 - Dates use the German convention „v. Chr." / „n. Chr."; give approximate dates as such („um 3000 v. Chr.").
 - Only well-established facts; mark uncertainty in the explanation („Forscher vermuten …"). No legends presented as facts.

@@ -1,0 +1,18 @@
+{
+  "id": "republic",
+  "title": "Senat und Volk",
+  "description": "Konsuln, Senat und Volkstribune: Du verstehst, wie die Republik funktionierte, und verfolgst Roms Aufstieg bis zu den Punischen Kriegen.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "theme": {
+    "icon": "⚖️"
+  },
+  "unlock": {
+    "after": [
+      "rom/origins"
+    ]
+  },
+  "lessons": []
+}

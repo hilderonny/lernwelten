@@ -1,0 +1,18 @@
+{
+  "id": "forum",
+  "title": "Auf dem Forum",
+  "description": "Zwischen Marktständen lernst du den Akkusativ und alle Personen der Verben im Präsens – wer kauft was?",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "theme": {
+    "icon": "🛒"
+  },
+  "unlock": {
+    "after": [
+      "latein/salve"
+    ]
+  },
+  "lessons": []
+}
