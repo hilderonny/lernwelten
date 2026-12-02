@@ -14,8 +14,6 @@
 | M5 Achievements + level-up celebration (no currency, no shop) | ✔ | `plans/M5-achievements.md` |
 | M6 Pixel illustrations on learn cards (no audio, owner decision) | ✔ | `plans/M6-illustrations.md` |
 | — Illustrations (only where a picture helps): `rom` 22 pictures on 23 learn cards, `latein` 13 (scenes, myths, „Pfeil/Punkt“ and „Foto/Film“ memory aids), `tierschutz` 10 | ✔ | `/pixel-art`, `docs/content-guide.md` |
-| M7 Release polish (install/update UX, a11y, save migrations) — deployed to GitHub Pages from M2 on | open | |
-| later | Run real code in the browser, runtime AI with own key, QR save transfer | |
 
 ## Modules
 
