@@ -39,7 +39,9 @@
 - Hearts: start 5, wrong −1, every 5 correct in a row +1 (max 5). At 0 → `failed`, restart immediately.
 - Result: XP (first clear only) and stars (`lessonStars`: 0 mistakes = 3, ≤ 2 = 2, else 1, shown as star sprites); best stars are kept on replay.
 - Feedback animations (CSS, off with reduced motion): card shake on a wrong answer, sparkles on a correct one, the lost heart pops; hearts are sprites with an `aria-label`.
+- Inline code: `InlineText.vue` turns `` `x` `` into `<code>` (text nodes only) in learn cards, lesson intro, prompts, statements, choice/multi options, solution and explanation; with `format: 'code'` options and statement stay literal.
 - `ExerciseView` renders all types and emits `change(response | null)`; the player grades with `grade.js`.
+- `match`: tap left, then right. A formed pair shows the same number badge and background colour on both sides (pair colours `c l p s T`, dark text); the active left item has the accent colour, a thick frame and a `>` marker, plus a hint line.
 - Every type may carry `code` (rendered as `<pre><code>` below the prompt, scrolls horizontally inside itself, no highlighting) and `format: 'text' | 'code'` (`code` → class `fmt-code`, answer elements in monospace).
 
 ### Exercise types (`schema.js`, `grade.js`)
@@ -82,7 +84,7 @@
 - **Sprites as text** (`schema.js`): `{ id, w, h, frames: string[][], fps? }`, schema `Sprite` checks rows, widths and palette chars. Helpers `sprite(id, ...frames)`, `recolor(sprite, swap, id)`. Modules: `sprites/icons.js` (8×8 UI icons: heart, star, lock, check, cross, flame, coin placeholder, arrows, book, sparkle), `sprites/avatar.js` (32×32 layers), `biomes/<id>.js`. Registry `sprites/index.js` (`allSprites`, `getSprite`).
 - **Rasteriser** (`raster.js`): `pixels()` (pure) → cached canvas per sprite/frame/swap → data URL (`spriteUrl`) or `drawSprite(ctx, …)`. `PixelSprite.vue` shows an `<img>` at integer scale (`image-rendering: pixelated`), animates frames by `fps` unless reduced motion; decorative unless `alt` is given.
 - **Biomes** (`biomes/`): `{ id, name, background, pathEdge, tiles: { ground[≥3], path, water, decorations[≥4], landmark (32×32), node { open, done, locked } } }`, tiles 16×16. Ids in `BIOMES` (`content/schema.js`): `jungle` (temple), `roman` (temple with columns), `desert` (pyramid), `tech` (tower).
-- **Fonts:** Jersey 10 (headings, brand), Handjet (400/700, body text) and JetBrains Mono (code), self-hosted via `@fontsource/*` (latin subset incl. ä ö ü ß „“, precached). All three under the SIL Open Font License 1.1. Chosen by the owner (assumption 43).
+- **Fonts:** Jersey 10 (headings, brand, exercise prompts, feedback titles), Handjet (400/700, body text) and JetBrains Mono (code), self-hosted via `@fontsource/*` (latin subset incl. ä ö ü ß „“, precached). All three under the SIL Open Font License 1.1. Chosen by the owner (assumption 43).
 - **UI style** (`style.css`): pixel frames via stepped `box-shadow` (corners left open), hard bottom edge on buttons, no `border-radius`/gradients/blur; body text 20 px (Handjet is narrow), nothing below 16 px; no dark mode. All animations stop under `prefers-reduced-motion`.
 - **Style guide** `#/styleguide` (`StyleguideView.vue`, dev only like `#/review`): palette with keys, fonts, every sprite and frame ×4, random avatars, one sample map per biome, UI components.
 

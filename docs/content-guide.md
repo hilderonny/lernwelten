@@ -37,7 +37,7 @@ Write for the **lower end** of the area's age range. What the learner can be exp
 - Mix at least 4 different exercise types per lesson. Don't use the same type more than twice in a row.
 
 ### Learn cards (`type: "learn"`)
-- `title`: short heading. `text`: 2–5 short sentences (max. 600 characters) explaining **one** idea with an everyday example; a blank line (`\n\n`) starts a new paragraph, `` `backticks` `` mark inline code.
+- `title`: short heading. `text`: 2–5 short sentences (max. 600 characters) explaining **one** idea with an everyday example; a blank line (`\n\n`) starts a new paragraph, `` `backticks` `` mark inline code. Backticks also work in a lesson's `intro`, every `prompt`, `truefalse.statement`, `choice`/`multi` options and `explanation` (not when the exercise has `format: "code"`: then options and statement are shown literally in monospace).
 - `code` (optional): an example snippet shown below the text — show what you explain.
 - `tip` (optional): the one key fact as a „Merke"-sentence; this is what the following exercises check.
 - Cards are read once, are not graded and cost no hearts. Write them for someone who has never heard of the topic.

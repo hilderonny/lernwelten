@@ -80,6 +80,20 @@ describe('learn cards', () => {
   })
 })
 
+describe('inline code', () => {
+  it('InlineText renders backticks as text nodes only', () => {
+    expect(src('src/components/InlineText.vue')).not.toContain('v-html')
+  })
+  it('is used for prompts, statements, options, intro, solution and explanation', () => {
+    const view = src('src/components/exercises/ExerciseView.vue')
+    expect(view).toMatch(/class="prompt"><InlineText/)
+    expect(view).toMatch(/class="statement"><InlineText/)
+    expect(view.match(/<InlineText v-if="ex.format !== 'code'" :text="o"/g)).toHaveLength(2)
+    const lesson = src('src/views/LessonView.vue')
+    for (const f of ['lesson.intro', 'feedback.solution', 'feedback.explanation']) expect(lesson).toContain(`:text="${f}"`)
+  })
+})
+
 describe('review page', () => {
   it('route is registered only on the dev server', () => {
     const main = src('src/main.js')

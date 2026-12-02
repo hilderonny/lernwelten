@@ -11,6 +11,7 @@ import { grade, solutionText } from '../lib/grade.js'
 import { MAX_HEARTS, HEART_REGEN_RUN, lessonStars } from '../lib/progression.js'
 import ExerciseView from '../components/exercises/ExerciseView.vue'
 import LearnCard from '../components/LearnCard.vue'
+import InlineText from '../components/InlineText.vue'
 import PixelSprite from '../components/pixel/PixelSprite.vue'
 import { themeStyle } from '../pixel/theme.js'
 
@@ -104,7 +105,7 @@ onMounted(async () => { lesson.value = await loadLesson(props.worldId, props.are
 
     <section v-if="state === 'intro' && lesson" class="card center">
       <h1>{{ lesson.title }}</h1>
-      <p>{{ lesson.intro }}</p>
+      <p><InlineText :text="lesson.intro" /></p>
       <button class="primary" @click="start">Los geht's</button>
     </section>
 
@@ -123,8 +124,8 @@ onMounted(async () => { lesson.value = await loadLesson(props.worldId, props.are
             <PixelSprite v-for="k in 3" :key="k" sprite="sparkle" :scale="3" />
           </span>
         </strong>
-        <p v-if="!feedback.correct">Lösung: {{ feedback.solution }}</p>
-        <p>{{ feedback.explanation }}</p>
+        <p v-if="!feedback.correct">Lösung: <InlineText v-if="current.format !== 'code'" :text="feedback.solution" /><template v-else>{{ feedback.solution }}</template></p>
+        <p><InlineText :text="feedback.explanation" /></p>
         <button class="primary" @click="next">Weiter</button>
       </div>
       <button v-else class="primary" :disabled="response == null" @click="check">Prüfen</button>

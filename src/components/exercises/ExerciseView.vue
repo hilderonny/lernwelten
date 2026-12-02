@@ -3,6 +3,7 @@
 <script setup>
 import { ref, computed, watch } from 'vue'
 import { shuffle } from '../../lib/grade.js'
+import InlineText from '../InlineText.vue'
 
 const props = defineProps({ exercise: Object, locked: Boolean })
 const emit = defineEmits(['change'])
@@ -73,25 +74,30 @@ function pickRight(r) {
   activeLeft.value = null
   emitResponse()
 }
-const usedRights = computed(() => new Set(Object.values(matchSel.value)))
+// Pair numbers (1-based, by left position) so a pair is shown by number and colour.
+const pairOfLeft = (i) => (matchSel.value[i] != null ? i + 1 : 0)
+function pairOfRight(r) {
+  const k = Object.keys(matchSel.value).find((i) => matchSel.value[i] === r)
+  return k == null ? 0 : +k + 1
+}
 </script>
 
 <template>
   <div class="exercise" :class="{ 'fmt-code': ex.format === 'code' }">
-    <p class="prompt">{{ ex.type === 'truefalse' ? 'Stimmt das?' : ex.prompt }}</p>
+    <p class="prompt"><InlineText :text="ex.type === 'truefalse' ? 'Stimmt das?' : ex.prompt" /></p>
     <pre v-if="ex.code" class="code-block"><code>{{ ex.code }}</code></pre>
 
     <template v-if="ex.type === 'choice'">
-      <button v-for="(o, i) in ex.options" :key="i" class="option" :class="{ sel: picked === i }" @click="choose(i)">{{ o }}</button>
+      <button v-for="(o, i) in ex.options" :key="i" class="option" :class="{ sel: picked === i }" @click="choose(i)"><InlineText v-if="ex.format !== 'code'" :text="o" /><template v-else>{{ o }}</template></button>
     </template>
 
     <template v-else-if="ex.type === 'multi'">
       <p class="hint">Mehrere Antworten möglich</p>
-      <button v-for="(o, i) in ex.options" :key="i" class="option" :class="{ sel: multi.includes(i) }" @click="toggleMulti(i)">{{ o }}</button>
+      <button v-for="(o, i) in ex.options" :key="i" class="option" :class="{ sel: multi.includes(i) }" @click="toggleMulti(i)"><InlineText v-if="ex.format !== 'code'" :text="o" /><template v-else>{{ o }}</template></button>
     </template>
 
     <template v-else-if="ex.type === 'truefalse'">
-      <p class="statement">{{ ex.statement }}</p>
+      <p class="statement"><InlineText v-if="ex.format !== 'code'" :text="ex.statement" /><template v-else>{{ ex.statement }}</template></p>
       <div class="row">
         <button class="option" :class="{ sel: picked === true }" @click="choose(true)">Richtig</button>
         <button class="option" :class="{ sel: picked === false }" @click="choose(false)">Falsch</button>
@@ -118,14 +124,22 @@ const usedRights = computed(() => new Set(Object.values(matchSel.value)))
     </template>
 
     <template v-else-if="ex.type === 'match'">
+      <p class="hint">{{ activeLeft == null ? 'Tippe links einen Begriff an, dann rechts das passende Gegenstück.' : 'Jetzt rechts das Gegenstück wählen.' }}</p>
       <div class="match">
         <div class="col">
-          <button v-for="(p, i) in ex.pairs" :key="i" class="option" :class="{ sel: activeLeft === i, done: matchSel[i] }" @click="activeLeft = i">
-            {{ p.left }}<small v-if="matchSel[i]"> → {{ matchSel[i] }}</small>
+          <button v-for="(p, i) in ex.pairs" :key="i" class="option match-item"
+            :class="[{ sel: activeLeft === i }, pairOfLeft(i) && `paired pair-${pairOfLeft(i)}`]"
+            :aria-pressed="activeLeft === i" @click="!locked && (activeLeft = i)">
+            <span v-if="pairOfLeft(i)" class="pair-badge" :aria-label="`Paar ${pairOfLeft(i)}`">{{ pairOfLeft(i) }}</span>
+            <span>{{ p.left }}</span>
           </button>
         </div>
         <div class="col">
-          <button v-for="r in rights" :key="r" class="option" :class="{ done: usedRights.has(r) }" @click="pickRight(r)">{{ r }}</button>
+          <button v-for="r in rights" :key="r" class="option match-item"
+            :class="[{ target: activeLeft != null }, pairOfRight(r) && `paired pair-${pairOfRight(r)}`]" @click="pickRight(r)">
+            <span v-if="pairOfRight(r)" class="pair-badge" :aria-label="`Paar ${pairOfRight(r)}`">{{ pairOfRight(r) }}</span>
+            <span>{{ r }}</span>
+          </button>
         </div>
       </div>
     </template>
