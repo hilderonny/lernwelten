@@ -96,7 +96,11 @@
       "type": "learn",
       "title": "Das Gastmahl der Reichen",
       "text": "Reiche Römer luden am späten Nachmittag zur cena ein, dem Gastmahl. Im Speisezimmer, dem Triclinium, standen drei Liegen um einen Tisch. Die Gäste lagen auf der linken Seite und aßen mit der rechten Hand.\n\nGegessen wurde mit den Fingern, Löffeln und Messern. Gabeln gab es nicht. Sklaven trugen viele Gänge auf, auch ausgefallene Speisen wie gefüllte Siebenschläfer.",
-      "tip": "Gastmahl (cena): im Liegen, im Triclinium, mit vielen Gängen."
+      "tip": "Gastmahl (cena): im Liegen, im Triclinium, mit vielen Gängen.",
+      "image": {
+        "sprite": "ill-rom-triclinium",
+        "alt": "Speisezimmer von oben: drei Liegen mit Gästen um einen Tisch voller Speisen"
+      }
     },
     {
       "id": "e6",

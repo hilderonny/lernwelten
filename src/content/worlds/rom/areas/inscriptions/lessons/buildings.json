@@ -39,7 +39,11 @@
       "type": "learn",
       "title": "Das Pantheon",
       "text": "Am Pantheon in Rom steht in großen Buchstaben:\n\nM·AGRIPPA·L·F·COS·TERTIVM·FECIT\n\nAufgelöst: Marcus Agrippa, Lucii filius, consul tertium fecit. Übersetzt: „Marcus Agrippa, Sohn des Lucius, hat (dies) als Konsul zum dritten Mal gebaut.“ F steht für filius, „Sohn“.",
-      "tip": "L F = Lucii filius = Sohn des Lucius. TERTIVM = zum dritten Mal."
+      "tip": "L F = Lucii filius = Sohn des Lucius. TERTIVM = zum dritten Mal.",
+      "image": {
+        "sprite": "ill-rom-pantheon",
+        "alt": "Das Pantheon: Säulenhalle mit Inschrift, dahinter eine große Kuppel"
+      }
     },
     {
       "id": "e3",
@@ -116,7 +120,11 @@
       "type": "learn",
       "title": "Der Titusbogen",
       "text": "Auch der Senat und das Volk konnten bauen lassen. Am Titusbogen am Forum in Rom steht oben:\n\nSENATVS·POPVLVSQVE·ROMANVS\n\nDer Bogen ehrt Kaiser Titus. Gestiftet haben ihn der Senat und das Volk von Rom – das steht gleich am Anfang der Inschrift.",
-      "tip": "Am Titusbogen steht SPQR ausgeschrieben: Senat und Volk sind die Stifter."
+      "tip": "Am Titusbogen steht SPQR ausgeschrieben: Senat und Volk sind die Stifter.",
+      "image": {
+        "sprite": "ill-rom-arch",
+        "alt": "Ein Triumphbogen mit Inschrift oben und einem großen Durchgang"
+      }
     },
     {
       "id": "e7",

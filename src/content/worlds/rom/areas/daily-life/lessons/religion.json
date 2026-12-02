@@ -93,7 +93,11 @@
       "type": "learn",
       "title": "Opfer im Tempel",
       "text": "Ein Tempel war das Haus eines Gottes. Darin stand seine Statue. Die Feiern fanden draußen statt, am Altar vor dem Tempel.\n\nDie Römer opferten Kuchen, Wein, Früchte und auch Tiere. Ihre Haltung war: „Ich gebe, damit du gibst.“ Wie bei einem Tausch erhoffte man sich von den Göttern Schutz und Hilfe.",
-      "tip": "Opfer nach dem Grundsatz: „Ich gebe, damit du gibst.“"
+      "tip": "Opfer nach dem Grundsatz: „Ich gebe, damit du gibst.“",
+      "image": {
+        "sprite": "ill-rom-temple",
+        "alt": "Ein Tempel mit Säulen und Götterstatue, davor ein Altar mit Feuer"
+      }
     },
     {
       "id": "e5",

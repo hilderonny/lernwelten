@@ -32,7 +32,11 @@
       "type": "learn",
       "title": "Die Toga",
       "text": "Die Toga war ein großes Tuch aus weißer Wolle, mehrere Meter lang. Man wickelte es kunstvoll über die Tunika. Allein anziehen war schwer.\n\nDie Toga durften nur männliche römische Bürger tragen. Fremde und Sklaven durften es nicht. Wie ein Vereinstrikot zeigte sie: Ich gehöre dazu. Man trug sie zu offiziellen Anlässen, etwa vor Gericht oder bei der Wahl.",
-      "tip": "Die Toga war das Kleid der männlichen römischen Bürger."
+      "tip": "Die Toga war das Kleid der männlichen römischen Bürger.",
+      "image": {
+        "sprite": "ill-rom-toga",
+        "alt": "Ein Mann in einer weißen Toga über der Tunika"
+      }
     },
     {
       "id": "e2",

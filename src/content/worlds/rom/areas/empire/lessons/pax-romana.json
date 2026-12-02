@@ -80,7 +80,11 @@
       "type": "learn",
       "title": "Straßen als Adern",
       "text": "Ein dichtes Netz gepflasterter Straßen verband die Provinzen – wie Adern im Körper. Meilensteine zeigten Entfernungen an.\n\nAuf den Straßen zogen Legionen, Händler und Boten des Staates. Nachrichten konnten so in wenigen Tagen große Strecken zurücklegen.",
-      "tip": "Straßen hielten das Reich zusammen."
+      "tip": "Straßen hielten das Reich zusammen.",
+      "image": {
+        "sprite": "ill-rom-road",
+        "alt": "Eine gepflasterte Römerstraße mit Zypressen und einem Meilenstein"
+      }
     },
     {
       "id": "e5",

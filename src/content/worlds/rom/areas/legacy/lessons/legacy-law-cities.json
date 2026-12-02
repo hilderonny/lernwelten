@@ -70,7 +70,11 @@
       "type": "learn",
       "title": "Bauen wie die Römer",
       "text": "Die Römer bauten mit Beton (opus caementicium) und beherrschten den Rundbogen. So konnten sie große Kuppeln, Brücken und Wasserleitungen (Aquädukte) errichten.\n\nDas Pantheon in Rom, unter Hadrian gebaut, hat bis heute die größte Kuppel aus unbewehrtem Beton der Welt. Das Wort „Zement“ kommt von caementum.",
-      "tip": "Beton und Bogen: Römische Bautechnik wirkt bis heute."
+      "tip": "Beton und Bogen: Römische Bautechnik wirkt bis heute.",
+      "image": {
+        "sprite": "ill-rom-aqueduct",
+        "alt": "Ein Aquädukt mit zwei Reihen von Bögen über einem Fluss"
+      }
     },
     {
       "id": "e4",

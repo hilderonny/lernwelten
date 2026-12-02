@@ -68,7 +68,11 @@
       "type": "learn",
       "title": "Die Fußbodenheizung",
       "text": "Wie wurden die Räume warm? In einem Ofen brannte Holz. Die heiße Luft strömte unter den Fußboden. Der Boden stand auf vielen kleinen Säulen aus Ziegeln. Durch Röhren in den Wänden stieg die Luft weiter auf.\n\nDas ist eine Fußbodenheizung – sie heißt Hypokaustum. Sklaven mussten den Ofen ständig mit Holz füttern, in großer Hitze.",
-      "tip": "Hypokaustum = Fußbodenheizung mit heißer Luft unter dem Boden."
+      "tip": "Hypokaustum = Fußbodenheizung mit heißer Luft unter dem Boden.",
+      "image": {
+        "sprite": "ill-rom-hypocaust",
+        "alt": "Schnitt durch eine Fußbodenheizung: Ofen, Ziegelsäulen unter dem Boden, heiße Luft in der Wand"
+      }
     },
     {
       "id": "e4",

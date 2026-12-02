@@ -39,7 +39,11 @@
       "type": "learn",
       "title": "Räume einer Domus",
       "text": "Durch den Eingang kam man ins Atrium, die Eingangshalle. Im Dach war eine Öffnung. Darunter fing ein Becken, das Impluvium, das Regenwasser auf – wie eine Regentonne im Boden.\n\nWeitere Räume: das Tablinum (Arbeitszimmer des Hausherrn), das Triclinium (Speisezimmer), die Cubicula (Schlafzimmer), die Culina (Küche) und das Peristyl (Garten mit Säulengang).",
-      "tip": "Atrium mit Impluvium, Tablinum, Triclinium, Cubiculum, Culina, Peristyl."
+      "tip": "Atrium mit Impluvium, Tablinum, Triclinium, Cubiculum, Culina, Peristyl.",
+      "image": {
+        "sprite": "ill-rom-atrium",
+        "alt": "Ein Atrium: Regen fällt durch die Dachöffnung in ein Wasserbecken"
+      }
     },
     {
       "id": "e3",
@@ -84,7 +88,11 @@
       "type": "learn",
       "title": "Das Mietshaus der vielen",
       "text": "Die meisten Menschen in Rom wohnten zur Miete in einer Insula. Das war ein Mietshaus mit mehreren Stockwerken – wie ein Wohnblock heute.\n\nUnten lagen Läden und Werkstätten. Oben wohnten Familien oft in einem oder zwei Zimmern. Wasser holte man am Brunnen auf der Straße. Eine eigene Küche hatten viele nicht.",
-      "tip": "Insula = Mietshaus mit mehreren Stockwerken für viele Familien."
+      "tip": "Insula = Mietshaus mit mehreren Stockwerken für viele Familien.",
+      "image": {
+        "sprite": "ill-rom-insula",
+        "alt": "Ein Mietshaus mit vier Stockwerken und Läden im Erdgeschoss"
+      }
     },
     {
       "id": "e5",

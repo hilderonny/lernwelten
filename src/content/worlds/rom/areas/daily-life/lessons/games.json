@@ -12,7 +12,11 @@
       "type": "learn",
       "title": "Wagenrennen im Circus",
       "text": "Der Circus Maximus war eine riesige Rennbahn zwischen zwei Hügeln Roms. Über 150.000 Menschen fanden dort Platz.\n\nWagen mit meist vier Pferden rasten sieben Runden um eine Mauer in der Mitte. Unfälle waren häufig und gefährlich. Es gab vier Rennställe mit Farben: Rot, Weiß, Grün und Blau. Ihre Anhänger jubelten wie Fußballfans heute.",
-      "tip": "Circus = Rennbahn für Wagenrennen. Größter: Circus Maximus."
+      "tip": "Circus = Rennbahn für Wagenrennen. Größter: Circus Maximus.",
+      "image": {
+        "sprite": "ill-rom-chariot",
+        "alt": "Ein Wagenlenker im roten Wagen mit Pferden vor vollen Zuschauerrängen"
+      }
     },
     {
       "id": "e1",
@@ -39,7 +43,11 @@
       "type": "learn",
       "title": "Das Amphitheater",
       "text": "Ein Amphitheater ist ein ringsum geschlossenes Theater (amphi = rundherum). Das größte ist das Kolosseum in Rom. Es wurde im Jahr 80 n. Chr. eröffnet und hatte Platz für etwa 50.000 Menschen.\n\nHier fanden Kämpfe von Gladiatoren und Tierhetzen statt. Bei Tierhetzen kämpften Menschen gegen wilde Tiere aus fernen Ländern.",
-      "tip": "Amphitheater = rundes Theater für Gladiatorenkämpfe. Größtes: Kolosseum."
+      "tip": "Amphitheater = rundes Theater für Gladiatorenkämpfe. Größtes: Kolosseum.",
+      "image": {
+        "sprite": "ill-rom-colosseum",
+        "alt": "Das Kolosseum mit drei Reihen von Bögen"
+      }
     },
     {
       "id": "e3",

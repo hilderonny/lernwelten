@@ -12,7 +12,11 @@
       "type": "learn",
       "title": "Gräber an der Straße",
       "text": "Die Römer durften ihre Toten nicht in der Stadt begraben. Darum lagen die Gräber außerhalb, meist entlang der großen Straßen.\n\nViele Grabsteine sind erhalten. Sie verraten Namen, Alter und manchmal den Beruf – auch von einfachen Leuten, Frauen, Kindern und Freigelassenen.",
-      "tip": "Gräber lagen außerhalb der Stadt, an den Straßen."
+      "tip": "Gräber lagen außerhalb der Stadt, an den Straßen.",
+      "image": {
+        "sprite": "ill-rom-tombs",
+        "alt": "Grabmäler entlang einer Straße vor der Stadtmauer"
+      }
     },
     {
       "id": "e1",

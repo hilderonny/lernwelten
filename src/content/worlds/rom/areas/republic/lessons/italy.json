@@ -97,7 +97,11 @@
       "type": "learn",
       "title": "Die Via Appia",
       "text": "312 v. Chr. ließ der Beamte Appius Claudius eine Straße von Rom nach Capua bauen: die Via Appia. Später führte sie bis Brundisium (heute Brindisi).\n\nGepflasterte Straßen waren wie die Adern Italiens: Auf ihnen kamen Soldaten, Händler und Nachrichten schnell an jedes Ziel – bei jedem Wetter.",
-      "tip": "Die Via Appia (ab 312 v. Chr.) war die erste große Römerstraße."
+      "tip": "Die Via Appia (ab 312 v. Chr.) war die erste große Römerstraße.",
+      "image": {
+        "sprite": "ill-rom-road",
+        "alt": "Eine gepflasterte Römerstraße mit Zypressen und einem Meilenstein"
+      }
     },
     {
       "id": "e6",
