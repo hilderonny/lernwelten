@@ -1,0 +1,132 @@
+{
+  "id": "review-everyday",
+  "title": "Wiederholung: Tiere schützen im Alltag",
+  "intro": "Du wiederholst alles aus diesem Gebiet an neuen Situationen.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Haustiere",
+      "text": "Ein Haustier braucht dich viele Jahre lang. Vorher klärt die Familie Zeit, Geld, Allergien und den Platz.\n\nArtgerecht halten heißt: Kaninchen, Meerschweinchen und Wellensittiche nie allein, Goldhamster allein und tagsüber schlafen lassen. Tiere aus dem Tierheim sind eine gute Wahl – billige Welpen vom Parkplatz nicht.",
+      "tip": "Planen, artgerecht halten, Tierheim statt Welpenhandel."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Familie Yilmaz möchte ein Haustier. Alle arbeiten oder sind tagsüber in der Schule, abends sind alle da. Welches Tier passt am ehesten?",
+      "options": [
+        "ein Goldhamster, weil er nachtaktiv ist",
+        "ein einzelnes Kaninchen",
+        "ein einzelner Wellensittich",
+        "ein Hund, der den ganzen Tag allein ist"
+      ],
+      "answer": 0,
+      "explanation": "Der Hamster schläft tagsüber und ist abends wach. Alle anderen wären allein oder einsam."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Zwei Meerschweinchen sind besser als ein Meerschweinchen allein.",
+      "answer": true,
+      "explanation": "Meerschweinchen sind Gruppentiere. Mit einem Artgenossen fühlen sie sich viel wohler."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Was sind Warnzeichen für illegalen Welpenhandel? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Übergabe aus dem Kofferraum",
+        "die Mutter ist nicht zu sehen",
+        "Impfpass wird mitgegeben",
+        "sehr niedriger Preis",
+        "mehrere Besuche sind erwünscht"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Impfpass und Besuche sind gute Zeichen. Kofferraum, fehlende Mutter und Billigpreis sind Warnsignale."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Wildtiere und Lebensraum",
+      "text": "Jungvögel am Boden in Ruhe lassen. Igeln nur bei Not helfen, nie Milch geben. Enten nicht mit Brot füttern.\n\nWildblumen, Wasserschalen mit Steinen, Laubhaufen und Nistkästen schaffen Lebensraum. Mähroboter nur tagsüber fahren lassen.",
+      "tip": "Wildtiere in Ruhe lassen, nur bei Not helfen; Lebensraum schaffen."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "Igel",
+          "right": "niemals Milch geben"
+        },
+        {
+          "left": "Enten",
+          "right": "nicht mit Brot füttern"
+        },
+        {
+          "left": "Bienen",
+          "right": "heimische Wildblumen pflanzen"
+        },
+        {
+          "left": "Jungvogel auf dem Rasen",
+          "right": "in Ruhe lassen"
+        }
+      ],
+      "explanation": "Gut gemeint ist nicht immer gut gemacht – mit diesem Wissen hilfst du richtig."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Auf einem Ei mit dem Code 1-DE-… lebten die Hühner in ___.",
+      "answers": [
+        "Freilandhaltung"
+      ],
+      "distractors": [
+        "Käfighaltung",
+        "Bodenhaltung",
+        "Wohnungshaltung"
+      ],
+      "explanation": "Die 1 steht für Freiland: Die Hühner hatten Auslauf ins Freie."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Hilfe holen",
+      "text": "Siehst du ein Tier in Not, bringst du dich nicht in Gefahr. Du merkst dir Ort, Zeit und Geschehen und sagst einem vertrauten Erwachsenen Bescheid.\n\nDas Veterinäramt kontrolliert die Tierhaltung. Im Notfall hilft die Polizei unter 110.",
+      "tip": "Sicher bleiben, merken, Erwachsenen sagen, Veterinäramt oder 110."
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Bringe die Schritte in die richtige Reihenfolge.",
+      "items": [
+        "ein Tier in Not bemerken",
+        "sich nicht selbst in Gefahr bringen",
+        "einen Erwachsenen holen",
+        "gemeinsam Hilfe rufen"
+      ],
+      "explanation": "Deine Sicherheit zuerst – dann die Hilfe für das Tier."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Welches Amt kontrolliert, ob Tiere richtig gehalten werden?",
+      "answers": [
+        "Veterinäramt",
+        "das Veterinäramt",
+        "Veterinaeramt"
+      ],
+      "explanation": "Dort arbeiten Amtstierärztinnen und Amtstierärzte."
+    }
+  ]
+}

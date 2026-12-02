@@ -1,0 +1,70 @@
+{
+  "worldId": "tierschutz",
+  "areaId": "basics",
+  "lessons": [
+    {
+      "id": "animals-feel",
+      "title": "Tiere fühlen",
+      "topic": "Tiere spüren Schmerz, Angst und Freude; darum brauchen sie Schutz.",
+      "goals": [
+        "Du kannst begründen, warum Tiere Schutz brauchen.",
+        "Du kannst Anzeichen nennen, dass ein Tier Angst oder Schmerzen hat."
+      ]
+    },
+    {
+      "id": "protection-types",
+      "title": "Tierschutz, Artenschutz, Naturschutz",
+      "topic": "Tierschutz schützt das einzelne Tier, Artenschutz ganze Arten, Naturschutz Lebensräume.",
+      "goals": [
+        "Du kannst Tierschutz und Artenschutz unterscheiden.",
+        "Du kannst Beispiele den drei Schutzarten zuordnen."
+      ]
+    },
+    {
+      "id": "five-freedoms",
+      "title": "Was Tiere brauchen",
+      "topic": "Die fünf Freiheiten: kein Hunger und Durst, guter Platz, Gesundheit, natürliches Verhalten, keine Angst.",
+      "goals": [
+        "Du kannst die fünf Freiheiten nennen.",
+        "Du kannst erkennen, welche Freiheit in einem Beispiel fehlt."
+      ]
+    },
+    {
+      "id": "animal-groups",
+      "title": "Haustiere, Nutztiere, Wildtiere",
+      "topic": "Drei Gruppen von Tieren und warum der Mensch für sie unterschiedlich Verantwortung trägt.",
+      "goals": [
+        "Du kannst Tiere den Gruppen Haustier, Nutztier und Wildtier zuordnen.",
+        "Du kannst erklären, warum Wildtiere in die Natur gehören."
+      ]
+    },
+    {
+      "id": "animal-law",
+      "title": "Tierschutz im Gesetz",
+      "topic": "Tierschutzgesetz (Paragraf 1), „Tiere sind keine Sachen“, Tierschutz im Grundgesetz.",
+      "goals": [
+        "Du kannst den wichtigsten Satz des Tierschutzgesetzes wiedergeben.",
+        "Du kannst erklären, warum Tiere im Gesetz keine Sachen sind.",
+        "Du kannst nennen, seit wann Tierschutz im Grundgesetz steht."
+      ]
+    },
+    {
+      "id": "signs-of-suffering",
+      "title": "Wenn es Tieren schlecht geht",
+      "topic": "Anzeichen von Leid bei Tieren: Verletzungen, Abmagerung, Verhaltensstörungen, falsche Haltung.",
+      "goals": [
+        "Du kannst Anzeichen erkennen, dass ein Tier leidet.",
+        "Du kannst Verhaltensstörungen als Warnzeichen erklären."
+      ]
+    },
+    {
+      "id": "review-basics",
+      "title": "Wiederholung: Was ist Tierschutz?",
+      "topic": "Wiederholung aller Inhalte des Gebiets an neuen Beispielen.",
+      "goals": [
+        "Du kannst die Begriffe des Gebiets an neuen Beispielen anwenden.",
+        "Du kannst erklären, was Tierschutz bedeutet."
+      ]
+    }
+  ]
+}

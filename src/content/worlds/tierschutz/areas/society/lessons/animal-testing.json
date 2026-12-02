@@ -1,0 +1,125 @@
+{
+  "id": "animal-testing",
+  "title": "Tierversuche",
+  "intro": "Du lernst, wozu Tierversuche gemacht werden, welche Regeln gelten und worüber gestritten wird.",
+  "audience": {
+    "minAge": 13,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Wozu Tierversuche?",
+      "text": "In Tierversuchen werden zum Beispiel neue Medikamente auf Sicherheit geprüft, Krankheiten erforscht oder Chemikalien getestet. Die meisten Versuchstiere sind Mäuse, außerdem Ratten, Fische und andere Tiere.\n\nViele Versuche sind für die Tiere mit Schmerzen, Angst oder Stress verbunden.",
+      "tip": "Tierversuche: v. a. Medikamente, Forschung, Chemikalien; meist mit Mäusen."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welche Tiere werden am häufigsten in Versuchen eingesetzt?",
+      "options": [
+        "Mäuse",
+        "Hunde",
+        "Pferde",
+        "Elefanten"
+      ],
+      "answer": 0,
+      "explanation": "Mäuse sind klein, vermehren sich schnell und ähneln dem Menschen in manchen Körpervorgängen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Strenge Regeln",
+      "text": "In Deutschland muss jeder Tierversuch von einer Behörde genehmigt werden. Die Forschenden müssen begründen, warum der Versuch nötig ist und es keine andere Methode gibt.\n\nFür Kosmetik sind Tierversuche in der EU verboten. Seit 2013 dürfen auch keine an Tieren getesteten Kosmetikprodukte mehr verkauft werden.",
+      "tip": "Tierversuche brauchen eine Genehmigung; für Kosmetik sind sie in der EU verboten."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "In Deutschland darf jede Forscherin und jeder Forscher Tierversuche ohne Genehmigung durchführen.",
+      "answer": false,
+      "explanation": "Jeder Versuch muss beantragt und von einer Behörde genehmigt werden."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Das 3R-Prinzip",
+      "text": "Ein Leitprinzip für Tierversuche sind die drei R (aus dem Englischen):\n\nReplace – ersetzen: Methoden ohne Tiere nutzen, z. B. Zellkulturen oder Computermodelle.\nReduce – reduzieren: so wenige Tiere wie möglich einsetzen.\nRefine – verfeinern: Leiden der Tiere so gering wie möglich halten.",
+      "tip": "3R: Replace (ersetzen), Reduce (reduzieren), Refine (verfeinern)."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne die drei R zu.",
+      "pairs": [
+        {
+          "left": "Replace",
+          "right": "Tierversuch durch Methode ohne Tiere ersetzen"
+        },
+        {
+          "left": "Reduce",
+          "right": "weniger Tiere einsetzen"
+        },
+        {
+          "left": "Refine",
+          "right": "Leiden der Tiere verringern"
+        }
+      ],
+      "explanation": "Das Ziel der drei R: so wenige Tierversuche und so wenig Leid wie möglich."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Statt Tierversuchen nutzen Forschende manchmal ___ oder Computermodelle.",
+      "answers": [
+        "Zellkulturen"
+      ],
+      "distractors": [
+        "Plüschtiere",
+        "Zeitungen",
+        "Haustiere"
+      ],
+      "explanation": "Solche Ersatzmethoden gehören zum ersten R: Replace."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Die Debatte",
+      "text": "Befürworter sagen: Manche Medikamente und Therapien gäbe es ohne Tierversuche bisher nicht. Sie sollen Menschen vor gefährlichen Nebenwirkungen schützen.\n\nKritiker sagen: Tiere leiden, und Ergebnisse lassen sich nicht immer auf Menschen übertragen. Sie fordern, Ersatzmethoden stärker zu fördern.",
+      "tip": "Pro: Sicherheit von Medikamenten. Contra: Leid, begrenzte Übertragbarkeit."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Welche Argumente bringen Kritiker von Tierversuchen vor? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Die Tiere leiden.",
+        "Ergebnisse lassen sich nicht immer auf Menschen übertragen.",
+        "Ersatzmethoden sollten stärker gefördert werden.",
+        "Medikamente müssen nie getestet werden.",
+        "Tiere fühlen keinen Schmerz."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Auch Kritiker bestreiten nicht, dass Medikamente geprüft werden müssen – sie wollen andere Wege."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Ein Forschungsteam testet einen Wirkstoff zuerst an Zellkulturen und braucht danach nur noch wenige Tiere. Welche R werden umgesetzt?",
+      "options": [
+        "Replace und Reduce",
+        "nur Refine",
+        "keines",
+        "nur Replace"
+      ],
+      "answer": 0,
+      "explanation": "Zellkulturen ersetzen einen Teil der Versuche (Replace), und es werden weniger Tiere gebraucht (Reduce)."
+    }
+  ]
+}

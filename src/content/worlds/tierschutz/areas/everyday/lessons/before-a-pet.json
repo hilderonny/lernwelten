@@ -1,0 +1,110 @@
+{
+  "id": "before-a-pet",
+  "title": "Bevor ein Haustier einzieht",
+  "intro": "Du lernst, was eine Familie klären muss, bevor ein Haustier einzieht.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ein Tier für viele Jahre",
+      "text": "Ein Haustier bleibt nicht nur ein paar Wochen. Kaninchen werden oft 8 Jahre und älter, Katzen oft 15 Jahre und mehr. Landschildkröten können über 50 Jahre alt werden.\n\nWer ein Tier aufnimmt, verspricht: Ich kümmere mich um dich – dein ganzes Leben lang.",
+      "tip": "Ein Haustier braucht dich sein ganzes Leben lang – oft viele Jahre."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wie alt können Katzen oft werden?",
+      "options": [
+        "15 Jahre und mehr",
+        "etwa 1 Jahr",
+        "etwa 3 Jahre",
+        "über 100 Jahre"
+      ],
+      "answer": 0,
+      "explanation": "Eine Katze, die du mit 12 Jahren bekommst, kann noch bei dir sein, wenn du über 25 bist."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Landschildkröten können älter als 50 Jahre werden.",
+      "answer": true,
+      "explanation": "Manche Schildkröte überlebt sogar ihren Menschen. Auch daran muss man denken."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Zeit und Geld",
+      "text": "Ein Tier braucht jeden Tag Zeit: füttern, sauber machen, spielen, beim Hund mehrmals Gassi gehen.\n\nEs kostet auch Geld: Futter, Einstreu, Spielzeug und vor allem den Tierarzt. Und wer kümmert sich in den Ferien um das Tier?",
+      "tip": "Ein Tier braucht jeden Tag Zeit – und kostet Geld, vor allem beim Tierarzt."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Was kostet bei einem Haustier Geld? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Futter",
+        "Tierarzt",
+        "Einstreu",
+        "Gassi gehen",
+        "Zuschauen beim Spielen"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Gassi gehen und Zuschauen kosten nichts – aber Zeit. Und die ist genauso wichtig."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Alle müssen einverstanden sein",
+      "text": "Ein Tier ist kein Spontangeschenk, auch nicht zum Geburtstag. Vorher klärt die ganze Familie: Wollen alle das Tier? Hat jemand eine Tierhaarallergie? Erlaubt der Vermieter das Tier?\n\nZu viele Tiere landen im Tierheim, weil das vorher niemand bedacht hat.",
+      "tip": "Vorher klären: Wollen alle? Allergien? Erlaubt der Vermieter das Tier?"
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "prompt": "Bringe die Schritte in eine sinnvolle Reihenfolge.",
+      "items": [
+        "sich über die Tierart informieren",
+        "in der Familie Zeit, Geld und Allergien klären",
+        "einen passenden Platz vorbereiten",
+        "das Tier abholen"
+      ],
+      "explanation": "Erst informieren und planen, dann einziehen lassen. So muss das Tier später nicht wieder weg."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Dein Onkel will dir zum Geburtstag überraschend einen Hund schenken. Was ist richtig?",
+      "options": [
+        "Vorher muss die ganze Familie das gemeinsam planen.",
+        "Überraschungen mit Tieren sind die beste Idee.",
+        "Ein Hund braucht keine Planung.",
+        "Man kann ihn ja zurückgeben, wenn es nicht passt."
+      ],
+      "answer": 0,
+      "explanation": "Ein Tier ist kein Gegenstand, den man umtauscht. Planung schützt das Tier vor dem Tierheim."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Bevor ein Tier einzieht, klärt die Familie Zeit, ___ und mögliche Allergien.",
+      "answers": [
+        "Geld"
+      ],
+      "distractors": [
+        "Farbe",
+        "Namen",
+        "Glück"
+      ],
+      "explanation": "Ohne genug Geld für Futter und Tierarzt kann man ein Tier nicht gut versorgen."
+    }
+  ]
+}

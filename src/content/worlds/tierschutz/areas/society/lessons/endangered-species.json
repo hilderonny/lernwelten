@@ -1,0 +1,122 @@
+{
+  "id": "endangered-species",
+  "title": "Bedrohte Arten",
+  "intro": "Du lernst, warum Tierarten aussterben und wie sie weltweit geschützt werden.",
+  "audience": {
+    "minAge": 13,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Rote Liste",
+      "text": "Wie bedroht eine Art ist, zeigt die Rote Liste. Eine internationale Naturschutzorganisation (IUCN) ordnet Arten in Stufen ein – von „nicht gefährdet“ über „gefährdet“ und „vom Aussterben bedroht“ bis „ausgestorben“.\n\nAuf ihr stehen Zehntausende bedrohte Arten, zum Beispiel viele Amphibien, Korallen und Haie.",
+      "tip": "Die Rote Liste zeigt, wie stark eine Art bedroht ist."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was zeigt die Rote Liste?",
+      "options": [
+        "wie stark Tier- und Pflanzenarten bedroht sind",
+        "welche Tiere als Haustiere erlaubt sind",
+        "welche Tiere im Zoo leben",
+        "welches Fleisch am teuersten ist"
+      ],
+      "answer": 0,
+      "explanation": "Die Rote Liste hilft zu entscheiden, wo Schutz am dringendsten ist."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Ursachen",
+      "text": "Die wichtigste Ursache für das Artensterben ist der Verlust von Lebensraum: Wälder werden gerodet, Wiesen bebaut, Moore trockengelegt.\n\nWeitere Ursachen sind Übernutzung (zu viel Fischfang, Jagd und Wilderei), Umweltverschmutzung, eingeschleppte fremde Arten und der Klimawandel.",
+      "tip": "Hauptursache: Verlust von Lebensraum. Dazu Übernutzung, Verschmutzung, fremde Arten, Klimawandel."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Die wichtigste Ursache für das Artensterben ist der Verlust von Lebensräumen.",
+      "answer": true,
+      "explanation": "Ohne Lebensraum findet eine Art weder Nahrung noch Platz zur Fortpflanzung."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Welche Ursachen bedrohen Tierarten? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Rodung von Wäldern",
+        "Wilderei",
+        "Klimawandel",
+        "Naturschutzgebiete",
+        "Zuchtprogramme für bedrohte Arten"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Naturschutzgebiete und Zuchtprogramme schützen Arten. Die anderen Punkte bedrohen sie."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Wilderei und Handel",
+      "text": "Manche Tiere werden illegal gejagt, weil Teile von ihnen viel Geld bringen: Elfenbein von Elefanten, Horn von Nashörnern, Felle von Großkatzen.\n\nSeit 1973 regelt das Washingtoner Artenschutzübereinkommen den internationalen Handel mit bedrohten Tieren und Pflanzen. Für viele Arten ist der Handel verboten oder streng beschränkt.",
+      "tip": "Washingtoner Artenschutzübereinkommen (1973): regelt den Handel mit bedrohten Arten."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Den internationalen Handel mit bedrohten Arten regelt das ___ Artenschutzübereinkommen.",
+      "answers": [
+        "Washingtoner"
+      ],
+      "distractors": [
+        "Berliner",
+        "Pariser",
+        "Römer"
+      ],
+      "explanation": "Es wurde 1973 in Washington beschlossen. Fast alle Staaten der Welt sind beigetreten."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "Rote Liste",
+          "right": "zeigt die Gefährdung von Arten"
+        },
+        {
+          "left": "Washingtoner Artenschutzübereinkommen",
+          "right": "regelt den Handel mit bedrohten Arten"
+        },
+        {
+          "left": "Wilderei",
+          "right": "illegale Jagd"
+        },
+        {
+          "left": "Lebensraumverlust",
+          "right": "wichtigste Ursache des Artensterbens"
+        }
+      ],
+      "explanation": "Schutz braucht Wissen (Rote Liste), Regeln (Abkommen) und Lebensraum."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Warum hilft es dem Artenschutz, keine Souvenirs aus Elfenbein zu kaufen?",
+      "options": [
+        "Ohne Nachfrage lohnt sich die Wilderei weniger.",
+        "Elfenbein ist hässlich.",
+        "Elefanten brauchen ihre Stoßzähne nicht.",
+        "Es spart Gewicht im Koffer."
+      ],
+      "answer": 0,
+      "explanation": "Wilderei lebt vom Geld. Wo niemand kauft, verdient auch niemand an toten Tieren."
+    }
+  ]
+}

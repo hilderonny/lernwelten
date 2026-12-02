@@ -1,0 +1,81 @@
+{
+  "worldId": "tierschutz",
+  "areaId": "everyday",
+  "lessons": [
+    {
+      "id": "before-a-pet",
+      "title": "Bevor ein Haustier einzieht",
+      "topic": "Zeit, Geld, Platz, Lebensdauer und Allergien prüfen; ein Haustier ist kein Geschenk für einen Tag.",
+      "goals": [
+        "Du kannst Fragen nennen, die vor der Anschaffung geklärt werden müssen.",
+        "Du kannst erklären, warum Tiere keine Spontangeschenke sind."
+      ]
+    },
+    {
+      "id": "species-appropriate",
+      "title": "Artgerecht halten",
+      "topic": "Gesellschaft (Kaninchen und Meerschweinchen nie allein, Hamster als Einzelgänger), Platz, Beschäftigung, Futter.",
+      "goals": [
+        "Du kannst erklären, was artgerecht bedeutet.",
+        "Du kannst Gruppentiere und Einzelgänger unterscheiden.",
+        "Du kannst Fehler in der Haltung erkennen."
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Tierheim statt Kofferraum",
+      "topic": "Tiere aus dem Tierheim; Gefahren des illegalen Welpenhandels; seriöse Herkunft erkennen.",
+      "goals": [
+        "Du kannst Vorteile einer Adoption aus dem Tierheim nennen.",
+        "Du kannst Warnzeichen für illegalen Tierhandel erkennen."
+      ]
+    },
+    {
+      "id": "wild-animals",
+      "title": "Wildtieren richtig helfen",
+      "topic": "Jungvögel nicht mitnehmen, Igel nur bei Not helfen und keine Milch geben, Enten nicht mit Brot füttern, Fachleute anrufen.",
+      "goals": [
+        "Du kannst entscheiden, wann ein Wildtier Hilfe braucht.",
+        "Du kannst typische gut gemeinte Fehler nennen.",
+        "Du kannst sagen, wen man bei einem verletzten Wildtier anruft."
+      ]
+    },
+    {
+      "id": "habitats",
+      "title": "Lebensraum schaffen",
+      "topic": "Heimische Blumen, Wasserstellen, Laubhaufen und Nisthilfen; Gefahren wie Mähroboter in der Nacht.",
+      "goals": [
+        "Du kannst Möglichkeiten nennen, Tieren im Garten oder auf dem Balkon zu helfen.",
+        "Du kannst Gefahren für Wildtiere in Gärten erkennen."
+      ]
+    },
+    {
+      "id": "shopping",
+      "title": "Einkaufen mit Blick auf Tiere",
+      "topic": "Eiercode lesen, tierversuchsfreie Kosmetik, keine Souvenirs von geschützten Tieren.",
+      "goals": [
+        "Du kannst den Eiercode lesen.",
+        "Du kannst erklären, wie Kaufentscheidungen Tieren helfen können.",
+        "Du kannst Souvenirs nennen, die man nicht kaufen sollte."
+      ]
+    },
+    {
+      "id": "speak-up",
+      "title": "Hinsehen und Hilfe holen",
+      "topic": "Tierquälerei erkennen, Erwachsene einbeziehen, Veterinäramt oder im Notfall die Polizei informieren; sich selbst nicht in Gefahr bringen.",
+      "goals": [
+        "Du kannst richtig reagieren, wenn du ein Tier in Not siehst.",
+        "Du kannst Stellen nennen, die bei Tierquälerei helfen."
+      ]
+    },
+    {
+      "id": "review-everyday",
+      "title": "Wiederholung: Tiere schützen im Alltag",
+      "topic": "Wiederholung aller Inhalte des Gebiets an neuen Situationen.",
+      "goals": [
+        "Du kannst in Alltagssituationen tiergerecht entscheiden.",
+        "Du kannst die wichtigsten Regeln des Gebiets anwenden."
+      ]
+    }
+  ]
+}

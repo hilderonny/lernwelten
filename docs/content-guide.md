@@ -202,3 +202,20 @@ The curriculum of an area lives in `areas/<area>/outline.json` (schema `Outline`
   | Reinforcement learning | training a dog with treats |
   | Shortcut learning | cows recognised by the green meadow, not by the animal |
   | Temperature | particles moving more wildly when hot |
+
+### Animal welfare (world `tierschutz`)
+- Ages 10–16 in three consecutive areas: `basics` (10–12, what animal welfare is), `everyday` (10–13, what you can do yourself), `society` (13–16, a shared task of society). Write `basics`/`everyday` for 10-year-olds (short sentences, analogies), `society` for 13.
+- Factual and calm, never graphic: no images or descriptions of cruelty or slaughter in detail; no shock tactics. Contested topics (zoos, circus, meat, animal testing) show arguments of both sides; never tell learners what to eat or believe.
+- Safety first: learners never confront people or touch injured wild animals alone; they involve a trusted adult, the Veterinäramt or, in emergencies, the police (110).
+- German law and rules as established facts only (TierSchG §1, „Tiere sind keine Sachen“ 1990, Art. 20a GG 2002, puppies > 8 weeks, egg code, EU cosmetics ban 2013, chick culling ban 2022, CITES 1973).
+- **Analogies in use** (world `tierschutz`, all areas; reuse them, add new ones here):
+  | Concept | Analogy |
+  |---|---|
+  | Animal / species / nature protection | school: caring for each child / keeping the whole school / keeping the school building |
+  | Five freedoms | what you need yourself to feel well |
+  | Animal welfare law / Veterinäramt | rules of a football match / referee |
+  | Animals are not things | a bicycle can be replaced, an animal feels |
+  | Species-appropriate | shoes that fit your feet |
+  | Group animal kept alone | living alone on an island; rabbit and guinea pig „speak different languages“ |
+  | Egg code | a profile (Steckbrief) of the hens |
+  | Native wild flowers / double flowers | a buffet for insects / an empty package |

@@ -1,0 +1,119 @@
+{
+  "id": "five-freedoms",
+  "title": "Was Tiere brauchen",
+  "intro": "Du lernst die fünf Freiheiten kennen, die Tiere für ein gutes Leben brauchen.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 12
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Was brauchst du?",
+      "text": "Überleg kurz: Was brauchst du, um dich wohlzufühlen? Essen und Trinken, ein Bett, Hilfe beim Kranksein, Freunde und Spiel – und keine Angst.\n\nTiere brauchen ganz ähnliche Dinge. Fachleute haben das in fünf Freiheiten zusammengefasst.",
+      "tip": "Tiere brauchen ähnliche Dinge wie du, um sich wohlzufühlen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die fünf Freiheiten",
+      "text": "Ein Tier soll frei sein von:\n\n1. Hunger und Durst\n2. Unbequemem Platz (es braucht einen passenden Ort zum Ruhen)\n3. Schmerzen, Verletzungen und Krankheiten\n4. Angst und Stress\n\nUnd 5. Es soll sein natürliches Verhalten ausleben dürfen, zum Beispiel buddeln, fliegen oder mit anderen Tieren zusammen sein.",
+      "tip": "Fünf Freiheiten: Futter und Wasser, guter Platz, Gesundheit, keine Angst, natürliches Verhalten."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Welche gehören zu den fünf Freiheiten? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "frei von Hunger und Durst",
+        "frei von Angst und Stress",
+        "jeden Tag ein neues Spielzeug",
+        "natürliches Verhalten ausleben dürfen",
+        "ein eigener Fernseher"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Spielzeug kann helfen, ist aber keine eigene Freiheit. Wichtig ist, was das Tier von Natur aus braucht."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Zu den fünf Freiheiten gehört, dass ein Tier sein natürliches Verhalten zeigen darf.",
+      "answer": true,
+      "explanation": "Ein Kaninchen will buddeln und hoppeln. Kann es das nicht, leidet es, auch wenn es satt ist."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Natürliches Verhalten",
+      "text": "Jede Tierart hat eigene Bedürfnisse. Ein Vogel will fliegen. Ein Kaninchen will buddeln und mit anderen Kaninchen zusammen sein. Ein Schwein wühlt gern mit der Nase im Boden.\n\nDarf ein Tier das nicht, wird es unglücklich – selbst wenn es genug Futter hat.",
+      "tip": "Jedes Tier hat ein natürliches Verhalten, das es ausleben will."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jedem Tier ein natürliches Verhalten zu.",
+      "pairs": [
+        {
+          "left": "Vogel",
+          "right": "fliegen"
+        },
+        {
+          "left": "Kaninchen",
+          "right": "buddeln"
+        },
+        {
+          "left": "Schwein",
+          "right": "mit der Nase im Boden wühlen"
+        },
+        {
+          "left": "Fisch",
+          "right": "schwimmen"
+        }
+      ],
+      "explanation": "Wer ein Tier hält, muss wissen, was es von Natur aus tun will."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Ein Hund bekommt genug Futter, ist aber den ganzen Tag allein an einer kurzen Kette. Welche Freiheit fehlt vor allem?",
+      "options": [
+        "natürliches Verhalten ausleben",
+        "frei von Hunger",
+        "frei von Durst",
+        "keine – ihm geht es gut"
+      ],
+      "answer": 0,
+      "explanation": "Hunde wollen laufen, schnüffeln und mit anderen zusammen sein. Satt sein allein reicht nicht."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Ein Tier soll frei sein von Schmerzen, Verletzungen und ___.",
+      "answers": [
+        "Krankheiten"
+      ],
+      "distractors": [
+        "Spielzeug",
+        "Freunden",
+        "Bewegung"
+      ],
+      "explanation": "Ist ein Tier krank, braucht es Hilfe vom Tierarzt oder von der Tierärztin."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Wie viele Freiheiten für Tiere gibt es? (Zahl)",
+      "answers": [
+        "5",
+        "fünf"
+      ],
+      "explanation": "Fünf Freiheiten: Futter und Wasser, guter Platz, Gesundheit, keine Angst, natürliches Verhalten."
+    }
+  ]
+}

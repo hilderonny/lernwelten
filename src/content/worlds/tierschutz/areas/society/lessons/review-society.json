@@ -1,0 +1,127 @@
+{
+  "id": "review-society",
+  "title": "Wiederholung: Tierschutz als gemeinsame Aufgabe",
+  "intro": "Du wiederholst alles aus diesem Gebiet an neuen Fällen.",
+  "audience": {
+    "minAge": 13,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Nutztiere und Tierversuche",
+      "text": "Intensivhaltung macht Produkte günstig, lässt Tieren aber wenig Platz. Mehr Tierwohl kostet mehr Geld – ein Zielkonflikt. Seit 2022 ist das Kükentöten in Deutschland verboten.\n\nTierversuche brauchen eine Genehmigung; für Kosmetik sind sie in der EU verboten. Das 3R-Prinzip: ersetzen, reduzieren, verfeinern.",
+      "tip": "Zielkonflikt Preis–Tierwohl; 3R-Prinzip."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Ein Supermarkt bietet nur noch Fleisch aus Haltung mit Auslauf an. Die Preise steigen. Welcher Zielkonflikt zeigt sich?",
+      "options": [
+        "mehr Tierwohl gegen niedrige Preise",
+        "Artenschutz gegen Naturschutz",
+        "Tierversuche gegen Kosmetik",
+        "Zoos gegen Zirkus"
+      ],
+      "answer": 0,
+      "explanation": "Bessere Haltung kostet mehr. Wer soll das bezahlen? Das ist der Kern des Zielkonflikts."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Ordne die drei R zu.",
+      "pairs": [
+        {
+          "left": "Replace",
+          "right": "ersetzen"
+        },
+        {
+          "left": "Reduce",
+          "right": "reduzieren"
+        },
+        {
+          "left": "Refine",
+          "right": "verfeinern"
+        }
+      ],
+      "explanation": "Das 3R-Prinzip ist in Deutschland und der EU Grundlage für Tierversuche."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Arten und Zuständigkeiten",
+      "text": "Die Rote Liste zeigt, wie bedroht Arten sind. Hauptursache des Artensterbens ist der Verlust von Lebensraum. Das Washingtoner Artenschutzübereinkommen regelt den Handel.\n\nDer Bundestag beschließt Gesetze, das Veterinäramt kontrolliert, Tierschutzvereine betreiben Tierheime.",
+      "tip": "Rote Liste, Lebensraumverlust, Washingtoner Abkommen; Bundestag, Veterinäramt, Vereine."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Das Veterinäramt beschließt die Tierschutzgesetze.",
+      "answer": false,
+      "explanation": "Gesetze beschließt der Bundestag. Das Veterinäramt kontrolliert, ob sie eingehalten werden."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Was bedroht Tierarten? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Verlust von Lebensraum",
+        "Wilderei",
+        "Zuchtprogramme",
+        "Klimawandel"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Zuchtprogramme sollen bedrohte Arten gerade erhalten."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Streiten und mitmachen",
+      "text": "Bei Streitfragen wie Zoo oder Zirkus helfen Tatsachen und gut begründete Argumente: Behauptung, Begründung, Beleg.\n\nMitmachen kannst du im Tierheim, mit Projekten, Petitionen und sachlicher Information.",
+      "tip": "Begründet argumentieren; aktiv werden."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Eine Meinung wird zum Argument, wenn eine ___ und ein Beleg dazukommen.",
+      "answers": [
+        "Begründung"
+      ],
+      "distractors": [
+        "Beleidigung",
+        "Behauptung",
+        "Wiederholung"
+      ],
+      "explanation": "Die Behauptung ist schon da – es fehlen Gründe und Belege."
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Bringe die Schritte einer Schul-Spendenaktion für das Tierheim in eine sinnvolle Reihenfolge.",
+      "items": [
+        "beim Tierheim fragen, was gebraucht wird",
+        "die Aktion in der Schule ankündigen",
+        "Spenden sammeln",
+        "die Spenden gemeinsam abgeben"
+      ],
+      "explanation": "Wer zuerst fragt, sammelt genau das, was die Tiere wirklich brauchen."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Wie heißt die Liste, die zeigt, wie stark Tierarten bedroht sind?",
+      "answers": [
+        "Rote Liste",
+        "die Rote Liste",
+        "Rote Liste gefährdeter Arten"
+      ],
+      "explanation": "Es gibt eine weltweite Rote Liste und zusätzlich Listen für einzelne Länder wie Deutschland."
+    }
+  ]
+}
