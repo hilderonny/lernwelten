@@ -14,5 +14,14 @@
       "html/links-images"
     ]
   },
-  "lessons": []
+  "lessons": [
+    "semantic",
+    "nav",
+    "sections",
+    "forms",
+    "input-types",
+    "more-fields",
+    "accessibility",
+    "review-plan"
+  ]
 }

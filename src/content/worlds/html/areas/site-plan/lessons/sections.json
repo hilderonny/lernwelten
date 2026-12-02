@@ -1,0 +1,144 @@
+{
+  "id": "sections",
+  "title": "Zimmer: Abschnitte",
+  "intro": "Du lernst, wie du den Hauptinhalt mit section und article in Zimmer teilst.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Zimmer: section",
+      "text": "Der Wohnbereich `main` hat oft mehrere Zimmer. Jedes Zimmer ist ein Thema, zum Beispiel „Futter“ und „Spiele“ auf einer Seite über deinen Hund.\n\nSo ein Zimmer baust du mit `section`, Englisch für Abschnitt. Jede `section` hat meist eine eigene Überschrift.",
+      "code": "<section>\n  <h2>Futter</h2>\n  <p>Bello liebt Karotten.</p>\n</section>",
+      "tip": "section = ein Abschnitt zu einem Thema."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Eine section fasst Inhalte zu einem Thema zusammen.",
+      "answer": true,
+      "explanation": "Jede section ist ein Zimmer mit einem Thema, meist mit eigener Überschrift."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Eine Seite über dein Haustier hat die Themen „Futter“ und „Spiele“. Wie teilst du den Inhalt am besten auf?",
+      "options": [
+        "zwei section, jede mit eigener Überschrift",
+        "eine section für jeden einzelnen Satz",
+        "alles in den footer"
+      ],
+      "answer": 0,
+      "explanation": "Zwei Themen, zwei Zimmer: Jede section bekommt ihr Thema und ihre Überschrift."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Eigenständig: article",
+      "text": "`article` ist für einen Beitrag, der auch ganz allein verständlich wäre. Zum Beispiel ein Blog-Eintrag, eine Nachricht auf der Schul-Website oder eine Spielbeschreibung.\n\nDenk an einen Zeitungsartikel: Du kannst ihn ausschneiden und an die Pinnwand hängen, und er ergibt trotzdem Sinn.",
+      "code": "<article>\n  <h2>Unser Ausflug zum See</h2>\n  <p>Am Montag sind wir zum See gewandert.</p>\n</article>",
+      "tip": "article = eigenständiger Beitrag, der auch allein Sinn ergibt."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Welches Element passt? Ordne zu.",
+      "pairs": [
+        {
+          "left": "ein Blog-Eintrag über deinen Ausflug",
+          "right": "<article>"
+        },
+        {
+          "left": "das Thema „Futter“ auf einer Tierseite",
+          "right": "<section>"
+        },
+        {
+          "left": "die Hauptlinks der Website",
+          "right": "<nav>"
+        },
+        {
+          "left": "Infos ganz unten auf der Seite",
+          "right": "<footer>"
+        }
+      ],
+      "explanation": "Ein Beitrag, der allein Sinn ergibt, ist ein article. Ein Thema der Seite ist eine section."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Was passt gut in ein article? Mehrere Antworten sind richtig.",
+      "options": [
+        "ein Eintrag in deinem Blog",
+        "eine Nachricht auf der Schul-Website",
+        "der Linktext „Start“",
+        "die Navigation"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Blog-Einträge und Nachrichten ergeben auch allein Sinn. Ein einzelner Linktext oder die Navigation nicht."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Überschriften in Zimmern",
+      "text": "Die Überschriften folgen dem Bauplan, wie das Inhaltsverzeichnis im Schulbuch. Die Seite hat eine `h1`. Jede `section` darunter bekommt eine `h2`. Unterpunkte in einer `section` bekommen `h3`.\n\nÜberspringe keine Stufe: Nach `h2` kommt `h3`, nicht `h4`.",
+      "code": "<main>\n  <h1>Mein Hund Bello</h1>\n  <section>\n    <h2>Spiele</h2>\n    <h3>Ball holen</h3>\n  </section>\n</main>",
+      "tip": "Seite h1, Abschnitt h2, Unterpunkt h3."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze die passende Überschriften-Stufe für den Abschnitt.",
+      "format": "code",
+      "text": "<h1>Unsere Schule</h1>\n<section>\n  <___>Sport-AG</h2>\n  <p>Jeden Montag.</p>\n</section>",
+      "answers": [
+        "h2"
+      ],
+      "distractors": [
+        "h1",
+        "h4",
+        "p"
+      ],
+      "explanation": "Unter der h1 der Seite bekommt jeder Abschnitt eine h2."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "In der section „Sport-AG“ (h2) gibt es den Unterpunkt „Fußball“. Welche Stufe passt?",
+      "format": "code",
+      "options": [
+        "h3",
+        "h1",
+        "h5"
+      ],
+      "answer": 0,
+      "explanation": "Ein Unterpunkt unter einer h2 bekommt die nächste Stufe: h3."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Bau die section: erst die Überschrift, dann der Text.",
+      "format": "code",
+      "items": [
+        "<section>",
+        "<h2>Spiele</h2>",
+        "<p>Bello rennt gern.</p>",
+        "</section>"
+      ],
+      "explanation": "Die section wird geöffnet, dann kommen Überschrift und Text, zum Schluss wird sie geschlossen."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "In diesem Code sind die Überschriften-Stufen gut gewählt.",
+      "code": "<h1>Ferien</h1>\n<section>\n  <h2>Am Meer</h2>\n  <h4>Muscheln</h4>\n</section>",
+      "answer": false,
+      "explanation": "Nach h2 wird h3 übersprungen. „Muscheln“ sollte eine h3 sein."
+    }
+  ]
+}

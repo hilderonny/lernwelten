@@ -1,0 +1,140 @@
+{
+  "id": "semantic",
+  "title": "Räume mit Namen",
+  "intro": "Du lernst, wie header, main und footer deine Seite in Räume teilen.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Räume mit Namen",
+      "text": "Ein Haus hat Räume mit Aufgaben: Eingang, Wohnzimmer, Keller. Auch eine Webseite hat Bereiche mit Aufgaben, und HTML hat dafür eigene Tags.\n\nGanz oben steht der `header`. Er ist wie der Eingang mit dem Namensschild: Dort steht zum Beispiel der Name der Website. Achtung: `header` steht im `body` und ist sichtbar. Nicht verwechseln mit `head`!",
+      "code": "<body>\n  <header>\n    <h1>Mein Baumhaus</h1>\n  </header>\n</body>",
+      "tip": "header = sichtbarer Kopfbereich oben im body."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Der header steht im body und wird auf der Seite angezeigt.",
+      "answer": true,
+      "explanation": "header ist der sichtbare Kopfbereich der Seite. Der unsichtbare head mit dem title ist etwas anderes."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Was gehört typischerweise in den header?",
+      "options": [
+        "der Name der Website",
+        "der title für den Browser-Tab",
+        "ein langer Text mitten aus der Seite"
+      ],
+      "answer": 0,
+      "explanation": "Der header ist der Eingang mit Namensschild. Der title gehört in den unsichtbaren head."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Der Hauptraum: main",
+      "text": "`main` ist der Wohnbereich der Seite. Hier steht der eigentliche Inhalt, um den es auf dieser Seite geht.\n\nEine Seite hat nur ein `main`. Es steht nach dem `header`.",
+      "code": "<main>\n  <p>Unser Baumhaus steht im Apfelbaum.</p>\n</main>",
+      "tip": "main = Hauptinhalt; eine Seite hat nur ein main."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Wie viele main-Elemente hat eine Seite?",
+      "options": [
+        "eins",
+        "beliebig viele",
+        "keins"
+      ],
+      "answer": 0,
+      "explanation": "Es gibt nur einen Hauptinhalt, also nur ein main."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Ganz unten: footer",
+      "text": "Ganz unten steht der `footer`, der Fußbereich. Er ist wie das Kleingedruckte unten auf einem Plakat.\n\nDort stehen Dinge wie: wer die Seite gemacht hat oder wie man Kontakt aufnimmt.",
+      "code": "<footer>\n  <p>Gebaut von Lea</p>\n</footer>",
+      "tip": "footer = Fußbereich ganz unten."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne jedem Bereich seine Aufgabe zu.",
+      "pairs": [
+        {
+          "left": "<header>",
+          "right": "Kopfbereich oben"
+        },
+        {
+          "left": "<main>",
+          "right": "Hauptinhalt"
+        },
+        {
+          "left": "<footer>",
+          "right": "Fußbereich unten"
+        }
+      ],
+      "explanation": "header oben, main in der Mitte mit dem Inhalt, footer ganz unten."
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "prompt": "Bring die Bereiche in die übliche Reihenfolge.",
+      "format": "code",
+      "items": [
+        "<body>",
+        "<header>…</header>",
+        "<main>…</main>",
+        "<footer>…</footer>",
+        "</body>"
+      ],
+      "explanation": "Alle drei Bereiche stehen im body: oben der header, dann main, unten der footer."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Besser als namenlose Kisten",
+      "text": "Du könntest alles in namenlose Kisten packen. In HTML heißt so eine Kiste `div`. Sie sagt nichts darüber, was in ihr steckt.\n\nBenannte Räume helfen: Vorleseprogramme können direkt zum `main` springen. Suchmaschinen erkennen den Hauptinhalt. Und du findest dich im Code schneller zurecht.",
+      "tip": "Benannte Räume sagen, welche Aufgabe ein Bereich hat."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Warum sind header, main und footer besser als namenlose div-Kisten? Mehrere Antworten sind richtig.",
+      "options": [
+        "Vorleseprogramme können direkt zum Hauptinhalt springen.",
+        "Man findet sich im Code schneller zurecht.",
+        "Die Seite lädt dadurch doppelt so schnell.",
+        "Ohne sie zeigt der Browser gar nichts an."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Die Namen verraten die Aufgabe eines Bereichs. Das hilft Programmen und Menschen. Schneller lädt die Seite dadurch nicht."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze die fehlenden Bereiche.",
+      "format": "code",
+      "text": "<body>\n  <header>\n    <h1>Mein Baumhaus</h1>\n  </header>\n  <___>\n    <p>Hier erfährst du alles.</p>\n  </main>\n  <___>\n    <p>Gebaut von Lea</p>\n  </footer>\n</body>",
+      "answers": [
+        "main",
+        "footer"
+      ],
+      "distractors": [
+        "head",
+        "div",
+        "header"
+      ],
+      "explanation": "Nach dem header kommt der Hauptinhalt main, ganz unten der footer. Die End-Tags verraten es auch."
+    }
+  ]
+}

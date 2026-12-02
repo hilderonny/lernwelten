@@ -1,0 +1,155 @@
+{
+  "id": "forms",
+  "title": "Der Briefkasten: Formulare",
+  "intro": "Du lernst, wie Besucher dir mit einem Formular etwas mitteilen können.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Der Briefkasten",
+      "text": "Ein Formular ist wie ein Briefkasten an deinem Haus: Besucher können dir etwas hineinwerfen, zum Beispiel ihre Lieblingsfarbe oder eine Nachricht.\n\nFormulare baust du mit `form`. Dieses Element umschließt alle Felder des Formulars.",
+      "tip": "form umschließt das ganze Formular."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Mit einem Formular können Besucher dir etwas mitteilen.",
+      "answer": true,
+      "explanation": "Das Formular ist der Briefkasten: Besucher tragen etwas ein und schicken es ab."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welches Element umschließt alle Felder eines Formulars?",
+      "format": "code",
+      "options": [
+        "<form>",
+        "<input>",
+        "<label>",
+        "<button>"
+      ],
+      "answer": 0,
+      "explanation": "form ist die äußere Kiste. Die anderen Elemente stecken darin."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Eingabefeld: input",
+      "text": "`input` ist ein Feld zum Eintippen. Das Attribut `type=\"text\"` macht daraus ein normales Textfeld. Weitere Typen lernst du in der nächsten Lektion.\n\nMit `id` gibst du dem Feld einen eindeutigen Namen. `input` ist wie `img` ein leeres Element: Es hat keinen End-Tag.",
+      "code": "<input type=\"text\" id=\"farbe\">",
+      "tip": "input ist ein Eingabefeld ohne End-Tag."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Welche Zeile ist richtig?",
+      "format": "code",
+      "options": [
+        "<input type=\"text\" id=\"farbe\">",
+        "<input type=\"text\" id=\"farbe\"></input>",
+        "<input>Farbe</input>"
+      ],
+      "answer": 0,
+      "explanation": "input ist ein leeres Element. Alles Wichtige steht in den Attributen, einen End-Tag gibt es nicht."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Jedes Feld braucht ein label",
+      "text": "Ein leeres Feld verrät nicht, was hinein soll. Dafür gibt es `label`, die Beschriftung, wie das Namensschild am Briefkasten.\n\nMit dem Attribut `for` verbindest du das label mit dem Feld: Der Wert von `for` ist gleich der `id` des Feldes. Dann liest ein Vorleseprogramm die Beschriftung vor. Und ein Klick auf das label setzt den Cursor ins Feld.",
+      "code": "<label for=\"farbe\">Lieblingsfarbe</label>\n<input type=\"text\" id=\"farbe\">",
+      "tip": "label for = id des Feldes."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Verbinde das label mit dem Feld.",
+      "format": "code",
+      "text": "<label for=\"___\">Lieblingstier</label>\n<input type=\"text\" id=\"tier\">",
+      "answers": [
+        "tier"
+      ],
+      "distractors": [
+        "Lieblingstier",
+        "text",
+        "label"
+      ],
+      "explanation": "Der Wert von for muss genau die id des Feldes sein: tier."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Warum braucht jedes Feld ein label? Mehrere Antworten sind richtig.",
+      "options": [
+        "Ein Vorleseprogramm kann sagen, was ins Feld gehört.",
+        "Ein Klick auf das label setzt den Cursor ins Feld.",
+        "Ohne label kann man nichts eintippen.",
+        "Das label macht das Feld bunt."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Das label beschriftet das Feld für alle. Eintippen kann man auch ohne label, aber man weiß dann nicht, was."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Abschicken: button",
+      "text": "`button` ist ein Knopf. Sein Inhalt ist die Beschriftung, die man auf dem Knopf sieht.\n\nSteht der `button` in einem `form`, schickt ein Klick das Formular ab. Das ist wie das Einwerfen in den Briefkasten.",
+      "code": "<form>\n  <label for=\"farbe\">Lieblingsfarbe</label>\n  <input type=\"text\" id=\"farbe\">\n  <button>Absenden</button>\n</form>",
+      "tip": "button schickt das Formular ab; sein Inhalt ist die Beschriftung."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Ordne jedem Element seine Aufgabe zu.",
+      "pairs": [
+        {
+          "left": "<form>",
+          "right": "umschließt das Formular"
+        },
+        {
+          "left": "<input>",
+          "right": "Feld zum Eintippen"
+        },
+        {
+          "left": "<label>",
+          "right": "Beschriftung eines Feldes"
+        },
+        {
+          "left": "<button>",
+          "right": "Knopf zum Abschicken"
+        }
+      ],
+      "explanation": "Zusammen ergeben sie den Briefkasten: Rahmen, Feld, Namensschild und Einwurf."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Welcher Text steht auf dem Knopf?",
+      "code": "<form>\n  <label for=\"spiel\">Lieblingsspiel</label>\n  <input type=\"text\" id=\"spiel\">\n  <button>Abschicken</button>\n</form>",
+      "answers": [
+        "Abschicken"
+      ],
+      "explanation": "Die Beschriftung des Knopfes ist der Inhalt von button."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Was zeigt der Browser für dieses Formular?",
+      "code": "<form>\n  <label for=\"farbe\">Lieblingsfarbe</label>\n  <input type=\"text\" id=\"farbe\">\n  <button>Senden</button>\n</form>",
+      "options": [
+        "die Beschriftung „Lieblingsfarbe“, ein Textfeld und einen Knopf „Senden“",
+        "nur einen Knopf „Senden“",
+        "den Text „farbe“ und darunter „Senden“"
+      ],
+      "answer": 0,
+      "explanation": "label zeigt die Beschriftung, input das Feld und button den Knopf. Die id sieht man nicht."
+    }
+  ]
+}

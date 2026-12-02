@@ -1,0 +1,154 @@
+{
+  "id": "accessibility",
+  "title": "Für alle bauen",
+  "intro": "Du lernst, wie du Seiten baust, die für alle Menschen funktionieren.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Für alle bauen",
+      "text": "Nicht alle Menschen nutzen eine Seite gleich. Manche sehen schlecht oder gar nicht. Manche können keine Maus benutzen und steuern nur mit der Tastatur.\n\nBarrierefrei heißt: Die Seite funktioniert für möglichst alle. Das ist wie eine Rampe neben der Treppe zum Eingang.",
+      "tip": "Barrierefrei = die Seite funktioniert für möglichst alle."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Barrierefrei heißt: Die Seite funktioniert für möglichst alle Menschen.",
+      "answer": true,
+      "explanation": "Wie eine Rampe neben der Treppe: Niemand soll draußen bleiben müssen."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Wem hilft eine barrierefreie Seite? Mehrere Antworten sind richtig.",
+      "options": [
+        "Menschen, die nicht sehen können",
+        "Menschen, die nur mit der Tastatur steuern",
+        "Menschen, die schlecht sehen",
+        "niemandem"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Barrierefreiheit hilft vielen Menschen, und oft macht sie die Seite für alle angenehmer."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Alt-Texte und Labels",
+      "text": "Zwei Regeln kennst du schon: Jedes Bild braucht einen `alt`, jedes Feld ein `label`.\n\nFehlen sie, weiß ein Vorleseprogramm nicht, was auf dem Bild ist oder was in das Feld gehört. Für einen blinden Menschen ist das eine Barriere.",
+      "code": "<img src=\"hund.jpg\" alt=\"Ein Hund schläft im Körbchen\">\n<label for=\"mail\">E-Mail</label>\n<input type=\"email\" id=\"mail\">",
+      "tip": "Jedes Bild braucht alt, jedes Feld ein label."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Was ist hier die Barriere?",
+      "code": "<img src=\"logo.png\">",
+      "options": [
+        "Der Alt-Text fehlt.",
+        "Das Bild ist zu groß.",
+        "Der End-Tag </img> fehlt."
+      ],
+      "answer": 0,
+      "explanation": "Ohne alt kann ein Vorleseprogramm nicht sagen, was auf dem Bild ist. Einen End-Tag hat img nicht."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze, damit das Feld eine Beschriftung hat.",
+      "format": "code",
+      "text": "<___ for=\"mail\">E-Mail</label>\n<input type=\"email\" id=\"mail\">",
+      "answers": [
+        "label"
+      ],
+      "distractors": [
+        "alt",
+        "title",
+        "name"
+      ],
+      "explanation": "Die Beschriftung eines Feldes ist ein label, verbunden über for und id."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Überschriften der Reihe nach",
+      "text": "Vorleseprogramme können von Überschrift zu Überschrift springen. Das klappt nur, wenn die Stufen stimmen.\n\nDarum: eine `h1`, darunter `h2`, darunter `h3`. Keine Stufe überspringen und die Stufe nie nur wegen der Größe wählen.",
+      "tip": "Überschriften-Stufen der Reihe nach, keine überspringen."
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "prompt": "Eine Seite über Fußball. Bring die Überschriften in eine sinnvolle Reihenfolge.",
+      "format": "code",
+      "items": [
+        "<h1>Fußball</h1>",
+        "<h2>Regeln</h2>",
+        "<h3>Abseits</h3>"
+      ],
+      "explanation": "Fußball ist das Hauptthema, Regeln ein Unterthema und Abseits ein Unterpunkt der Regeln."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "In diesem Code wird keine Überschriften-Stufe übersprungen.",
+      "code": "<h1>Fußball</h1>\n<h4>Regeln</h4>",
+      "answer": false,
+      "explanation": "Nach h1 fehlen h2 und h3. „Regeln“ sollte eine h2 sein."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Gut lesbar",
+      "text": "Text muss sich deutlich vom Hintergrund abheben. Das nennt man guten Kontrast: dunkle Schrift auf hellem Grund oder helle Schrift auf dunklem Grund. Hellgrau oder Gelb auf Weiß ist schwer zu lesen.\n\nUnd: Farbe allein darf nichts erklären. Manche Menschen können Rot und Grün schlecht unterscheiden. Schreib zusätzlich dazu, was gemeint ist, zum Beispiel „Fehler:“.",
+      "tip": "Guter Kontrast, und nie nur Farbe als Hinweis."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Welche Kombination ist am besten lesbar?",
+      "options": [
+        "schwarze Schrift auf weißem Grund",
+        "gelbe Schrift auf weißem Grund",
+        "hellgraue Schrift auf weißem Grund",
+        "dunkelblaue Schrift auf schwarzem Grund"
+      ],
+      "answer": 0,
+      "explanation": "Schwarz auf Weiß hat den stärksten Kontrast. Bei den anderen sind Schrift und Grund zu ähnlich."
+    },
+    {
+      "id": "e8",
+      "type": "match",
+      "prompt": "Welche Verbesserung passt zur Barriere? Ordne zu.",
+      "pairs": [
+        {
+          "left": "Bild ohne Beschreibung",
+          "right": "alt ergänzen"
+        },
+        {
+          "left": "Feld ohne Beschriftung",
+          "right": "label ergänzen"
+        },
+        {
+          "left": "Fehler nur rot markiert",
+          "right": "Fehler auch mit Text nennen"
+        },
+        {
+          "left": "nach h1 gleich h4",
+          "right": "h2 statt h4 nehmen"
+        },
+        {
+          "left": "hellgraue Schrift auf Weiß",
+          "right": "dunklere Schrift nehmen"
+        }
+      ],
+      "explanation": "Für jede Barriere gibt es eine einfache Verbesserung. Zusammen machen sie die Seite für alle nutzbar."
+    }
+  ]
+}

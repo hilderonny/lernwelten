@@ -1,0 +1,147 @@
+{
+  "id": "nav",
+  "title": "Der Flur: Navigation",
+  "intro": "Du lernst, wie du mit nav einen Flur zu allen Seiten baust.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Der Flur: nav",
+      "text": "In einem Haus führt der Flur zu allen Zimmern. Auf einer Website übernimmt das die Navigation: die wichtigsten Links zu den Seiten der Website.\n\nSie steckt im Element `nav` (von „navigation“). Meist steht `nav` im `header` oder direkt darunter.",
+      "tip": "nav enthält die Hauptlinks der Website."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was gehört in nav?",
+      "options": [
+        "die Hauptlinks zu den Seiten der Website",
+        "jeder Link aus jedem Text",
+        "alle Bilder der Seite"
+      ],
+      "answer": 0,
+      "explanation": "nav ist der Flur: Er enthält nur die wichtigsten Links zu den Seiten der Website."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Nicht jeder Link gehört in nav, sondern nur die wichtigsten Links der Website.",
+      "answer": true,
+      "explanation": "Ein Link mitten im Text bleibt im Text. In nav kommen nur die Hauptwege durch die Website."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Links als Liste",
+      "text": "Die Links in `nav` ordnest du meist als Liste: ein `ul`, darin für jeden Link ein `li`, und in jedem `li` steckt ein `a`.\n\nSo wissen auch Vorleseprogramme, wie viele Links es gibt.",
+      "code": "<nav>\n  <ul>\n    <li><a href=\"index.html\">Start</a></li>\n    <li><a href=\"spiele.html\">Spiele</a></li>\n  </ul>\n</nav>",
+      "tip": "nav → ul → li → a"
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "prompt": "Bau die Navigation in der richtigen Reihenfolge.",
+      "format": "code",
+      "items": [
+        "<nav>",
+        "<ul>",
+        "<li><a href=\"index.html\">Start</a></li>",
+        "</ul>",
+        "</nav>"
+      ],
+      "explanation": "nav ist die äußere Kiste, darin die Liste, darin die Listenpunkte mit den Links. Geschlossen wird von innen nach außen."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Welcher Listenpunkt ist richtig verschachtelt?",
+      "format": "code",
+      "options": [
+        "<li><a href=\"tiere.html\">Tiere</a></li>",
+        "<a href=\"tiere.html\"><li>Tiere</li></a>",
+        "<li><a href=\"tiere.html\">Tiere</li></a>"
+      ],
+      "answer": 0,
+      "explanation": "Der Link steckt im Listenpunkt, und a wird vor li geschlossen, weil a die innere Kiste ist."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Auf jeder Seite gleich",
+      "text": "Die gleiche Navigation steht auf jeder Seite deiner Website. So kommen Besucher von überall zu jeder Seite.\n\nDer erste Link führt meist zur Startseite `index.html`. So findet man immer zurück zum Eingang.",
+      "tip": "Die Navigation ist auf allen Seiten gleich."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze die fehlenden Tags.",
+      "format": "code",
+      "text": "<nav>\n  <ul>\n    <li><a href=\"index.html\">Start</a></li>\n    <li><___ href=\"tiere.html\">Tiere</a></li>\n  </___>\n</nav>",
+      "answers": [
+        "a",
+        "ul"
+      ],
+      "distractors": [
+        "li",
+        "nav",
+        "img"
+      ],
+      "explanation": "Jeder Link ist ein a mit href. Am Ende wird die Liste ul geschlossen, bevor nav zugeht."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Was stimmt? Mehrere Antworten sind richtig.",
+      "options": [
+        "nav steht meist im header oder direkt darunter.",
+        "Jeder Navigationslink steckt in einem eigenen li.",
+        "nav ersetzt das Element main.",
+        "In nav dürfen nur Bilder stehen."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "nav ist der Flur mit den Hauptlinks, meist oben. Der Hauptinhalt steht weiter im main."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "<nav>",
+          "right": "Flur zu allen Seiten"
+        },
+        {
+          "left": "<ul>",
+          "right": "Liste der Links"
+        },
+        {
+          "left": "<li>",
+          "right": "ein Listenpunkt"
+        },
+        {
+          "left": "<a>",
+          "right": "eine Tür"
+        }
+      ],
+      "explanation": "Im Flur nav hängt eine Liste ul, jeder Punkt li enthält eine Tür a."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Zu wie vielen Seiten führt diese Navigation? Gib die Zahl ein.",
+      "code": "<nav>\n  <ul>\n    <li><a href=\"index.html\">Start</a></li>\n    <li><a href=\"tiere.html\">Tiere</a></li>\n    <li><a href=\"spiele.html\">Spiele</a></li>\n  </ul>\n</nav>",
+      "answers": [
+        "3",
+        "drei"
+      ],
+      "explanation": "Es gibt drei li mit je einem Link: Start, Tiere und Spiele."
+    }
+  ]
+}
