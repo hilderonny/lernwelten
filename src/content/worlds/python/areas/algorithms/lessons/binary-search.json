@@ -1,0 +1,163 @@
+{
+  "id": "binary-search",
+  "title": "Binäre Suche",
+  "intro": "Du lernst, wie die binäre Suche in sortierten Listen den Suchbereich halbiert, und verfolgst ihre Schritte.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Idee",
+      "text": "Die **binäre Suche** funktioniert nur in **sortierten** Listen. Sie schaut auf das **mittlere** Element:\n- Ist es das Ziel, ist sie fertig.\n- Ist es kleiner als das Ziel, kann das Ziel nur **rechts** davon liegen.\n- Ist es größer, nur **links** davon.\n\nSo fällt mit jedem Schritt die Hälfte der verbleibenden Elemente weg – wie beim Suchen eines Worts im Wörterbuch.",
+      "tip": "Nur sortiert: Mitte ansehen, eine Hälfte verwerfen."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Die binäre Suche findet ein Element auch in einer unsortierten Liste zuverlässig.",
+      "answer": false,
+      "explanation": "Nur in einer sortierten Liste lässt der Vergleich mit der Mitte darauf schließen, in welcher Hälfte das Ziel liegt."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Warum muss die Liste für die binäre Suche sortiert sein?",
+      "options": [
+        "Nur dann verrät der Vergleich mit der Mitte, in welcher Hälfte das Ziel liegt.",
+        "Weil Python unsortierte Listen nicht halbieren kann.",
+        "Weil sonst die Mitte nicht berechnet werden kann.",
+        "Weil unsortierte Listen keinen Index haben."
+      ],
+      "answer": 0,
+      "explanation": "Halbieren und Indizes gehen immer. Aber nur bei Sortierung gilt: Alles links der Mitte ist kleiner, alles rechts größer."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "In Python",
+      "text": "`links` und `rechts` begrenzen den Bereich, in dem das Ziel noch liegen kann. `mitte = (links + rechts) // 2` ist der mittlere Index.\n\nIst das mittlere Element zu klein, wird `links = mitte + 1`; ist es zu groß, wird `rechts = mitte - 1`. Die Mitte selbst ist dann ja schon geprüft.",
+      "code": "def binaer(liste, ziel):\n    links = 0\n    rechts = len(liste) - 1\n    while links <= rechts:\n        mitte = (links + rechts) // 2\n        if liste[mitte] == ziel:\n            return mitte\n        elif liste[mitte] < ziel:\n            links = mitte + 1\n        else:\n            rechts = mitte - 1\n    return -1",
+      "tip": "mitte = (links + rechts) // 2; danach mitte ± 1."
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "prompt": "Gesucht wird 23 in `[2, 5, 8, 12, 16, 23, 38, 56, 72, 91]`. In welcher Reihenfolge werden die Elemente in der Mitte angesehen?",
+      "items": [
+        "16",
+        "56",
+        "23"
+      ],
+      "explanation": "links=0, rechts=9: Mitte 4 ist 16, zu klein. links=5: Mitte 7 ist 56, zu groß. rechts=6: Mitte 5 ist 23, gefunden.",
+      "code": "def binaer(liste, ziel):\n    links = 0\n    rechts = len(liste) - 1\n    while links <= rechts:\n        mitte = (links + rechts) // 2\n        if liste[mitte] == ziel:\n            return mitte\n        elif liste[mitte] < ziel:\n            links = mitte + 1\n        else:\n            rechts = mitte - 1\n    return -1",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Wie viele Durchläufe der while-Schleife braucht die Suche nach 91 in derselben Liste? Antworte mit einer Zahl.",
+      "answers": [
+        "4",
+        "vier"
+      ],
+      "explanation": "Angesehen werden 16, 56, 72 und 91. Jedes Mal liegt das Ziel rechts, bis die Mitte genau 91 trifft.",
+      "code": "liste = [2, 5, 8, 12, 16, 23, 38, 56, 72, 91]",
+      "format": "code"
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze die Zeile für den Fall, dass das Ziel rechts liegt.",
+      "text": "elif liste[mitte] < ziel:\n    links = mitte ___ 1",
+      "answers": [
+        "+"
+      ],
+      "distractors": [
+        "-",
+        "*",
+        "//"
+      ],
+      "explanation": "Das mittlere Element ist zu klein und schon geprüft. Die Suche geht direkt rechts davon weiter, also bei mitte + 1.",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Nicht gefunden und Schrittzahl",
+      "text": "Fehlt das Ziel, wird der Bereich immer kleiner, bis `links > rechts` ist. Dann endet die Schleife und die Funktion gibt -1 zurück.\n\nBei n Elementen braucht die binäre Suche höchstens so viele Durchläufe, wie oft man n mit `// 2` halbieren kann, bis 0 erreicht ist (etwa log₂ n). Jede **Verdopplung** von n kostet nur **einen** Durchlauf mehr.",
+      "tip": "Doppelte Liste, ein Schritt mehr."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Gesucht wird 10 in `[2, 5, 8, 12, 16]`. Welche Elemente werden angesehen?",
+      "options": [
+        "8 und 12",
+        "8, 12 und 16",
+        "2, 5, 8 und 12",
+        "nur 8"
+      ],
+      "answer": 0,
+      "explanation": "Mitte 2 ist 8, zu klein: links = 3. Mitte 3 ist 12, zu groß: rechts = 2. Jetzt ist links > rechts, die Suche endet mit -1.",
+      "code": "def binaer(liste, ziel):\n    links = 0\n    rechts = len(liste) - 1\n    while links <= rechts:\n        mitte = (links + rechts) // 2\n        if liste[mitte] == ziel:\n            return mitte\n        elif liste[mitte] < ziel:\n            links = mitte + 1\n        else:\n            rechts = mitte - 1\n    return -1",
+      "format": "code"
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Ordne jeder Listenlänge die höchstens nötigen Durchläufe der binären Suche zu.",
+      "pairs": [
+        {
+          "left": "7",
+          "right": "3"
+        },
+        {
+          "left": "15",
+          "right": "4"
+        },
+        {
+          "left": "1000",
+          "right": "10"
+        },
+        {
+          "left": "1 000 000",
+          "right": "20"
+        }
+      ],
+      "explanation": "7 → 3 → 1 → 0 sind drei Halbierungen. 1000 lässt sich zehnmal halbieren, eine Million zwanzigmal."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Wann binär, wann linear?",
+      "text": "Bei großen, **sortierten** Daten mit vielen Suchen ist die binäre Suche weit überlegen: 20 statt bis zu 1 000 000 Vergleiche.\n\nIst die Liste unsortiert und wird nur einmal gesucht, lohnt sich Sortieren meist nicht – dann ist die lineare Suche die richtige Wahl.",
+      "tip": "Sortiert und oft gesucht: binär. Unsortiert und einmal: linear."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "Bei 1 000 000 sortierten Elementen braucht die binäre Suche höchstens 20 Durchläufe.",
+      "answer": true,
+      "explanation": "Eine Million lässt sich 20-mal mit // 2 halbieren, bis 0 erreicht ist."
+    },
+    {
+      "id": "e9",
+      "type": "multi",
+      "prompt": "In welchen Fällen ist die binäre Suche geeignet? (Mehrere Antworten möglich)",
+      "options": [
+        "Ein nach Namen sortiertes Telefonbuch, in dem oft gesucht wird",
+        "Eine unsortierte Einkaufsliste, in der einmal gesucht wird",
+        "Ein alphabetisch sortiertes Wörterbuch",
+        "Würfelergebnisse in der Reihenfolge der Würfe"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Die binäre Suche braucht sortierte Daten. Einkaufsliste und Würfelergebnisse sind nicht sortiert."
+    }
+  ]
+}

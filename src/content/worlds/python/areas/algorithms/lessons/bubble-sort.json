@@ -1,0 +1,154 @@
+{
+  "id": "bubble-sort",
+  "title": "Bubble Sort",
+  "intro": "Du lernst, wie Bubble Sort durch Vertauschen benachbarter Elemente sortiert und wie viel Aufwand das ist.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Idee",
+      "text": "**Bubble Sort** geht die Liste von links nach rechts durch und vergleicht jeweils **zwei Nachbarn**. Stehen sie falsch herum, werden sie vertauscht.\n\nNach einem solchen **Durchlauf** ist das größte Element ganz nach hinten „aufgestiegen“ – wie eine Blase im Wasser. Dann beginnt der nächste Durchlauf.",
+      "code": "# Ein Durchlauf über [5, 1, 4, 2, 8]:\n# 5>1 tauschen  -> [1, 5, 4, 2, 8]\n# 5>4 tauschen  -> [1, 4, 5, 2, 8]\n# 5>2 tauschen  -> [1, 4, 2, 5, 8]\n# 5<8 bleibt    -> [1, 4, 2, 5, 8]",
+      "tip": "Nach jedem Durchlauf steht das größte verbleibende Element hinten."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wie sieht `[3, 1, 5, 2, 4]` nach **einem** Durchlauf aus?",
+      "options": [
+        "[1, 3, 2, 4, 5]",
+        "[1, 2, 3, 4, 5]",
+        "[1, 3, 5, 2, 4]",
+        "[3, 1, 2, 4, 5]"
+      ],
+      "answer": 0,
+      "explanation": "3>1 tauschen, 3<5 bleibt, 5>2 tauschen, 5>4 tauschen. Die 5 wandert nach hinten, der Rest ist noch nicht sortiert.",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Nach dem ersten Durchlauf steht das größte Element ganz hinten.",
+      "answer": true,
+      "explanation": "Das größte Element gewinnt jeden Vergleich und wird bei jedem Schritt eine Position weiter nach hinten getauscht."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "In Python",
+      "text": "Die äußere Schleife zählt die Durchläufe, die innere vergleicht die Nachbarn. Nach d Durchläufen sind die letzten d Plätze schon richtig, deshalb wird die innere Schleife jedes Mal kürzer.\n\nVertauscht wird mit `a, b = b, a`.",
+      "code": "def bubble(liste):\n    n = len(liste)\n    for d in range(n - 1):\n        for i in range(n - 1 - d):\n            if liste[i] > liste[i + 1]:\n                liste[i], liste[i + 1] = liste[i + 1], liste[i]\n\nl = [4, 2, 3, 1]\nbubble(l)\nprint(l)",
+      "tip": "Vertauschen: liste[i], liste[i + 1] = liste[i + 1], liste[i]"
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze die Bedingung, damit aufsteigend sortiert wird.",
+      "text": "if liste[i] ___ liste[i + 1]:\n    liste[i], liste[i + 1] = liste[i + 1], liste[i]",
+      "answers": [
+        ">"
+      ],
+      "distractors": [
+        "<",
+        "==",
+        "!="
+      ],
+      "explanation": "Getauscht wird, wenn das linke Element größer ist als das rechte. Mit < würde absteigend sortiert.",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Wie sieht `[4, 3, 2, 1]` nach **zwei** Durchläufen aus?",
+      "options": [
+        "[2, 1, 3, 4]",
+        "[3, 2, 1, 4]",
+        "[1, 2, 3, 4]",
+        "[2, 3, 1, 4]"
+      ],
+      "answer": 0,
+      "explanation": "Durchlauf 1 schiebt die 4 nach hinten: [3, 2, 1, 4]. Durchlauf 2 schiebt die 3 davor: [2, 1, 3, 4].",
+      "code": "def bubble(liste):\n    n = len(liste)\n    for d in range(n - 1):\n        for i in range(n - 1 - d):\n            if liste[i] > liste[i + 1]:\n                liste[i], liste[i + 1] = liste[i + 1], liste[i]",
+      "format": "code"
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "prompt": "Bringe die Zwischenstände nach jedem Durchlauf für `[4, 2, 3, 1]` in die richtige Reihenfolge.",
+      "items": [
+        "[2, 3, 1, 4]",
+        "[2, 1, 3, 4]",
+        "[1, 2, 3, 4]"
+      ],
+      "explanation": "Jeder Durchlauf bringt das größte noch unsortierte Element an seinen Platz: erst die 4, dann die 3, dann die 2.",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Aufwand",
+      "text": "Bei n Elementen vergleicht der erste Durchlauf n − 1 Paare, der zweite n − 2 und so weiter bis 1. Zusammen sind das\n(n − 1) + (n − 2) + … + 1 = **n · (n − 1) / 2** Vergleiche.\n\nDas wächst wie n², Bubble Sort ist also **O(n²)**. Bei 1000 Elementen sind das fast 500 000 Vergleiche.",
+      "tip": "n · (n − 1) / 2 Vergleiche – O(n²)."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Wie viele Vergleiche macht `bubble` bei einer Liste mit 5 Elementen?",
+      "answers": [
+        "10",
+        "zehn"
+      ],
+      "explanation": "4 + 3 + 2 + 1 = 10, also 5 · 4 / 2."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Zu welcher Laufzeitklasse gehört Bubble Sort?",
+      "options": [
+        "O(n²)",
+        "O(n)",
+        "O(log n)",
+        "O(1)"
+      ],
+      "answer": 0,
+      "explanation": "Zwei verschachtelte Schleifen über die Liste: Die Zahl der Vergleiche wächst mit n · (n − 1) / 2, also quadratisch."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Früher aufhören",
+      "text": "Gibt es in einem Durchlauf **keine einzige Vertauschung**, ist die Liste schon sortiert. Eine verbesserte Version merkt sich das und bricht ab.\n\nFür eine bereits sortierte Liste braucht sie dann nur einen Durchlauf mit n − 1 Vergleichen. Im schlechtesten Fall bleibt es bei O(n²).",
+      "code": "def bubble2(liste):\n    n = len(liste)\n    for d in range(n - 1):\n        getauscht = False\n        for i in range(n - 1 - d):\n            if liste[i] > liste[i + 1]:\n                liste[i], liste[i + 1] = liste[i + 1], liste[i]\n                getauscht = True\n        if not getauscht:\n            break",
+      "tip": "Kein Tausch im Durchlauf: fertig."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "Mit dieser Verbesserung braucht Bubble Sort für eine bereits sortierte Liste mit n Elementen nur n − 1 Vergleiche.",
+      "answer": true,
+      "explanation": "Im ersten Durchlauf wird nichts vertauscht, also bricht die Schleife danach ab. Ein Durchlauf vergleicht n − 1 Paare."
+    },
+    {
+      "id": "e9",
+      "type": "multi",
+      "prompt": "Welche Aussagen über Bubble Sort stimmen? (Mehrere Antworten möglich)",
+      "options": [
+        "Er vergleicht nur benachbarte Elemente.",
+        "Nach k Durchläufen stehen die k größten Elemente richtig am Ende.",
+        "Er ist schneller als die binäre Suche.",
+        "Im schlechtesten Fall ist er O(n²).",
+        "Er braucht eine zweite Liste zum Sortieren."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Bubble Sort sortiert in der Liste selbst durch Tausch von Nachbarn. Mit der binären Suche lässt er sich nicht vergleichen – das eine sucht, das andere sortiert."
+    }
+  ]
+}

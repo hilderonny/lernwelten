@@ -1,0 +1,166 @@
+{
+  "id": "merge-sort",
+  "title": "Merge Sort",
+  "intro": "Du lernst, wie Merge Sort nach dem Prinzip „Teile und herrsche“ sortiert und warum er viel schneller ist als Bubble Sort.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Teile und herrsche",
+      "text": "**Merge Sort** folgt dem Prinzip **Teile und herrsche**:\n1. Die Liste in zwei Hälften teilen.\n2. Beide Hälften rekursiv sortieren.\n3. Die beiden sortierten Hälften zu einer sortierten Liste **zusammenführen** (engl. merge).\n\nBasisfall: Eine Liste mit höchstens einem Element ist schon sortiert.",
+      "tip": "Teilen, rekursiv sortieren, zusammenführen."
+    },
+    {
+      "id": "e1",
+      "type": "order",
+      "prompt": "Bringe die Schritte von Merge Sort in die richtige Reihenfolge.",
+      "items": [
+        "Liste halbieren",
+        "Beide Hälften rekursiv sortieren",
+        "Sortierte Hälften zusammenführen"
+      ],
+      "explanation": "Erst wird geteilt, dann werden die Teile sortiert, zuletzt wird zusammengeführt."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Eine Liste mit einem einzigen Element ist bereits sortiert.",
+      "answer": true,
+      "explanation": "Ein einzelnes Element kann nicht falsch herum stehen. Deshalb ist das der Basisfall von Merge Sort."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Zusammenführen",
+      "text": "`merge` bekommt zwei **sortierte** Listen. Es vergleicht jeweils die vordersten noch nicht übernommenen Elemente, übernimmt das kleinere und rückt in dieser Liste eins weiter. Ist eine Liste aufgebraucht, wird der Rest der anderen einfach angehängt.\n\nDas funktioniert nur, wenn beide Eingaben sortiert sind.",
+      "code": "def merge(a, b):\n    ergebnis = []\n    i = 0\n    j = 0\n    while i < len(a) and j < len(b):\n        if a[i] <= b[j]:\n            ergebnis.append(a[i])\n            i += 1\n        else:\n            ergebnis.append(b[j])\n            j += 1\n    return ergebnis + a[i:] + b[j:]\n\nprint(merge([1, 4, 7], [2, 3, 9]))",
+      "tip": "Immer das kleinere der beiden vordersten Elemente nehmen."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Wie viele Vergleiche `a[i] <= b[j]` macht `merge([1, 4, 7], [2, 3, 9])`?",
+      "options": [
+        "5",
+        "6",
+        "3",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "Verglichen wird 1/2, 4/2, 4/3, 4/9, 7/9. Danach ist die erste Liste leer und die 9 wird ohne Vergleich angehängt.",
+      "code": "def merge(a, b):\n    ergebnis = []\n    i = 0\n    j = 0\n    while i < len(a) and j < len(b):\n        if a[i] <= b[j]:\n            ergebnis.append(a[i])\n            i += 1\n        else:\n            ergebnis.append(b[j])\n            j += 1\n    return ergebnis + a[i:] + b[j:]",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze die Bedingung in `merge`.",
+      "text": "if a[i] ___ b[j]:\n    ergebnis.append(a[i])\n    i += 1",
+      "answers": [
+        "<="
+      ],
+      "distractors": [
+        ">",
+        "==",
+        "!="
+      ],
+      "explanation": "Übernommen wird das kleinere Element. Ist a[i] kleiner oder gleich b[j], kommt a[i] zuerst.",
+      "format": "code"
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "`merge([5, 2], [1, 3])` liefert `[1, 3, 5, 2]`.",
+      "answer": true,
+      "explanation": "Die erste Liste ist nicht sortiert, die Voraussetzung ist verletzt. merge übernimmt 1 und 3, hängt dann den Rest [5, 2] unverändert an.",
+      "code": "def merge(a, b):\n    ergebnis = []\n    i = 0\n    j = 0\n    while i < len(a) and j < len(b):\n        if a[i] <= b[j]:\n            ergebnis.append(a[i])\n            i += 1\n        else:\n            ergebnis.append(b[j])\n            j += 1\n    return ergebnis + a[i:] + b[j:]",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Merge Sort in Python",
+      "text": "Die Funktion teilt bei `mitte = len(liste) // 2`, sortiert beide Hälften rekursiv und führt sie mit `merge` zusammen.\n\nDie eigentliche Sortierarbeit passiert beim Zusammenführen auf dem **Rückweg** der Rekursion: Erst werden Listen der Länge 1 zu Länge 2 verbunden, dann zu Länge 4 und so weiter.",
+      "code": "def merge_sort(liste):\n    if len(liste) <= 1:\n        return liste\n    mitte = len(liste) // 2\n    links = merge_sort(liste[:mitte])\n    rechts = merge_sort(liste[mitte:])\n    return merge(links, rechts)",
+      "tip": "Sortiert wird beim Zusammenführen."
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "In welcher Reihenfolge laufen die `merge`-Aufrufe bei `merge_sort([5, 2, 4, 1])`?",
+      "items": [
+        "[5] und [2] → [2, 5]",
+        "[4] und [1] → [1, 4]",
+        "[2, 5] und [1, 4] → [1, 2, 4, 5]"
+      ],
+      "explanation": "Erst wird die linke Hälfte vollständig sortiert, dann die rechte. Zuletzt werden beide Hälften zusammengeführt.",
+      "format": "code"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Welche Hälften entstehen beim ersten Teilen von `[8, 3, 5, 1, 9]`?",
+      "options": [
+        "[8, 3] und [5, 1, 9]",
+        "[8, 3, 5] und [1, 9]",
+        "[8, 3] und [1, 9]",
+        "[3, 8] und [1, 5, 9]"
+      ],
+      "answer": 0,
+      "explanation": "mitte = 5 // 2 = 2. liste[:2] ist [8, 3], liste[2:] ist [5, 1, 9]. Sortiert wird erst später.",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Laufzeit",
+      "text": "Die Liste wird so lange halbiert, bis nur noch einzelne Elemente übrig sind: Das sind etwa **log₂ n Ebenen**. Auf jeder Ebene werden insgesamt n Elemente zusammengeführt. Zusammen ergibt das **O(n log n)**.\n\nZum Vergleich bei n = 1 000 000: Bubble Sort braucht rund 500 Milliarden Vergleiche, Merge Sort etwa 20 Millionen. Dafür braucht Merge Sort **zusätzlichen Speicher** für die neuen Listen.",
+      "tip": "Merge Sort: O(n log n). Bubble Sort: O(n²)."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Wie viele Ebenen des Halbierens gibt es bei einer Liste mit 8 Elementen, bis nur noch einzelne Elemente übrig sind?",
+      "answers": [
+        "3",
+        "drei"
+      ],
+      "explanation": "8 → 4 → 2 → 1: Das sind drei Halbierungen, also log₂ 8 = 3."
+    },
+    {
+      "id": "e9",
+      "type": "multi",
+      "prompt": "Welche Aussagen stimmen? (Mehrere Antworten möglich)",
+      "options": [
+        "Merge Sort ist O(n log n).",
+        "Bubble Sort ist im schlechtesten Fall O(n²).",
+        "Merge Sort braucht zusätzlichen Speicher für neue Listen.",
+        "Für große Listen ist Bubble Sort schneller als Merge Sort.",
+        "Merge Sort funktioniert nur bei fast sortierten Listen."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "n log n wächst viel langsamer als n², deshalb ist Merge Sort für große Listen klar schneller. Er funktioniert für jede Eingabe."
+    },
+    {
+      "id": "e10",
+      "type": "choice",
+      "prompt": "Merge Sort braucht für 1 000 000 Elemente etwa 20 Millionen Vergleiche. Ungefähr wie viele braucht Bubble Sort?",
+      "options": [
+        "500 Milliarden",
+        "40 Millionen",
+        "1 Million",
+        "20 Millionen"
+      ],
+      "answer": 0,
+      "explanation": "Bubble Sort macht n · (n − 1) / 2 Vergleiche: 1 000 000 · 999 999 / 2 ≈ 500 000 000 000."
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "id": "what-is-algorithm",
+  "title": "Was ist ein Algorithmus?",
+  "intro": "Du lernst, was einen Algorithmus ausmacht, und verfolgst einen Maximum-Algorithmus Schritt für Schritt.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Algorithmus",
+      "text": "Ein **Algorithmus** ist eine Schrittfolge, die ein Problem löst. Er hat diese Eigenschaften:\n- **endlich beschrieben**: Er besteht aus endlich vielen Anweisungen.\n- **eindeutig**: Jeder Schritt ist genau festgelegt, nichts bleibt „nach Gefühl“.\n- **ausführbar**: Jeder Schritt kann tatsächlich ausgeführt werden.\n- **terminierend**: Er endet nach endlich vielen Schritten.\n- **allgemein**: Er löst eine ganze Klasse von Aufgaben, nicht nur ein Beispiel.",
+      "tip": "Endlich, eindeutig, ausführbar, terminierend, allgemein."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Welche Aussagen beschreiben Eigenschaften eines Algorithmus? (Mehrere Antworten möglich)",
+      "options": [
+        "Jeder Schritt ist eindeutig festgelegt.",
+        "Er endet nach endlich vielen Schritten.",
+        "Er muss in Python geschrieben sein.",
+        "Jeder Schritt ist ausführbar.",
+        "Er muss so kurz wie möglich sein."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Ein Algorithmus ist unabhängig von der Programmiersprache und muss nicht möglichst kurz sein. Eindeutig, endlich und ausführbar muss er aber sein."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Ein Rezept mit dem Schritt „etwas Salz nach Gefühl“ ist ein Algorithmus im strengen Sinn.",
+      "answer": false,
+      "explanation": "„Nach Gefühl“ ist nicht eindeutig: Zwei Personen würden verschieden handeln. Ein Algorithmus muss jeden Schritt genau festlegen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Beispiel: Maximum finden",
+      "text": "Gesucht ist die größte Zahl einer nicht leeren Liste:\n1. Merke dir die erste Zahl als bisheriges Maximum.\n2. Gehe die übrigen Zahlen der Reihe nach durch.\n3. Ist eine Zahl größer als das Maximum, merke sie dir als neues Maximum.\n4. Am Ende ist das gemerkte Maximum das Ergebnis.\n\nMit der ersten Zahl zu starten statt mit 0 ist wichtig: Sonst wäre das Ergebnis bei lauter negativen Zahlen falsch.",
+      "tip": "Start mit dem ersten Element, nicht mit 0."
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "prompt": "Bringe die Schritte des Maximum-Algorithmus in die richtige Reihenfolge.",
+      "items": [
+        "Erste Zahl als Maximum merken",
+        "Nächste Zahl ansehen",
+        "Ist sie größer, als neues Maximum merken",
+        "Nach der letzten Zahl das Maximum zurückgeben"
+      ],
+      "explanation": "Erst ein Startwert, dann der Vergleich für jede weitere Zahl, am Ende das Ergebnis."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Ein Programm startet mit `m = 0` statt mit der ersten Zahl. Was liefert es für `[-4, -2, -7]`?",
+      "options": [
+        "0",
+        "-2",
+        "-7",
+        "-4"
+      ],
+      "answer": 0,
+      "explanation": "Keine Zahl ist größer als 0, also wird m nie geändert. Das Ergebnis 0 kommt in der Liste gar nicht vor.",
+      "code": "m = 0\nfor z in [-4, -2, -7]:\n    if z > m:\n        m = z\nprint(m)",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "In Python",
+      "text": "So sieht der Maximum-Algorithmus als Funktion aus. `zahlen[1:]` sind alle Elemente ab dem zweiten.\n\nUm ihn zu verfolgen, notierst du nach jedem Schleifendurchlauf `z` und `m`. Beachte: Bei gleich großen Zahlen ändert `>` das Maximum nicht.",
+      "code": "def maximum(zahlen):\n    m = zahlen[0]\n    for z in zahlen[1:]:\n        if z > m:\n            m = z\n    return m\n\nprint(maximum([3, 7, 2, 9]))",
+      "tip": "> ändert m nur bei echt größeren Werten."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Wie oft wird `m` bei `maximum([3, 7, 2, 9, 9, 4])` **geändert** (ohne den Startwert)? Antworte mit einer Zahl.",
+      "answers": [
+        "2",
+        "zwei"
+      ],
+      "explanation": "m startet bei 3, wird zu 7 und dann zu 9. Die zweite 9 ist nicht größer als 9, also gibt es nur 2 Änderungen.",
+      "code": "def maximum(zahlen):\n    m = zahlen[0]\n    for z in zahlen[1:]:\n        if z > m:\n            m = z\n    return m",
+      "format": "code"
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Was liefert `maximum([\"Birne\", \"Apfel\", \"Kiwi\"])`?",
+      "options": [
+        "Kiwi",
+        "Birne",
+        "Apfel",
+        "Fehler"
+      ],
+      "answer": 0,
+      "explanation": "Strings werden alphabetisch verglichen. K kommt nach B und A, also ist \"Kiwi\" das größte Element. Der Algorithmus ist allgemein und funktioniert mit allem, was sich vergleichen lässt.",
+      "code": "def maximum(zahlen):\n    m = zahlen[0]\n    for z in zahlen[1:]:\n        if z > m:\n            m = z\n    return m",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Voraussetzungen und Aufwand",
+      "text": "Ein Algorithmus hat oft **Voraussetzungen**. `maximum` braucht eine **nicht leere** Liste; bei `[]` gibt `zahlen[0]` einen `IndexError`.\n\nDer Aufwand lässt sich zählen: Bei n Elementen vergleicht `maximum` genau **n − 1** Mal, denn das erste Element wird nicht verglichen.",
+      "tip": "Bei n Elementen: n − 1 Vergleiche."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "`maximum([])` löst einen IndexError aus.",
+      "answer": true,
+      "explanation": "Eine leere Liste hat kein Element mit Index 0. Die Voraussetzung „nicht leer“ ist verletzt."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Wie viele Vergleiche `z > m` macht `maximum` bei einer Liste mit 10 Elementen?",
+      "answers": [
+        "9",
+        "neun"
+      ],
+      "explanation": "Das erste Element ist der Startwert. Die übrigen 9 werden je einmal verglichen."
+    },
+    {
+      "id": "e9",
+      "type": "match",
+      "prompt": "Ordne jedem Beispiel die Eigenschaft zu, die es verletzt.",
+      "pairs": [
+        {
+          "left": "„Nimm irgendeine passende Zahl.“",
+          "right": "eindeutig"
+        },
+        {
+          "left": "while True: ohne break",
+          "right": "terminierend"
+        },
+        {
+          "left": "Funktioniert nur für die Liste [3, 1, 2]",
+          "right": "allgemein"
+        },
+        {
+          "left": "„Errate die richtige Lösung.“",
+          "right": "ausführbar"
+        }
+      ],
+      "explanation": "Ein beliebiger Schritt ist nicht eindeutig, eine Endlosschleife endet nie, eine Lösung für nur ein Beispiel ist nicht allgemein, und Raten ist keine ausführbare Anweisung."
+    }
+  ]
+}
