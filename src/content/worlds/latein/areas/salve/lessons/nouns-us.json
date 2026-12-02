@@ -1,0 +1,169 @@
+{
+  "id": "nouns-us",
+  "title": "Wörter auf -us",
+  "intro": "Du lernst lateinische Wörter, die auf -us enden, und warum sie meist männlich sind.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Familie der Wörter auf -us",
+      "text": "Eine zweite große Wortfamilie endet auf -us:\n\nservus = Sklave\namicus = Freund\ndominus = Herr\nfilius = Sohn\n\nDiese Familie heißt o-Deklination. Der Name kommt von einer alten Endung auf -o.",
+      "tip": "Wörter wie servus gehören zur o-Deklination."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "servus",
+          "right": "Sklave"
+        },
+        {
+          "left": "amicus",
+          "right": "Freund"
+        },
+        {
+          "left": "dominus",
+          "right": "Herr"
+        },
+        {
+          "left": "filius",
+          "right": "Sohn"
+        }
+      ],
+      "explanation": "Alle vier enden auf -us und gehören zur o-Deklination."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Übersetze: „Syrus servus est.“",
+      "answers": [
+        "Syrus ist ein Sklave.",
+        "Syrus ist ein Sklave",
+        "Syrus ist der Sklave.",
+        "Syrus ist der Sklave",
+        "Syrus ist Sklave.",
+        "Syrus ist Sklave"
+      ],
+      "explanation": "servus = Sklave. Syrus gehört zur familia von Marcus."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Meist männlich",
+      "text": "Wörter auf -us sind meist männlich – die Grammatik sagt „maskulin“. Oft gibt es Paare wie im Deutschen „Freund“ und „Freundin“:\n\namicus – amica\ndominus – domina\nfilius – filia",
+      "tip": "-us ist meist männlich, -a meist weiblich."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Quintus ist ein Freund. Welches Wort passt?",
+      "options": [
+        "amicus",
+        "amica",
+        "filia"
+      ],
+      "answer": 0,
+      "explanation": "Quintus ist ein Junge: amicus mit -us. amica wäre eine Freundin."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "filius ist männlich, filia ist weiblich.",
+      "answer": true,
+      "explanation": "filius = Sohn (-us, männlich), filia = Tochter (-a, weiblich)."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Noch mehr Wörter auf -us",
+      "text": "equus = Pferd\nhortus = Garten\n\nAchtung: Im Deutschen heißt es „das Pferd“. Im Lateinischen ist equus trotzdem männlich. Das Geschlecht richtet sich nach der lateinischen Endung, nicht nach dem Deutschen.",
+      "tip": "equus = Pferd, hortus = Garten. Beide sind männlich."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze: „Das Pferd ist hier.“",
+      "text": "___ hic est.",
+      "answers": [
+        "Equus"
+      ],
+      "distractors": [
+        "Hortus",
+        "Servus",
+        "Amicus"
+      ],
+      "explanation": "equus = Pferd. Es ist männlich, auch wenn es im Deutschen „das Pferd“ heißt."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Wörter sind männlich? Mehrere Antworten sind richtig.",
+      "options": [
+        "hortus",
+        "villa",
+        "dominus",
+        "aqua",
+        "equus"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "hortus, dominus und equus enden auf -us und sind männlich."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Wer ist wer?",
+      "text": "Mit deinen Wörtern beschreibst du jetzt die ganze Familie:\n\nMarcus dominus est. – Marcus ist der Herr.\nSyrus servus est. – Syrus ist der Sklave.\nQuintus filius est. – Quintus ist der Sohn.",
+      "tip": "Name + Wort + est: Quintus filius est."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Bilde den Satz „Quintus ist der Sohn.“ wie auf der Karte: Name zuerst, Verb am Ende.",
+      "items": [
+        "Quintus",
+        "filius",
+        "est"
+      ],
+      "explanation": "Das Verb est steht am Ende: Quintus filius est."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Welches Wort ist weiblich?",
+      "options": [
+        "dominus",
+        "domina",
+        "servus",
+        "hortus"
+      ],
+      "answer": 1,
+      "explanation": "domina endet auf -a und heißt „Herrin“."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Übersetze: „Marcus dominus est et Syrus servus est.“",
+      "answers": [
+        "Marcus ist der Herr und Syrus ist der Sklave.",
+        "Marcus ist der Herr und Syrus ist der Sklave",
+        "Marcus ist ein Herr und Syrus ist ein Sklave.",
+        "Marcus ist ein Herr und Syrus ist ein Sklave",
+        "Marcus ist Herr und Syrus ist Sklave.",
+        "Marcus ist Herr und Syrus ist Sklave",
+        "Marcus ist der Herr und Syrus der Sklave.",
+        "Marcus ist der Herr und Syrus der Sklave"
+      ],
+      "explanation": "dominus = Herr, servus = Sklave, et = und."
+    }
+  ]
+}

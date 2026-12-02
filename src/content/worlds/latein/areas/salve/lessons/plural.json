@@ -1,0 +1,159 @@
+{
+  "id": "plural",
+  "title": "Viele: -ae und -i",
+  "intro": "Du lernst, wie du aus einem Wort viele machst: -a wird -ae, -us wird -i.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Viele Mädchen: -ae",
+      "text": "Ein Mädchen – viele Mädchen. Im Deutschen ändert sich manchmal das Wort: ein Apfel, viele Äpfel. Im Lateinischen ändert sich die Endung.\n\nWörter auf -a bekommen -ae: puella → puellae, villa → villae.\n\nEins heißt Singular, viele heißt Plural.",
+      "tip": "Plural der a-Deklination: -a wird -ae."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was ist der Plural von villa?",
+      "options": [
+        "villae",
+        "villi",
+        "villas",
+        "villa"
+      ],
+      "answer": 0,
+      "explanation": "Wörter auf -a bekommen im Plural -ae: villae."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Übersetze: „Puellae hic sunt.“",
+      "answers": [
+        "Die Mädchen sind hier.",
+        "Die Mädchen sind hier",
+        "Mädchen sind hier.",
+        "Mädchen sind hier"
+      ],
+      "explanation": "puellae ist Plural von puella, darum steht auch sunt."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Viele Freunde: -i",
+      "text": "Wörter auf -us bekommen im Plural -i:\n\namicus → amici\nservus → servi\nfilius → filii\n\npuer (Junge) gehört auch zur o-Deklination. Es hängt einfach -i an: puer → pueri.",
+      "tip": "Plural der o-Deklination: -us wird -i."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Singular und Plural: Ordne zu.",
+      "pairs": [
+        {
+          "left": "servus",
+          "right": "servi"
+        },
+        {
+          "left": "filia",
+          "right": "filiae"
+        },
+        {
+          "left": "filius",
+          "right": "filii"
+        },
+        {
+          "left": "via",
+          "right": "viae"
+        },
+        {
+          "left": "puer",
+          "right": "pueri"
+        }
+      ],
+      "explanation": "-a wird -ae, -us wird -i, puer wird pueri."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "„amici“ heißt „ein Freund“.",
+      "answer": false,
+      "explanation": "amici endet auf -i, ist also Plural: „Freunde“. Ein Freund ist amicus."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Plural mit sunt",
+      "text": "Ist das Wort im Plural, steht auch das Verb im Plural:\n\nServus hic est. – Der Sklave ist hier.\nServi hic sunt. – Die Sklaven sind hier.",
+      "tip": "Plural-Wort → sunt, Singular-Wort → est."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze: „Die Sklaven sind hier, der Freund ist nicht hier.“",
+      "text": "Servi hic ___, amicus hic non ___.",
+      "answers": [
+        "sunt",
+        "est"
+      ],
+      "distractors": [
+        "et",
+        "non"
+      ],
+      "explanation": "servi ist Plural → sunt. amicus ist Singular → est."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Wörter stehen im Plural? Mehrere Antworten sind richtig.",
+      "options": [
+        "dominae",
+        "dominus",
+        "equi",
+        "villa",
+        "pueri"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Plural erkennst du an -ae und -i: dominae, equi, pueri."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Der Wer-Fall: Nominativ",
+      "text": "Alle Wörter bisher antworten auf die Frage „Wer oder was?“: Wer ist hier? – Servi.\n\nStell dir ein Fußballspiel vor: Der Spieler am Ball ist die Hauptperson. Im Satz ist das das Subjekt. Seine Form heißt Nominativ (1. Fall).",
+      "tip": "Der Nominativ antwortet auf „Wer oder was?“."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Auf welche Frage antwortet der Nominativ?",
+      "options": [
+        "Wer oder was?",
+        "Wem?",
+        "Wessen?",
+        "Wohin?"
+      ],
+      "answer": 0,
+      "explanation": "Der Nominativ zeigt das Subjekt – wer oder was etwas ist oder tut."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Übersetze: „Filii et filiae hic sunt.“",
+      "answers": [
+        "Die Söhne und die Töchter sind hier.",
+        "Die Söhne und die Töchter sind hier",
+        "Die Söhne und Töchter sind hier.",
+        "Die Söhne und Töchter sind hier",
+        "Söhne und Töchter sind hier.",
+        "Söhne und Töchter sind hier"
+      ],
+      "explanation": "filii = Söhne, filiae = Töchter – beide im Nominativ Plural."
+    }
+  ]
+}
