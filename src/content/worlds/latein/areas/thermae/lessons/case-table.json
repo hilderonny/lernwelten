@@ -1,0 +1,175 @@
+{
+  "id": "case-table",
+  "title": "Alle Fälle auf einen Blick",
+  "intro": "Du lernst die ganzen Tabellen der a- und o-Deklination und wie du gleiche Endungen auseinanderhältst.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die a-Deklination",
+      "text": "Jetzt kennst du alle fünf Fälle. Die Tabelle zeigt sie in der üblichen Reihenfolge: Nominativ, Genitiv, Dativ, Akkusativ, Ablativ. Links Singular, rechts Plural.",
+      "tip": "a-Deklination: puella, puellae, puellae, puellam, puella – puellae, puellarum, puellis, puellas, puellis.",
+      "code": "Nom. puella    puellae\nGen. puellae   puellarum\nDat. puellae   puellis\nAkk. puellam   puellas\nAbl. puella    puellis"
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Bestimme die Formen.",
+      "pairs": [
+        {
+          "left": "puellarum",
+          "right": "Genitiv Plural"
+        },
+        {
+          "left": "puellam",
+          "right": "Akkusativ Singular"
+        },
+        {
+          "left": "puellas",
+          "right": "Akkusativ Plural"
+        },
+        {
+          "left": "puellis",
+          "right": "Dativ oder Ablativ Plural"
+        }
+      ],
+      "explanation": "Lies die Tabelle Zeile für Zeile: -arum ist nur Genitiv Plural."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welcher Fall ist servorum?",
+      "options": [
+        "Genitiv Plural",
+        "Dativ Plural",
+        "Akkusativ Plural"
+      ],
+      "answer": 0,
+      "explanation": "-orum ist die Endung des Genitiv Plural."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die o-Deklination",
+      "text": "So sieht die o-Deklination aus. Sächliche Wörter wie templum gehen genauso, nur sind Nominativ und Akkusativ gleich (templum, Plural templa).",
+      "tip": "o-Deklination: servus, servi, servo, servum, servo – servi, servorum, servis, servos, servis.",
+      "code": "Nom. servus    servi\nGen. servi     servorum\nDat. servo     servis\nAkk. servum    servos\nAbl. servo     servis"
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze Genitiv und Dativ Singular von amicus.",
+      "text": "amicus – ___ – ___ – amicum – amico",
+      "answers": [
+        "amici",
+        "amico"
+      ],
+      "distractors": [
+        "amicos",
+        "amicis"
+      ],
+      "explanation": "Genitiv -i, Dativ -o – wie bei servus."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Bei templum sind Nominativ und Akkusativ gleich.",
+      "answer": true,
+      "explanation": "Bei allen sächlichen Wörtern sind Nominativ und Akkusativ gleich."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Gleiche Endungen",
+      "text": "Manche Endungen passen zu mehreren Fällen:\n\n-ae: Genitiv Sg., Dativ Sg. oder Nominativ Pl.\n-i: Genitiv Sg. oder Nominativ Pl.\n-a: Nominativ oder Ablativ Sg.\n-o: Dativ oder Ablativ Sg.\n-is: Dativ oder Ablativ Pl.\n\nDer Satz entscheidet: Welches Wort passt zum Verb? Welche Frage ergibt Sinn?",
+      "tip": "Gleiche Endung? Der Zusammenhang entscheidet."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Welche Fälle kann puellae sein? Mehrere Antworten sind richtig.",
+      "options": [
+        "Genitiv Singular",
+        "Dativ Singular",
+        "Nominativ Plural",
+        "Akkusativ Plural",
+        "Ablativ Singular"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Schau in die Tabelle: puellae steht dreimal."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "In „Servi domini laborant.“ ist domini …",
+      "options": [
+        "Genitiv Singular: des Herrn",
+        "Dativ Singular: dem Herrn",
+        "Akkusativ Plural: die Herren"
+      ],
+      "answer": 0,
+      "explanation": "servi ist das Subjekt, domini hängt daran: die Sklaven des Herrn."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "So knackst du jeden Satz",
+      "text": "Mit diesen vier Schritten übersetzt du auch lange Sätze:\n\n1. Suche das Verb.\n2. Suche das Subjekt (Nominativ, passt zum Verb).\n3. Suche das Objekt (Akkusativ).\n4. Ordne die übrigen Wörter ein: Genitiv, Dativ, Ablativ, Präpositionen.",
+      "tip": "Verb → Subjekt → Objekt → Rest."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Bring die Schritte in die richtige Reihenfolge.",
+      "items": [
+        "Verb suchen",
+        "Subjekt suchen (Nominativ)",
+        "Objekt suchen (Akkusativ)",
+        "übrige Wörter einordnen"
+      ],
+      "explanation": "Das Verb zuerst: Es verrät, ob das Subjekt Singular oder Plural ist."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Übersetze: „Filia domini amicis aquam dat.“",
+      "answers": [
+        "Die Tochter des Herrn gibt den Freunden Wasser.",
+        "Die Tochter des Herrn gibt den Freunden Wasser",
+        "Die Tochter des Herrn gibt den Freunden das Wasser.",
+        "Die Tochter des Herrn gibt den Freunden das Wasser",
+        "Die Tochter des Hausherrn gibt den Freunden Wasser.",
+        "Die Tochter des Hausherrn gibt den Freunden Wasser"
+      ],
+      "explanation": "Verb dat, Subjekt filia, Objekt aquam; domini ist Genitiv, amicis Dativ."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Übersetze: „In horto villae pueri ludunt.“",
+      "answers": [
+        "Im Garten des Landhauses spielen die Jungen.",
+        "Im Garten des Landhauses spielen die Jungen",
+        "Die Jungen spielen im Garten des Landhauses.",
+        "Die Jungen spielen im Garten des Landhauses",
+        "Im Garten der Villa spielen die Jungen.",
+        "Im Garten der Villa spielen die Jungen",
+        "Die Jungen spielen im Garten der Villa.",
+        "Die Jungen spielen im Garten der Villa",
+        "Im Garten des Hauses spielen die Jungen.",
+        "Im Garten des Hauses spielen die Jungen",
+        "Die Jungen spielen im Garten des Hauses.",
+        "Die Jungen spielen im Garten des Hauses"
+      ],
+      "explanation": "Subjekt pueri passt zu ludunt. villae ist hier Genitiv: Wessen Garten?"
+    }
+  ]
+}

@@ -14,5 +14,14 @@
       "latein/forum"
     ]
   },
-  "lessons": []
+  "lessons": [
+    "dative",
+    "genitive",
+    "ablative",
+    "prep-acc",
+    "prep-abl",
+    "i-cons-conjugation",
+    "case-table",
+    "review-thermae"
+  ]
 }
