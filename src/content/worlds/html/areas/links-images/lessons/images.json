@@ -1,0 +1,135 @@
+{
+  "id": "images",
+  "title": "Fenster: Bilder",
+  "intro": "Du lernst, wie du mit img Bilder als Fenster in deine Seite einbaust.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Fenster: Bilder",
+      "text": "Bilder sind die Fenster deiner Seite. Du baust sie mit dem Tag `img` ein. Das kommt von „image“, Englisch für Bild.\n\nDas Bild steckt nicht in der HTML-Datei. Es ist eine eigene Datei, zum Beispiel `hund.jpg`. Der Browser holt es und zeigt es an der Stelle des `img`.",
+      "tip": "img baut ein Bild ein; das Bild ist eine eigene Datei."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Ein Bild ist eine eigene Datei und steckt nicht in der HTML-Datei.",
+      "answer": true,
+      "explanation": "Die HTML-Datei sagt nur, welches Bild an welcher Stelle erscheinen soll. Das Bild selbst ist eine eigene Datei."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Mit welchem Tag baust du ein Bild ein?",
+      "format": "code",
+      "options": [
+        "<img>",
+        "<a>",
+        "<p>",
+        "<li>"
+      ],
+      "answer": 0,
+      "explanation": "img steht für image, also Bild. a ist ein Link, p ein Absatz, li ein Listenpunkt."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "src: Welches Bild?",
+      "text": "Welche Bilddatei der Browser holen soll, steht im Attribut `src`. Das kommt von „source“, Englisch für Quelle.\n\nWie bei Links reicht der Dateiname, wenn das Bild im selben Ordner liegt. Das zweite Attribut `alt` lernst du in der nächsten Lektion kennen.",
+      "code": "<img src=\"baumhaus.jpg\" alt=\"Ein Baumhaus im Apfelbaum\">",
+      "tip": "src nennt die Bilddatei."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze das Attribut, das die Bilddatei nennt.",
+      "format": "code",
+      "text": "<img ___=\"katze.jpg\" alt=\"Eine schlafende Katze\">",
+      "answers": [
+        "src"
+      ],
+      "distractors": [
+        "href",
+        "img",
+        "link"
+      ],
+      "explanation": "Die Bilddatei steht in src. href ist das Ziel eines Links."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "format": "code",
+      "pairs": [
+        {
+          "left": "a",
+          "right": "Link (Tür)"
+        },
+        {
+          "left": "img",
+          "right": "Bild (Fenster)"
+        },
+        {
+          "left": "href",
+          "right": "Ziel des Links"
+        },
+        {
+          "left": "src",
+          "right": "Bilddatei"
+        }
+      ],
+      "explanation": "a und img sind Tags. href gehört zum Link, src zum Bild."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Ein Baustein ohne Deckel",
+      "text": "`img` ist wie `br` ein leeres Element. Es ist keine Kiste, sondern ein einzelner Baustein: Alles Wichtige steht in den Attributen.\n\nZwischen Start- und End-Tag würde nichts stehen. Darum gibt es kein `</img>`.",
+      "code": "<img src=\"ball.jpg\" alt=\"Ein roter Ball\">",
+      "tip": "img hat keinen End-Tag."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Welche Zeile ist richtig?",
+      "format": "code",
+      "options": [
+        "<img src=\"ball.jpg\" alt=\"Ein roter Ball\">",
+        "<img src=\"ball.jpg\" alt=\"Ein roter Ball\"></img>",
+        "<img>ball.jpg</img>",
+        "<img href=\"ball.jpg\" alt=\"Ein roter Ball\">"
+      ],
+      "answer": 0,
+      "explanation": "img hat keinen End-Tag, und die Bilddatei steht in src, nicht in href."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Elemente haben keinen End-Tag? Mehrere Antworten sind richtig.",
+      "format": "code",
+      "options": [
+        "<img>",
+        "<br>",
+        "<p>",
+        "<a>",
+        "<li>"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "img und br sind leere Elemente ohne Inhalt. p, a und li sind Kisten mit Inhalt und brauchen einen End-Tag."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "img braucht keinen End-Tag, weil zwischen Start- und End-Tag nichts stehen würde.",
+      "answer": true,
+      "explanation": "Beim Bild stehen alle Infos in den Attributen. Ohne Inhalt braucht der Baustein keinen Deckel."
+    }
+  ]
+}

@@ -14,5 +14,14 @@
       "html/first-page"
     ]
   },
-  "lessons": []
+  "lessons": [
+    "links",
+    "link-targets",
+    "images",
+    "alt-text",
+    "image-links",
+    "tables",
+    "table-headers",
+    "review-links"
+  ]
 }

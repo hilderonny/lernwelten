@@ -117,6 +117,10 @@ The curriculum of an area lives in `areas/<area>/outline.json` (schema `Outline`
   | Empty element (`br`, `img`) | a single building block, not a box: nothing inside, so no lid |
   | `ul` / `ol` | shopping list (order doesn't matter) / steps of a recipe (order matters) |
   | `head` / `body` | sign at the building site with information about the house / the rooms you walk through |
+  | External / internal link | front door to another house (full address with `https://`) / room door inside your own house (file name) |
+  | Image link (`img` in `a`) | a window that is also a door |
+  | `alt` text | describing the picture to a friend on the phone |
+  | Table (`table`, `tr`, `td`) | school timetable (Stundenplan): rows, columns, boxes |
 
 ### Python, area ages 15+
 - The world `python` targets ages 15–18: state rules directly, compare cases, analogies optional (the table below is for younger audiences). Faster pace: one lesson may cover a small group of related ideas (e.g. `while` and `for`).

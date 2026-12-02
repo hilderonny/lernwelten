@@ -1,0 +1,151 @@
+{
+  "id": "links",
+  "title": "Türen: Links",
+  "intro": "Du lernst, wie du mit Links Türen zwischen Seiten baust.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Türen zwischen Seiten",
+      "text": "Ein Link ist wie eine Tür: Du klickst darauf und kommst in einen anderen Raum, also auf eine andere Seite.\n\nLinks baust du mit dem Tag `a`. Das kommt von „anchor“, Englisch für Anker. Den Inhalt der `a`-Kiste zeigt der Browser als Text, auf den man klicken kann.",
+      "code": "<a href=\"spiele.html\">Meine Spiele</a>",
+      "tip": "Ein Link (a) ist eine Tür zu einer anderen Seite."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Mit einem Klick auf einen Link kommst du auf eine andere Seite.",
+      "answer": true,
+      "explanation": "Ein Link ist eine Tür: Ein Klick führt dich auf die Seite, die dahinter liegt."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Mit welchem Tag baust du einen Link?",
+      "format": "code",
+      "options": [
+        "<a>",
+        "<li>",
+        "<p>",
+        "<br>"
+      ],
+      "answer": 0,
+      "explanation": "Links baust du mit a. li ist ein Listenpunkt, p ein Absatz und br eine neue Zeile."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Attribute: ein Schild an der Kiste",
+      "text": "Wohin die Tür führt, steht im Start-Tag. Dafür gibt es Attribute. Ein Attribut ist wie ein Schild an der Kiste mit einer Zusatz-Info.\n\nEs steht im Start-Tag nach dem Tag-Namen: erst der Name, dann `=`, dann der Wert in Anführungszeichen. Das Attribut `href` nennt das Ziel des Links.",
+      "code": "<a href=\"tiere.html\">Zu den Tieren</a>",
+      "tip": "Attribute stehen im Start-Tag: name=\"wert\"."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Welcher Teil dieses Codes ist das Attribut?",
+      "format": "code",
+      "code": "<a href=\"tiere.html\">Tiere</a>",
+      "options": [
+        "href=\"tiere.html\"",
+        "Tiere",
+        "</a>",
+        "<a"
+      ],
+      "answer": 0,
+      "explanation": "Das Attribut steht im Start-Tag: der Name href, ein =, und der Wert in Anführungszeichen."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Was stimmt über Attribute? Mehrere Antworten sind richtig.",
+      "options": [
+        "Sie stehen im Start-Tag.",
+        "Ihr Wert steht in Anführungszeichen.",
+        "Sie stehen im End-Tag.",
+        "Der Browser zeigt sie als Text auf der Seite."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Attribute sind Zusatz-Infos im Start-Tag. Der Browser nutzt sie, zeigt sie aber nicht als Text an."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Ziel und Linktext",
+      "text": "Ein Link hat zwei Teile. Das Ziel steht in `href`: Dahin führt die Tür. Man sieht es nicht direkt auf der Seite.\n\nDer Linktext steht zwischen `<a ...>` und `</a>`. Den sieht man und klickt darauf. Guter Linktext sagt, wohin es geht: „Zu meinen Spielen“ ist besser als „hier klicken“.",
+      "code": "<a href=\"spiele.html\">Zu meinen Spielen</a>",
+      "tip": "href = Ziel, Inhalt von a = Linktext zum Anklicken."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne die Teile dieses Links zu.",
+      "format": "code",
+      "code": "<a href=\"sport.html\">Mein Sport</a>",
+      "pairs": [
+        {
+          "left": "sport.html",
+          "right": "Ziel"
+        },
+        {
+          "left": "Mein Sport",
+          "right": "Linktext"
+        },
+        {
+          "left": "href",
+          "right": "Attribut"
+        },
+        {
+          "left": "a",
+          "right": "Tag"
+        }
+      ],
+      "explanation": "a ist der Tag, href das Attribut mit dem Ziel sport.html, und „Mein Sport“ ist der Text zum Anklicken."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Welchen Text sieht man auf der Seite und kann ihn anklicken?",
+      "code": "<a href=\"witze.html\">Lustige Witze</a>",
+      "answers": [
+        "Lustige Witze"
+      ],
+      "explanation": "Der Linktext steht zwischen <a ...> und </a>. Das Ziel witze.html sieht man nicht."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Der Link soll zur Seite tiere.html führen. Ergänze das Attribut.",
+      "format": "code",
+      "text": "<a ___=\"tiere.html\">Tiere</a>",
+      "answers": [
+        "href"
+      ],
+      "distractors": [
+        "src",
+        "alt",
+        "link"
+      ],
+      "explanation": "Das Ziel eines Links steht immer im Attribut href."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Welcher Linktext ist am besten?",
+      "options": [
+        "Zu meinen Spielen",
+        "hier klicken",
+        "Link"
+      ],
+      "answer": 0,
+      "explanation": "Guter Linktext sagt, wohin die Tür führt. „hier klicken“ verrät das nicht."
+    }
+  ]
+}

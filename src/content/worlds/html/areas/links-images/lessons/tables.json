@@ -1,0 +1,143 @@
+{
+  "id": "tables",
+  "title": "Tabellen",
+  "intro": "Du lernst, wie du Inhalte in Tabellen mit Zeilen und Zellen ordnest.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Tabellen wie ein Stundenplan",
+      "text": "Denk an deinen Stundenplan: Er hat Zeilen und Spalten, und in jedem Kästchen steht etwas. So eine Tabelle baust du mit `table`.\n\nIn der Tabelle steht jede Zeile in einem eigenen `tr`. Das kommt von „table row“, Englisch für Tabellenzeile.",
+      "code": "<table>\n  <tr>\n    <td>Montag</td>\n    <td>Mathe</td>\n  </tr>\n  <tr>\n    <td>Dienstag</td>\n    <td>Sport</td>\n  </tr>\n</table>",
+      "tip": "table = die ganze Tabelle, tr = eine Zeile."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was bedeutet tr?",
+      "options": [
+        "eine Tabellenzeile",
+        "eine einzelne Zelle",
+        "die ganze Tabelle"
+      ],
+      "answer": 0,
+      "explanation": "tr steht für „table row“, also eine Zeile der Tabelle."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Jede Zeile einer Tabelle steckt in einem eigenen tr.",
+      "answer": true,
+      "explanation": "Für jede Zeile öffnest du ein neues tr und schließt es am Ende der Zeile."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Zellen mit td",
+      "text": "In jeder Zeile stehen die Zellen. Eine Zelle ist ein Kästchen im Stundenplan. Jede Zelle steckt in einem `td`. Das kommt von „table data“, Tabellen-Daten.\n\nDie Zellen einer Zeile stehen nebeneinander, von links nach rechts.",
+      "code": "<tr>\n  <td>Montag</td>\n  <td>Mathe</td>\n</tr>",
+      "tip": "td = eine Zelle; td steckt in tr."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jedem Tag zu, was er macht.",
+      "pairs": [
+        {
+          "left": "<table>",
+          "right": "die ganze Tabelle"
+        },
+        {
+          "left": "<tr>",
+          "right": "eine Zeile"
+        },
+        {
+          "left": "<td>",
+          "right": "eine Zelle"
+        }
+      ],
+      "explanation": "table umschließt alles, darin stecken die Zeilen tr, darin die Zellen td."
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "prompt": "Die Zeile soll so aussehen: Mittwoch | Musik. Bring den Code in die richtige Reihenfolge.",
+      "format": "code",
+      "items": [
+        "<tr>",
+        "<td>Mittwoch</td>",
+        "<td>Musik</td>",
+        "</tr>"
+      ],
+      "explanation": "Die Zeile wird geöffnet, dann kommen die Zellen von links nach rechts, dann wird die Zeile geschlossen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Zeilen und Spalten zählen",
+      "text": "Die Zeilen zählst du an den `tr`. Die Spalten zählst du an den `td` in einer Zeile. Die Tabelle aus dem Stundenplan hat also 2 Zeilen und 2 Spalten.\n\nOhne CSS zeigt der Browser meist keine Linien zwischen den Zellen. Die Inhalte stehen aber ordentlich in Zeilen und Spalten.",
+      "tip": "Zeilen = Anzahl tr, Spalten = Anzahl td in einer Zeile."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Wie viele Zeilen hat diese Tabelle? Gib die Zahl ein.",
+      "code": "<table>\n  <tr>\n    <td>Ali</td>\n    <td>10</td>\n  </tr>\n  <tr>\n    <td>Mia</td>\n    <td>11</td>\n  </tr>\n  <tr>\n    <td>Ben</td>\n    <td>12</td>\n  </tr>\n</table>",
+      "answers": [
+        "3",
+        "drei"
+      ],
+      "explanation": "Es gibt drei tr, also drei Zeilen. Jede Zeile hat zwei Zellen."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Wie viele Spalten hat diese Tabelle?",
+      "code": "<table>\n  <tr>\n    <td>Rot</td>\n    <td>Gelb</td>\n    <td>Blau</td>\n  </tr>\n  <tr>\n    <td>1</td>\n    <td>2</td>\n    <td>3</td>\n  </tr>\n</table>",
+      "options": [
+        "2",
+        "3",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "Jede Zeile hat drei td, also gibt es drei Spalten. 6 ist die Zahl aller Zellen."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze die fehlende Zelle.",
+      "format": "code",
+      "text": "<tr>\n  <td>Freitag</td>\n  <___>Kunst</td>\n</tr>",
+      "answers": [
+        "td"
+      ],
+      "distractors": [
+        "tr",
+        "table",
+        "li"
+      ],
+      "explanation": "Eine Zelle ist ein td. Der End-Tag </td> passt dazu."
+    },
+    {
+      "id": "e8",
+      "type": "multi",
+      "prompt": "Wie zeigt der Browser diese Tabelle an? Mehrere Antworten sind richtig.",
+      "code": "<table>\n  <tr>\n    <td>Montag</td>\n    <td>Mathe</td>\n  </tr>\n  <tr>\n    <td>Dienstag</td>\n    <td>Sport</td>\n  </tr>\n</table>",
+      "options": [
+        "„Mathe“ steht rechts neben „Montag“.",
+        "„Dienstag“ steht unter „Montag“.",
+        "„Sport“ steht unter „Montag“.",
+        "Alle vier Wörter stehen in einer Zeile."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Zellen einer Zeile stehen nebeneinander, die nächste Zeile beginnt darunter. „Sport“ steht unter „Mathe“."
+    }
+  ]
+}
