@@ -12,7 +12,7 @@
 | M3b Area badges: badge + celebration for a completed area | ✔ | `plans/M3b-area-badges.md` |
 | M4 Practice & review | dropped (owner decision, assumption 47): wrong answers are only re-queued within the lesson | |
 | M5 Achievements + level-up celebration (no currency, no shop) | ✔ | `plans/M5-achievements.md` |
-| M6 Media exercises (pixel illustrations, speech synthesis for listening) | open | |
+| M6 Pixel illustrations on learn cards (no audio, owner decision) | open | `plans/M6-illustrations.md` |
 | M7 Release polish (install/update UX, a11y, save migrations) — deployed to GitHub Pages from M2 on | open | |
 | later | Run real code in the browser, runtime AI with own key, QR save transfer | |
 
