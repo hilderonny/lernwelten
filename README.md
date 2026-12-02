@@ -60,7 +60,7 @@ npm run validate   # alle Inhalte gegen die Schemas prüfen
 ```
 
 Technik: Vue 3 · Vite · Pinia · Vue Router · vite-plugin-pwa · Zod · Vitest.
-Schriften: Pixelify Sans und VT323 (SIL Open Font License, über `@fontsource`).
+Schriften: Jersey 10 (Überschriften), Handjet (Text) und JetBrains Mono (Code) (SIL Open Font License, über `@fontsource`).
 Ein Push auf `main` veröffentlicht die App automatisch über GitHub Pages.
 
 ### Projektstruktur

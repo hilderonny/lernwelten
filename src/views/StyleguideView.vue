@@ -40,8 +40,11 @@ const maps = Object.values(biomes).map((b) => ({ biome: b, map: generateMap({ le
     <p class="hint sg-tokens">UI-Token: <code v-for="(k, name) in ui" :key="name">{{ name }}={{ k }} </code></p>
 
     <h2>Schriften</h2>
-    <p class="card">Pixelify Sans: Größe Übermut – äöü ÄÖÜ ß 0123456789 „Zitat“ – <strong>fett</strong></p>
-    <pre class="code-block"><code>VT323: for i in range(3): print("Grüße", i)</code></pre>
+    <div class="card">
+      <h3>Jersey 10: Überschriften – Größe Übermut ÄÖÜ</h3>
+      <p>Handjet: Größe Übermut – äöü ÄÖÜ ß 0123456789 „Zitat“ – <strong>fett</strong></p>
+    </div>
+    <pre class="code-block"><code>JetBrains Mono: for i in range(3): print("Grüße", i)  # 0O 1lI</code></pre>
 
     <h2>Sprites (×4)</h2>
     <div class="sg-sprites">

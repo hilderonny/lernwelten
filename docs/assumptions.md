@@ -46,3 +46,4 @@ Numbered, append-only. Each row states what was assumed and why. Reference by nu
 | 40 | Lesson titles for the map come from a small Vite plugin (`lesson.json?title` → `export const title`) instead of `import.meta.glob(..., { import: 'title' })`, because the plain variant pulled every lesson into the main bundle. | Plan required verifying that only titles are bundled. |
 | 41 | Stars per lesson are a game rule in `progression.js` (`lessonStars`), used by the store and the result screen. | Components must not compute game rules (CLAUDE.md). |
 | 42 | World icons stay emoji in M3 (content field); all UI icons are pixel sprites. | Plan does not cover world icons; replacing them needs a sprite per world. |
+| 43 | Fonts: Jersey 10 for headings, Handjet for body text, JetBrains Mono for code (supersedes Pixelify Sans / VT323 of plan M3). Body text 20 px because Handjet is narrow. | Owner decision after a side-by-side comparison. |
