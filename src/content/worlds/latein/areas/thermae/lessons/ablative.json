@@ -1,0 +1,163 @@
+{
+  "id": "ablative",
+  "title": "Womit? Der Ablativ",
+  "intro": "Du lernst den Ablativ, mit dem du sagst, womit etwas geschieht.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Der Womit-Fall: Ablativ",
+      "text": "Im Werkzeugkasten liegt alles, womit man arbeitet. Dafür hat Latein einen eigenen Fall: den Ablativ (5. Fall). Er antwortet auf „Womit?“ oder „Wodurch?“. Im Deutschen gibt es ihn nicht.\n\nIm Singular endet er auf -a oder -o:\n\nSyrus aqua equum lavat. – Syrus wäscht das Pferd mit Wasser. (lavat = wäscht)",
+      "tip": "Ablativ = Womit? Singular: -a oder -o."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "„Syrus aqua equum lavat.“ – Womit wäscht Syrus das Pferd?",
+      "options": [
+        "mit Wasser",
+        "mit Öl",
+        "mit dem Pferd"
+      ],
+      "answer": 0,
+      "explanation": "aqua ist hier Ablativ: das Werkzeug, mit dem Syrus wäscht."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "In „Syrus aqua equum lavat.“ ist aqua ein Ablativ.",
+      "answer": true,
+      "explanation": "Das Subjekt ist Syrus. aqua antwortet auf „Womit?“ – also Ablativ."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Ablativ im Plural: -is",
+      "text": "Im Plural endet der Ablativ auf -is – genau wie der Dativ:\n\nCornelia villam rosis ornat. – Cornelia schmückt das Landhaus mit Rosen.\n\nrosa = Rose, ornare = schmücken, lavare = waschen, delectare = erfreuen",
+      "tip": "Ablativ Plural: -is."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze: „Livia schmückt das Haus mit Rosen.“",
+      "text": "Livia villam ___ ornat.",
+      "answers": [
+        "rosis"
+      ],
+      "distractors": [
+        "rosas",
+        "rosae"
+      ],
+      "explanation": "Womit? Ablativ Plural: rosis."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "lavare",
+          "right": "waschen"
+        },
+        {
+          "left": "ornare",
+          "right": "schmücken"
+        },
+        {
+          "left": "delectare",
+          "right": "erfreuen"
+        },
+        {
+          "left": "rosa",
+          "right": "Rose"
+        }
+      ],
+      "explanation": "Alle drei Verben gehören zur a-Konjugation."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "mit oder durch",
+      "text": "Den Ablativ übersetzt du mit „mit“ oder „durch“ – was besser klingt:\n\nLivia amicas fabula delectat. – Livia erfreut die Freundinnen mit einer Geschichte.\nMarcus servum verbis bonis laudat. – Marcus lobt den Sklaven mit guten Worten.\n\nverbum = Wort, laudare = loben",
+      "tip": "Ablativ übersetzen: mit … oder durch …"
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Übersetze: „Livia amicas fabula delectat.“",
+      "answers": [
+        "Livia erfreut die Freundinnen mit einer Geschichte.",
+        "Livia erfreut die Freundinnen mit einer Geschichte",
+        "Livia erfreut ihre Freundinnen mit einer Geschichte.",
+        "Livia erfreut ihre Freundinnen mit einer Geschichte",
+        "Livia erfreut die Freundinnen durch eine Geschichte.",
+        "Livia erfreut die Freundinnen durch eine Geschichte",
+        "Livia erfreut ihre Freundinnen durch eine Geschichte.",
+        "Livia erfreut ihre Freundinnen durch eine Geschichte",
+        "Livia erfreut die Freundinnen mit der Geschichte.",
+        "Livia erfreut die Freundinnen mit der Geschichte"
+      ],
+      "explanation": "fabula ist Ablativ: Womit erfreut Livia sie?"
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Formen können Ablativ sein? Mehrere Antworten sind richtig.",
+      "options": [
+        "rosis",
+        "oleo",
+        "aquam",
+        "verbis",
+        "servos"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Ablativ: -a, -o, -is. aquam und servos sind Akkusativ."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Wem oder womit?",
+      "text": "Die Endungen -o und -is gibt es im Dativ und im Ablativ. Frag nach dem Sinn:\n\nQuintus amicis donum dat. – Wem gibt er etwas? Den Freunden. → Dativ\nQuintus amicos donis delectat. – Womit erfreut er sie? Mit Geschenken. → Ablativ",
+      "tip": "-o und -is: Frag „Wem?“ oder „Womit?“."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "In „Livia amicis aquam dat.“ ist amicis …",
+      "options": [
+        "Dativ (Wem?)",
+        "Ablativ (Womit?)",
+        "Akkusativ (Wen?)"
+      ],
+      "answer": 0,
+      "explanation": "Wem gibt Livia Wasser? Den Freunden – Dativ."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "In „Cornelia villam rosis ornat.“ ist rosis ein Dativ.",
+      "answer": false,
+      "explanation": "Womit schmückt Cornelia? Mit Rosen – das ist der Ablativ."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Übersetze: „Marcus servum verbis bonis laudat.“",
+      "answers": [
+        "Marcus lobt den Sklaven mit guten Worten.",
+        "Marcus lobt den Sklaven mit guten Worten",
+        "Marcus lobt den Sklaven durch gute Worte.",
+        "Marcus lobt den Sklaven durch gute Worte"
+      ],
+      "explanation": "verbis bonis ist Ablativ Plural: Womit lobt Marcus?"
+    }
+  ]
+}

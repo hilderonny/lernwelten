@@ -1,0 +1,164 @@
+{
+  "id": "questions-commands",
+  "title": "Fragen und Befehle",
+  "intro": "Du lernst, wie du auf Latein fragst und Befehle gibst.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Fragewörter",
+      "text": "Mit diesen Wörtern fragst du nach etwas:\n\nquis? = wer?\nquid? = was?\ncur? = warum?\nubi? = wo?\n\nUbi est Ferox? – Wo ist Ferox?",
+      "tip": "quis = wer, quid = was, cur = warum, ubi = wo."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "quis",
+          "right": "wer"
+        },
+        {
+          "left": "quid",
+          "right": "was"
+        },
+        {
+          "left": "cur",
+          "right": "warum"
+        },
+        {
+          "left": "ubi",
+          "right": "wo"
+        }
+      ],
+      "explanation": "Fragewörter stehen meist am Satzanfang."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Übersetze: „Ubi est Ferox?“",
+      "answers": [
+        "Wo ist Ferox?",
+        "Wo ist Ferox"
+      ],
+      "explanation": "ubi = wo."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Ja-Nein-Fragen mit -ne",
+      "text": "Für eine Frage, auf die man mit Ja oder Nein antwortet, hängst du -ne an das erste Wort. Es ist wie ein Fragezeichen am Wort:\n\nRides. – Du lachst.\nRidesne? – Lachst du?",
+      "tip": "-ne am ersten Wort macht eine Ja-Nein-Frage."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Was bedeutet „Laborasne?“",
+      "options": [
+        "Arbeitest du?",
+        "Du arbeitest.",
+        "Arbeite!"
+      ],
+      "answer": 0,
+      "explanation": "-ne macht aus „Du arbeitest“ die Frage „Arbeitest du?“."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Hängt man -ne an das erste Wort, wird der Satz zu einer Ja-Nein-Frage.",
+      "answer": true,
+      "explanation": "Richtig: -ne ist das lateinische Fragezeichen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Befehle an eine Person",
+      "text": "Ein Befehl heißt Imperativ – wie der Trainer, der ruft: „Lauf!“. Im Lateinischen nimmst du den Infinitiv und lässt -re weg:\n\nvocare → voca! (ruf!)\ntacere → tace! (schweig!)\nspectare → specta! (schau!)",
+      "tip": "Imperativ Singular: Infinitiv ohne -re."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze: „Livia, schweig!“",
+      "text": "Livia, ___!",
+      "answers": [
+        "tace"
+      ],
+      "distractors": [
+        "tacete",
+        "tacet"
+      ],
+      "explanation": "tacere ohne -re: tace!"
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Übersetze: „Specta!“",
+      "answers": [
+        "Schau!",
+        "Schau",
+        "Schau hin!",
+        "Schau hin",
+        "Sieh hin!",
+        "Sieh hin",
+        "Schau an!",
+        "Schau an",
+        "Betrachte!",
+        "Betrachte"
+      ],
+      "explanation": "specta! ist ein Befehl an eine Person: Schau!"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Befehle an mehrere",
+      "text": "Sprichst du mehrere an, hängst du -te an – genau wie bei salvete und valete:\n\nvoca! → vocate! (ruft!)\nvide! → videte! (seht!)\ntace! → tacete! (schweigt!)\n\nVorsicht: videtis heißt „ihr seht“, videte! heißt „seht!“.",
+      "tip": "Imperativ Plural: -te (vocate!, videte!)."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Cornelia ruft den Kindern zu: „Seht!“ Was sagt sie?",
+      "options": [
+        "Videte!",
+        "Vide!",
+        "Videtis!"
+      ],
+      "answer": 0,
+      "explanation": "Befehl an mehrere: -te. videtis wäre „ihr seht“."
+    },
+    {
+      "id": "e8",
+      "type": "multi",
+      "prompt": "Welche Formen sind Befehle? Mehrere Antworten sind richtig.",
+      "options": [
+        "tace",
+        "tacet",
+        "laborate",
+        "laboratis",
+        "specta"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "tace!, laborate! und specta! sind Imperative. tacet und laboratis sind normale Aussagen."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Übersetze: „Cur non laboratis?“",
+      "answers": [
+        "Warum arbeitet ihr nicht?",
+        "Warum arbeitet ihr nicht"
+      ],
+      "explanation": "cur = warum, laboratis = ihr arbeitet, non = nicht."
+    }
+  ]
+}

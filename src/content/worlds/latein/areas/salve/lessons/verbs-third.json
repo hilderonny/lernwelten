@@ -1,0 +1,175 @@
+{
+  "id": "verbs-third",
+  "title": "Was tun sie?",
+  "intro": "Du lernst Verben, die sagen, was jemand tut – für einen und für mehrere.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Verben auf -t",
+      "text": "Verben sagen, was jemand tut. Die Endung -t zeigt: Eine Person oder ein Tier tut etwas (er, sie, es).\n\nvocat = er/sie ruft\nlaborat = arbeitet\nridet = lacht\nlatrat = bellt\n\nFerox latrat. – Ferox bellt.",
+      "tip": "-t = einer tut etwas (er, sie, es)."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "vocat",
+          "right": "ruft"
+        },
+        {
+          "left": "laborat",
+          "right": "arbeitet"
+        },
+        {
+          "left": "ridet",
+          "right": "lacht"
+        },
+        {
+          "left": "latrat",
+          "right": "bellt"
+        }
+      ],
+      "explanation": "Alle vier enden auf -t: Einer tut etwas."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Übersetze: „Ferox latrat.“",
+      "answers": [
+        "Ferox bellt.",
+        "Ferox bellt"
+      ],
+      "explanation": "latrat = bellt. Wie bei est steht das Verb am Ende."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Verben auf -nt",
+      "text": "Tun mehrere etwas, endet das Verb auf -nt – so wie est zu sunt wird:\n\nvocant = sie rufen\nlaborant = sie arbeiten\nrident = sie lachen\n\nServi laborant. – Die Sklaven arbeiten.",
+      "tip": "-nt = mehrere tun etwas (sie)."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Welche Form passt? „Quintus et Livia …“ (Quintus und Livia lachen.)",
+      "options": [
+        "rident",
+        "ridet",
+        "ridunt"
+      ],
+      "answer": 0,
+      "explanation": "Es sind zwei, also -nt: rident."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "„laborant“ bedeutet „er arbeitet“.",
+      "answer": false,
+      "explanation": "laborant endet auf -nt: „sie arbeiten“. „Er arbeitet“ wäre laborat."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Satz ohne Subjekt",
+      "text": "Im Lateinischen kann das Subjekt fehlen. Die Endung verrät, wer gemeint ist – wie eine Unterschrift unter einer Nachricht.\n\nRidet. – Er lacht. / Sie lacht.\nClamant. – Sie rufen laut.\n\nNeue Wörter: clamat = ruft laut, schreit; sedet = sitzt.",
+      "tip": "Ohne Subjekt: -t = er/sie/es, -nt = sie (mehrere)."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Übersetze: „Ridet.“",
+      "answers": [
+        "Er lacht.",
+        "Er lacht",
+        "Sie lacht.",
+        "Sie lacht",
+        "Es lacht.",
+        "Es lacht",
+        "Er/Sie lacht.",
+        "Er/Sie lacht",
+        "Er lacht. / Sie lacht.",
+        "Er lacht. / Sie lacht"
+      ],
+      "explanation": "Die Endung -t zeigt eine Person: er, sie oder es."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze: „Die Sklaven sitzen.“",
+      "text": "Servi ___.",
+      "answers": [
+        "sedent"
+      ],
+      "distractors": [
+        "sedet",
+        "sunt"
+      ],
+      "explanation": "servi ist Plural, also -nt: sedent."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Sätze verbinden",
+      "text": "Mit et (und) und sed (aber) verbindest du zwei Sätze:\n\nQuintus clamat, sed Livia ridet. – Quintus ruft laut, aber Livia lacht.",
+      "tip": "sed = aber."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Was bedeutet sed?",
+      "options": [
+        "aber",
+        "und",
+        "nicht",
+        "hier"
+      ],
+      "answer": 0,
+      "explanation": "sed = aber. et heißt „und“, non „nicht“, hic „hier“."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Übersetze: „Servi laborant, sed Ferox sedet.“",
+      "answers": [
+        "Die Sklaven arbeiten, aber Ferox sitzt.",
+        "Die Sklaven arbeiten, aber Ferox sitzt",
+        "Die Sklaven arbeiten aber Ferox sitzt",
+        "Die Sklaven arbeiten aber Ferox sitzt.",
+        "Die Sklaven arbeiten aber Ferox sitzt!",
+        "Die Sklaven arbeiten aber Ferox sitzt?",
+        "Sklaven arbeiten, aber Ferox sitzt.",
+        "Sklaven arbeiten, aber Ferox sitzt",
+        "Sklaven arbeiten aber Ferox sitzt",
+        "Sklaven arbeiten aber Ferox sitzt.",
+        "Sklaven arbeiten aber Ferox sitzt!",
+        "Sklaven arbeiten aber Ferox sitzt?"
+      ],
+      "explanation": "laborant (-nt) = sie arbeiten, sedet (-t) = er sitzt."
+    },
+    {
+      "id": "e9",
+      "type": "multi",
+      "prompt": "Welche Formen bedeuten „mehrere tun etwas“? Mehrere Antworten sind richtig.",
+      "options": [
+        "vocant",
+        "sedet",
+        "clamant",
+        "latrat",
+        "laborant"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Die Endung -nt steht für mehrere: vocant, clamant, laborant."
+    }
+  ]
+}

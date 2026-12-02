@@ -1,0 +1,168 @@
+{
+  "id": "genitive",
+  "title": "Wessen? Der Genitiv",
+  "intro": "Du lernst den Genitiv: Damit sagst du, wem etwas gehört.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Der Wessen-Fall: Genitiv",
+      "text": "Auf deinem Turnbeutel steht dein Name – so weiß jeder, wem er gehört. Diese Aufgabe hat der Genitiv (2. Fall). Er antwortet auf „Wessen?“.\n\nIm Singular endet er auf -ae oder -i:\n\nvilla Marci – das Landhaus des Marcus\nfilia Corneliae – die Tochter der Cornelia",
+      "tip": "Genitiv = Wessen? Singular: -ae oder -i."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was bedeutet „canis Quinti“?",
+      "options": [
+        "der Hund des Quintus",
+        "Quintus ist ein Hund",
+        "der Hund und Quintus"
+      ],
+      "answer": 0,
+      "explanation": "Quinti ist Genitiv: Wessen Hund? Der Hund des Quintus."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Ergänze: „Der Garten des Herrn ist hier.“",
+      "text": "Hortus ___ hic est.",
+      "answers": [
+        "domini"
+      ],
+      "distractors": [
+        "dominus",
+        "dominum"
+      ],
+      "explanation": "Wessen Garten? Genitiv Singular: domini."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Genitiv im Plural",
+      "text": "Im Plural ist der Genitiv lang:\n\na-Deklination: -arum (villae amicarum – die Landhäuser der Freundinnen)\no-Deklination: -orum (dona amicorum – die Geschenke der Freunde)",
+      "tip": "Genitiv Plural: -arum und -orum."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "des Mädchens",
+          "right": "puellae"
+        },
+        {
+          "left": "des Sklaven",
+          "right": "servi"
+        },
+        {
+          "left": "der Mädchen",
+          "right": "puellarum"
+        },
+        {
+          "left": "der Sklaven",
+          "right": "servorum"
+        }
+      ],
+      "explanation": "Singular: -ae/-i, Plural: -arum/-orum."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "-orum ist eine Endung des Genitiv Plural.",
+      "answer": true,
+      "explanation": "-orum gehört zur o-Deklination: servorum = der Sklaven."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die Thermen der Römer",
+      "text": "Thermen waren große öffentliche Bäder. Dort badeten, trieben Sport und trafen sich viele Römer (Romani).\n\nEs gab ein Warmbad (caldarium), ein lauwarmes Bad (tepidarium) und ein Kaltbad (frigidarium).\n\nThermae Romanorum magnae sunt. – Die Thermen der Römer sind groß.",
+      "tip": "Romani = die Römer. Thermae Romanorum = die Thermen der Römer."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Welche Formen sind Genitiv Plural? Mehrere Antworten sind richtig.",
+      "options": [
+        "amicorum",
+        "villarum",
+        "amicos",
+        "servis",
+        "dominorum"
+      ],
+      "answers": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "Genitiv Plural endet auf -orum oder -arum."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Übersetze: „Thermae Romanorum magnae sunt.“",
+      "answers": [
+        "Die Thermen der Römer sind groß.",
+        "Die Thermen der Römer sind groß"
+      ],
+      "explanation": "Romanorum ist Genitiv Plural: Wessen Thermen? Die der Römer."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Wie übersetzt du den Genitiv?",
+      "text": "Der Genitiv steht meist hinter seinem Wort. Im Deutschen hast du mehrere Möglichkeiten:\n\nvilla Marci\n– das Landhaus des Marcus\n– das Landhaus von Marcus\n– Marcus’ Landhaus",
+      "tip": "Genitiv: „des/der …“ oder „von …“."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Wie heißt „die Geschenke der Freunde“ auf Latein?",
+      "options": [
+        "dona amicorum",
+        "dona amicis",
+        "dona amicos"
+      ],
+      "answer": 0,
+      "explanation": "Wessen Geschenke? Genitiv Plural: amicorum."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Übersetze: „Ferox canis Quinti est.“",
+      "answers": [
+        "Ferox ist der Hund des Quintus.",
+        "Ferox ist der Hund des Quintus",
+        "Ferox ist der Hund von Quintus.",
+        "Ferox ist der Hund von Quintus",
+        "Ferox ist Quintus’ Hund.",
+        "Ferox ist Quintus’ Hund",
+        "Ferox ist Quintus' Hund.",
+        "Ferox ist Quintus' Hund",
+        "Ferox ist Quintus Hund.",
+        "Ferox ist Quintus Hund"
+      ],
+      "explanation": "Quinti ist Genitiv von Quintus."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Übersetze: „Livia filia Marci et Corneliae est.“",
+      "answers": [
+        "Livia ist die Tochter von Marcus und Cornelia.",
+        "Livia ist die Tochter von Marcus und Cornelia",
+        "Livia ist die Tochter des Marcus und der Cornelia.",
+        "Livia ist die Tochter des Marcus und der Cornelia",
+        "Livia ist die Tochter von Marcus und von Cornelia.",
+        "Livia ist die Tochter von Marcus und von Cornelia"
+      ],
+      "explanation": "Marci und Corneliae sind Genitive: Wessen Tochter?"
+    }
+  ]
+}

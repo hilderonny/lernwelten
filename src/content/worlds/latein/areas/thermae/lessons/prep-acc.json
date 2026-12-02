@@ -1,0 +1,162 @@
+{
+  "id": "prep-acc",
+  "title": "Wohin? Präpositionen mit Akkusativ",
+  "intro": "Du lernst die Präpositionen ad, in und per, die eine Richtung zeigen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Kleine Wegweiser: ad",
+      "text": "Präpositionen sind kleine Wörter vor einem Substantiv, zum Beispiel „zu“ oder „durch“. Wie ein Schild an der Tür bestimmen sie, welcher Fall folgt.\n\nad + Akkusativ = zu, an\n\nQuintus ad thermas properat. – Quintus eilt zu den Thermen. (properare = eilen)",
+      "tip": "ad + Akkusativ = zu, an."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was bedeutet „ad thermas“?",
+      "options": [
+        "zu den Thermen",
+        "in den Thermen",
+        "ohne die Thermen"
+      ],
+      "answer": 0,
+      "explanation": "ad heißt „zu“ und steht mit Akkusativ: thermas."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Ergänze: „Livia eilt zum Forum.“",
+      "text": "Livia ad ___ properat.",
+      "answers": [
+        "forum"
+      ],
+      "distractors": [
+        "foro",
+        "fori"
+      ],
+      "explanation": "ad verlangt den Akkusativ. Bei forum sehen Nominativ und Akkusativ gleich aus."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "in + Akkusativ: hinein",
+      "text": "Steht in mit dem Akkusativ, zeigt es eine Bewegung – wie ein Pfeil. Es antwortet auf „Wohin?“:\n\nPueri in piscinam properant. – Die Jungen eilen in das Schwimmbecken.\n\npiscina = Schwimmbecken",
+      "tip": "in + Akkusativ = in … hinein (Wohin?)."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "In „Quintus in piscinam properat.“ geht es um eine Richtung (Wohin?).",
+      "answer": true,
+      "explanation": "piscinam ist Akkusativ: Quintus eilt in das Becken hinein."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Übersetze: „Marcus in thermas properat.“",
+      "answers": [
+        "Marcus eilt in die Thermen.",
+        "Marcus eilt in die Thermen"
+      ],
+      "explanation": "in mit Akkusativ (thermas) zeigt eine Richtung: in die Thermen hinein."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "per: durch",
+      "text": "per + Akkusativ = durch, über\n\nSyrus per forum ambulat. – Syrus geht durch das Forum spazieren. (ambulare = spazieren gehen)",
+      "tip": "per + Akkusativ = durch."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "ad",
+          "right": "zu"
+        },
+        {
+          "left": "in (+ Akkusativ)",
+          "right": "in … hinein"
+        },
+        {
+          "left": "per",
+          "right": "durch"
+        },
+        {
+          "left": "properare",
+          "right": "eilen"
+        }
+      ],
+      "explanation": "ad, in und per zeigen hier Richtung oder Weg."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze: „Die Mädchen gehen durch die Straßen spazieren.“",
+      "text": "Puellae ___ vias ambulant.",
+      "answers": [
+        "per"
+      ],
+      "distractors": [
+        "ad",
+        "cum"
+      ],
+      "explanation": "per heißt „durch“ und steht mit dem Akkusativ vias."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Merkhilfe: Pfeil",
+      "text": "ad, in (wohin?) und per stehen mit dem Akkusativ. Alle drei zeigen eine Bewegung – wie ein Pfeil auf einer Karte.\n\nOrte ohne Bewegung (hic = hier, domi = zu Hause) antworten dagegen auf „Wo?“.",
+      "tip": "Bewegung (Pfeil) → Präposition mit Akkusativ."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Welcher Fall folgt auf ad, per und in (wohin?)?",
+      "options": [
+        "Akkusativ",
+        "Dativ",
+        "Genitiv"
+      ],
+      "answer": 0,
+      "explanation": "Alle drei zeigen eine Richtung und stehen mit dem Akkusativ."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Übersetze: „Quintus et Livia per forum ad thermas properant.“",
+      "answers": [
+        "Quintus und Livia eilen durch das Forum zu den Thermen.",
+        "Quintus und Livia eilen durch das Forum zu den Thermen",
+        "Quintus und Livia eilen über das Forum zu den Thermen.",
+        "Quintus und Livia eilen über das Forum zu den Thermen"
+      ],
+      "explanation": "per forum = durch das Forum, ad thermas = zu den Thermen."
+    },
+    {
+      "id": "e9",
+      "type": "multi",
+      "prompt": "Welche Ausdrücke beschreiben eine Richtung (Wohin?)? Mehrere Antworten sind richtig.",
+      "options": [
+        "ad thermas",
+        "in piscinam",
+        "hic",
+        "ad villam",
+        "domi"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "ad und in mit Akkusativ zeigen eine Richtung. hic und domi sagen, wo etwas ist."
+    }
+  ]
+}

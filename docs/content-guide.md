@@ -147,6 +147,21 @@ The curriculum of an area lives in `areas/<area>/outline.json` (schema `Outline`
 - Translations are `input` exercises with **several accepted variants** in `answers` (synonyms, word order, with/without article: "der Sklave", "Sklave").
 - Grammar terms in German school terminology (Nominativ, Akkusativ, a-Deklination, Infinitiv …).
 - Introduce every word before testing it; repeat vocabulary from earlier lessons.
+- Address forms: avoid the vocative of names in -us (it would be `Quinte`, `Marce`); address Livia/Cornelia or use no name.
+- **Analogies in use** (world `latein`, all areas; reuse them, add new ones here):
+  | Concept | Analogy |
+  |---|---|
+  | Declension / conjugation | word family (Familie): words with the same ending change by the same rules |
+  | Cases as roles | football match: Nominativ = player at the ball (Wer?), Akkusativ = the ball (Wen/was?), Dativ = teammate who receives the pass (Wem?) |
+  | Genitiv | name tag on your gym bag (Turnbeutel): whose is it? |
+  | Ablativ | toolbox (Werkzeugkasten): womit? |
+  | Personal endings | signature (Unterschrift) under a message: the ending tells who acts |
+  | Adjective agreement | partner look (Partnerlook) |
+  | Neuter Nom = Akk | twins (Zwillinge) |
+  | `-ne` | a question mark hung on the first word |
+  | Imperativ | coach shouting commands (Trainer) |
+  | Preposition + case | sign on the door that decides the case; `in` + Akk = arrow (Pfeil, wohin?), `in` + Abl = point (Punkt, wo?) |
+  | Perfekt / Imperfekt | photo (one event) / film running in the background |
 
 ### History
 - World `rom` (ancient Rome, ages 12–16): areas are chronological (`origins` → `republic` → `empire` → `legacy`) plus the parallel `daily-life`. Clearly separate **legend** (Romulus and Remus, Aeneas) from **archaeological evidence**. Slavery, violence and war are treated factually and without glorification (see Safety). Area `inscriptions` uses only Latin taught in area `latein/salve` plus abbreviations taught on its learn cards; quote real inscriptions only with exact, verified wording (e.g. SPQR, D M = Dis Manibus).

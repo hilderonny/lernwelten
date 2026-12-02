@@ -1,0 +1,162 @@
+{
+  "id": "neuter",
+  "title": "Sächliche Wörter auf -um",
+  "intro": "Du lernst sächliche Wörter wie forum und templum und ihre besonderen Formen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Sächlich: -um",
+      "text": "Manche Wörter der o-Deklination enden schon im Nominativ auf -um. Sie sind sächlich wie im Deutschen „das“. Die Grammatik sagt Neutrum.\n\nforum = Marktplatz, Forum\ntemplum = Tempel\ndonum = Geschenk\naedificium = Gebäude",
+      "tip": "Wörter auf -um im Nominativ sind sächlich (Neutrum)."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "forum",
+          "right": "Marktplatz"
+        },
+        {
+          "left": "templum",
+          "right": "Tempel"
+        },
+        {
+          "left": "donum",
+          "right": "Geschenk"
+        },
+        {
+          "left": "aedificium",
+          "right": "Gebäude"
+        }
+      ],
+      "explanation": "Alle vier sind sächlich und enden auf -um."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "templum ist sächlich (Neutrum).",
+      "answer": true,
+      "explanation": "templum endet im Nominativ auf -um – ein Neutrum."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Zwillinge: Nominativ = Akkusativ",
+      "text": "Bei sächlichen Wörtern sehen Nominativ und Akkusativ gleich aus – wie Zwillinge. Der Satz verrät, welcher gemeint ist:\n\nTemplum hic est. – Der Tempel ist hier. (Wer?)\nLivia templum spectat. – Livia betrachtet den Tempel. (Wen?)\n\nAdjektive tragen im Partnerlook auch -um: templum magnum.",
+      "tip": "Neutrum: Nominativ und Akkusativ sind gleich."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "In „Livia templum spectat.“ ist templum …",
+      "options": [
+        "Akkusativ (Wen oder was?)",
+        "Nominativ (Wer oder was?)",
+        "Plural"
+      ],
+      "answer": 0,
+      "explanation": "Livia ist das Subjekt. Was betrachtet sie? Den Tempel – Akkusativ."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Übersetze: „Quintus donum magnum portat.“",
+      "answers": [
+        "Quintus trägt ein großes Geschenk.",
+        "Quintus trägt ein großes Geschenk",
+        "Quintus trägt das große Geschenk.",
+        "Quintus trägt das große Geschenk"
+      ],
+      "explanation": "donum magnum steht im Akkusativ: Was trägt Quintus?"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Plural auf -a",
+      "text": "Sächliche Wörter enden im Plural auf -a – im Nominativ und im Akkusativ:\n\ntemplum → templa\ndonum → dona\naedificium → aedificia\n\nTempla magna sunt. – Die Tempel sind groß.",
+      "tip": "Neutrum Plural: -a (Nominativ und Akkusativ)."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze: „Hier sind die Geschenke.“",
+      "text": "___ hic sunt.",
+      "answers": [
+        "Dona"
+      ],
+      "distractors": [
+        "Donum",
+        "Donae",
+        "Doni"
+      ],
+      "explanation": "donum ist sächlich, der Plural endet auf -a: dona."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Formen sind Plural von sächlichen Wörtern? Mehrere Antworten sind richtig.",
+      "options": [
+        "templa",
+        "puella",
+        "dona",
+        "villa",
+        "aedificia"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "templa, dona und aedificia kommen von templum, donum, aedificium. puella und villa sind weibliche Singularformen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "-a ist nicht gleich -a",
+      "text": "puella und dona enden beide auf -a. Wie unterscheidest du sie?\n\n1. Kenne das Wort: donum → dona ist Plural.\n2. Schau aufs Verb: Puella ridet. (einer) – Dona hic sunt. (mehrere)",
+      "tip": "Bei -a hilft das Verb: est/-t heißt Singular, sunt/-nt heißt Plural."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "In „Dona hic sunt.“ ist dona Singular, weil es auf -a endet.",
+      "answer": false,
+      "explanation": "dona ist der Plural von donum. Das Verb sunt zeigt es auch."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Was ist der Plural von aedificium?",
+      "options": [
+        "aedificia",
+        "aedificii",
+        "aedificiae"
+      ],
+      "answer": 0,
+      "explanation": "Sächliche Wörter bilden den Plural auf -a."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Übersetze: „Livia dona spectat.“",
+      "answers": [
+        "Livia betrachtet die Geschenke.",
+        "Livia betrachtet die Geschenke",
+        "Livia schaut die Geschenke an.",
+        "Livia schaut die Geschenke an",
+        "Livia sieht die Geschenke an.",
+        "Livia sieht die Geschenke an",
+        "Livia betrachtet Geschenke.",
+        "Livia betrachtet Geschenke"
+      ],
+      "explanation": "dona ist hier Akkusativ Plural: Was betrachtet Livia?"
+    }
+  ]
+}

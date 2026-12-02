@@ -1,0 +1,162 @@
+{
+  "id": "e-conjugation",
+  "title": "Die e-Konjugation",
+  "intro": "Du lernst die Verben der e-Konjugation wie videre und tacere.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Verb-Familie auf -ere",
+      "text": "Eine zweite Verb-Familie hat ein e vor der Endung. Sie heißt e-Konjugation. Die Personalendungen kennst du schon:\n\nvideo – ich sehe\nvides – du siehst\nvidet – er/sie/es sieht\nvidemus – wir sehen\nvidetis – ihr seht\nvident – sie sehen\n\nDer Infinitiv ist videre (sehen).",
+      "tip": "e-Konjugation: e vor der Endung, gleiche Personalendungen."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was bedeutet videmus?",
+      "options": [
+        "wir sehen",
+        "ihr seht",
+        "sie sehen"
+      ],
+      "answer": 0,
+      "explanation": "-mus steht für „wir“."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Ergänze: „Ihr seht das Forum.“",
+      "text": "Forum ___.",
+      "answers": [
+        "videtis"
+      ],
+      "distractors": [
+        "videmus",
+        "vident"
+      ],
+      "explanation": "-tis steht für „ihr“."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Das e bleibt beim ich",
+      "text": "Ein Unterschied zur a-Konjugation: Beim ich bleibt das e stehen.\n\na-Konjugation: voco (ohne a)\ne-Konjugation: video (mit e)",
+      "tip": "ich-Form: voco, aber video."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "„video“ heißt „ich sehe“.",
+      "answer": true,
+      "explanation": "Die Endung -o zeigt „ich“; das e bleibt stehen."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Übersetze: „Rideo.“",
+      "answers": [
+        "Ich lache.",
+        "Ich lache"
+      ],
+      "explanation": "ridere gehört zur e-Konjugation; rideo = ich lache."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Neue Verben auf -ere",
+      "text": "Diese Verben gehören zur e-Konjugation:\n\nhabere = haben\ntacere = schweigen\nridere = lachen\nsedere = sitzen\n\nSyrus tacet. – Syrus schweigt.",
+      "tip": "habere = haben, tacere = schweigen."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "habere",
+          "right": "haben"
+        },
+        {
+          "left": "tacere",
+          "right": "schweigen"
+        },
+        {
+          "left": "ridere",
+          "right": "lachen"
+        },
+        {
+          "left": "sedere",
+          "right": "sitzen"
+        }
+      ],
+      "explanation": "Alle vier sind Infinitive der e-Konjugation."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Übersetze: „Syrus tacet, sed Ferox latrat.“",
+      "answers": [
+        "Syrus schweigt, aber Ferox bellt.",
+        "Syrus schweigt, aber Ferox bellt",
+        "Syrus schweigt aber Ferox bellt",
+        "Syrus schweigt aber Ferox bellt.",
+        "Syrus schweigt aber Ferox bellt!",
+        "Syrus schweigt aber Ferox bellt?"
+      ],
+      "explanation": "tacet = er schweigt, latrat = er bellt, sed = aber."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "a oder e?",
+      "text": "Am Infinitiv erkennst du die Familie:\n\nvocare → a-Konjugation: vocamus\nvidere → e-Konjugation: videmus\n\nAuch in den Formen siehst du den Buchstaben vor der Endung: laboratis (a), habetis (e).",
+      "tip": "Infinitiv auf -are = a-Konjugation, auf -ere = e-Konjugation."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Verben gehören zur e-Konjugation? Mehrere Antworten sind richtig.",
+      "options": [
+        "tacere",
+        "vocare",
+        "habere",
+        "portare",
+        "sedere"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "tacere, habere und sedere haben ein e vor dem -re."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Welche Form gehört zur a-Konjugation?",
+      "options": [
+        "laboratis",
+        "habetis",
+        "videtis"
+      ],
+      "answer": 0,
+      "explanation": "laboratis hat ein a vor der Endung – von laborare."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Übersetze: „Pecuniam non habemus.“",
+      "answers": [
+        "Wir haben kein Geld.",
+        "Wir haben kein Geld",
+        "Wir haben das Geld nicht.",
+        "Wir haben das Geld nicht"
+      ],
+      "explanation": "habemus = wir haben, non = nicht. „Wir haben kein Geld“ klingt im Deutschen am besten."
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": "est-sunt",
+  "title": "Wer ist das? est und sunt",
+  "intro": "Du lernst, mit est und sunt deine ersten lateinischen Sätze zu verstehen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "est = ist",
+      "text": "„Quintus puer est.“ heißt „Quintus ist ein Junge.“ (puer = Junge)\n\nDas Verb est steht im Lateinischen oft am Ende des Satzes. Im Deutschen ziehst du es beim Übersetzen nach vorn.",
+      "tip": "est = ist. Das Verb steht oft am Satzende."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was bedeutet „Quintus puer est.“?",
+      "options": [
+        "Quintus ist ein Junge.",
+        "Quintus hat einen Jungen.",
+        "Quintus ruft einen Jungen."
+      ],
+      "answer": 0,
+      "explanation": "est heißt „ist“, puer heißt „Junge“."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Kein der, die, das",
+      "text": "Latein hat keine Artikel – also kein „der, die, das“ und kein „ein“. puer kann „ein Junge“ oder „der Junge“ heißen. Du wählst, was im Deutschen gut klingt.\n\nNeue Wörter: canis = Hund, pater = Vater, mater = Mutter.",
+      "tip": "Latein hat keine Artikel. Beim Übersetzen setzt du sie selbst ein."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Übersetze: „Ferox canis est.“",
+      "answers": [
+        "Ferox ist ein Hund.",
+        "Ferox ist ein Hund",
+        "Ferox ist der Hund.",
+        "Ferox ist der Hund",
+        "Ferox ist Hund.",
+        "Ferox ist Hund"
+      ],
+      "explanation": "canis = Hund. Den Artikel „ein“ ergänzt du im Deutschen selbst."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Im Lateinischen gibt es kein eigenes Wort für „der“ oder „ein“.",
+      "answer": true,
+      "explanation": "Richtig: Latein kommt ohne Artikel aus. pater heißt „Vater“, „der Vater“ oder „ein Vater“."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "sunt = sind",
+      "text": "Geht es um zwei oder mehr, heißt es sunt. Das kennst du aus dem Deutschen: Ein Kind ist hier, zwei Kinder sind hier.\n\n„Quintus et Livia hic sunt.“ heißt „Quintus und Livia sind hier.“ (et = und, hic = hier)",
+      "tip": "est = ist (einer), sunt = sind (mehrere)."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Setze die richtige Form ein: „Marcus und Cornelia sind hier.“",
+      "text": "Marcus et Cornelia hic ___.",
+      "answers": [
+        "sunt"
+      ],
+      "distractors": [
+        "est",
+        "et"
+      ],
+      "explanation": "Es sind zwei Personen, also sunt."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "In „Ferox hic est.“ steht est, weil nur einer gemeint ist.",
+      "answer": true,
+      "explanation": "Nur Ferox ist gemeint – einer, also est."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Übersetze: „Quintus et Livia hic sunt.“",
+      "answers": [
+        "Quintus und Livia sind hier.",
+        "Quintus und Livia sind hier",
+        "Livia und Quintus sind hier.",
+        "Livia und Quintus sind hier"
+      ],
+      "explanation": "et = und, hic = hier, sunt = sind."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "non = nicht",
+      "text": "Mit non verneinst du einen Satz. non steht direkt vor dem Wort, das es verneint – meist vor dem Verb.\n\n„Syrus hic non est.“ heißt „Syrus ist nicht hier.“",
+      "tip": "non = nicht. Es steht meist direkt vor dem Verb."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze: „Ferox ist nicht hier.“",
+      "text": "Ferox hic ___ est.",
+      "answers": [
+        "non"
+      ],
+      "distractors": [
+        "et",
+        "sunt"
+      ],
+      "explanation": "non heißt „nicht“ und steht vor est."
+    },
+    {
+      "id": "e8",
+      "type": "match",
+      "prompt": "Ordne die Wörter zu.",
+      "pairs": [
+        {
+          "left": "est",
+          "right": "ist"
+        },
+        {
+          "left": "sunt",
+          "right": "sind"
+        },
+        {
+          "left": "et",
+          "right": "und"
+        },
+        {
+          "left": "non",
+          "right": "nicht"
+        },
+        {
+          "left": "hic",
+          "right": "hier"
+        }
+      ],
+      "explanation": "Diese kleinen Wörter brauchst du in fast jedem Satz."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Übersetze: „Marcus pater est, Cornelia mater est.“",
+      "answers": [
+        "Marcus ist der Vater, Cornelia ist die Mutter.",
+        "Marcus ist der Vater, Cornelia ist die Mutter",
+        "Marcus ist der Vater Cornelia ist die Mutter",
+        "Marcus ist der Vater Cornelia ist die Mutter.",
+        "Marcus ist der Vater Cornelia ist die Mutter!",
+        "Marcus ist der Vater Cornelia ist die Mutter?",
+        "Marcus ist Vater, Cornelia ist Mutter.",
+        "Marcus ist Vater, Cornelia ist Mutter",
+        "Marcus ist Vater Cornelia ist Mutter",
+        "Marcus ist Vater Cornelia ist Mutter.",
+        "Marcus ist Vater Cornelia ist Mutter!",
+        "Marcus ist Vater Cornelia ist Mutter?",
+        "Marcus ist ein Vater, Cornelia ist eine Mutter.",
+        "Marcus ist ein Vater, Cornelia ist eine Mutter",
+        "Marcus ist ein Vater Cornelia ist eine Mutter",
+        "Marcus ist ein Vater Cornelia ist eine Mutter.",
+        "Marcus ist ein Vater Cornelia ist eine Mutter!",
+        "Marcus ist ein Vater Cornelia ist eine Mutter?",
+        "Marcus ist der Vater und Cornelia ist die Mutter.",
+        "Marcus ist der Vater und Cornelia ist die Mutter",
+        "Marcus ist der Vater, Cornelia die Mutter.",
+        "Marcus ist der Vater, Cornelia die Mutter",
+        "Marcus ist der Vater Cornelia die Mutter",
+        "Marcus ist der Vater Cornelia die Mutter.",
+        "Marcus ist der Vater Cornelia die Mutter!",
+        "Marcus ist der Vater Cornelia die Mutter?"
+      ],
+      "explanation": "pater = Vater, mater = Mutter. Die Artikel ergänzt du im Deutschen."
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "accusative-o",
+  "title": "Akkusativ auf -um, -as und -os",
+  "intro": "Du lernst den Akkusativ der Wörter auf -us und den Akkusativ im Plural.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Akkusativ auf -um",
+      "text": "Auch Wörter auf -us können der „Ball“ im Satz sein. Im Akkusativ bekommen sie -um:\n\nservus → servum\namicus → amicum\n\nQuintus amicum salutat. – Quintus grüßt den Freund. (salutat = grüßt)",
+      "tip": "o-Deklination: -us wird im Akkusativ zu -um."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was ist der Akkusativ Singular von servus?",
+      "options": [
+        "servum",
+        "servi",
+        "serva"
+      ],
+      "answer": 0,
+      "explanation": "-us wird im Akkusativ -um: servum."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Übersetze: „Marcus servum vocat.“",
+      "answers": [
+        "Marcus ruft den Sklaven.",
+        "Marcus ruft den Sklaven",
+        "Marcus ruft einen Sklaven.",
+        "Marcus ruft einen Sklaven"
+      ],
+      "explanation": "servum ist Akkusativ: Wen ruft Marcus? Den Sklaven."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Akkusativ im Plural",
+      "text": "Im Plural endet der Akkusativ auf -as oder -os:\n\nNominativ: puella, puellae – servus, servi\nAkkusativ: puellam, puellas – servum, servos\n\nCornelia amicas salutat. – Cornelia grüßt die Freundinnen.",
+      "tip": "Akkusativ Plural: -as (a-Deklination), -os (o-Deklination)."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Bilde den Akkusativ: Ordne zu.",
+      "pairs": [
+        {
+          "left": "amicus",
+          "right": "amicum"
+        },
+        {
+          "left": "amici",
+          "right": "amicos"
+        },
+        {
+          "left": "filia",
+          "right": "filiam"
+        },
+        {
+          "left": "filiae",
+          "right": "filias"
+        }
+      ],
+      "explanation": "Singular: -am/-um, Plural: -as/-os."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze: „Quintus grüßt die Freunde.“",
+      "text": "Quintus ___ salutat.",
+      "answers": [
+        "amicos"
+      ],
+      "distractors": [
+        "amici",
+        "amicum"
+      ],
+      "explanation": "Mehrere Freunde als Objekt: Akkusativ Plural amicos."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Wer? Wen?",
+      "text": "Frag bei jedem Satz: Wer tut etwas? Wen trifft es?\n\nServi dominum exspectant. – Die Sklaven erwarten den Herrn.\n\nWer erwartet? servi (Nominativ). Wen? dominum (Akkusativ). Das Verb passt zum Subjekt: servi … exspectant.",
+      "tip": "Das Subjekt steht im Nominativ, das Objekt im Akkusativ."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "In „Servos domina vocat.“ ist domina das Subjekt.",
+      "answer": true,
+      "explanation": "domina ist Nominativ, servos ist Akkusativ Plural. Die Herrin ruft die Sklaven."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Was bedeutet „Puellas pueri spectant.“? (spectant = sie schauen an)",
+      "options": [
+        "Die Jungen schauen die Mädchen an.",
+        "Die Mädchen schauen die Jungen an."
+      ],
+      "answer": 0,
+      "explanation": "puellas ist Akkusativ, pueri Nominativ. Also schauen die Jungen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Essen auf dem Markt",
+      "text": "Auf dem Forum kaufen die Römer auch Essen.\n\ncibus = Speise, Essen\nspectat = schaut an, betrachtet\n\nSyrus cibum portat. – Syrus trägt das Essen.",
+      "tip": "cibus = Speise, spectat = schaut an."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Formen sind Akkusativ Plural? Mehrere Antworten sind richtig.",
+      "options": [
+        "servos",
+        "puellas",
+        "servi",
+        "puellae",
+        "equos"
+      ],
+      "answers": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "Akkusativ Plural endet auf -os oder -as. servi und puellae sind Nominativ Plural."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Übersetze: „Syrus cibum portat.“",
+      "answers": [
+        "Syrus trägt das Essen.",
+        "Syrus trägt das Essen",
+        "Syrus trägt Essen.",
+        "Syrus trägt Essen",
+        "Syrus trägt die Speise.",
+        "Syrus trägt die Speise",
+        "Syrus trägt eine Speise.",
+        "Syrus trägt eine Speise"
+      ],
+      "explanation": "cibum ist Akkusativ von cibus."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Übersetze: „Marcus equos spectat.“",
+      "answers": [
+        "Marcus betrachtet die Pferde.",
+        "Marcus betrachtet die Pferde",
+        "Marcus schaut die Pferde an.",
+        "Marcus schaut die Pferde an",
+        "Marcus sieht die Pferde an.",
+        "Marcus sieht die Pferde an",
+        "Marcus betrachtet Pferde.",
+        "Marcus betrachtet Pferde"
+      ],
+      "explanation": "equos ist Akkusativ Plural von equus."
+    }
+  ]
+}

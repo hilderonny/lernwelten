@@ -1,0 +1,166 @@
+{
+  "id": "nouns-a",
+  "title": "Wörter auf -a",
+  "intro": "Du lernst lateinische Wörter, die auf -a enden, und warum sie meist weiblich sind.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Familie der Wörter auf -a",
+      "text": "Viele lateinische Wörter enden auf -a: puella (Mädchen), filia (Tochter), amica (Freundin).\n\nWörter mit gleicher Endung sind wie eine Familie: Sie verändern sich später nach denselben Regeln. Die Familie der Wörter auf -a heißt a-Deklination.",
+      "tip": "Wörter wie puella gehören zur a-Deklination."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "puella",
+          "right": "Mädchen"
+        },
+        {
+          "left": "filia",
+          "right": "Tochter"
+        },
+        {
+          "left": "amica",
+          "right": "Freundin"
+        }
+      ],
+      "explanation": "Alle drei Wörter enden auf -a und gehören zur a-Deklination."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Übersetze: „Livia filia est.“",
+      "answers": [
+        "Livia ist eine Tochter.",
+        "Livia ist eine Tochter",
+        "Livia ist die Tochter.",
+        "Livia ist die Tochter",
+        "Livia ist Tochter.",
+        "Livia ist Tochter"
+      ],
+      "explanation": "filia = Tochter. Den Artikel ergänzt du selbst."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Orte und Dinge auf -a",
+      "text": "Auch Orte und Dinge enden oft auf -a:\n\nvilla = Landhaus, Haus\nvia = Straße, Weg\nRoma = Rom\naqua = Wasser",
+      "tip": "villa = Landhaus, via = Straße, aqua = Wasser."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Was bedeutet via?",
+      "options": [
+        "Straße",
+        "Wasser",
+        "Landhaus",
+        "Mädchen"
+      ],
+      "answer": 0,
+      "explanation": "via = Straße oder Weg. Die Römer bauten viele lange Straßen."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Übersetze „Das Wasser ist hier.“",
+      "text": "___ hic est.",
+      "answers": [
+        "Aqua"
+      ],
+      "distractors": [
+        "Via",
+        "Villa",
+        "Puella"
+      ],
+      "explanation": "aqua = Wasser. Davon kommt unser Wort „Aquarium“."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Meist weiblich",
+      "text": "Wörter auf -a sind meist weiblich – die Grammatik sagt „feminin“. Im Deutschen passt das oft: die Tochter, die Freundin, die Straße.\n\n„Meist“ heißt: Es gibt seltene Ausnahmen, zum Beispiel agricola = der Bauer.",
+      "tip": "Wörter auf -a sind meist weiblich (feminin)."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Die meisten lateinischen Wörter auf -a sind weiblich.",
+      "answer": true,
+      "explanation": "Richtig – nur wenige Ausnahmen wie agricola (der Bauer) sind männlich."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Wörter gehören zur a-Deklination? Mehrere Antworten sind richtig.",
+      "options": [
+        "puella",
+        "puer",
+        "via",
+        "canis",
+        "villa"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "puella, via und villa enden auf -a. puer und canis gehören zu anderen Familien."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "domina und familia",
+      "text": "domina = Herrin. So hieß die Frau, die das Haus leitete – bei Quintus und Livia ist das Cornelia.\n\nfamilia = Familie. Zu einer römischen familia gehörten auch die Sklaven des Hauses, also auch Syrus.",
+      "tip": "domina = Herrin, familia = Familie (mit allen im Haus)."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Übersetze: „Cornelia domina est.“",
+      "answers": [
+        "Cornelia ist die Herrin.",
+        "Cornelia ist die Herrin",
+        "Cornelia ist eine Herrin.",
+        "Cornelia ist eine Herrin",
+        "Cornelia ist Herrin.",
+        "Cornelia ist Herrin",
+        "Cornelia ist die Hausherrin.",
+        "Cornelia ist die Hausherrin"
+      ],
+      "explanation": "domina = Herrin; Cornelia leitet das Haus."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Wie heißt „Die Straße ist nicht hier.“ auf Latein?",
+      "options": [
+        "Via hic non est.",
+        "Via hic non sunt.",
+        "Villa hic non est."
+      ],
+      "answer": 0,
+      "explanation": "via = Straße. Es ist nur eine Straße, also est."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Übersetze: „Puella hic non est.“",
+      "answers": [
+        "Das Mädchen ist nicht hier.",
+        "Das Mädchen ist nicht hier",
+        "Ein Mädchen ist nicht hier.",
+        "Ein Mädchen ist nicht hier"
+      ],
+      "explanation": "puella = Mädchen, non = nicht, hic = hier."
+    }
+  ]
+}
