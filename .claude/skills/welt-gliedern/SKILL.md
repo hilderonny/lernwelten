@@ -26,6 +26,7 @@ If the owner already gave this information, skip the question.
   - Lesson ids: short kebab-case English, unique in the world, stable.
   - `topic`: one sentence what the lesson covers. `goals`: 2–4 checkable statements "Du kannst …".
   - Progression: each lesson builds only on earlier ones; first lesson needs no prior knowledge.
+  - Fit the age (content guide, „Age-appropriate teaching“): the younger the audience, the smaller the steps (one concept per lesson, more lessons rather than denser ones) and the more concrete the goals. Only plan topics the youngest learner can grasp with the prior knowledge of that age.
 
 ## 4. Check
 `npm run validate` and `npm test` must be green (the validator checks outline ↔ world consistency). Fix and repeat. Optional: `npm run dev`, then `#/review?world=<id>` shows the outline with all lessons as "fehlt noch".

@@ -82,5 +82,6 @@ Diese kannst du einer Sitzung einfach in Worten geben:
 
 - **IDs bleiben stabil.** Spielstände merken sich Lektionen über ihre ID. Umbenennen oder Löschen fertiger Lektionen nur, wenn du es ausdrücklich willst.
 - **Altersangaben** sind nur Empfehlungen; jeder darf alles spielen.
+- **Altersgerecht:** Die Sitzungen schreiben für das untere Ende der Altersspanne. Unter 14 bekommt jeder abstrakte Begriff eine Alltags-Analogie (z. B. Variable = Kiste), die in der ganzen Welt gleich bleibt. Regeln: `docs/content-guide.md` → „Age-appropriate teaching“.
 - **Qualität:** Die KI prüft ihre Antworten selbst, trotzdem gilt: Lektionen vor dem Veröffentlichen ansehen, besonders Fakten (Geschichte) und Grammatik (Latein).
 - **Optional mit API-Key:** `npm run generate` erzeugt einzelne Lektionen über die Anthropic-API (kostet nach Verbrauch). Für den normalen Ablauf nicht nötig.

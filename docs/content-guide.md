@@ -7,9 +7,21 @@ so changes here directly change generated content. Change deliberately.
 ## Language and tone
 - All learner-facing text is **German**, natural and correct, informal address **„du“**.
 - Friendly, encouraging, never condescending. No sarcasm, no pressure ("schnell!", "nur noch heute").
-- Match vocabulary and sentence length to the target age. Under 12: short sentences, everyday examples.
+- Match vocabulary and sentence length to the target age (see „Age-appropriate teaching“).
 - Technical terms are introduced before they are tested.
 - **Teach before you test:** every fact, term or rule an exercise asks for must have been taught on a learn card of this lesson or in an earlier lesson. Explanations after answering only deepen; they never introduce what is tested.
+
+## Age-appropriate teaching
+Write for the **lower end** of the world's age range. What the learner can be expected to know and think:
+| Age | Thinking | How to teach |
+|---|---|---|
+| 8–10 | Concrete; abstract terms need something tangible. | One idea per card, sentences ≤ 12 words. Every new concept gets an everyday **analogy** (box, note, light switch). Avoid symbols and jargon beyond what is taught. |
+| 11–13 | Starts handling abstractions when anchored in something familiar. | Introduce every abstract concept (type, condition, case, tense) with an analogy, then the exact term. Name where a word comes from as a memory aid. Hide technical noise (e.g. explain `<class 'int'>` as „nur das Wort zählt“). |
+| 14+ | Abstract reasoning, rules and exceptions. | Analogies optional; may state rules directly and compare cases. |
+- **Analogies:** taken from the learner's everyday life (school, sport, kitchen, games), not from adult work life. One analogy per concept and **reuse it** across lessons of the world (e.g. variable = Kiste, `str` = Zettel); never switch images for the same thing. Say where the analogy stops if that matters for the exercises.
+- **Cognitive load:** at most one new term per card; new symbols or syntax always next to an example. Exercises on a new idea start with recognising (`choice`, `truefalse`) before recall (`input`, `gap`).
+- **Prior knowledge:** assume only what earlier lessons taught and what the school curriculum gives by that age (e.g. no negative numbers, percentages or English grammar terms at 10).
+- **Abstract output or notation** (error messages, technical formats, grammar tables) is shown once and explained in plain words; exercises ask for the essential part only.
 
 ## Accuracy
 - Only well-established facts. No contested claims, no edge cases presented as rules.
