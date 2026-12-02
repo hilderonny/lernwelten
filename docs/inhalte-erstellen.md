@@ -1,25 +1,37 @@
-# Anleitung: Welten und Lektionen erstellen lassen
+# Anleitung: Welten, Gebiete und Lektionen erstellen lassen
 
 Diese Anleitung richtet sich an dich als Owner (deshalb auf Deutsch). Alle Inhalte schreibt eine Claude-Code-Sitzung direkt ins Repository. Du brauchst keinen API-Key; es läuft über dein Claude-Abo.
 
 > Einmalig für die Veröffentlichung: Im GitHub-Repository unter **Settings → Pages → Source** „GitHub Actions“ auswählen.
 
+## Begriffe
+
+| Begriff | Bedeutung | Beispiel |
+|---|---|---|
+| **Welt** | ein Themenbereich | Python, Geschichte, KI |
+| **Gebiet** | ein Lernpfad innerhalb einer Welt; kann andere Gebiete voraussetzen (auch aus anderen Welten) | Python → „Einsteiger“, „Fortgeschritten“ |
+| **Lektion** | eine Spielrunde aus Lernkarten und Aufgaben; Lektionen eines Gebiets werden nacheinander freigeschaltet | „Variablen“ |
+
+Welten sind immer offen. Gesperrt sein können nur Gebiete (z. B. „Fortgeschritten“ erst nach „Einsteiger“). Altersangaben stehen am Gebiet und sind nur Empfehlungen.
+
 ## Überblick
 
 ```
-1. /welt-gliedern <id>       → Gliederung (Abschnitte, Lektionsthemen, Lernziele) – du gibst frei
-2. /lektionen-erstellen <id> → Lektionen schreiben, prüfen, eintragen
-3. Prüfen in der Vorschau    → Rückmeldung, Korrekturen
-4. Zusammenführen            → Branch nach main, GitHub Pages veröffentlicht
+1. /welt-gliedern <welt>                 → Welt und ihre Gebiete anlegen – du gibst frei
+2. /gebiet-gliedern <welt> <gebiet>      → Gliederung eines Gebiets (Lektionen, Lernziele) – du gibst frei
+3. /lektionen-erstellen <welt> <gebiet>  → Lektionen schreiben, prüfen, eintragen
+4. Prüfen in der Vorschau                → Rückmeldung, Korrekturen
+5. Zusammenführen                        → Branch nach main, GitHub Pages veröffentlicht
 ```
 
-**Warum zwei Skills?** `/welt-gliedern` legt fest, *was* gelernt wird (`world.json`: Name, Farben, Alter, Abschnitte; `outline.json`: Lektionen mit Thema und Lernzielen). `/lektionen-erstellen` schreibt danach die Inhalte (`lessons/<id>.json`: Lernkarten und Aufgaben) und trägt sie in `world.json` ein – erst dann erscheinen sie in der App. Die Gliederung ist schnell geändert, Lektionen nicht; deshalb gibst du zuerst die Gliederung frei.
+**Warum drei Skills?** Jeder Schritt legt etwas fest, das du prüfen solltest, bevor der nächste darauf aufbaut:
+- `/welt-gliedern` legt fest, *welche Lernpfade* es gibt (`world.json`: Name, Farben; `areas/<gebiet>/area.json`: Titel, Alter, Voraussetzungen).
+- `/gebiet-gliedern` legt fest, *was* in einem Gebiet gelernt wird (`outline.json`: Lektionen mit Thema und Lernzielen).
+- `/lektionen-erstellen` schreibt die Inhalte (`lessons/<id>.json`: Lernkarten und Aufgaben) und trägt sie in `area.json` ein – erst dann erscheinen sie in der App.
 
-Eine **neue Sitzung pro Schritt** ist empfohlen, aber nicht nötig: Sie hält den Kontext klein und spart Tokens. Ist die Sitzung noch kurz, kannst du einfach weitermachen.
+Eine **neue Sitzung pro Schritt** ist empfohlen, aber nicht nötig: Sie hält den Kontext klein und spart Tokens.
 
-## 1. Neue Welt gliedern
-
-Neue Sitzung im Repository starten und eingeben:
+## 1. Welt anlegen
 
 ```
 /welt-gliedern python
@@ -28,33 +40,36 @@ Neue Sitzung im Repository starten und eingeben:
 Optional gleich mit Wünschen, dann entfällt die Rückfrage:
 
 ```
-/welt-gliedern latein – Schullatein 1. Lernjahr, Alter 12, 2 Abschnitte à 4 Lektionen, Schwerpunkt Grundwortschatz und a-/o-Deklination
+/welt-gliedern python – Gebiete „Einsteiger“ (11–14) und „Fortgeschritten“ (12–15, nach Einsteiger)
 ```
 
-Die Sitzung legt `world.json` und `outline.json` an und zeigt dir die Gliederung als Tabelle. Du kannst sie beliebig ändern lassen („Lektion 3 und 4 tauschen“, „mehr zu Schleifen“). Erst wenn du zustimmst, wird committet.
+Die Sitzung legt `world.json` und für jedes Gebiet eine `area.json` an und zeigt dir die Gebiete als Tabelle. Erst wenn du zustimmst, wird committet.
+
+## 2. Gebiet gliedern
+
+```
+/gebiet-gliedern python basics
+```
+
+`basics` ist die Gebiets-ID (steht in der Tabelle aus Schritt 1). Die Sitzung zeigt dir die Lektionen mit Lernzielen; du kannst beliebig ändern lassen („Lektion 3 und 4 tauschen“, „mehr zu Schleifen“).
 
 **Die Gliederung ist der wichtigste Prüfpunkt.** Hier entscheidest du, was gelernt wird. Fehler in der Gliederung ziehen sich durch alle Lektionen.
 
-## 2. Lektionen erstellen
-
-Neue Sitzung:
+## 3. Lektionen erstellen
 
 ```
-/lektionen-erstellen python
+/lektionen-erstellen python basics
 ```
-
-Varianten:
 
 | Eingabe | Wirkung |
 |---|---|
-| `/lektionen-erstellen python` | alle noch fehlenden Lektionen der Welt |
-| `/lektionen-erstellen python u2` | nur Abschnitt `u2` |
-| `/lektionen-erstellen python print-basics variables` | nur diese Lektionen |
-| `/lektionen-erstellen python variables – bitte neu schreiben, zu schwer` | vorhandene Lektion überschreiben |
+| `/lektionen-erstellen python basics` | alle noch fehlenden Lektionen des Gebiets |
+| `/lektionen-erstellen python basics print variables` | nur diese Lektionen |
+| `/lektionen-erstellen python basics variables – bitte neu schreiben, zu schwer` | vorhandene Lektion überschreiben |
 
-Jede Lektion wechselt zwischen **Lernkarten** (erklären eine Idee, oft mit Beispiel und „Merke“-Satz) und Aufgaben, die genau das abfragen. Die Sitzung schreibt die Dateien, prüft sie automatisch (`npm run validate`, `npm test`), korrigiert Fehler und nennt dir am Ende Stellen, bei denen sie unsicher war.
+Jede Lektion wechselt zwischen **Lernkarten** (erklären eine Idee, oft mit Beispiel und „Merke“-Satz) und Aufgaben, die genau das abfragen. Die Sitzung prüft automatisch (`npm run validate`, `npm test`), korrigiert Fehler und nennt dir am Ende Stellen, bei denen sie unsicher war.
 
-## 3. Prüfen
+## 4. Prüfen
 
 Auf deinem Rechner:
 
@@ -64,39 +79,36 @@ npm install
 npm run dev
 ```
 
-Dann im Browser `http://localhost:5173/#/review?world=python` öffnen: Gliederung, alle Lernkarten und Aufgaben mit Lösung und Erklärung auf einer Seite. Lektionen ohne Datei stehen dort als „fehlt noch“, Prüfwarnungen mit ⚠. Achte besonders darauf, dass jede Aufgabe vorher auf einer Lernkarte erklärt wurde. Ohne `?world=…` siehst du alle Welten. Die Prüfseite gibt es nur im Entwicklungsserver, nicht in der veröffentlichten App. Zum Ausprobieren wie ein Spieler einfach die Welt normal öffnen.
+Dann im Browser `http://localhost:5173/#/review?world=python&area=basics` öffnen: Gliederung, alle Lernkarten und Aufgaben mit Lösung und Erklärung auf einer Seite. Lektionen ohne Datei stehen dort als „fehlt noch“, Prüfwarnungen mit ⚠. Achte besonders darauf, dass jede Aufgabe vorher auf einer Lernkarte erklärt wurde. Ohne `&area=…` siehst du alle Gebiete der Welt, ohne Parameter alle Welten. Die Prüfseite gibt es nur im Entwicklungsserver. Zum Ausprobieren wie ein Spieler einfach Welt und Gebiet normal öffnen.
 
-Rückmeldungen gibst du in derselben Sitzung (oder einer neuen) ganz normal: „In `variables` ist Aufgabe e4 mehrdeutig“, „Lektion `loops` braucht mehr Beispiele“.
+Rückmeldungen gibst du ganz normal: „In `variables` ist Aufgabe e4 mehrdeutig“, „Lektion `loops` braucht mehr Beispiele“.
 
-## 4. Veröffentlichen
+## 5. Veröffentlichen
 
 Wenn alles passt, den Arbeitsbranch nach `main` zusammenführen (Pull Request). GitHub Actions (`.github/workflows/deploy.yml`) testet, prüft die Inhalte, baut und veröffentlicht auf GitHub Pages. Schlägt ein Schritt fehl, wird nichts veröffentlicht.
 
 ## Bestehende Welten erweitern
 
-Gleicher Ablauf wie bei einer neuen Welt – du sagst nur dazu, was neu kommen soll:
-
 | Ziel | Vorgehen |
 |---|---|
-| Neuer Abschnitt | `/welt-gliedern python – neuer Abschnitt Schleifen, 4 Lektionen` → freigeben → `/lektionen-erstellen python u3` |
-| Lektion einfügen | `/welt-gliedern python – in u2 nach comparisons eine Lektion zu Strings vergleichen` → freigeben → `/lektionen-erstellen python <neue-id>` |
-| Lektion überarbeiten | `/lektionen-erstellen python if-else – bitte neu schreiben, …` (ID bleibt gleich) |
-| Folgewelt | `/welt-gliedern python-2` – sie wird erst nach `python` freigeschaltet (`unlock.afterWorld`) |
+| Neues Gebiet | `/welt-gliedern python – neues Gebiet „Spiele programmieren“ nach Einsteiger` → freigeben → `/gebiet-gliedern python games` → `/lektionen-erstellen python games` |
+| Gebiet mit Voraussetzung aus anderer Welt | `/welt-gliedern ki – neues Gebiet „KI mit Python“, setzt python/basics voraus` |
+| Lektionen an ein Gebiet anhängen | `/gebiet-gliedern python basics – zwei Lektionen zu Schleifen ans Ende` → freigeben → `/lektionen-erstellen python basics` |
+| Lektion einfügen | `/gebiet-gliedern python basics – nach comparisons eine Lektion zu Strings vergleichen` → freigeben → `/lektionen-erstellen python basics <neue-id>` |
+| Lektion überarbeiten | `/lektionen-erstellen python basics if-else – bitte neu schreiben, …` (ID bleibt gleich) |
 
-Ohne weitere Angabe schreibt `/lektionen-erstellen <welt>` nur Lektionen, die noch keine Datei haben – nach einer Erweiterung also genau die neuen. Bestehende Lektionen behalten ID und Position.
+Ohne weitere Angabe schreibt `/lektionen-erstellen <welt> <gebiet>` nur Lektionen, die noch keine Datei haben – nach einer Erweiterung also genau die neuen.
 
 ## Weitere Aufträge (ohne eigenen Skill)
 
-Diese kannst du einer Sitzung einfach in Worten geben:
-- „Füge der Welt `geschichte` einen dritten Abschnitt zum Römischen Reich hinzu.“ → die Sitzung nutzt `/welt-gliedern` für die Erweiterung, danach `/lektionen-erstellen geschichte u3`.
-- „Entferne die Beispielwelten `web-basics` und `physics-mechanics`.“
 - „Prüfe alle Lektionen der Welt `latein` auf Grammatikfehler.“
 - „Ändere den Content-Guide: Erklärungen sollen höchstens einen Satz lang sein.“ → wirkt auf alle künftigen Lektionen.
+- „Gib dem Gebiet `python/advanced` eine eigene Akzentfarbe.“
 
 ## Gut zu wissen
 
-- **IDs bleiben stabil.** Der Name beim Skill (`python`) ist die **Welt-ID**: Ordnername und Schlüssel im Spielstand, kurz, klein, englisch, mit Bindestrichen. Lektions-IDs (`if-else`) sind Dateinamen, Abschnitte heißen `u1`, `u2`, … Spielstände merken sich Welt und Lektionen über ihre ID, deshalb fertige Lektionen nur umbenennen oder löschen, wenn du es ausdrücklich willst. Den angezeigten Namen (`title`) kannst du jederzeit ändern.
+- **IDs bleiben stabil.** Welt-, Gebiets- und Lektions-IDs (`python`, `basics`, `if-else`) sind Ordner- bzw. Dateinamen und Schlüssel im Spielstand: kurz, klein, englisch, mit Bindestrichen. Fertige Gebiete und Lektionen deshalb nur umbenennen oder löschen, wenn du es ausdrücklich willst. Angezeigte Namen (`title`) kannst du jederzeit ändern.
 - **Altersangaben** sind nur Empfehlungen; jeder darf alles spielen.
-- **Altersgerecht:** Die Sitzungen schreiben für das untere Ende der Altersspanne. Unter 14 bekommt jeder abstrakte Begriff eine Alltags-Analogie (z. B. Variable = Kiste), die in der ganzen Welt gleich bleibt. Regeln: `docs/content-guide.md` → „Age-appropriate teaching“; die Analogien jeder Welt stehen dort unter „Subject rules“.
+- **Altersgerecht:** Die Sitzungen schreiben für das untere Ende der Altersspanne des Gebiets. Unter 14 bekommt jeder abstrakte Begriff eine Alltags-Analogie (z. B. Variable = Kiste), die in der ganzen Welt gleich bleibt. Regeln: `docs/content-guide.md` → „Age-appropriate teaching“; die Analogien jeder Welt stehen dort unter „Subject rules“.
 - **Qualität:** Die KI prüft ihre Antworten selbst, trotzdem gilt: Lektionen vor dem Veröffentlichen ansehen, besonders Fakten (Geschichte) und Grammatik (Latein).
-- **Optional mit API-Key:** `npm run generate` erzeugt einzelne Lektionen über die Anthropic-API (kostet nach Verbrauch). Für den normalen Ablauf nicht nötig.
+- **Optional mit API-Key:** `npm run generate -- --world <welt> --area <gebiet> --id <lektion> --topic "…" --add` erzeugt einzelne Lektionen über die Anthropic-API (kostet nach Verbrauch). Für den normalen Ablauf nicht nötig.

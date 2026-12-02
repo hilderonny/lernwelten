@@ -98,41 +98,46 @@ export const Lesson = z.object({
   steps: z.array(Step).min(5).describe('Learn cards and exercises in play order; starts with a learn card'),
 })
 
+const Theme = z.object({
+  primary: z.string(),
+  accent: z.string(),
+  background: z.string(),
+  icon: z.string().describe('Emoji or inline SVG markup'),
+})
+
+// A world is a subject area (e.g. Python, Geschichte). Worlds are always open.
 export const World = z.object({
   id: z.string(),
   title: z.string(),
   description: z.string(),
   category: z.enum(['programming', 'school', 'language', 'ai', 'other']),
-  audience: Audience,
-  theme: z.object({
-    primary: z.string(),
-    accent: z.string(),
-    background: z.string(),
-    icon: z.string().describe('Emoji or inline SVG markup'),
-  }),
-  unlock: z.object({
-    minLevel: z.number().int().optional(),
-    afterWorld: z.string().optional(),
-  }).default({}),
-  units: z.array(z.object({
-    id: z.string(),
-    title: z.string(),
-    lessons: z.array(z.string()).describe('Lesson ids in path order'),
-  })),
+  theme: Theme,
+  areas: z.array(z.string()).describe('Area ids in display order'),
 })
 
-// Curriculum of a world (outline.json). Not loaded by the app at runtime,
+// An area is one learning path inside a world (e.g. "Einsteiger").
+export const Area = z.object({
+  id: z.string(),
+  title: z.string(),
+  description: z.string(),
+  audience: Audience,
+  theme: Theme.partial().optional().describe('Overrides the world theme field by field'),
+  unlock: z.object({
+    minLevel: z.number().int().optional(),
+    after: z.array(z.string()).optional().describe('Areas that must be done first, as "<worldId>/<areaId>"'),
+  }).default({}),
+  lessons: z.array(z.string()).describe('Lesson ids in path order (only lessons whose file exists)'),
+})
+
+// Curriculum of an area (outline.json). Not loaded by the app at runtime,
 // only by the content checker, the generator and the dev review page.
 export const Outline = z.object({
   worldId: z.string(),
-  units: z.array(z.object({
+  areaId: z.string(),
+  lessons: z.array(z.object({
     id: z.string(),
     title: z.string(),
-    lessons: z.array(z.object({
-      id: z.string(),
-      title: z.string(),
-      topic: z.string().describe('One sentence: what the lesson covers'),
-      goals: z.array(z.string()).min(1).describe('Checkable "Du kannst …" statements'),
-    })),
+    topic: z.string().describe('One sentence: what the lesson covers'),
+    goals: z.array(z.string()).min(1).describe('Checkable "Du kannst …" statements'),
   })).min(1),
 })

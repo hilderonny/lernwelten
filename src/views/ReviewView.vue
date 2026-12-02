@@ -1,9 +1,9 @@
-<!-- Dev-only content review: worlds → units → lessons → learn cards and exercises with
-     solution, explanation and checker warnings. Filter: #/review?world=<id> -->
+<!-- Dev-only content review: worlds → areas → lessons → learn cards and exercises with
+     solution, explanation and checker warnings. Filter: #/review?world=<id>&area=<id> -->
 <script setup>
 import { ref, computed, watch } from 'vue'
 import { useRoute } from 'vue-router'
-import { worlds, hasLesson, lessonFileIds, loadLesson } from '../content/index.js'
+import { worlds, areasOf, hasLesson, lessonFileIds, loadLesson } from '../content/index.js'
 import { outlines } from '../content/outlines.dev.js'
 import { checkLesson, checkOutline } from '../content/checks.js'
 import LearnCard from '../components/LearnCard.vue'
@@ -11,32 +11,33 @@ import { solutionText } from '../lib/grade.js'
 
 const route = useRoute()
 const filter = computed(() => route.query.world || null)
+const areaFilter = computed(() => route.query.area || null)
 const shown = computed(() => worlds.filter((w) => !filter.value || w.id === filter.value))
+const shownAreas = (w) => areasOf(w).filter((a) => !areaFilter.value || a.id === areaFilter.value)
 
-// "world/lesson" -> { lesson } | { error }
+// "world/area/lesson" -> { lesson } | { error }
 const lessons = ref({})
+const key = (w, a, l) => `${w.id}/${a.id}/${l}`
 
-function unitsOf(world) {
-  const o = outlines[world.id]
-  if (o?.success) return o.data.units
-  return world.units.map((u) => ({ id: u.id, title: u.title, lessons: u.lessons.map((id) => ({ id, title: id })) }))
+function outlineLessons(w, a) {
+  const o = outlines[`${w.id}/${a.id}`]
+  if (o?.success) return o.data.lessons
+  return a.lessons.map((id) => ({ id, title: id }))
 }
 
-function warningsOf(world) {
-  const o = outlines[world.id]
+function warningsOf(w, a) {
+  const o = outlines[`${w.id}/${a.id}`]
   if (!o) return []
   if (!o.success) return [`outline.json ungültig: ${o.error.message}`]
-  return checkOutline(world, o.data, lessonFileIds(world.id))
+  return checkOutline(w.id, a, o.data, lessonFileIds(w.id, a.id))
 }
 
-const isListed = (world, id) => world.units.some((u) => u.lessons.includes(id))
-
-watch(shown, async (list) => {
-  for (const w of list) for (const u of unitsOf(w)) for (const l of u.lessons) {
-    const key = `${w.id}/${l.id}`
-    if (lessons.value[key] || !hasLesson(w.id, l.id)) continue
-    try { lessons.value[key] = { lesson: await loadLesson(w.id, l.id) } }
-    catch (e) { lessons.value[key] = { error: e.message } }
+watch([shown, areaFilter], async () => {
+  for (const w of shown.value) for (const a of shownAreas(w)) for (const l of outlineLessons(w, a)) {
+    const k = key(w, a, l.id)
+    if (lessons.value[k] || !hasLesson(w.id, a.id, l.id)) continue
+    try { lessons.value[k] = { lesson: await loadLesson(w.id, a.id, l.id) } }
+    catch (e) { lessons.value[k] = { error: e.message } }
   }
 }, { immediate: true })
 </script>
@@ -50,35 +51,43 @@ watch(shown, async (list) => {
         {{ w.theme.icon }} {{ w.id }}
       </RouterLink>
     </nav>
-    <p v-if="!shown.length" class="note">Keine Welt mit der ID „{{ filter }}“.</p>
+    <p v-if="!worlds.length" class="note">Noch keine Welten.</p>
+    <p v-else-if="!shown.length" class="note">Keine Welt mit der ID „{{ filter }}“.</p>
 
     <section v-for="w in shown" :key="w.id">
-      <h2>{{ w.theme.icon }} {{ w.title }} <small class="hint">({{ w.id }}{{ outlines[w.id] ? '' : ', ohne Gliederung' }})</small></h2>
-      <p class="hint">{{ w.description }} · Alter {{ w.audience.minAge }}–{{ w.audience.maxAge }}</p>
-      <ul v-if="warningsOf(w).length" class="warn-box">
-        <li v-for="m in warningsOf(w)" :key="m">⚠ {{ m }}</li>
-      </ul>
+      <h2>{{ w.theme.icon }} {{ w.title }} <small class="hint">({{ w.id }})</small></h2>
+      <p class="hint">{{ w.description }}</p>
+      <nav class="row wrap">
+        <RouterLink v-for="a in areasOf(w)" :key="a.id" :to="{ path: '/review', query: { world: w.id, area: a.id } }" class="button" :class="{ sel: areaFilter === a.id }">
+          {{ a.title }}
+        </RouterLink>
+      </nav>
+      <p v-if="!areasOf(w).length" class="note">Noch keine Gebiete.</p>
 
-      <div v-for="u in unitsOf(w)" :key="u.id" class="card">
-        <h3>{{ u.title }} <small class="hint">({{ u.id }})</small></h3>
+      <div v-for="a in shownAreas(w)" :key="a.id" class="card">
+        <h3>{{ a.title }} <small class="hint">({{ a.id }}{{ outlines[`${w.id}/${a.id}`] ? '' : ', ohne Gliederung' }})</small></h3>
+        <p class="hint">{{ a.description }} · Alter {{ a.audience.minAge }}–{{ a.audience.maxAge }}<template v-if="a.unlock.after?.length"> · nach {{ a.unlock.after.join(', ') }}</template></p>
+        <ul v-if="warningsOf(w, a).length" class="warn-box">
+          <li v-for="m in warningsOf(w, a)" :key="m">⚠ {{ m }}</li>
+        </ul>
 
-        <details v-for="l in u.lessons" :key="l.id" class="review-lesson" :open="!!filter">
+        <details v-for="l in outlineLessons(w, a)" :key="l.id" class="review-lesson" :open="!!areaFilter">
           <summary>
             <strong>{{ l.title }}</strong> <code>{{ l.id }}</code>
-            <span v-if="!hasLesson(w.id, l.id)" class="status">✗ fehlt noch</span>
-            <span v-else-if="!isListed(w, l.id)" class="status">⚠ nicht in world.json eingetragen</span>
+            <span v-if="!hasLesson(w.id, a.id, l.id)" class="status">✗ fehlt noch</span>
+            <span v-else-if="!a.lessons.includes(l.id)" class="status">⚠ nicht in area.json eingetragen</span>
           </summary>
           <p v-if="l.topic" class="hint">{{ l.topic }}</p>
           <ul v-if="l.goals"><li v-for="g in l.goals" :key="g">{{ g }}</li></ul>
 
-          <template v-if="lessons[`${w.id}/${l.id}`]?.error">
-            <p class="warn-box">⚠ {{ lessons[`${w.id}/${l.id}`].error }}</p>
+          <template v-if="lessons[key(w, a, l.id)]?.error">
+            <p class="warn-box">⚠ {{ lessons[key(w, a, l.id)].error }}</p>
           </template>
-          <template v-else-if="lessons[`${w.id}/${l.id}`]">
-            <p><em>{{ lessons[`${w.id}/${l.id}`].lesson.intro }}</em></p>
-            <p v-for="m in checkLesson(lessons[`${w.id}/${l.id}`].lesson)" :key="m" class="warn-box">⚠ {{ m }}</p>
+          <template v-else-if="lessons[key(w, a, l.id)]">
+            <p><em>{{ lessons[key(w, a, l.id)].lesson.intro }}</em></p>
+            <p v-for="m in checkLesson(lessons[key(w, a, l.id)].lesson)" :key="m" class="warn-box">⚠ {{ m }}</p>
             <ol class="review-exercises">
-              <li v-for="ex in lessons[`${w.id}/${l.id}`].lesson.steps" :key="ex.id" :class="{ 'fmt-code': ex.format === 'code' }">
+              <li v-for="ex in lessons[key(w, a, l.id)].lesson.steps" :key="ex.id" :class="{ 'fmt-code': ex.format === 'code' }">
                 <template v-if="ex.type === 'learn'">
                   <p><code>{{ ex.id }}</code> · Lernkarte</p>
                   <LearnCard :step="ex" />

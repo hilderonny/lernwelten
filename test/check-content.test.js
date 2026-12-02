@@ -1,4 +1,4 @@
-// Outline consistency rules of the content checker, run on fixture worlds.
+// Area, outline and lesson rules of the content checker, run on fixture worlds.
 import { describe, it, expect } from 'vitest'
 import { cpSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
@@ -22,39 +22,72 @@ function variant(mutate) {
 }
 const problemsOf = async (root) => (await checkContent(root)).problems
 
-describe('checkContent with outline', () => {
+describe('checkContent with areas and outline', () => {
   it('accepts a consistent world', async () => {
     expect(await problemsOf(OK)).toEqual([])
   })
 
-  it('rejects wrong unit order', async () => {
-    const root = variant(({ edit }) => edit('world.json', (w) => w.units.reverse()))
-    expect((await problemsOf(root)).join()).toMatch(/must equal outline units/)
+  it('rejects an area folder that is not listed in world.json', async () => {
+    const root = variant(({ edit }) => edit('world.json', (w) => { w.areas = ['basics'] }))
+    expect((await problemsOf(root)).join()).toMatch(/area folder "advanced" is not listed/)
+  })
+
+  it('rejects a listed area without folder', async () => {
+    const root = variant(({ edit }) => edit('world.json', (w) => { w.areas.push('expert') }))
+    expect((await problemsOf(root)).join()).toMatch(/listed area "expert" has no/)
+  })
+
+  it('rejects an area id that differs from its folder', async () => {
+    const root = variant(({ edit }) => edit('areas/basics/area.json', (a) => { a.id = 'other' }))
+    expect((await problemsOf(root)).join()).toMatch(/id "other" must match folder "basics"/)
+  })
+
+  it('rejects outline ids that do not match world and area', async () => {
+    const root = variant(({ edit }) => edit('areas/basics/outline.json', (o) => { o.worldId = 'x'; o.areaId = 'y' }))
+    const p = (await problemsOf(root)).join()
+    expect(p).toMatch(/outline worldId "x" must be "demo"/)
+    expect(p).toMatch(/outline areaId "y" must be "basics"/)
+  })
+
+  it('rejects unlock refs to unknown areas and to itself', async () => {
+    const root = variant(({ edit }) => edit('areas/advanced/area.json', (a) => { a.unlock.after = ['demo/nope', 'demo/advanced'] }))
+    const p = (await problemsOf(root)).join()
+    expect(p).toMatch(/unknown area "demo\/nope"/)
+    expect(p).toMatch(/references itself/)
+  })
+
+  it('rejects an unlock cycle', async () => {
+    const root = variant(({ edit }) => edit('areas/basics/area.json', (a) => { a.unlock = { after: ['demo/advanced'] } }))
+    expect((await problemsOf(root)).join()).toMatch(/unlock cycle/)
   })
 
   it('rejects a lesson file without outline entry', async () => {
-    const root = variant(({ file }) => writeFileSync(file('lessons/x.json'), readFileSync(file('lessons/a.json'))))
+    const root = variant(({ file }) => writeFileSync(file('areas/basics/lessons/x.json'), readFileSync(file('areas/basics/lessons/a.json'))))
     expect((await problemsOf(root)).join()).toMatch(/x\.json has no outline entry/)
   })
 
   it('rejects a listed lesson without file', async () => {
-    const root = variant(({ edit }) => edit('world.json', (w) => { w.units[0].lessons = ['a', 'b', 'c'] }))
+    const root = variant(({ edit }) => edit('areas/basics/area.json', (a) => { a.lessons = ['a', 'b', 'c'] }))
     expect((await problemsOf(root)).join()).toMatch(/missing lesson file b\.json/)
   })
 
   it('rejects lesson order that is not a subsequence of the outline', async () => {
-    const root = variant(({ edit }) => edit('world.json', (w) => { w.units[0].lessons = ['c', 'a'] }))
+    const root = variant(({ edit }) => edit('areas/basics/area.json', (a) => { a.lessons = ['c', 'a'] }))
     expect((await problemsOf(root)).join()).toMatch(/must follow the outline order/)
   })
 
   it('rejects an invalid outline', async () => {
-    const root = variant(({ edit }) => edit('outline.json', (o) => { delete o.units[0].lessons[0].goals }))
+    const root = variant(({ edit }) => edit('areas/basics/outline.json', (o) => { delete o.lessons[0].goals }))
     expect((await problemsOf(root)).length).toBeGreaterThan(0)
+  })
+
+  it('accepts an empty content folder', async () => {
+    expect(await problemsOf(mkdtempSync(join(tmpdir(), 'lw-')))).toEqual([])
   })
 })
 
 describe('checkContent lesson steps', () => {
-  const steps = (fn) => variant(({ edit }) => edit('lessons/a.json', (l) => fn(l.steps)))
+  const steps = (fn) => variant(({ edit }) => edit('areas/basics/lessons/a.json', (l) => fn(l.steps)))
 
   it('rejects a lesson that does not start with a learn card', async () => {
     const root = steps((s) => s.push(s.shift()))

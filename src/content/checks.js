@@ -40,30 +40,42 @@ const isSubsequence = (sub, seq) => {
   return i === sub.length
 }
 
-// Consistency between world.json, outline.json and the existing lesson files.
-// `lessonFileIds`: ids of all files in lessons/.
-export function checkOutline(world, outline, lessonFileIds) {
+// Consistency between area.json, outline.json and the existing lesson files.
+// `lessonFileIds`: ids of all files in the area's lessons/.
+export function checkOutline(worldId, area, outline, lessonFileIds) {
   const problems = []
-  if (outline.worldId !== world.id) problems.push(`outline worldId "${outline.worldId}" must be "${world.id}"`)
+  if (outline.worldId !== worldId) problems.push(`outline worldId "${outline.worldId}" must be "${worldId}"`)
+  if (outline.areaId !== area.id) problems.push(`outline areaId "${outline.areaId}" must be "${area.id}"`)
 
-  const outlineUnits = outline.units.map((u) => u.id)
-  const worldUnits = world.units.map((u) => u.id)
-  if (outlineUnits.join() !== worldUnits.join()) {
-    problems.push(`world units [${worldUnits}] must equal outline units [${outlineUnits}] in the same order`)
-  }
-
-  const outlineLessons = outline.units.flatMap((u) => u.lessons.map((l) => l.id))
+  const outlineLessons = outline.lessons.map((l) => l.id)
   if (new Set(outlineLessons).size !== outlineLessons.length) problems.push('duplicate lesson ids in outline')
-
-  for (const unit of world.units) {
-    const ou = outline.units.find((u) => u.id === unit.id)
-    if (!ou) continue
-    if (!isSubsequence(unit.lessons, ou.lessons.map((l) => l.id))) {
-      problems.push(`unit ${unit.id}: lessons must follow the outline order (and only contain outline lessons of this unit)`)
-    }
+  if (!isSubsequence(area.lessons, outlineLessons)) {
+    problems.push('area lessons must follow the outline order (and only contain outline lessons)')
   }
-
   const known = new Set(outlineLessons)
   for (const id of lessonFileIds) if (!known.has(id)) problems.push(`lesson file ${id}.json has no outline entry`)
+  return problems
+}
+
+// Unlock references between areas. `areas`: [{ ref: "world/area", unlock }].
+// Problems: unknown refs, self references, cycles.
+export function checkAreaGraph(areas) {
+  const problems = []
+  const deps = new Map(areas.map((a) => [a.ref, a.unlock?.after ?? []]))
+  for (const [ref, after] of deps) {
+    for (const d of after) {
+      if (d === ref) problems.push(`${ref}: unlock.after references itself`)
+      else if (!deps.has(d)) problems.push(`${ref}: unlock.after references unknown area "${d}"`)
+    }
+  }
+  const state = new Map() // ref -> 'visiting' | 'done'
+  const visit = (ref, path) => {
+    if (state.get(ref) === 'done' || !deps.has(ref)) return
+    if (state.get(ref) === 'visiting') { problems.push(`unlock cycle: ${[...path, ref].join(' → ')}`); return }
+    state.set(ref, 'visiting')
+    for (const d of deps.get(ref)) if (d !== ref) visit(d, [...path, ref])
+    state.set(ref, 'done')
+  }
+  for (const ref of deps.keys()) visit(ref, [])
   return problems
 }

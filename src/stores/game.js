@@ -1,14 +1,14 @@
 // Single-profile save game, persisted in localStorage with JSON export/import.
 import { defineStore } from 'pinia'
 import { z } from 'zod'
-import { levelFromXp, updateStreak, activeStreak, lessonXp } from '../lib/progression.js'
+import { levelFromXp, updateStreak, activeStreak, lessonXp, isAreaUnlocked } from '../lib/progression.js'
 import { items } from '../content/items.js'
-import { worlds } from '../content/index.js'
+import { getArea } from '../content/index.js'
 
 const STORAGE_KEY = 'lernwelten.save'
-const SAVE_VERSION = 1
+export const SAVE_VERSION = 2
 
-const SaveGame = z.object({
+export const SaveGame = z.object({
   version: z.literal(SAVE_VERSION),
   profile: z.object({ name: z.string(), age: z.number().int().nullable() }),
   xp: z.number().int().nonnegative(),
@@ -23,15 +23,25 @@ function freshSave() {
     profile: { name: 'Entdecker', age: null },
     xp: 0,
     streak: { count: 0, lastDay: null, best: 0 },
-    completed: {}, // key: "<worldId>/<lessonId>"
+    completed: {}, // key: "<worldId>/<areaId>/<lessonId>"
     avatar: { skin: '#f5d0b0', equipped: { shirt: 'shirt-blue', hat: null, accessory: null } },
   }
+}
+
+/**
+ * Brings an older save to the current shape, then validates it.
+ * v1 → v2: worlds were restructured into areas and all content was rebuilt,
+ * so lesson progress (`completed`) is dropped; profile, XP, streak and avatar stay.
+ */
+export function migrateSave(data) {
+  if (data?.version === 1) data = { ...data, version: 2, completed: {} }
+  return SaveGame.parse(data)
 }
 
 function load() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY)
-    if (raw) return SaveGame.parse(JSON.parse(raw))
+    if (raw) return migrateSave(JSON.parse(raw))
   } catch (e) {
     console.warn('Could not load save game, starting fresh', e)
   }
@@ -46,17 +56,22 @@ export const useGameStore = defineStore('game', {
     unlockedItems() {
       return items.filter((i) => i.minLevel <= this.level)
     },
-    isLessonDone: (s) => (worldId, lessonId) => !!s.completed[`${worldId}/${lessonId}`],
-    isWorldUnlocked() {
-      return (world) => {
-        const { minLevel, afterWorld } = world.unlock
-        if (minLevel && this.level < minLevel) return false
-        if (afterWorld) {
-          const prev = worlds.find((w) => w.id === afterWorld)
-          if (prev && !prev.units.every((u) => u.lessons.every((l) => this.isLessonDone(prev.id, l)))) return false
-        }
-        return true
+    isLessonDone: (s) => (worldId, areaId, lessonId) => !!s.completed[`${worldId}/${areaId}/${lessonId}`],
+    starsOf: (s) => (worldId, areaId, lessonId) => s.completed[`${worldId}/${areaId}/${lessonId}`]?.stars ?? 0,
+    /** Number of done lessons of an area (only lessons listed in area.json count). */
+    doneCount() {
+      return (worldId, area) => area.lessons.filter((l) => this.isLessonDone(worldId, area.id, l)).length
+    },
+    /** `ref` = "world/area". An area without lessons is never done. */
+    isAreaDone() {
+      return (ref) => {
+        const [worldId, areaId] = ref.split('/')
+        const area = getArea(worldId, areaId)
+        return !!area && area.lessons.length > 0 && this.doneCount(worldId, area) === area.lessons.length
       }
+    },
+    isAreaUnlocked() {
+      return (area) => isAreaUnlocked(area, { level: this.level, isAreaDone: this.isAreaDone })
     },
     /** Age fit is advisory only: true/false/null (unknown age). */
     fitsAge() {
@@ -69,8 +84,8 @@ export const useGameStore = defineStore('game', {
   },
   actions: {
     /** Records a finished lesson and returns the XP awarded. */
-    finishLesson(worldId, lessonId, { exercises, mistakes }) {
-      const key = `${worldId}/${lessonId}`
+    finishLesson(worldId, areaId, lessonId, { exercises, mistakes }) {
+      const key = `${worldId}/${areaId}/${lessonId}`
       const xp = lessonXp({ exercises, mistakes, firstClear: !this.completed[key] })
       const stars = mistakes === 0 ? 3 : mistakes <= 2 ? 2 : 1
       const prev = this.completed[key]?.stars ?? 0
@@ -91,7 +106,7 @@ export const useGameStore = defineStore('game', {
       URL.revokeObjectURL(a.href)
     },
     async importSave(file) {
-      const data = SaveGame.parse(JSON.parse(await file.text()))
+      const data = migrateSave(JSON.parse(await file.text()))
       this.$state = data
     },
     reset() {
