@@ -1,0 +1,188 @@
+{
+  "id": "variables-types",
+  "title": "Variablen und Typen",
+  "intro": "Du lernst, wie Variablen Werte speichern und wie du den Typ eines Werts bestimmst.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Zuweisung",
+      "text": "Eine **Variable** ist ein Name für einen Wert. Mit `=` weist du ihr einen Wert zu: `x = 5`. Das `=` ist kein Vergleich, sondern heißt „x bekommt den Wert 5“.\n\nEine neue Zuweisung **ersetzt** den alten Wert. `b = a` gibt `b` den Wert, den `a` gerade hat; wird `a` danach neu zugewiesen, bleibt `b` unverändert.",
+      "code": "x = 5\nx = 8\nprint(x)",
+      "tip": "Eine Variable hat immer den Wert der letzten Zuweisung."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "8",
+        "5",
+        "5 8",
+        "13"
+      ],
+      "answer": 0,
+      "explanation": "Die zweite Zuweisung ersetzt den Wert 5. Beim print hat x nur noch den Wert 8.",
+      "code": "x = 5\nx = 8\nprint(x)",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "3"
+      ],
+      "explanation": "b = a gibt b den Wert 3. Die spätere Zuweisung a = 10 ändert nur a, nicht b.",
+      "code": "a = 3\nb = a\na = 10\nprint(b)",
+      "format": "code"
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Rechte Seite zuerst",
+      "text": "Bei einer Zuweisung rechnet Python **zuerst die rechte Seite** aus und speichert das Ergebnis dann unter dem Namen links. Deshalb funktioniert `x = x + 1`: Der alte Wert von `x` wird gelesen, 1 addiert und das Ergebnis wieder in `x` gespeichert.\n\nVariablennamen stehen ohne Anführungszeichen. `print(\"x\")` gibt den Buchstaben x aus, `print(x)` den Wert.",
+      "code": "punkte = 10\npunkte = punkte + 5\nprint(punkte)\nprint(\"punkte\")",
+      "tip": "Erst rechts ausrechnen, dann links speichern."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "30"
+      ],
+      "explanation": "Zeile für Zeile: 10, dann 10 + 5 = 15, dann 15 * 2 = 30. Jedes Mal wird der aktuelle Wert gelesen.",
+      "code": "punkte = 10\npunkte = punkte + 5\npunkte = punkte * 2\nprint(punkte)",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "`print(\"alter\")` gibt den Wert der Variablen `alter` aus.",
+      "answer": false,
+      "explanation": "In Anführungszeichen ist alter ein String. Ausgegeben wird das Wort alter, nicht der gespeicherte Wert."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Datentypen",
+      "text": "Jeder Wert hat einen **Typ**:\n`int` – ganze Zahl (`42`), `float` – Kommazahl (`4.2`, auch `3.0`), `str` – Text (`\"42\"`), `bool` – Wahrheitswert: `True` oder `False` (großgeschrieben, ohne Anführungszeichen).\n\n`type(wert)` liefert den Typ. print zeigt ihn als `<class 'int'>` an.",
+      "code": "print(type(42))\nprint(type(3.0))\nprint(type(True))",
+      "tip": "Ein Punkt macht eine Zahl zum float, Anführungszeichen machen jeden Wert zum str."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne jedem Wert seinen Typ zu.",
+      "pairs": [
+        {
+          "left": "42",
+          "right": "int"
+        },
+        {
+          "left": "4.2",
+          "right": "float"
+        },
+        {
+          "left": "\"42\"",
+          "right": "str"
+        },
+        {
+          "left": "True",
+          "right": "bool"
+        }
+      ],
+      "explanation": "Ganze Zahl ohne Punkt: int. Mit Punkt: float. In Anführungszeichen: str. True und False sind bool.",
+      "format": "code"
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "<class 'float'>",
+        "<class 'int'>",
+        "3.0",
+        "<class 'str'>"
+      ],
+      "answer": 0,
+      "explanation": "3.0 hat einen Punkt und ist deshalb ein float – auch wenn der Wert ganzzahlig ist.",
+      "code": "print(type(3.0))",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Typ gehört zum Wert",
+      "text": "In Python hat die Variable selbst keinen festen Typ – der **Wert** hat ihn. Dieselbe Variable kann erst eine Zahl und später einen String enthalten. Python bestimmt den Typ erst beim Ausführen.\n\nRegeln für Namen: Buchstaben, Ziffern und `_`, aber **nicht mit einer Ziffer beginnen**, keine Leerzeichen oder Bindestriche. Groß- und Kleinschreibung zählt: `Alter` und `alter` sind verschieden.",
+      "code": "x = 5\nx = \"fünf\"\nprint(type(x))",
+      "tip": "type() verrät den Typ des aktuellen Werts der Variablen."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "<class 'str'>",
+        "<class 'int'>",
+        "fünf",
+        "Fehler"
+      ],
+      "answer": 0,
+      "explanation": "x enthielt erst einen int, wurde dann aber neu zugewiesen. type() sieht nur den aktuellen Wert, den String \"fünf\".",
+      "code": "x = 5\nx = \"fünf\"\nprint(type(x))",
+      "format": "code"
+    },
+    {
+      "id": "e8",
+      "type": "multi",
+      "prompt": "Welche Variablennamen sind gültig? (Mehrere Antworten möglich)",
+      "options": [
+        "alter",
+        "2tor",
+        "mein_name",
+        "max-wert",
+        "_x"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "2tor beginnt mit einer Ziffer, max-wert enthält einen Bindestrich (Python liest das als Minus). Unterstriche sind erlaubt, auch am Anfang.",
+      "format": "code"
+    },
+    {
+      "id": "e9",
+      "type": "gap",
+      "prompt": "Die Ausgabe soll `<class 'bool'>` sein. Ergänze.",
+      "text": "ok = ___\nprint(type(ok))",
+      "answers": [
+        "True"
+      ],
+      "distractors": [
+        "\"True\"",
+        "true",
+        "1"
+      ],
+      "explanation": "Nur True (großgeschrieben, ohne Anführungszeichen) ist ein bool. \"True\" ist ein String, 1 ein int und true kennt Python nicht.",
+      "format": "code"
+    },
+    {
+      "id": "e10",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "9 3"
+      ],
+      "explanation": "b = 2 + 1 = 3. Danach a = 3 * 3 = 9. print setzt ein Leerzeichen zwischen die beiden Werte.",
+      "code": "a = 2\nb = a + 1\na = b * 3\nprint(a, b)",
+      "format": "code"
+    }
+  ]
+}

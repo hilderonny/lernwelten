@@ -1,0 +1,189 @@
+{
+  "id": "conversion-input",
+  "title": "Eingabe und Typumwandlung",
+  "intro": "Du lernst, warum `input` immer Text liefert und wie du Werte in andere Typen umwandelst.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "input liefert Text",
+      "text": "`input(\"Frage\")` zeigt die Frage an, wartet auf eine Eingabe und liefert sie zurück – **immer als String**, auch wenn Ziffern getippt werden.\n\nDeshalb rechnet `+` mit zwei Eingaben nicht: `\"3\" + \"4\"` verkettet die Strings zu `\"34\"`.",
+      "code": "a = input(\"Erste Zahl: \")   # Eingabe: 3\nb = input(\"Zweite Zahl: \")  # Eingabe: 4\nprint(a + b)                # 34",
+      "tip": "input gibt immer einen str zurück."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "34",
+        "7",
+        "3 4",
+        "Fehler"
+      ],
+      "answer": 0,
+      "explanation": "a und b sind Strings. + verkettet Strings, statt sie zu addieren. Das Ergebnis ist der Text 34.",
+      "code": "a = \"3\"\nb = \"4\"\nprint(a + b)",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Tippt jemand bei `x = input()` die Zahl 5 ein, dann ist `x` ein `int`.",
+      "answer": false,
+      "explanation": "input liefert immer einen String. x ist \"5\", nicht 5. Zum Rechnen musst du ihn erst umwandeln."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Umwandeln",
+      "text": "Mit `int()`, `float()` und `str()` wandelst du Werte um:\n`int(\"16\")` ist `16`, `float(\"2.5\")` ist `2.5`, `str(7)` ist `\"7\"`.\n\n`int()` auf einen float **schneidet die Nachkommastellen ab** (kein Runden): `int(3.9)` ist `3`.",
+      "code": "alter = int(\"16\")\nprint(alter + 1)\nprint(float(\"12\"))\nprint(str(7) + \"!\")\nprint(int(3.9))",
+      "tip": "int(), float() und str() erzeugen einen neuen Wert des gewünschten Typs."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "7"
+      ],
+      "explanation": "int() macht aus den Strings echte Zahlen. Jetzt addiert + wirklich: 3 + 4 = 7.",
+      "code": "print(int(\"3\") + int(\"4\"))",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne jedem Ausdruck sein Ergebnis zu.",
+      "pairs": [
+        {
+          "left": "int(\"12\") + 1",
+          "right": "13"
+        },
+        {
+          "left": "float(\"12\")",
+          "right": "12.0"
+        },
+        {
+          "left": "str(12) + \"3\"",
+          "right": "123"
+        },
+        {
+          "left": "int(12.9)",
+          "right": "12"
+        }
+      ],
+      "explanation": "int() macht aus Text eine Zahl, mit der du rechnen kannst. float() hängt .0 an, str() + \"3\" verkettet Text, int(12.9) schneidet ab statt zu runden.",
+      "format": "code"
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Jemand tippt `5` ein. Was gibt das Programm aus?",
+      "options": [
+        "55",
+        "10",
+        "5 5",
+        "Fehler"
+      ],
+      "answer": 0,
+      "explanation": "zahl ist der String \"5\". Ein String mal 2 wird wiederholt: \"55\". Für 10 bräuchte man int(zahl) * 2.",
+      "code": "zahl = input(\"Zahl: \")\nprint(zahl * 2)",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Wenn Umwandeln scheitert",
+      "text": "Nicht jeder String lässt sich umwandeln. `int(\"4.2\")` und `int(\"vier\")` lösen einen **ValueError** aus: Der Typ passt, aber der Wert nicht. `float(\"4.2\")` dagegen klappt.\n\nVerknüpfst du einen String mit `+` und einer Zahl, gibt es einen **TypeError**: `\"Alter: \" + 16` geht nicht, weil `+` keine unterschiedlichen Typen mischt.",
+      "code": "print(float(\"4.2\"))\n# int(\"4.2\")      -> ValueError\n# \"Alter: \" + 16  -> TypeError",
+      "tip": "Falscher Wert: ValueError. Unpassende Typen: TypeError."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Ausdrücke lösen einen Fehler aus? (Mehrere Antworten möglich)",
+      "options": [
+        "int(\"42\")",
+        "int(\"4.2\")",
+        "float(\"4.2\")",
+        "int(\"vier\")",
+        "\"Punkte: \" + 5"
+      ],
+      "answers": [
+        1,
+        3,
+        4
+      ],
+      "explanation": "int() versteht nur Ganzzahl-Text, also scheitern \"4.2\" und \"vier\". String + int ist ein TypeError. float(\"4.2\") funktioniert.",
+      "format": "code"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Welchen Fehler löst diese Zeile aus?",
+      "options": [
+        "TypeError",
+        "ValueError",
+        "NameError",
+        "Keinen Fehler"
+      ],
+      "answer": 0,
+      "explanation": "Hier passt kein Wert nicht, sondern die Typen passen nicht zusammen: str + int. Das ist ein TypeError.",
+      "code": "print(\"Alter: \" + 16)"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Text und Zahlen verbinden",
+      "text": "Um Text und Zahl zusammen auszugeben, gibt es drei Wege: die Zahl mit `str()` umwandeln, print mehrere Argumente geben oder einen f-String nutzen.\n\nEin Programm mit Eingabe folgt oft dem Muster: einlesen → umwandeln → rechnen → ausgeben.",
+      "code": "alter = 16\nprint(\"Alter: \" + str(alter))\nprint(\"Alter:\", alter)\nprint(f\"Alter: {alter}\")",
+      "tip": "str() vor dem Verketten, oder Komma bzw. f-String."
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Ergänze, damit die Zeile funktioniert und `Alter: 16` ausgibt.",
+      "text": "alter = 16\nprint(\"Alter: \" + ___(alter))",
+      "answers": [
+        "str"
+      ],
+      "distractors": [
+        "int",
+        "float",
+        "print"
+      ],
+      "explanation": "Nur ein String lässt sich mit einem String verketten. str(alter) macht aus 16 den Text \"16\".",
+      "format": "code"
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "147"
+      ],
+      "explanation": "int(x) * 2 ist 14. str(14) + \"7\" verkettet die Texte zu 147.",
+      "code": "x = \"7\"\ny = int(x) * 2\nprint(str(y) + x)",
+      "format": "code"
+    },
+    {
+      "id": "e10",
+      "type": "order",
+      "prompt": "Bringe die Zeilen in die richtige Reihenfolge, sodass das Programm eine Zahl einliest und ihr Doppeltes ausgibt.",
+      "items": [
+        "text = input(\"Zahl? \")",
+        "zahl = int(text)",
+        "doppelt = zahl * 2",
+        "print(doppelt)"
+      ],
+      "explanation": "Jede Zeile braucht das Ergebnis der vorherigen: erst einlesen, dann umwandeln, dann rechnen, dann ausgeben.",
+      "format": "code"
+    }
+  ]
+}

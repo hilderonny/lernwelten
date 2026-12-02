@@ -1,0 +1,188 @@
+{
+  "id": "print-values",
+  "title": "Ausgabe und Werte",
+  "intro": "Du lernst, wie `print` Werte ausgibt und wie du Zahlen von Strings unterscheidest.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "print gibt aus",
+      "text": "`print(...)` schreibt einen Wert in die Ausgabe. Text steht im Code in Anführungszeichen – das nennt man einen **String** (Typ `str`).\n\nDie Anführungszeichen gehören nicht zum Text: Ausgegeben wird nur, was dazwischen steht. Einfache `'...'` und doppelte `\"...\"` Anführungszeichen sind gleichwertig.",
+      "code": "print(\"Hallo Welt\")\nprint('Hallo Welt')",
+      "tip": "Ausgegeben wird der Inhalt des Strings, ohne Anführungszeichen."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "Hallo Welt",
+        "\"Hallo Welt\"",
+        "print Hallo Welt",
+        "Hallo, Welt"
+      ],
+      "answer": 0,
+      "explanation": "print gibt nur den Inhalt des Strings aus. Die Anführungszeichen markieren im Code nur, wo der Text beginnt und endet.",
+      "code": "print(\"Hallo Welt\")",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "`print('Hi')` und `print(\"Hi\")` erzeugen genau dieselbe Ausgabe.",
+      "answer": true,
+      "explanation": "Einfache und doppelte Anführungszeichen sind in Python gleichwertig. Beide Male wird Hi ausgegeben."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Zahlen und Strings",
+      "text": "Zahlen stehen **ohne** Anführungszeichen. Ganze Zahlen haben den Typ `int` (z. B. `42`), Kommazahlen den Typ `float` – mit **Punkt** statt Komma (z. B. `2.5`).\n\nMit Zahlen rechnet Python: `print(3 + 4)` gibt `7` aus. Steht dasselbe in Anführungszeichen, ist es nur Text: `print(\"3 + 4\")` gibt `3 + 4` aus.",
+      "code": "print(3 + 4)\nprint(\"3 + 4\")\nprint(2.5)",
+      "tip": "Anführungszeichen machen aus allem Text – auch aus Ziffern."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "2 + 3",
+        "5",
+        "\"2 + 3\"",
+        "23"
+      ],
+      "answer": 0,
+      "explanation": "Der Ausdruck steht in Anführungszeichen, also ist es ein String. Python rechnet nicht, sondern gibt den Text unverändert aus.",
+      "code": "print(\"2 + 3\")",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Welche dieser Werte sind Strings? (Mehrere Antworten möglich)",
+      "options": [
+        "\"42\"",
+        "42",
+        "'3.5'",
+        "3.5",
+        "\"Hallo\""
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Ein Wert in Anführungszeichen ist immer ein String, auch wenn er nur Ziffern enthält. 42 ist ein int, 3.5 ein float.",
+      "format": "code"
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "14"
+      ],
+      "explanation": "Ohne Anführungszeichen ist 7 * 2 eine Rechnung. print gibt das Ergebnis 14 aus.",
+      "code": "print(7 * 2)",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Mehrere Argumente",
+      "text": "Du kannst `print` mehrere Werte durch Kommas getrennt geben. Diese Werte heißen **Argumente**. print setzt zwischen je zwei Argumente genau **ein Leerzeichen**.\n\nJedes `print` endet mit einem Zeilenumbruch: Das nächste print schreibt in eine neue Zeile. `print()` ohne Argument gibt eine leere Zeile aus.",
+      "code": "print(\"Alter:\", 16)\nprint(\"a\", \"b\", 3)",
+      "tip": "Zwischen Argumenten steht ein Leerzeichen, am Ende ein Zeilenumbruch."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "Punkte: 12"
+      ],
+      "explanation": "print setzt zwischen die beiden Argumente ein Leerzeichen – deshalb steht nach dem Doppelpunkt eines, obwohl im String keins ist.",
+      "code": "print(\"Punkte:\", 12)",
+      "format": "code"
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Ordne jedem Code seine Ausgabe zu.",
+      "pairs": [
+        {
+          "left": "print(\"a\", \"b\")",
+          "right": "a b"
+        },
+        {
+          "left": "print(\"ab\")",
+          "right": "ab"
+        },
+        {
+          "left": "print(\"a\", 1, 2.5)",
+          "right": "a 1 2.5"
+        },
+        {
+          "left": "print(1.0, 2)",
+          "right": "1.0 2"
+        }
+      ],
+      "explanation": "Jedes Komma zwischen Argumenten wird zu genau einem Leerzeichen. Steht kein Komma, gibt es auch kein Leerzeichen. Zahlen erscheinen so, wie Python sie schreibt: 1.0 bleibt 1.0.",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "sep und end",
+      "text": "Zwei besondere Argumente ändern das Verhalten: `sep=\"...\"` legt fest, was **zwischen** den Werten steht (statt Leerzeichen). `end=\"...\"` legt fest, was **am Ende** steht (statt Zeilenumbruch).\n\nMit `end=\" \"` schreibt das nächste print also in dieselbe Zeile weiter.",
+      "code": "print(1, 2, 3, sep=\"-\")\nprint(\"Hallo\", end=\"!\")\nprint(\"Welt\")",
+      "tip": "sep steht zwischen den Werten, end steht am Ende."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "1-2-3",
+        "1 - 2 - 3",
+        "1 2 3",
+        "-1-2-3-"
+      ],
+      "answer": 0,
+      "explanation": "sep ersetzt das Leerzeichen zwischen den Argumenten. Vor dem ersten und nach dem letzten Wert steht kein Trenner.",
+      "code": "print(\"1\", \"2\", \"3\", sep=\"-\")",
+      "format": "code"
+    },
+    {
+      "id": "e9",
+      "type": "gap",
+      "prompt": "Die Ausgabe soll `Hallo!Welt` in einer Zeile sein. Ergänze.",
+      "text": "print(\"Hallo\", end=___)\nprint(\"Welt\")",
+      "answers": [
+        "\"!\""
+      ],
+      "distractors": [
+        "\"\\n\"",
+        "\" \"",
+        "sep=\"!\""
+      ],
+      "explanation": "end=\"!\" ersetzt den Zeilenumbruch am Ende durch ein Ausrufezeichen. Deshalb schreibt das zweite print direkt dahinter weiter.",
+      "format": "code"
+    },
+    {
+      "id": "e10",
+      "type": "input",
+      "prompt": "Wie viele Zeilen gibt dieses Programm aus? Antworte mit einer Zahl.",
+      "answers": [
+        "2",
+        "zwei"
+      ],
+      "explanation": "Das erste print endet mit einem Leerzeichen statt eines Zeilenumbruchs. A und B stehen also in Zeile 1, C in Zeile 2.",
+      "code": "print(\"A\", end=\" \")\nprint(\"B\")\nprint(\"C\")"
+    }
+  ]
+}

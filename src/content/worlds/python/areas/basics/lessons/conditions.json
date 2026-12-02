@@ -1,0 +1,166 @@
+{
+  "id": "conditions",
+  "title": "Bedingungen",
+  "intro": "Du lernst, wie Programme mit `if`, `elif` und `else` entscheiden und wie du Bedingungen kombinierst.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Vergleiche",
+      "text": "Vergleiche liefern einen bool, also `True` oder `False`:\n`==` gleich, `!=` ungleich, `<`, `>`, `<=`, `>=`.\n\nVerwechsle nicht `=` (Zuweisung) und `==` (Vergleich). Strings werden Zeichen für Zeichen verglichen, Groß- und Kleinschreibung zählt: `\"a\" == \"A\"` ist `False`.",
+      "code": "x = 7\nprint(x > 5)\nprint(x == 8)\nprint(\"a\" == \"A\")",
+      "tip": "== vergleicht, = weist zu."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "True",
+        "False",
+        "7",
+        "x > 5"
+      ],
+      "answer": 0,
+      "explanation": "7 ist größer als 5, also liefert der Vergleich True.",
+      "code": "x = 7\nprint(x > 5)",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "`x = 5` prüft, ob `x` gleich 5 ist.",
+      "answer": false,
+      "explanation": "Ein einzelnes = ist eine Zuweisung: x bekommt den Wert 5. Prüfen würde man mit x == 5."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "if und else",
+      "text": "`if bedingung:` führt den eingerückten Block nur aus, wenn die Bedingung `True` ist. Der `else:`-Block läuft sonst.\n\nWichtig: Doppelpunkt am Ende und **Einrückung** (üblich: 4 Leerzeichen). Was nicht mehr eingerückt ist, gehört nicht zum Block und läuft immer.",
+      "code": "temp = 25\nif temp > 20:\n    print(\"warm\")\nelse:\n    print(\"kalt\")\nprint(\"Ende\")",
+      "tip": "Nur die Einrückung entscheidet, was zum Block gehört."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "kalt, dann Ende",
+        "nur kalt",
+        "warm, dann Ende",
+        "nur Ende"
+      ],
+      "answer": 0,
+      "explanation": "12 > 20 ist False, also läuft der else-Block: kalt. print(\"Ende\") ist nicht eingerückt und läuft in jedem Fall.",
+      "code": "temp = 12\nif temp > 20:\n    print(\"warm\")\nelse:\n    print(\"kalt\")\nprint(\"Ende\")"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "elif",
+      "text": "Mit `elif` (else if) prüfst du mehrere Fälle nacheinander. Python geht **von oben nach unten** und führt nur den **ersten** Zweig aus, dessen Bedingung `True` ist. Alle weiteren werden übersprungen, auch wenn sie ebenfalls stimmen würden. `else` fängt alles Übrige auf.",
+      "code": "punkte = 75\nif punkte >= 90:\n    print(\"sehr gut\")\nelif punkte >= 70:\n    print(\"gut\")\nelse:\n    print(\"weiter üben\")",
+      "tip": "Nur der erste zutreffende Zweig läuft."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "gut",
+        "sehr gut",
+        "gut, dann ok",
+        "ok"
+      ],
+      "answer": 0,
+      "explanation": "75 >= 90 ist False, 75 >= 70 ist True: gut. Danach wird die Kette verlassen, obwohl auch 75 >= 50 stimmt.",
+      "code": "punkte = 75\nif punkte >= 90:\n    print(\"sehr gut\")\nelif punkte >= 70:\n    print(\"gut\")\nelif punkte >= 50:\n    print(\"ok\")",
+      "format": "code"
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "ok"
+      ],
+      "explanation": "Schon die erste Bedingung 95 >= 50 ist True. Der Zweig für „sehr gut“ wird nie erreicht – die Reihenfolge der Bedingungen ist hier falsch.",
+      "code": "p = 95\nif p >= 50:\n    print(\"ok\")\nelif p >= 90:\n    print(\"sehr gut\")",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "and, or, not",
+      "text": "Bedingungen lassen sich verknüpfen:\n`a and b` ist True, wenn **beide** True sind.\n`a or b` ist True, wenn **mindestens eine** True ist.\n`not a` kehrt den Wert um.\n\nRangfolge: erst `not`, dann `and`, dann `or`. Klammern machen es eindeutig.",
+      "code": "x = 4\nprint(x > 2 and x < 5)\nprint(x > 5 or x == 4)\nprint(not x == 4)\nprint(True or False and False)",
+      "tip": "not vor and vor or."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "`x = 4`. Welche Bedingungen sind True? (Mehrere Antworten möglich)",
+      "options": [
+        "x > 2 and x < 5",
+        "x > 5 or x == 4",
+        "not x == 4",
+        "x > 2 and x > 5",
+        "not (x > 5)"
+      ],
+      "answers": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "and braucht beide Seiten, or nur eine. not x == 4 ist not True, also False. x > 5 ist False, not davon True.",
+      "format": "code"
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "True"
+      ],
+      "explanation": "not b ist True. a and True ist True.",
+      "code": "a = True\nb = False\nprint(a and not b)",
+      "format": "code"
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "True",
+        "False",
+        "Fehler",
+        "None"
+      ],
+      "answer": 0,
+      "explanation": "and wird vor or ausgewertet: False and False ist False. Dann True or False ist True.",
+      "code": "print(True or False and False)",
+      "format": "code"
+    },
+    {
+      "id": "e9",
+      "type": "gap",
+      "prompt": "Einlass gibt es nur, wenn **beide** Bedingungen gelten. Die Ausgabe soll `Kein Einlass` sein.",
+      "text": "alter = 16\nticket = False\nif alter >= 16 ___ ticket:\n    print(\"Einlass\")\nelse:\n    print(\"Kein Einlass\")",
+      "answers": [
+        "and"
+      ],
+      "distractors": [
+        "or",
+        "not",
+        "=="
+      ],
+      "explanation": "Mit and müssen beide Bedingungen True sein. ticket ist False, also läuft else. Mit or gäbe es Einlass, weil das Alter reicht.",
+      "format": "code"
+    }
+  ]
+}
