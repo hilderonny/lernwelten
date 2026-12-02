@@ -70,17 +70,6 @@ export const flame = sprite('flame', `
 `)
 
 // Placeholder for the M5 currency (not used in the game yet).
-export const coin = sprite('coin', `
-  ..0000..
-  .0YYYY0.
-  0Y5YYYy0
-  0Y5YYYy0
-  0YYYYYy0
-  0YYYYyy0
-  .0yyyy0.
-  ..0000..
-`)
-
 export const arrowRight = sprite('arrow-right', `
   .00.....
   .050....
@@ -126,4 +115,64 @@ export const sparkle = sprite('sparkle', `
 `)
 sparkle.fps = 6
 
-export const icons = [heart, heartEmpty, star, starEmpty, lock, check, cross, flame, coin, arrowRight, arrowLeft, book, sparkle]
+export const icons = [heart, heartEmpty, star, starEmpty, lock, check, cross, flame, arrowRight, arrowLeft, book, sparkle]
+
+// Achievement icons, 16×16, one per category (unearned = grey recolour).
+export const achMilestone = sprite('ach-milestone', `
+  ................
+  ..000...........
+  ..0300000000000.
+  ..03RRRRRRRRRR0.
+  ..03RRRRRRRRRr0.
+  ..03RRRRRRRR00..
+  ..03RRRRRRRr0...
+  ..03RRRRRRRR00..
+  ..03RRRRRRRRRr0.
+  ..03rrrrrrrrrr0.
+  ..030000000000..
+  ..030...........
+  ..030...........
+  ..030...........
+  .00300..........
+  .000000.........
+`)
+export const achPerfect = sprite('ach-perfect', `
+  ................
+  .......00.......
+  ......0YY0......
+  ......0YY0......
+  .....0YYYy0.....
+  000000YYYy000000
+  0YYYYYYYYYYYYYy0
+  .0YYYYYYYYYYYy0.
+  ..0YYYYYYYYYy0..
+  ...0YYYYYYYy0...
+  ...0YYYYYYYy0...
+  ..0YYYYyyYYYy0..
+  ..0YYYy00yYYy0..
+  .0YYy00..00yYy0.
+  .0yy0......0yy0.
+  .000........000.
+`)
+export const achExplorer = sprite('ach-explorer', `
+  .....000000.....
+  ...0055555500...
+  ..05555RR55540..
+  .055555RR555540.
+  .05555RRRR55540.
+  0555555RR5555540
+  0555555RR5555540
+  0555555005555540
+  0555555225555540
+  0555555225555540
+  .05555222255540.
+  .05555522555540.
+  ..055552255540..
+  ...0045555400...
+  .....000000.....
+  ................
+`)
+const GREY = { R: '3', r: '2', Y: '4', y: '3' }
+export const achievementIcons = [achMilestone, achPerfect, achExplorer]
+export const achievementIconsGrey = achievementIcons.map((s) => recolor(s, GREY, `${s.id}-grey`))
+

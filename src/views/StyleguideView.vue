@@ -12,6 +12,10 @@ import PixelAvatar from '../components/pixel/PixelAvatar.vue'
 import MapCanvas from '../components/pixel/MapCanvas.vue'
 import PixelBadge from '../components/pixel/PixelBadge.vue'
 import BadgeDialog from '../components/BadgeDialog.vue'
+import RewardDialog from '../components/RewardDialog.vue'
+import PixelAchievement from '../components/pixel/PixelAchievement.vue'
+import { achievements } from '../content/achievements.js'
+import { levelUpRewards } from '../lib/progression.js'
 import { worlds, areasOf, areaTheme } from '../content/index.js'
 
 const pick = (arr) => arr[Math.floor(Math.random() * arr.length)]
@@ -28,6 +32,13 @@ const reroll = () => { avatars.value = Array.from({ length: 8 }, randomAvatar) }
 reroll()
 const badges = worlds.flatMap((w) => areasOf(w).map((a) => ({ key: `${w.id}/${a.id}`, theme: areaTheme(w, a), title: a.title })))
 const dialog = ref(false)
+const rewardDialog = ref(false)
+// Sample: level-up to 5 plus every achievement that unlocks an item.
+const sampleRewards = {
+  level: 5,
+  levelItems: levelUpRewards(items, 4, 5),
+  achievements: achievements.map((a) => ({ ...a, item: items.find((i) => i.achievement === a.id) ?? null })).filter((a) => a.item),
+}
 const maps = Object.values(biomes).map((b) => ({ biome: b, map: generateMap({ lessonCount: 4, biome: b, seed: `styleguide/${b.id}` }) }))
 </script>
 
@@ -84,6 +95,20 @@ const maps = Object.values(biomes).map((b) => ({ biome: b, map: generateMap({ le
     </div>
     <button @click="dialog = true">Feier-Dialog zeigen</button>
     <BadgeDialog v-if="dialog" :theme="badges[0].theme" :title="badges[0].title" @close="dialog = false" />
+
+    <h2>Erfolge</h2>
+    <div class="sg-sprites">
+      <figure v-for="a in achievements" :key="a.id">
+        <PixelAchievement :achievement="a" :scale="3" />
+        <figcaption><code>{{ a.id }}</code></figcaption>
+      </figure>
+      <figure>
+        <PixelAchievement :achievement="{ ...achievements[0], current: 0, goal: 1 }" :earned="false" :scale="3" />
+        <figcaption>noch nicht erreicht</figcaption>
+      </figure>
+    </div>
+    <button @click="rewardDialog = true">Level-up-Dialog zeigen</button>
+    <RewardDialog v-if="rewardDialog" :rewards="sampleRewards" @close="rewardDialog = false" />
 
     <h2>UI</h2>
     <div class="card">

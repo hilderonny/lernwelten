@@ -41,7 +41,7 @@ export const flag = sprite('flag-red', `
 - Effects (sparkle) may skip the outline.
 
 ## 5. Register
-- **Avatar item:** sprite in `src/pixel/sprites/avatar.js` (+ `avatarSprites` list), item in `src/content/items.js` (`{ id, slot, name, minLevel, sprite }`, German name). Item ids are stored in saves: never rename one.
+- **Avatar item:** sprite in `src/pixel/sprites/avatar.js` (+ `avatarSprites` list), item in `src/content/items.js` (`{ id, slot, name, minLevel | achievement, sprite }`, German name; exactly one unlock). Item ids are stored in saves: never rename one.
 - **Icon:** `src/pixel/sprites/icons.js` (+ `icons` list).
 - **Biome:** new file `src/pixel/biomes/<id>.js` exporting `{ id, name, background, pathEdge, tiles: { ground: [≥3], path, water, decorations: [≥4], landmark, node: { open, done, locked } } }`; add it to `src/pixel/biomes/index.js` and its id to `BIOMES` in `src/content/schema.js`. `background` must give AA contrast with dark text (test). Node sprites: copy the shape of an existing biome via `recolor` with your colours (open = yellow, locked = grey stay the same everywhere).
 - Map layout is generated (`src/map/generate.js`); never hand-place tiles.

@@ -99,6 +99,15 @@ button:disabled { cursor: default; color: var(--muted); background: var(--c-4); 
 .badge-dialog { border: 0; margin: auto; max-width: min(28rem, calc(100vw - 2rem)); color: var(--ink); }
 .badge-dialog::backdrop { background: color-mix(in srgb, var(--c-0) 60%, transparent); }
 .badge-dialog .px-badge { animation: sparkle .6s steps(3) both; }
+.px-achievement { position: relative; display: inline-block; line-height: 0; flex: none; }
+.px-achievement-lock { position: absolute; right: -4px; bottom: -4px; }
+.reward-dialog { max-height: calc(100dvh - 2rem); overflow-y: auto; }
+.reward-dialog .px-achievement { animation: sparkle .6s steps(3) both; }
+.reward-items { list-style: none; padding: 0; margin: 0 0 1rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
+.reward-items li { display: flex; flex-direction: column; align-items: center; gap: .25rem; }
+.reward-achievements, .achievement-list { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: .75rem; text-align: left; }
+.reward-achievements li, .achievement-list li { display: flex; align-items: center; gap: .75rem; }
+.achievement-list li.locked { color: var(--muted); }
 @keyframes node-bob { 50% { translate: 0 -3px; } }
 @keyframes fog { to { opacity: 0; visibility: hidden; } }
 

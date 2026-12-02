@@ -53,7 +53,8 @@ const nodes = computed(() => {
     <p v-if="!area.lessons.length" class="note">Hier entstehen gerade die ersten Lektionen.</p>
     <AreaMap v-else :key="`${worldId}/${areaId}`" :world-id="worldId" :area-id="areaId" :biome="theme.biome"
       :nodes="nodes" :unlocked="unlocked" :done-id="route.query.done ?? null" :celebrate="celebrate" @celebrate="showDialog = true" />
-    <BadgeDialog v-if="showDialog" :theme="theme" :title="area.title" @close="closeDialog" />
+    <!-- Order: level-up/achievements (App) first, then the area badge. -->
+    <BadgeDialog v-if="showDialog && !game.pendingRewards" :theme="theme" :title="area.title" @close="closeDialog" />
   </main>
   <main v-else class="page"><p class="note">Dieses Gebiet gibt es nicht. <RouterLink to="/">Zu den Welten</RouterLink></p></main>
 </template>

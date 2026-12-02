@@ -4,6 +4,8 @@ import { readFileSync } from 'node:fs'
 import { checkContent } from '../scripts/lib/check-content.mjs'
 import { EXERCISE_TYPES, Exercise } from '../src/content/schema.js'
 import { items, SLOTS } from '../src/content/items.js'
+import { achievements, achievementById, CATEGORIES, STATS, STAT_UNITS } from '../src/content/achievements.js'
+import { getSprite } from '../src/pixel/sprites/index.js'
 import { worlds, areasOf, lessonTitle, loadLesson } from '../src/content/index.js'
 
 const src = (p) => readFileSync(new URL(`../${p}`, import.meta.url), 'utf8')
@@ -103,11 +105,36 @@ describe('review page', () => {
 })
 
 describe('avatar items', () => {
-  it('have unique ids, known slots and a level unlock', () => {
+  it('have unique ids, known slots and exactly one unlock (level or achievement)', () => {
     expect(new Set(items.map((i) => i.id)).size).toBe(items.length)
     for (const i of items) {
       expect(SLOTS).toContain(i.slot)
-      expect(i.minLevel).toBeGreaterThanOrEqual(1)
+      expect((i.minLevel != null) !== (i.achievement != null), i.id).toBe(true)
+      if (i.minLevel != null) expect(i.minLevel).toBeGreaterThanOrEqual(1)
+      if (i.achievement) expect(achievementById(i.achievement), i.id).toBeTruthy()
     }
+  })
+})
+
+describe('achievements', () => {
+  it('have unique ids, a known category, stat and a positive goal', () => {
+    expect(new Set(achievements.map((a) => a.id)).size).toBe(achievements.length)
+    for (const a of achievements) {
+      expect(Object.keys(CATEGORIES)).toContain(a.category)
+      expect(STATS).toContain(a.stat)
+      expect(a.goal === 'all' || (Number.isInteger(a.goal) && a.goal > 0), a.id).toBe(true)
+      expect(a.title && a.description).toBeTruthy()
+    }
+  })
+  it('every category has an icon (and its grey variant), every stat a unit', () => {
+    for (const c of Object.values(CATEGORIES)) {
+      expect(getSprite(c.sprite)).toBeTruthy()
+      expect(getSprite(`${c.sprite}-grey`)).toBeTruthy()
+    }
+    for (const s of STATS) expect(STAT_UNITS[s]).toBeTruthy()
+  })
+  it('the reward dialog is wired into the lesson result and the app fallback', () => {
+    expect(src('src/views/LessonView.vue')).toMatch(/<RewardDialog/)
+    expect(src('src/App.vue')).toMatch(/<RewardDialog/)
   })
 })
