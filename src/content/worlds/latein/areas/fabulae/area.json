@@ -1,0 +1,27 @@
+{
+  "id": "fabulae",
+  "title": "Sagen und Helden",
+  "description": "Mit dem Perfekt erzählst du Vergangenes und übersetzt kurze Texte über Götter, Helden und Ungeheuer.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "theme": {
+    "icon": "🐉"
+  },
+  "unlock": {
+    "after": [
+      "latein/thermae"
+    ]
+  },
+  "lessons": [
+    "perfect-v",
+    "perfect-endings",
+    "perfect-other",
+    "imperfect",
+    "gods",
+    "hercules",
+    "polyphemus",
+    "review-fabulae"
+  ]
+}

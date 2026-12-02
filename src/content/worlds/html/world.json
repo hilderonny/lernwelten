@@ -1,0 +1,18 @@
+{
+  "id": "html",
+  "title": "Web-Werkstatt",
+  "category": "programming",
+  "description": "Bau deine eigene Webseite – vom ersten Tag bis zur bunten Seite mit Links, Bildern und Stil. Wie ein Haus: HTML ist das Gerüst, CSS die Farbe.",
+  "theme": {
+    "primary": "#c2410c",
+    "accent": "#0284c7",
+    "background": "#fff7ed",
+    "icon": "🛠️"
+  },
+  "areas": [
+    "first-page",
+    "links-images",
+    "css-style",
+    "site-plan"
+  ]
+}

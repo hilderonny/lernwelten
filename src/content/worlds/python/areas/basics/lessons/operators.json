@@ -1,0 +1,174 @@
+{
+  "id": "operators",
+  "title": "Rechnen mit Operatoren",
+  "intro": "Du lernst, wie Python mit `/`, `//`, `%` und `**` rechnet und in welcher Reihenfolge.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Grundrechenarten",
+      "text": "Python rechnet mit `+`, `-`, `*` und `/`. Achtung: `/` liefert **immer einen float**, auch wenn die Division aufgeht. `6 / 2` ergibt `3.0`, nicht `3`.",
+      "code": "print(6 / 2)\nprint(7 / 2)\nprint(3 * 4)",
+      "tip": "Das Ergebnis von / ist immer ein float."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "3.0",
+        "3",
+        "3.5",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "/ ist die „echte“ Division und liefert immer einen float – auch wenn das Ergebnis eine ganze Zahl ist.",
+      "code": "print(6 / 2)",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Das Ergebnis von `8 / 4` ist ein `int`.",
+      "answer": false,
+      "explanation": "8 / 4 ergibt 2.0, also einen float. Der Operator / liefert nie einen int."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Ganzzahldivision und Rest",
+      "text": "`//` teilt und **rundet nach unten** auf eine ganze Zahl: `17 // 5` ist `3`. `%` (Modulo) liefert den **Rest**: `17 % 5` ist `2`, denn 17 = 3 · 5 + 2.\n\nSind beide Zahlen int, ist das Ergebnis ein int. Ist eine davon ein float, ist auch das Ergebnis ein float: `7.0 // 2` ist `3.0`.",
+      "code": "print(17 // 5)\nprint(17 % 5)\nprint(7.0 // 2)",
+      "tip": "// ist das ganze Ergebnis, % der Rest."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jedem Ausdruck sein Ergebnis zu.",
+      "pairs": [
+        {
+          "left": "17 // 5",
+          "right": "3"
+        },
+        {
+          "left": "17 % 5",
+          "right": "2"
+        },
+        {
+          "left": "17 / 5",
+          "right": "3.4"
+        },
+        {
+          "left": "20 % 5",
+          "right": "0"
+        }
+      ],
+      "explanation": "17 geteilt durch 5 ist 3 Rest 2. / liefert den genauen Wert 3.4. 20 ist durch 5 teilbar, also bleibt Rest 0.",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "3.0"
+      ],
+      "explanation": "Weil 7.0 ein float ist, liefert auch // einen float. Das Ergebnis ist 3.0, nicht 3.",
+      "code": "print(7.0 // 2)",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Potenz und gemischte Typen",
+      "text": "`**` ist die Potenz: `2 ** 3` ist 2 · 2 · 2 = `8`.\n\nFür `+`, `-`, `*`, `//`, `%` und `**` gilt: Sind beide Operanden int, ist das Ergebnis int. Sobald ein float beteiligt ist, wird das Ergebnis ein float: `2 + 1.0` ist `3.0`.",
+      "code": "print(2 ** 3)\nprint(2 + 1.0)\nprint(4 * 1.5)",
+      "tip": "Ein float im Ausdruck macht das Ergebnis zum float; / liefert immer float."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Welche Ausdrücke liefern einen float? (Mehrere Antworten möglich)",
+      "options": [
+        "3 + 2.0",
+        "10 / 5",
+        "10 // 5",
+        "2 ** 3",
+        "4 * 1.5"
+      ],
+      "answers": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "3 + 2.0 und 4 * 1.5 enthalten einen float, 10 / 5 nutzt den Operator /. 10 // 5 und 2 ** 3 rechnen nur mit ints und ergeben ints.",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Rangfolge",
+      "text": "Wie in Mathe gilt eine feste Reihenfolge:\n1. Klammern `( )`\n2. `**`\n3. `*`, `/`, `//`, `%`\n4. `+`, `-`\n\nAuf gleicher Stufe wird von links nach rechts gerechnet: `10 // 3 * 2` ist `(10 // 3) * 2` = `6`.",
+      "code": "print(2 + 3 * 4)\nprint((2 + 3) * 4)\nprint(10 // 3 * 2)",
+      "tip": "Klammern vor Potenz vor Punktrechnung vor Strichrechnung."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "14",
+        "20",
+        "24",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "* bindet stärker als +: zuerst 3 * 4 = 12, dann 2 + 12 = 14.",
+      "code": "print(2 + 3 * 4)",
+      "format": "code"
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "In welcher Reihenfolge rechnet Python `2 + 3 * 2 ** 2`?",
+      "items": [
+        "2 ** 2 = 4",
+        "3 * 4 = 12",
+        "2 + 12 = 14"
+      ],
+      "explanation": "Die Potenz kommt zuerst, dann die Multiplikation, zuletzt die Addition.",
+      "format": "code"
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Die Ausgabe soll `1` sein. Welcher Operator fehlt?",
+      "text": "x = 10 ___ 3\nprint(x)",
+      "answers": [
+        "%"
+      ],
+      "distractors": [
+        "//",
+        "/",
+        "-"
+      ],
+      "explanation": "10 geteilt durch 3 ist 3 Rest 1. Nur % liefert den Rest. // ergäbe 3, / ergäbe 3.3333333333333335.",
+      "format": "code"
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "6"
+      ],
+      "explanation": "Klammer zuerst: 2 + 3 = 5. Dann von links nach rechts: 5 * 4 = 20, 20 // 3 = 6.",
+      "code": "print((2 + 3) * 4 // 3)",
+      "format": "code"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "review-daily",
+  "title": "Wiederholung: Alltag in Rom",
+  "intro": "Du wiederholst, wie verschiedene Menschen in Rom lebten.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Rückblick: Wohnen und Familie",
+      "text": "Reiche wohnten in einer Domus mit Atrium und Garten, die meisten Menschen in einer Insula zur Miete. Oben war es billig, eng und gefährlich.\n\nIn der familia hatte der pater familias die Macht über alle, auch über die Sklaven. Die matrona leitete den Haushalt. Frauen durften nicht wählen.",
+      "tip": "Domus für Reiche, Insula für viele. Pater familias bestimmt."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne jedem Begriff die passende Person oder Gruppe zu.",
+      "pairs": [
+        {
+          "left": "Domus",
+          "right": "reiche Familie"
+        },
+        {
+          "left": "Insula",
+          "right": "Mieter mit wenig Geld"
+        },
+        {
+          "left": "pater familias",
+          "right": "Oberhaupt der Familie"
+        },
+        {
+          "left": "matrona",
+          "right": "Hausherrin"
+        }
+      ],
+      "explanation": "Wohnung und Rolle in der Familie hingen stark von Reichtum und Geschlecht ab."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Wo war das Wohnen in einer Insula am billigsten?",
+      "options": [
+        "In den oberen Stockwerken",
+        "Im Erdgeschoss",
+        "Im Atrium",
+        "Im Garten"
+      ],
+      "answer": 0,
+      "explanation": "Oben war es eng, ohne Wasser und bei Feuer gefährlich. Darum war es billig."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Rückblick: Alltag",
+      "text": "Kinder spielten mit Nüssen und Puppen. Zur Schule ging nur, wer zahlen konnte. Man schrieb auf Wachstafeln mit dem Griffel.\n\nArme aßen Getreidebrei und kauften an Garküchen. Reiche speisten im Liegen. Die Tunika trug jeder, die Toga nur Bürger. In den Thermen badete man von kalt bis heiß und traf Freunde.",
+      "tip": "Arm und Reich lebten sehr verschieden: Essen, Kleidung, Wohnen."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Welche Aussagen passen zum Leben armer Menschen in Rom? Mehrere Antworten sind richtig.",
+      "options": [
+        "Sie aßen oft Getreidebrei.",
+        "Sie kauften warmes Essen an Garküchen.",
+        "Sie speisten im Liegen in ihrem Triclinium.",
+        "Sie wohnten oft in einer Insula.",
+        "Sie trugen eine Tunika mit breitem Purpurstreifen."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Triclinium und breiter Purpurstreifen gehörten zum Leben der Reichen und Senatoren."
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "prompt": "Ordne die Räume der Thermen von kalt nach heiß.",
+      "items": [
+        "Frigidarium",
+        "Tepidarium",
+        "Caldarium"
+      ],
+      "explanation": "Frigidus heißt kalt, tepidus lauwarm, calidus heiß."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Die Toga durften alle Menschen in Rom tragen.",
+      "answer": false,
+      "explanation": "Falsch. Die Toga war männlichen römischen Bürgern vorbehalten."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Rückblick: Spiele, Sklaverei, Götter",
+      "text": "Im Circus fuhren Wagenrennen, im Amphitheater kämpften Gladiatoren – meist Sklaven, Gefangene oder Verurteilte. Herrscher bezahlten die Spiele, um beliebt zu sein.\n\nVersklavte galten als Besitz. Die meisten waren Kriegsgefangene. Ein Freigelassener hieß libertus. Zu Hause verehrte man die Laren und Penaten, im Tempel die großen Götter wie Jupiter.",
+      "tip": "Spiele für die Beliebtheit, Sklaverei durch Krieg, Götter im Haus und im Tempel."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze die Lücken.",
+      "text": "Im Circus Maximus fanden ___ statt. Ein früherer Sklave, der frei war, hieß ___.",
+      "answers": [
+        "Wagenrennen",
+        "libertus"
+      ],
+      "distractors": [
+        "Theaterstücke",
+        "servus",
+        "pater"
+      ],
+      "explanation": "Circus = Rennen, Amphitheater = Kämpfe. Libertus kommt von liber, „frei“."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Welche Hausgötter beschützten das Haus und alle, die darin wohnten?",
+      "answers": [
+        "Laren",
+        "die Laren",
+        "Lares"
+      ],
+      "explanation": "Den Laren brachte die Familie am Lararium täglich kleine Gaben."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Was zeigt der römische Alltag am deutlichsten?",
+      "options": [
+        "Arm und Reich lebten sehr unterschiedlich.",
+        "Alle Römer lebten gleich.",
+        "Nur Senatoren hatten einen Alltag.",
+        "In Rom gab es keine Kinder."
+      ],
+      "answer": 0,
+      "explanation": "Wohnen, Essen, Kleidung und Rechte hingen stark davon ab, ob jemand reich, arm, frei oder versklavt war."
+    }
+  ]
+}

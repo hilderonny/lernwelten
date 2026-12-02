@@ -1,0 +1,29 @@
+{
+  "id": "data-structures",
+  "title": "Datenspeicher",
+  "description": "Listen, Tupel, Dictionaries und Mengen: Du weißt, welche Struktur zu welchem Problem passt, und verarbeitest Daten mit Schleifen und Comprehensions.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "theme": {
+    "icon": "🗃️"
+  },
+  "unlock": {
+    "after": [
+      "python/basics"
+    ]
+  },
+  "lessons": [
+    "lists",
+    "list-methods",
+    "slicing-iteration",
+    "aliasing",
+    "tuples",
+    "dicts",
+    "sets",
+    "comprehensions",
+    "choosing",
+    "review-data"
+  ]
+}

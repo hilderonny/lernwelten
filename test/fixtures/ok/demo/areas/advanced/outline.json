@@ -1,0 +1,7 @@
+{
+  "worldId": "demo",
+  "areaId": "advanced",
+  "lessons": [
+    { "id": "d", "title": "D", "topic": "Thema D", "goals": ["Du kannst D."] }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "esse-full",
+  "title": "sum, es, est …",
+  "intro": "Du lernst alle Formen von esse (sein) im Präsens.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "esse tanzt aus der Reihe",
+      "text": "esse heißt „sein“. Wie im Deutschen (ich bin, du bist) hält es sich nicht an die Regeln:\n\nsum = ich bin\nes = du bist\nest = er/sie/es ist",
+      "tip": "sum = ich bin, es = du bist, est = er/sie/es ist."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "sum",
+          "right": "ich bin"
+        },
+        {
+          "left": "es",
+          "right": "du bist"
+        },
+        {
+          "left": "est",
+          "right": "er ist"
+        }
+      ],
+      "explanation": "esse ist unregelmäßig – diese Formen lernst du auswendig."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Übersetze: „Puer sum.“",
+      "answers": [
+        "Ich bin ein Junge.",
+        "Ich bin ein Junge",
+        "Ich bin Junge.",
+        "Ich bin Junge"
+      ],
+      "explanation": "sum = ich bin, puer = Junge."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Wir, ihr, sie",
+      "text": "Im Plural geht es so weiter:\n\nsumus = wir sind\nestis = ihr seid\nsunt = sie sind\n\nDie Endungen -mus, -tis und -nt kennst du schon. Auch es hat das -s für „du“. Nur sum hat -m statt -o.",
+      "tip": "sumus = wir sind, estis = ihr seid, sunt = sie sind."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Was bedeutet estis?",
+      "options": [
+        "ihr seid",
+        "wir sind",
+        "sie sind"
+      ],
+      "answer": 0,
+      "explanation": "-tis steht für „ihr“."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze: „Wir sind Freunde.“",
+      "text": "Amici ___.",
+      "answers": [
+        "sumus"
+      ],
+      "distractors": [
+        "estis",
+        "sunt"
+      ],
+      "explanation": "-mus steht für „wir“: sumus."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "In sumus zeigt -mus wie bei vocamus „wir“.",
+      "answer": true,
+      "explanation": "Auch das unregelmäßige esse benutzt die Endung -mus für „wir“."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Ich bin fröhlich",
+      "text": "Mit esse und einem Adjektiv sagst du, wie du bist. Das Adjektiv trägt Partnerlook mit der Person:\n\nLivia: „Laeta sum.“ – Ich bin fröhlich.\nQuintus: „Laetus sum.“ – Ich bin fröhlich.\nPueri: „Laeti sumus.“ – Wir sind fröhlich.",
+      "tip": "esse + Adjektiv: Das Adjektiv passt zur Person."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Formen von esse sind Plural? Mehrere Antworten sind richtig.",
+      "options": [
+        "sumus",
+        "es",
+        "estis",
+        "sum",
+        "sunt"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "sumus, estis und sunt sind die Pluralformen. es und sum sind Singular."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Livia sagt: „Ich bin fröhlich.“ Ergänze.",
+      "text": "Laeta ___.",
+      "answers": [
+        "sum"
+      ],
+      "distractors": [
+        "es",
+        "est"
+      ],
+      "explanation": "sum = ich bin. laeta passt, weil Livia ein Mädchen ist."
+    },
+    {
+      "id": "e8",
+      "type": "order",
+      "prompt": "Bring die Formen von esse in die Reihenfolge: ich, du, er/sie/es, wir, ihr, sie.",
+      "items": [
+        "sum",
+        "es",
+        "est",
+        "sumus",
+        "estis",
+        "sunt"
+      ],
+      "explanation": "Erst Singular, dann Plural – wie bei allen Verben."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Übersetze: „Amicae bonae estis.“",
+      "answers": [
+        "Ihr seid gute Freundinnen.",
+        "Ihr seid gute Freundinnen",
+        "Ihr seid gute Freundinnen!"
+      ],
+      "explanation": "estis = ihr seid; amicae bonae ist Plural und weiblich."
+    }
+  ]
+}

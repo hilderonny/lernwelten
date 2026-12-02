@@ -4,7 +4,7 @@
 <script setup>
 import { ref, computed, onMounted } from 'vue'
 import { useRouter } from 'vue-router'
-import { loadLesson, getWorld } from '../content/index.js'
+import { loadLesson, getWorld, getArea, areaTheme } from '../content/index.js'
 import { exercisesOf } from '../content/schema.js'
 import { useGameStore } from '../stores/game.js'
 import { grade, solutionText } from '../lib/grade.js'
@@ -12,10 +12,11 @@ import { MAX_HEARTS, HEART_REGEN_STREAK } from '../lib/progression.js'
 import ExerciseView from '../components/exercises/ExerciseView.vue'
 import LearnCard from '../components/LearnCard.vue'
 
-const props = defineProps({ worldId: String, lessonId: String })
+const props = defineProps({ worldId: String, areaId: String, lessonId: String })
 const router = useRouter()
 const game = useGameStore()
-const world = getWorld(props.worldId)
+const theme = areaTheme(getWorld(props.worldId), getArea(props.worldId, props.areaId))
+const areaPath = `/world/${props.worldId}/${props.areaId}`
 
 const lesson = ref(null)
 const queue = ref([])
@@ -33,7 +34,7 @@ const current = computed(() => queue.value[0])
 const progress = computed(() => (total.value ? solved.value / total.value : 0))
 
 async function start() {
-  lesson.value ??= await loadLesson(props.worldId, props.lessonId)
+  lesson.value ??= await loadLesson(props.worldId, props.areaId, props.lessonId)
   queue.value = [...lesson.value.steps]
   total.value = queue.value.length
   solved.value = 0; hearts.value = MAX_HEARTS; run.value = 0; mistakes.value = 0
@@ -63,7 +64,7 @@ function advance() {
 }
 
 function finish() {
-  xpGained.value = game.finishLesson(props.worldId, props.lessonId, {
+  xpGained.value = game.finishLesson(props.worldId, props.areaId, props.lessonId, {
     exercises: exercisesOf(lesson.value).length,
     mistakes: mistakes.value,
   })
@@ -80,13 +81,13 @@ function next() {
   if (!queue.value.length) finish()
 }
 
-onMounted(async () => { lesson.value = await loadLesson(props.worldId, props.lessonId) })
+onMounted(async () => { lesson.value = await loadLesson(props.worldId, props.areaId, props.lessonId) })
 </script>
 
 <template>
-  <div class="lesson" :style="{ '--primary': world.theme.primary, '--accent': world.theme.accent }">
+  <div class="lesson" :style="{ '--primary': theme.primary, '--accent': theme.accent }">
     <header class="lesson-bar">
-      <button class="icon-btn" aria-label="Lektion verlassen" @click="router.push(`/world/${worldId}`)">✕</button>
+      <button class="icon-btn" aria-label="Lektion verlassen" @click="router.push(areaPath)">✕</button>
       <div class="progress"><div :style="{ width: progress * 100 + '%' }" /></div>
       <span class="hearts" :aria-label="`${hearts} Herzen`">❤️ {{ hearts }}</span>
     </header>
@@ -122,7 +123,7 @@ onMounted(async () => { lesson.value = await loadLesson(props.worldId, props.les
     <section v-else-if="state === 'done'" class="card center">
       <h1>Geschafft! 🎉</h1>
       <p>{{ xpGained ? `+${xpGained} XP` : 'Wiederholt – keine neuen XP' }} · {{ mistakes === 0 ? 'Fehlerfrei!' : `${mistakes} Fehler` }}</p>
-      <button class="primary" @click="router.push(`/world/${worldId}`)">Zurück zur Karte</button>
+      <button class="primary" @click="router.push(areaPath)">Zurück zur Karte</button>
     </section>
   </div>
 </template>

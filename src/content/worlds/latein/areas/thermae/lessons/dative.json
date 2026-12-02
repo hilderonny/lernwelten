@@ -1,0 +1,169 @@
+{
+  "id": "dative",
+  "title": "Wem? Der Dativ",
+  "intro": "Du lernst den Dativ: das Wort für die Person, die etwas bekommt.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Der Wem-Fall: Dativ",
+      "text": "Denk wieder an das Fußballspiel: Der Spieler (Nominativ) passt den Ball (Akkusativ) einem Mitspieler zu. Der Mitspieler bekommt etwas – er antwortet auf „Wem?“. Dieser Fall heißt Dativ (3. Fall).\n\nIm Singular endet er auf -ae (a-Deklination) oder -o (o-Deklination):\n\nSyrus Marco oleum dat. – Syrus gibt Marcus das Öl. (oleum = Öl)",
+      "tip": "Dativ = Wem? Singular: -ae oder -o."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "„Syrus Marco oleum dat.“ – Wem gibt Syrus das Öl?",
+      "options": [
+        "Marcus",
+        "Quintus",
+        "Cornelia"
+      ],
+      "answer": 0,
+      "explanation": "Marco ist Dativ von Marcus: Wem? Marcus."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Ergänze: „Livia gibt der Freundin Wasser.“",
+      "text": "Livia ___ aquam dat.",
+      "answers": [
+        "amicae"
+      ],
+      "distractors": [
+        "amicam",
+        "amica"
+      ],
+      "explanation": "Wem gibt Livia Wasser? Der Freundin – Dativ amicae."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Dativ im Plural: -is",
+      "text": "Im Plural ist es einfach: Beide Deklinationen haben -is.\n\nSyrus servis cibum dat. – Syrus gibt den Sklaven Essen.\nCornelia puellis aquam dat. – Cornelia gibt den Mädchen Wasser.",
+      "tip": "Dativ Plural: -is in beiden Deklinationen."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Bilde den Dativ: Ordne zu.",
+      "pairs": [
+        {
+          "left": "puella (Singular)",
+          "right": "puellae"
+        },
+        {
+          "left": "servus (Singular)",
+          "right": "servo"
+        },
+        {
+          "left": "puellae (Plural)",
+          "right": "puellis"
+        },
+        {
+          "left": "servi (Plural)",
+          "right": "servis"
+        }
+      ],
+      "explanation": "Singular: -ae/-o, Plural: immer -is."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "amicis kann der Dativ Plural von amicus und von amica sein.",
+      "answer": true,
+      "explanation": "Im Dativ Plural haben beide -is: den Freunden oder den Freundinnen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Verben zum Geben und Erzählen",
+      "text": "Nach diesen Verben fragst du oft „Wem?“:\n\ndat = gibt\nmonstrat = zeigt\nnarrat = erzählt\n\nfabula = Geschichte\nthermae = die Thermen (nur im Plural)\n\nQuintus amicis thermas monstrat. – Quintus zeigt den Freunden die Thermen.",
+      "tip": "dat, monstrat, narrat: Wem gibt, zeigt, erzählt jemand etwas?"
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Welche Formen sind Dativ? Mehrere Antworten sind richtig.",
+      "options": [
+        "servo",
+        "puellis",
+        "dominum",
+        "filiis",
+        "villam"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "servo (-o) und puellis, filiis (-is) sind Dativ. dominum und villam sind Akkusativ."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Übersetze: „Cornelia filiae fabulam narrat.“",
+      "answers": [
+        "Cornelia erzählt der Tochter eine Geschichte.",
+        "Cornelia erzählt der Tochter eine Geschichte",
+        "Cornelia erzählt ihrer Tochter eine Geschichte.",
+        "Cornelia erzählt ihrer Tochter eine Geschichte",
+        "Cornelia erzählt der Tochter die Geschichte.",
+        "Cornelia erzählt der Tochter die Geschichte",
+        "Cornelia erzählt ihrer Tochter die Geschichte.",
+        "Cornelia erzählt ihrer Tochter die Geschichte"
+      ],
+      "explanation": "filiae ist Dativ (Wem?), fabulam Akkusativ (Was?)."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "-ae: Wer oder wem?",
+      "text": "puellae kann Nominativ Plural (die Mädchen) oder Dativ Singular (dem Mädchen) sein. Der Satz entscheidet:\n\nPuellae rident. – Die Mädchen lachen. (Verb im Plural)\nQuintus puellae aquam dat. – Quintus gibt dem Mädchen Wasser. (Quintus ist das Subjekt)",
+      "tip": "Bei -ae hilft das Verb: Wer ist Subjekt?"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "In „Livia amicae donum dat.“ ist amicae …",
+      "options": [
+        "Dativ Singular",
+        "Nominativ Plural",
+        "Akkusativ Singular"
+      ],
+      "answer": 0,
+      "explanation": "Livia ist das Subjekt (dat, Singular). Wem gibt sie das Geschenk? Der Freundin."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Übersetze: „Marcus servis pecuniam dat.“",
+      "answers": [
+        "Marcus gibt den Sklaven Geld.",
+        "Marcus gibt den Sklaven Geld",
+        "Marcus gibt den Sklaven das Geld.",
+        "Marcus gibt den Sklaven das Geld"
+      ],
+      "explanation": "servis ist Dativ Plural: Wem gibt Marcus Geld?"
+    },
+    {
+      "id": "e9",
+      "type": "gap",
+      "prompt": "Ergänze: „Quintus zeigt den Freunden die Thermen.“",
+      "text": "Quintus ___ thermas ___.",
+      "answers": [
+        "amicis",
+        "monstrat"
+      ],
+      "distractors": [
+        "amicos",
+        "monstrant"
+      ],
+      "explanation": "Wem? → Dativ amicis. Quintus allein → monstrat."
+    }
+  ]
+}

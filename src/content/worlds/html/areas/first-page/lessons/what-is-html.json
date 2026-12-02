@@ -1,0 +1,122 @@
+{
+  "id": "what-is-html",
+  "title": "Was ist eine Webseite?",
+  "intro": "Du lernst, was eine Webseite eigentlich ist und wie der Browser sie liest.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Eine Webseite ist eine Textdatei",
+      "text": "Jede Webseite ist eine ganz normale Textdatei. Du kannst sie mit einem einfachen Texteditor schreiben. Ihr Name endet auf `.html`, zum Beispiel `index.html`.\n\nDer Browser ist das Programm, mit dem du im Internet surfst. Er liest die Datei und baut daraus die Seite, die du siehst.",
+      "tip": "Der Browser liest die HTML-Datei und baut daraus die Seite."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Eine Webseite ist eigentlich eine Textdatei, die der Browser liest.",
+      "answer": true,
+      "explanation": "Hinter jeder Webseite steckt eine Textdatei mit HTML. Erst der Browser macht daraus die fertige Seite."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welches Programm liest eine HTML-Datei und zeigt die Seite an?",
+      "options": [
+        "der Browser",
+        "der Taschenrechner",
+        "das Malprogramm",
+        "der Drucker"
+      ],
+      "answer": 0,
+      "explanation": "Der Browser ist dein Programm zum Surfen. Er liest HTML und zeigt daraus die Seite."
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "prompt": "Wie entsteht eine Webseite? Bring die Schritte in die richtige Reihenfolge.",
+      "items": [
+        "Du schreibst HTML in eine Textdatei.",
+        "Du speicherst sie als seite.html.",
+        "Der Browser liest die Datei.",
+        "Der Browser zeigt die fertige Seite."
+      ],
+      "explanation": "Erst gibt es die Datei, dann liest sie der Browser und baut die Seite daraus."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "HTML ist das Gerüst",
+      "text": "Stell dir eine Webseite wie ein Haus vor. HTML ist das Gerüst mit den Wänden. Es legt fest, was auf der Seite steht: Hier eine Überschrift, dort ein Text.\n\nHTML ist die Abkürzung für „HyperText Markup Language“. Das heißt ungefähr: eine Sprache, die Text markiert.",
+      "tip": "HTML ist das Gerüst der Webseite."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Die Webseite ist ein Haus. Was ist HTML in diesem Bild?",
+      "options": [
+        "das Gerüst mit den Wänden",
+        "die Farbe an den Wänden",
+        "der Garten vor dem Haus",
+        "der Briefträger"
+      ],
+      "answer": 0,
+      "explanation": "HTML baut das Gerüst: Es legt fest, welche Teile die Seite hat. Für Farbe lernst du später etwas anderes kennen."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Auf welche Endung endet der Name einer HTML-Datei? Schreib sie mit Punkt.",
+      "answers": [
+        ".html",
+        "html"
+      ],
+      "explanation": "HTML-Dateien enden auf .html, zum Beispiel index.html. So erkennt der Browser, dass darin HTML steht."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Tags erkennen",
+      "text": "HTML markiert Text mit Tags (sprich: „Tägs“). Ein Tag steht immer in spitzen Klammern: `<` und `>`. `<h1>` ist zum Beispiel ein Tag.\n\nDie Tags selbst zeigt der Browser nicht an. Er zeigt nur den Text dazwischen.",
+      "code": "<h1>Mein Baumhaus</h1>",
+      "tip": "Einen Tag erkennst du an den spitzen Klammern < und >."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche davon sind Tags? Mehrere Antworten sind richtig.",
+      "format": "code",
+      "options": [
+        "<p>",
+        "(p)",
+        "<h1>",
+        "[h1]",
+        "</p>"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Tags stehen immer in spitzen Klammern < >. Runde oder eckige Klammern machen keinen Tag."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Was zeigt der Browser für diesen Code an?",
+      "format": "code",
+      "code": "<p>Hallo Welt</p>",
+      "options": [
+        "Hallo Welt",
+        "<p>Hallo Welt</p>",
+        "p Hallo Welt p",
+        "<p>"
+      ],
+      "answer": 0,
+      "explanation": "Tags sind Anweisungen für den Browser. Er zeigt sie nicht an, nur den Text dazwischen."
+    }
+  ]
+}

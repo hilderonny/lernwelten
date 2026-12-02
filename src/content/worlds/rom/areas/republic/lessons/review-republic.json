@@ -1,0 +1,157 @@
+{
+  "id": "review-republic",
+  "title": "Wiederholung: Senat und Volk",
+  "intro": "Du wiederholst, wie die Republik funktionierte und was von 509 bis 146 v. Chr. geschah.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Republik auf einen Blick",
+      "text": "Zwei Konsuln führten Heer und Regierung. Der Senat aus ehemaligen Beamten beriet sie und lenkte Finanzen und Außenpolitik. Die Volksversammlungen wählten die Beamten und beschlossen Gesetze. Volkstribune schützten die Plebejer mit ihrem Veto.",
+      "tip": "Konsuln handeln, der Senat berät, das Volk wählt, die Tribune schützen."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Wer hatte welche Aufgabe?",
+      "pairs": [
+        {
+          "left": "Konsuln",
+          "right": "führen Heer und Regierung"
+        },
+        {
+          "left": "Senat",
+          "right": "berät und lenkt Finanzen und Außenpolitik"
+        },
+        {
+          "left": "Volksversammlung",
+          "right": "wählt Beamte und beschließt Gesetze"
+        },
+        {
+          "left": "Volkstribun",
+          "right": "schützt die Plebejer mit dem Veto"
+        }
+      ],
+      "explanation": "Die Macht war auf mehrere Stellen verteilt. Das sollte einen neuen König verhindern."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Was bedeutet res publica?",
+      "options": [
+        "Sache des Volkes",
+        "Herrschaft des Königs",
+        "Rat der Alten",
+        "Stadt der sieben Hügel"
+      ],
+      "answer": 0,
+      "explanation": "Der Staat sollte allen Bürgern gehören – daher unser Wort „Republik“."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Volkstribune konnten mit ihrem Veto Entscheidungen stoppen, die den Plebejern schadeten.",
+      "answer": true,
+      "explanation": "Das Veto war das wichtigste Werkzeug der Tribune. Es war ein Ergebnis der Ständekämpfe."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Regeln gegen zu viel Macht",
+      "text": "Annuität: Jedes Amt dauerte nur ein Jahr. Kollegialität: Jedes Amt hatten mindestens zwei Personen. Wer Konsul werden wollte, stieg die Ämterlaufbahn hinauf: Quästor → Ädil → Prätor → Konsul.",
+      "tip": "Annuität = ein Jahr, Kollegialität = mindestens zwei"
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze die beiden Grundsätze.",
+      "text": "Die ___ begrenzt ein Amt auf ein Jahr. Die ___ verteilt es auf mindestens zwei Personen.",
+      "answers": [
+        "Annuität",
+        "Kollegialität"
+      ],
+      "distractors": [
+        "Diktatur",
+        "Monarchie"
+      ],
+      "explanation": "Zeit begrenzen und Macht teilen: So wollten die Römer einen neuen Alleinherrscher verhindern."
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "prompt": "Ordne die Ämter vom ersten bis zum höchsten.",
+      "items": [
+        "Quästor",
+        "Ädil",
+        "Prätor",
+        "Konsul"
+      ],
+      "explanation": "Wer Konsul wurde, hatte vorher schon Erfahrung mit Geld, Märkten und Gerichten gesammelt."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Wie heißt die Gruppe der alten Adelsfamilien, die anfangs allein die hohen Ämter besetzte?",
+      "answers": [
+        "Patrizier",
+        "die Patrizier"
+      ],
+      "explanation": "Die Plebejer erkämpften sich in den Ständekämpfen Schritt für Schritt den Zugang zu allen Ämtern."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Vom Stadtstaat zur Großmacht",
+      "text": "509 v. Chr. (Überlieferung): Beginn der Republik. Um 450 v. Chr.: Zwölftafelgesetz. 312 v. Chr.: Bau der Via Appia. Um 270 v. Chr.: Rom beherrscht Italien. 264–146 v. Chr.: Punische Kriege; 146 v. Chr. wird Karthago zerstört.",
+      "tip": "Republik ab 509, Italien um 270, Karthago zerstört 146 v. Chr."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Bringe die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "Beginn der Republik",
+        "Zwölftafelgesetz",
+        "Bau der Via Appia",
+        "Hannibal überquert die Alpen",
+        "Zerstörung Karthagos"
+      ],
+      "explanation": "Je größer die Jahreszahl vor Christus, desto früher war das Ereignis: 509, um 450, 312, 218, 146."
+    },
+    {
+      "id": "e8",
+      "type": "multi",
+      "prompt": "Welche Mittel nutzte Rom, um Italien zu beherrschen? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Verträge mit Bundesgenossen",
+        "Kolonien als Stützpunkte",
+        "Straßen wie die Via Appia",
+        "einen König für ganz Italien",
+        "hohe Steuern von allen Bundesgenossen"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Die Bundesgenossen zahlten keine Steuern, sondern stellten Soldaten. Einen König gab es in der Republik nicht."
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": "Warum war Hannibals Zug über die Alpen so überraschend?",
+      "options": [
+        "Die Römer erwarteten keinen Angriff über das Hochgebirge.",
+        "Hannibal kam mit einer riesigen Flotte.",
+        "Hannibal war ein römischer Konsul.",
+        "Die Alpen lagen in Afrika."
+      ],
+      "answer": 0,
+      "explanation": "Hannibal kam von Spanien über Land. Mit diesem Weg hatte in Rom niemand gerechnet."
+    }
+  ]
+}

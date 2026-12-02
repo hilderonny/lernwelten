@@ -1,0 +1,143 @@
+{
+  "id": "orders",
+  "title": "Patrizier und Plebejer",
+  "intro": "Du lernst, wie die Plebejer in den Ständekämpfen mehr Rechte erstritten.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Zwei Stände",
+      "text": "In der frühen Republik gab es zwei Gruppen, die Stände. Die Patrizier waren alte, angesehene Adelsfamilien. Die Plebejer waren alle anderen Bürger: Bauern, Handwerker, Händler. Einige Plebejer waren auch reich.\n\nAm Anfang durften nur Patrizier die hohen Ämter übernehmen.",
+      "tip": "Patrizier = alte Adelsfamilien. Plebejer = die große Mehrheit der Bürger."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wer waren die Patrizier?",
+      "options": [
+        "alte, angesehene Adelsfamilien",
+        "alle Bauern und Handwerker",
+        "Sklaven aus fremden Ländern",
+        "die Soldaten der Etrusker"
+      ],
+      "answer": 0,
+      "explanation": "Die Patrizier waren eine kleine Gruppe alter Familien. Anfangs hatten nur sie Zugang zu den hohen Ämtern."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Alle Plebejer waren arm.",
+      "answer": false,
+      "explanation": "Die meisten Plebejer waren einfache Leute, aber manche wurden durch Handel reich. Gerade sie wollten auch Ämter übernehmen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Der Auszug der Plebejer",
+      "text": "Die Plebejer kämpften im Heer, durften aber kaum mitbestimmen. Laut Überlieferung zogen sie 494 v. Chr. aus Rom aus und weigerten sich, Kriegsdienst zu leisten – wie bei einem Streik.\n\nOhne sie fehlten Soldaten und Arbeiter. Die Patrizier mussten nachgeben. Dieser Streit um Rechte dauerte etwa 200 Jahre: die Ständekämpfe.",
+      "tip": "Die Ständekämpfe waren der lange Streit der Plebejer um gleiche Rechte."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Wie nennt man den langen Streit zwischen Patriziern und Plebejern?",
+      "answers": [
+        "Ständekämpfe",
+        "Ständekampf",
+        "die Ständekämpfe",
+        "Staendekaempfe"
+      ],
+      "explanation": "Die Stände kämpften dabei nicht mit Waffen gegeneinander. Die Plebejer setzten vor allem darauf, dass Rom sie brauchte."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Volkstribune",
+      "text": "Ein wichtiges Ergebnis: Die Plebejer wählten eigene Vertreter, die Volkstribune. Ein Tribun konnte mit dem Wort „Veto“ („Ich verbiete“) eine Entscheidung stoppen, die Plebejern schadete.\n\nDas ist wie der Pfiff eines Schiedsrichters: Das Spiel steht sofort still. Wer einem Tribun Gewalt antat, wurde schwer bestraft.",
+      "tip": "Volkstribune schützten die Plebejer mit ihrem Veto."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Mit dem Wort „___“ konnte ein Volkstribun eine Entscheidung stoppen.",
+      "answers": [
+        "Veto"
+      ],
+      "distractors": [
+        "Salve",
+        "Forum",
+        "Ave"
+      ],
+      "explanation": "Veto heißt „ich verbiete“. Das Wort benutzen wir bis heute, wenn jemand eine Entscheidung blockiert."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Wozu gab es die Volkstribune?",
+      "options": [
+        "um die Plebejer vor ungerechten Entscheidungen zu schützen",
+        "um das Heer im Krieg zu führen",
+        "um die Staatskasse zu verwalten",
+        "um einen neuen König zu wählen"
+      ],
+      "answer": 0,
+      "explanation": "Die Tribune waren die Beschützer der Plebejer. Das Heer führten die Konsuln, die Kasse verwalteten die Quästoren."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Das Zwölftafelgesetz",
+      "text": "Früher kannten vor allem Patrizier die Gesetze. Sie konnten sie zu ihrem Vorteil auslegen.\n\nUm 450 v. Chr. wurden die Gesetze auf zwölf Tafeln aufgeschrieben und auf dem Forum aufgestellt. Das ist wie bei Spielregeln, die man aufschreibt: Jetzt kann jeder nachlesen, was gilt.",
+      "tip": "Um 450 v. Chr.: Das Zwölftafelgesetz machte die Gesetze für alle sichtbar."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "Das Zwölftafelgesetz wurde öffentlich aufgestellt, damit alle die Gesetze kennen konnten.",
+      "answer": true,
+      "explanation": "Aufgeschriebene Gesetze schützen vor Willkür. Die Tafeln selbst sind verloren; wir kennen Teile davon aus Zitaten späterer Schriftsteller."
+    },
+    {
+      "id": "l5",
+      "type": "learn",
+      "title": "Am Ziel",
+      "text": "Schritt für Schritt erreichten die Plebejer mehr. Seit 367 v. Chr. durfte einer der beiden Konsuln ein Plebejer sein. 287 v. Chr. wurde beschlossen: Beschlüsse der Versammlung der Plebejer gelten für alle Bürger.\n\nDamit standen Plebejern alle Ämter offen. Reiche Plebejer bildeten mit den Patriziern eine neue Oberschicht.",
+      "tip": "Am Ende der Ständekämpfe konnten Plebejer alle Ämter erreichen."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Bringe die Ereignisse der Ständekämpfe in die richtige Reihenfolge.",
+      "items": [
+        "494 v. Chr.: Auszug der Plebejer (Überlieferung)",
+        "um 450 v. Chr.: Zwölftafelgesetz",
+        "367 v. Chr.: Ein Konsul darf Plebejer sein.",
+        "287 v. Chr.: Beschlüsse der Plebejer gelten für alle."
+      ],
+      "explanation": "Die Plebejer erkämpften ihre Rechte über rund 200 Jahre, Stück für Stück."
+    },
+    {
+      "id": "e8",
+      "type": "multi",
+      "prompt": "Welche Ergebnisse brachten die Ständekämpfe? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Volkstribune schützten die Plebejer.",
+        "Die Gesetze wurden aufgeschrieben.",
+        "Plebejer konnten Konsul werden.",
+        "Die Sklaverei wurde abgeschafft.",
+        "Rom bekam wieder einen König."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Die Ständekämpfe betrafen nur Bürger. An der Lage der Sklaven änderten sie nichts, und einen König wollte niemand zurück."
+    }
+  ]
+}

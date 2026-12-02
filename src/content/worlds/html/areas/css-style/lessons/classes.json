@@ -1,0 +1,133 @@
+{
+  "id": "classes",
+  "title": "Klassen",
+  "intro": "Du lernst, wie du mit Klassen nur ausgewählte Elemente gestaltest.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ein Aufkleber für die Kiste",
+      "text": "Eine Regel mit `p` trifft alle Absätze. Oft willst du aber nur einen bestimmten Absatz anders gestalten.\n\nDann gibst du ihm eine Klasse mit dem Attribut `class`. Das ist wie ein Aufkleber auf der Kiste: „tipp“. Der Maler streicht dann nur die Kisten mit diesem Aufkleber.",
+      "code": "<p class=\"tipp\">Trink genug Wasser.</p>\n<p>Das ist ein normaler Absatz.</p>",
+      "tip": "Mit class klebst du einem Element einen Aufkleber auf."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Eine Regel mit dem Selektor p trifft alle Absätze der Seite.",
+      "answer": true,
+      "explanation": "Ein Tag-Selektor trifft jedes Element mit diesem Tag. Für eine Auswahl brauchst du eine Klasse."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Wie gibst du einem Absatz die Klasse „wichtig“?",
+      "format": "code",
+      "options": [
+        "<p class=\"wichtig\">",
+        "<p wichtig>",
+        "<class=\"wichtig\">",
+        "<p.wichtig>"
+      ],
+      "answer": 0,
+      "explanation": "class ist ein Attribut. Es steht wie jedes Attribut im Start-Tag: class=\"wichtig\"."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Der Selektor mit Punkt",
+      "text": "Im CSS schreibst du einen Punkt vor den Namen der Klasse: `.tipp`. So weiß der Browser, dass eine Klasse gemeint ist und kein Tag.\n\nDie Regel trifft nur Elemente mit diesem Aufkleber. Alle anderen bleiben, wie sie sind.",
+      "code": ".tipp {\n  background-color: yellow;\n}",
+      "tip": ".name trifft alle Elemente mit class=\"name\"."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Die Regel soll alle Elemente mit class=\"warnung\" treffen. Ergänze den Selektor.",
+      "format": "code",
+      "text": "___ {\n  color: red;\n}",
+      "answers": [
+        ".warnung"
+      ],
+      "distractors": [
+        "warnung",
+        "class",
+        "p."
+      ],
+      "explanation": "Vor den Klassennamen gehört ein Punkt: .warnung. Ohne Punkt würde der Browser einen Tag „warnung“ suchen."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Im style steht: .neu { color: blue; }. Welcher Text wird blau?",
+      "code": "<p class=\"neu\">Hallo</p>\n<p>Tschüss</p>",
+      "options": [
+        "nur „Hallo“",
+        "nur „Tschüss“",
+        "beide"
+      ],
+      "answer": 0,
+      "explanation": "Nur „Hallo“ hat den Aufkleber neu. Der andere Absatz bleibt, wie er ist."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Ein Aufkleber für viele",
+      "text": "Dieselbe Klasse kannst du vielen Elementen geben. Dabei ist egal, welcher Tag es ist: `p`, `h2` oder `li`. Alle mit dem Aufkleber werden gleich gestaltet.\n\nKlassennamen schreibst du am besten klein und ohne Leerzeichen.",
+      "code": "<h2 class=\"tipp\">Tipp</h2>\n<p class=\"tipp\">Trink genug Wasser.</p>",
+      "tip": "Eine Klasse kann an vielen Elementen kleben, egal welcher Tag."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Im style steht: .tipp { color: green; }. Welche Texte werden grün? Mehrere Antworten sind richtig.",
+      "code": "<p class=\"tipp\">Eins</p>\n<p>Zwei</p>\n<h2 class=\"tipp\">Drei</h2>\n<li>Vier</li>",
+      "options": [
+        "Eins",
+        "Zwei",
+        "Drei",
+        "Vier"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "„Eins“ und „Drei“ haben die Klasse tipp. Dass „Drei“ ein h2 ist, spielt keine Rolle."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Wie lautet der CSS-Selektor für die Klasse sport?",
+      "format": "code",
+      "answers": [
+        ".sport"
+      ],
+      "explanation": "Klassen-Selektoren beginnen mit einem Punkt: .sport."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Welche Elemente trifft der Selektor? Ordne zu.",
+      "format": "code",
+      "pairs": [
+        {
+          "left": "p",
+          "right": "alle Absätze"
+        },
+        {
+          "left": ".tipp",
+          "right": "alle mit class=\"tipp\""
+        },
+        {
+          "left": "h1",
+          "right": "alle Überschriften h1"
+        }
+      ],
+      "explanation": "Ohne Punkt ist der Selektor ein Tag, mit Punkt eine Klasse."
+    }
+  ]
+}

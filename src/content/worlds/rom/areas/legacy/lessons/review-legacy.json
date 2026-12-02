@@ -1,0 +1,131 @@
+{
+  "id": "review-legacy",
+  "title": "Wiederholung: Untergang und Erbe",
+  "intro": "Du wiederholst die Spätantike und das Erbe Roms.",
+  "audience": {
+    "minAge": 14,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Von der Krise zum Ende Westroms",
+      "text": "Im 3. Jahrhundert: Soldatenkaiser, Angriffe, Geldentwertung. Diokletian ordnete das Reich mit der Tetrarchie neu (ab 293). Konstantin förderte das Christentum (313) und gründete Konstantinopel (330). 380 wurde das Christentum Staatsreligion. 395 wurde das Reich geteilt, 476 endete Westrom.",
+      "tip": "Krise → Reformen → Teilung 395 → Ende Westroms 476"
+    },
+    {
+      "id": "e1",
+      "type": "order",
+      "prompt": "Bringe die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "Beginn der Tetrarchie",
+        "Religionsfreiheit auch für Christen",
+        "Einweihung Konstantinopels",
+        "Teilung des Reiches",
+        "Ende Westroms"
+      ],
+      "explanation": "293, 313, 330, 395, 476 – alles n. Chr."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Ordne die Personen zu.",
+      "pairs": [
+        {
+          "left": "Diokletian",
+          "right": "führte die Tetrarchie ein"
+        },
+        {
+          "left": "Konstantin",
+          "right": "gründete Konstantinopel"
+        },
+        {
+          "left": "Theodosius",
+          "right": "machte das Christentum zur Staatsreligion"
+        },
+        {
+          "left": "Odoaker",
+          "right": "setzte 476 den letzten Kaiser im Westen ab"
+        }
+      ],
+      "explanation": "Jede dieser Personen steht für einen Wendepunkt der Spätantike."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Was bedeutete Geldentwertung im 3. Jahrhundert?",
+      "options": [
+        "Münzen enthielten weniger Silber, und die Preise stiegen.",
+        "Münzen wurden aus Gold statt aus Silber gemacht.",
+        "Die Kaiser schafften das Geld ab.",
+        "Alle Preise sanken stark."
+      ],
+      "answer": 0,
+      "explanation": "Weniger Silber in der Münze bedeutete weniger Wert. Händler verlangten dafür mehr Münzen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Ostrom",
+      "text": "Ostrom überstand das Ende Westroms. Justinian ließ die Hagia Sophia bauen und das römische Recht sammeln. Erst 1453 eroberten die Osmanen Konstantinopel.",
+      "tip": "Ostrom bestand bis 1453."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Ostrom bestand nach dem Ende Westroms noch fast 1000 Jahre.",
+      "answer": true,
+      "explanation": "Von 476 bis 1453 sind es 977 Jahre."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Wie heißt Konstantinopel heute?",
+      "answers": [
+        "Istanbul"
+      ],
+      "explanation": "Nach der Eroberung 1453 wurde die Stadt Hauptstadt des Osmanischen Reiches. Heute ist Istanbul die größte Stadt der Türkei."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Was von Rom bleibt",
+      "text": "Romanische Sprachen und viele Lehnwörter, das lateinische Alphabet, das römische Recht, Städte und Straßen, Bautechnik mit Beton und Bogen, der Kalender mit Juli und August.",
+      "tip": "Sprache, Recht, Städte, Bauten, Kalender: Rom lebt im Alltag weiter."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Beispiele zeigen das Erbe Roms? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "das Wort „Fenster“",
+        "der Monatsname Juli",
+        "die Stadt Köln",
+        "die Erfindung des Telefons",
+        "die Kartoffel auf unseren Tellern"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Fenster kommt von fenestra, Juli von Iulius, Köln von Colonia. Telefon und Kartoffel kamen erst viel später nach Europa."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Italienisch, Spanisch und Französisch heißen ___ Sprachen, weil sie vom Latein abstammen.",
+      "answers": [
+        "romanische"
+      ],
+      "distractors": [
+        "germanische",
+        "slawische",
+        "griechische"
+      ],
+      "explanation": "Romanisch kommt von Roma. Deutsch und Englisch sind germanische Sprachen, Polnisch ist slawisch."
+    }
+  ]
+}

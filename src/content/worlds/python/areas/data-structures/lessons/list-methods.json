@@ -1,0 +1,175 @@
+{
+  "id": "list-methods",
+  "title": "Listen verändern",
+  "intro": "Du lernst, Listen mit `insert`, `remove`, `pop` und `sort` zu verändern und `sort()` von `sorted()` zu unterscheiden.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "insert und remove",
+      "text": "`liste.insert(i, x)` fügt x **vor** Index i ein; die folgenden Elemente rücken nach hinten.\n\n`liste.remove(x)` entfernt das **erste** Element mit dem Wert x. Kommt x nicht vor, gibt es einen `ValueError`.",
+      "code": "a = [1, 2, 3]\na.insert(0, 9)\nprint(a)\na.remove(2)\nprint(a)",
+      "tip": "remove sucht nach dem Wert und entfernt nur das erste Vorkommen."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "[1, 9, 2, 3]",
+        "[9, 1, 2, 3]",
+        "[1, 2, 9, 3]",
+        "[1, 9, 3]"
+      ],
+      "answer": 0,
+      "explanation": "insert(1, 9) setzt die 9 an Index 1. Die 2 und die 3 rücken eine Stelle nach hinten, nichts wird ersetzt.",
+      "code": "a = [1, 2, 3]\na.insert(1, 9)\nprint(a)",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "[1, 3, 2]",
+        "[1,3,2]"
+      ],
+      "explanation": "remove(3) entfernt nur die erste 3. Die zweite 3 bleibt in der Liste.",
+      "code": "a = [3, 1, 3, 2]\na.remove(3)\nprint(a)",
+      "format": "code"
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "pop",
+      "text": "`liste.pop()` entfernt das **letzte** Element und **gibt es zurück** – du kannst es also in einer Variablen speichern. `liste.pop(i)` entfernt das Element an Index i.\n\nMerke den Unterschied: `remove` arbeitet mit dem **Wert**, `pop` mit dem **Index**.",
+      "code": "a = [4, 5, 6]\nletztes = a.pop()\nprint(letztes, a)\nerstes = a.pop(0)\nprint(erstes, a)",
+      "tip": "pop gibt das entfernte Element zurück."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jeder Methode zu, was sie tut.",
+      "pairs": [
+        {
+          "left": "append(x)",
+          "right": "hängt x hinten an"
+        },
+        {
+          "left": "insert(i, x)",
+          "right": "fügt x vor Index i ein"
+        },
+        {
+          "left": "remove(x)",
+          "right": "entfernt das erste x"
+        },
+        {
+          "left": "pop(i)",
+          "right": "entfernt Index i und gibt ihn zurück"
+        }
+      ],
+      "explanation": "append und insert fügen hinzu, remove und pop entfernen. remove sucht nach einem Wert, pop nach einer Position.",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "[5, 6, 4]",
+        "[5,6,4]"
+      ],
+      "explanation": "pop(0) entfernt die 4 vom Anfang und gibt sie zurück. append hängt sie hinten wieder an.",
+      "code": "a = [4, 5, 6]\nx = a.pop(0)\na.append(x)\nprint(a)",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "sort und sorted",
+      "text": "`liste.sort()` sortiert die Liste **selbst** und gibt `None` zurück. `sorted(liste)` lässt die Liste unverändert und gibt eine **neue**, sortierte Liste zurück.\n\nMit `reverse=True` wird absteigend sortiert. Strings werden alphabetisch sortiert.",
+      "code": "a = [3, 1, 2]\nb = sorted(a)\nprint(a, b)\na.sort(reverse=True)\nprint(a)",
+      "tip": "sort() verändert die Liste und liefert None, sorted() liefert eine neue Liste."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "[3, 1, 2] [1, 2, 3]",
+        "[1, 2, 3] [1, 2, 3]",
+        "[3, 1, 2] None",
+        "[1, 2, 3] None"
+      ],
+      "answer": 0,
+      "explanation": "sorted() lässt a unverändert und liefert eine neue, sortierte Liste.",
+      "code": "a = [3, 1, 2]\nb = sorted(a)\nprint(a, b)",
+      "format": "code"
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "Dieser Code gibt `[1, 2, 3]` aus.",
+      "answer": false,
+      "explanation": "a.sort() sortiert zwar, gibt aber None zurück. Durch a = a.sort() steht danach None in a.",
+      "code": "a = [3, 1, 2]\na = a.sort()\nprint(a)",
+      "format": "code"
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze, damit `[9, 4, 1]` ausgegeben wird.",
+      "text": "zahlen = [4, 9, 1]\nzahlen.sort(reverse=___)\nprint(zahlen)",
+      "answers": [
+        "True"
+      ],
+      "distractors": [
+        "False",
+        "sorted"
+      ],
+      "explanation": "reverse=True sortiert absteigend, also vom größten zum kleinsten Wert.",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Mehrere Schritte verfolgen",
+      "text": "Bei mehreren Methodenaufrufen hintereinander schreibst du nach **jeder Zeile** den aktuellen Inhalt der Liste auf. Jede Methode arbeitet mit dem Stand, den die vorige hinterlassen hat.",
+      "code": "a = [2, 7]\na.append(5)     # [2, 7, 5]\na.sort()        # [2, 5, 7]\na.pop(0)        # [5, 7]\nprint(a)",
+      "tip": "Nach jeder Zeile den Listeninhalt notieren."
+    },
+    {
+      "id": "e8",
+      "type": "order",
+      "prompt": "Bringe die Namen in die Reihenfolge, die `sorted(namen)` liefert.",
+      "items": [
+        "Ali",
+        "Ben",
+        "Mia",
+        "Tom"
+      ],
+      "explanation": "Strings werden Zeichen für Zeichen alphabetisch verglichen. A kommt vor B, M vor T.",
+      "code": "namen = [\"Tom\", \"Ali\", \"Mia\", \"Ben\"]",
+      "format": "code"
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "[7, 1, 2, 5]",
+        "[7, 2, 5, 8]",
+        "[1, 2, 5, 7]",
+        "[7, 5, 2, 8]"
+      ],
+      "answer": 0,
+      "explanation": "Nach append: [5, 2, 8, 1]. Nach sort: [1, 2, 5, 8]. pop entfernt die 8. insert(0, 7) setzt 7 an den Anfang.",
+      "code": "a = [5, 2, 8]\na.append(1)\na.sort()\na.pop()\na.insert(0, 7)\nprint(a)",
+      "format": "code"
+    }
+  ]
+}

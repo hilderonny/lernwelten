@@ -1,0 +1,140 @@
+{
+  "id": "page-skeleton",
+  "title": "Das Grundgerüst",
+  "intro": "Du lernst das Grundgerüst, das jede HTML-Seite braucht.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Das Gerüst jeder Seite",
+      "text": "Jede HTML-Seite hat dasselbe Grundgerüst, so wie jedes Haus ein Fundament hat.\n\nGanz oben steht `<!doctype html>`. Das sagt dem Browser: Hier kommt eine HTML-Seite. Danach folgt `<html>`. Das ist die große Kiste um alles andere.",
+      "code": "<!doctype html>\n<html>\n  <head>\n    <title>Mein Baumhaus</title>\n  </head>\n  <body>\n    <h1>Willkommen!</h1>\n  </body>\n</html>",
+      "tip": "Ganz oben steht <!doctype html>, darunter die große Kiste html."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "<!doctype html> steht ganz oben in der Datei.",
+      "answer": true,
+      "explanation": "Die erste Zeile sagt dem Browser, dass eine HTML-Seite folgt. Darum steht sie ganz oben."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welches Element ist die große Kiste um die ganze Seite?",
+      "format": "code",
+      "options": [
+        "html",
+        "body",
+        "head",
+        "title"
+      ],
+      "answer": 0,
+      "explanation": "html umschließt alles, auch head und body."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Kopf und Körper",
+      "text": "In `html` stecken zwei Teile: `head` (Kopf) und `body` (Körper).\n\nDer `head` ist wie das Schild an einer Baustelle: Dort stehen Infos über das Haus, aber man wohnt nicht darin. Seine Inhalte erscheinen nicht auf der Seite. Im `body` sind die Zimmer: alles, was du auf der Seite siehst, also Überschriften, Absätze und Listen.",
+      "tip": "Alles, was man auf der Seite sieht, kommt in den body."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Welche Elemente gehören in den body? Mehrere Antworten sind richtig.",
+      "format": "code",
+      "options": [
+        "<h1>",
+        "<p>",
+        "<title>",
+        "<ul>"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Überschriften, Absätze und Listen sieht man auf der Seite, also gehören sie in den body. title gehört in den head."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Wo steht der Text, den Besucher auf der Seite lesen?",
+      "options": [
+        "im body",
+        "im head",
+        "vor <!doctype html>"
+      ],
+      "answer": 0,
+      "explanation": "Der body ist der sichtbare Teil der Seite. Der head enthält nur Infos über die Seite."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Der Titel",
+      "text": "Im `head` steht der `title`. Seinen Text zeigt der Browser nicht auf der Seite. Du siehst ihn oben im Tab, also im Reiter des Browserfensters.\n\nAuch wenn du ein Lesezeichen speicherst, nimmt der Browser diesen Text als Namen.",
+      "code": "<head>\n  <title>Mein Baumhaus</title>\n</head>",
+      "tip": "Der title steht im head, sein Text erscheint im Browser-Tab."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "In welchem Element steht der title? Schreib nur den Namen ohne Klammern.",
+      "answers": [
+        "head",
+        "<head>"
+      ],
+      "explanation": "title gehört zum Kopf der Seite, also in den head. Er ist eine Info über die Seite."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Wo zeigt der Browser den Text „Mein Baumhaus“ aus diesem Code?",
+      "code": "<head>\n  <title>Mein Baumhaus</title>\n</head>",
+      "options": [
+        "oben im Browser-Tab",
+        "als große Überschrift",
+        "ganz unten auf der Seite",
+        "gar nicht"
+      ],
+      "answer": 0,
+      "explanation": "Der title erscheint im Tab des Browsers, nicht auf der Seite selbst. Eine Überschrift bräuchte h1 im body."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Bring den Anfang des Grundgerüsts in die richtige Reihenfolge.",
+      "format": "code",
+      "items": [
+        "<!doctype html>",
+        "<html>",
+        "<head>",
+        "<title>Test</title>",
+        "</head>",
+        "<body>"
+      ],
+      "explanation": "Erst doctype, dann html. Darin zuerst der head mit dem title, danach beginnt der body."
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Ergänze den fehlenden Tag.",
+      "format": "code",
+      "text": "<head>\n  <title>Hobbys</title>\n</head>\n<___>\n  <h1>Meine Hobbys</h1>\n</body>",
+      "answers": [
+        "body"
+      ],
+      "distractors": [
+        "head",
+        "title",
+        "html"
+      ],
+      "explanation": "Nach dem head beginnt der body mit dem sichtbaren Inhalt. Der End-Tag </body> passt dazu."
+    }
+  ]
+}

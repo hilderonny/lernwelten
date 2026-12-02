@@ -1,0 +1,170 @@
+{
+  "id": "adjectives",
+  "title": "Wie ist das?",
+  "intro": "Du lernst Adjektive, die beschreiben, wie jemand oder etwas ist – und wie sie zu ihrem Wort passen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Wie ist jemand?",
+      "text": "Adjektive beschreiben, wie jemand oder etwas ist:\n\nbonus = gut\nmagnus = groß\nparvus = klein\nlaetus = fröhlich\n\nQuintus laetus est. – Quintus ist fröhlich.",
+      "tip": "Adjektive sagen, wie etwas ist."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "bonus",
+          "right": "gut"
+        },
+        {
+          "left": "magnus",
+          "right": "groß"
+        },
+        {
+          "left": "parvus",
+          "right": "klein"
+        },
+        {
+          "left": "laetus",
+          "right": "fröhlich"
+        }
+      ],
+      "explanation": "Diese vier Adjektive brauchst du oft."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Übersetze: „Quintus laetus est.“",
+      "answers": [
+        "Quintus ist fröhlich.",
+        "Quintus ist fröhlich",
+        "Quintus ist froh.",
+        "Quintus ist froh",
+        "Quintus ist glücklich.",
+        "Quintus ist glücklich"
+      ],
+      "explanation": "laetus = fröhlich, froh."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Partnerlook",
+      "text": "Ein Adjektiv passt sich seinem Wort an – wie zwei Freunde im Partnerlook:\n\nweiblich: puella laeta, Livia laeta\nmännlich: amicus laetus, Quintus laetus\n\nLivia laeta est. – Livia ist fröhlich.",
+      "tip": "Das Adjektiv bekommt die passende Endung: -a zu weiblich, -us zu männlich."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Welche Form passt? „Livia … est.“ (Livia ist fröhlich.)",
+      "options": [
+        "laeta",
+        "laetus",
+        "laeti"
+      ],
+      "answer": 0,
+      "explanation": "Livia ist weiblich – im Partnerlook also laeta."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze: „Das Landhaus ist groß.“",
+      "text": "Villa ___ est.",
+      "answers": [
+        "magna"
+      ],
+      "distractors": [
+        "magnus",
+        "magni"
+      ],
+      "explanation": "villa ist weiblich (-a), also magna."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Partnerlook im Plural",
+      "text": "Auch im Plural passt das Adjektiv zum Wort:\n\nServi laeti sunt. – Die Sklaven sind fröhlich.\nPuellae parvae sunt. – Die Mädchen sind klein.",
+      "tip": "Plural: -i zu männlich, -ae zu weiblich."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "In „Amici boni sunt.“ passt boni zu amici.",
+      "answer": true,
+      "explanation": "Beide enden auf -i: männlich und Plural – perfekter Partnerlook."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze: „Die Mädchen sind klein, die Pferde sind groß.“",
+      "text": "Puellae ___ sunt, equi ___ sunt.",
+      "answers": [
+        "parvae",
+        "magni"
+      ],
+      "distractors": [
+        "parvi",
+        "magnae",
+        "parva"
+      ],
+      "explanation": "puellae → parvae, equi → magni."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Adjektiv neben dem Wort",
+      "text": "Ein Adjektiv kann auch direkt neben seinem Wort stehen, meist dahinter:\n\namicus bonus – ein guter Freund\nvia longa – eine lange Straße (longus = lang)\n\nMarcus amicus bonus est. – Marcus ist ein guter Freund.",
+      "tip": "Das Adjektiv steht oft hinter seinem Wort: via longa = eine lange Straße."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Was bedeutet „villa parva“?",
+      "options": [
+        "ein kleines Landhaus",
+        "ein großes Landhaus",
+        "viele kleine Landhäuser"
+      ],
+      "answer": 0,
+      "explanation": "parva = klein, im Singular und weiblich wie villa."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Übersetze: „Livia amica bona est.“",
+      "answers": [
+        "Livia ist eine gute Freundin.",
+        "Livia ist eine gute Freundin",
+        "Livia ist die gute Freundin.",
+        "Livia ist die gute Freundin",
+        "Livia ist gute Freundin.",
+        "Livia ist gute Freundin"
+      ],
+      "explanation": "amica bona = eine gute Freundin. Das Adjektiv steht hinter dem Wort."
+    },
+    {
+      "id": "e9",
+      "type": "multi",
+      "prompt": "Welche Paare passen zusammen? Mehrere Antworten sind richtig.",
+      "options": [
+        "via longa",
+        "hortus magna",
+        "servi laeti",
+        "puellae boni",
+        "amicus parvus"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Richtig ist der Partnerlook: via longa, servi laeti, amicus parvus. Es heißt hortus magnus und puellae bonae."
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "id": "sets",
+  "title": "Mengen",
+  "intro": "Du lernst, wie Mengen Duplikate entfernen und wie du mit Vereinigung, Schnitt und Differenz rechnest.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Mengen",
+      "text": "Eine **Menge** (`set`) enthält jeden Wert **höchstens einmal**: `{1, 2, 3}`. Sie hat keine feste Reihenfolge, deshalb gibt es **keinen Index** (`s[0]` ist ein `TypeError`).\n\n`set(folge)` macht aus einer Liste oder einem String eine Menge und entfernt dabei Duplikate. Die leere Menge ist `set()` – denn `{}` ist ein leeres **dict**.",
+      "code": "s = set([1, 2, 2, 3])\nprint(len(s))\nprint(sorted(set(\"banane\")))\nprint(type({}))",
+      "tip": "Keine Duplikate, kein Index; leere Menge = set()."
+    },
+    {
+      "id": "e1",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "3"
+      ],
+      "explanation": "Die Menge enthält nur 1, 2 und 3 – jede Zahl einmal.",
+      "code": "print(len(set([1, 2, 2, 3, 3, 3])))",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "`{}` erzeugt eine leere Menge.",
+      "answer": false,
+      "explanation": "{} ist ein leeres Dictionary. Eine leere Menge erzeugst du mit set()."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "['a', 'b', 'e', 'n']",
+        "['b', 'a', 'n', 'e']",
+        "['a', 'a', 'b', 'e', 'n', 'n']",
+        "{'a', 'b', 'e', 'n'}"
+      ],
+      "answer": 0,
+      "explanation": "set entfernt die doppelten Buchstaben. sorted macht daraus eine alphabetisch sortierte Liste.",
+      "code": "print(sorted(set(\"banane\")))",
+      "format": "code"
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "add und in",
+      "text": "`s.add(x)` fügt einen Wert hinzu; ist er schon enthalten, passiert nichts. `s.remove(x)` entfernt ihn.\n\n`x in s` prüft, ob ein Wert enthalten ist – bei Mengen geht das auch bei sehr vielen Elementen sehr schnell.",
+      "code": "s = {1, 2}\ns.add(2)\ns.add(3)\nprint(len(s), 3 in s)",
+      "tip": "add eines vorhandenen Werts ändert nichts."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "Die 2 ist schon enthalten, add(2) ändert nichts. Nur die 3 kommt neu dazu: {1, 2, 3}.",
+      "code": "s = {1, 2}\ns.add(2)\ns.add(3)\nprint(len(s))",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Mengenoperationen",
+      "text": "`a | b` – **Vereinigung**: alles, was in a oder b ist.\n`a & b` – **Schnitt**: nur, was in beiden ist.\n`a - b` – **Differenz**: was in a, aber nicht in b ist.\n\nDas Ergebnis ist jeweils eine neue Menge; `a - b` und `b - a` sind verschieden.",
+      "code": "a = {1, 2, 3}\nb = {2, 3, 4}\nprint(a | b)\nprint(a & b)\nprint(a - b)",
+      "tip": "| oder, & und, - ohne."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "`a = {1, 2, 3}` und `b = {2, 3, 4}`. Ordne jedem Ausdruck das Ergebnis zu.",
+      "pairs": [
+        {
+          "left": "a | b",
+          "right": "{1, 2, 3, 4}"
+        },
+        {
+          "left": "a & b",
+          "right": "{2, 3}"
+        },
+        {
+          "left": "a - b",
+          "right": "{1}"
+        },
+        {
+          "left": "b - a",
+          "right": "{4}"
+        }
+      ],
+      "explanation": "Die Vereinigung sammelt alles, der Schnitt nur Gemeinsames. Die Differenz behält, was nur im linken Operanden vorkommt.",
+      "format": "code"
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "5"
+      ],
+      "explanation": "Die Vereinigung ist {1, 2, 3, 4, 5}. Die 3 kommt in beiden vor, zählt aber nur einmal.",
+      "code": "print(len({1, 2, 3} | {3, 4, 5}))",
+      "format": "code"
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Gesucht sind die Fächer, die **beide** gewählt haben. Ergänze.",
+      "text": "mia = {\"Mathe\", \"Kunst\"}\ntom = {\"Kunst\", \"Sport\"}\nbeide = mia ___ tom\nprint(beide)",
+      "answers": [
+        "&"
+      ],
+      "distractors": [
+        "|",
+        "-",
+        "+"
+      ],
+      "explanation": "Gemeinsame Elemente liefert der Schnitt &. Mit | kämen alle Fächer heraus, + gibt es für Mengen nicht.",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Wofür Mengen?",
+      "text": "Mengen sind ideal, um **Duplikate zu entfernen**, um schnell zu prüfen, ob etwas vorkommt, und um Gemeinsamkeiten oder Unterschiede zwischen Sammlungen zu finden.\n\nDie ursprüngliche Reihenfolge geht dabei verloren. Brauchst du eine geordnete Ausgabe, nutze `sorted(menge)` – das liefert eine Liste.",
+      "code": "namen = [\"Tom\", \"Ali\", \"Tom\"]\nprint(sorted(set(namen)))",
+      "tip": "Duplikate weg: sorted(set(liste))."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "['Ali', 'Mia', 'Tom']",
+        "['Tom', 'Ali', 'Mia']",
+        "['Ali', 'Ali', 'Mia', 'Tom', 'Tom']",
+        "{'Ali', 'Mia', 'Tom'}"
+      ],
+      "answer": 0,
+      "explanation": "set entfernt doppelte Namen, sorted gibt eine alphabetisch sortierte Liste zurück.",
+      "code": "namen = [\"Tom\", \"Ali\", \"Tom\", \"Mia\", \"Ali\"]\nprint(sorted(set(namen)))",
+      "format": "code"
+    },
+    {
+      "id": "e9",
+      "type": "multi",
+      "prompt": "Welche Aussagen über Mengen stimmen? (Mehrere Antworten möglich)",
+      "options": [
+        "Eine Menge kann denselben Wert zweimal enthalten.",
+        "`s[0]` liefert das erste Element.",
+        "`set()` ist eine leere Menge.",
+        "`x in s` prüft, ob x enthalten ist.",
+        "`a - b` enthält, was in a, aber nicht in b ist."
+      ],
+      "answers": [
+        2,
+        3,
+        4
+      ],
+      "explanation": "Mengen haben keine Duplikate und keine Reihenfolge, also auch keinen Index."
+    }
+  ]
+}

@@ -1,13 +1,18 @@
 {
   "id": "python",
-  "title": "Python Einsteiger",
-  "description": "Lerne, Python-Code zu lesen und vorherzusagen, was er tut.",
+  "title": "Python-Labor",
   "category": "programming",
-  "audience": { "minAge": 11, "maxAge": 14 },
-  "theme": { "primary": "#3b6e1f", "accent": "#e0b000", "background": "#eef7d8", "icon": "🐍" },
-  "unlock": {},
-  "units": [
-    { "id": "u1", "title": "Erste Schritte", "lessons": ["print", "variables", "data-types", "arithmetic"] },
-    { "id": "u2", "title": "Entscheidungen", "lessons": ["strings-input", "comparisons", "if-else", "review-basics"] }
+  "description": "Lies, verstehe und sage Python-Code voraus wie ein Profi – von den Grundlagen bis zu echten Algorithmen, die Probleme clever lösen.",
+  "theme": {
+    "primary": "#15803d",
+    "accent": "#ca8a04",
+    "background": "#f0fdf4",
+    "icon": "🐍"
+  },
+  "areas": [
+    "basics",
+    "data-structures",
+    "functions",
+    "algorithms"
   ]
 }

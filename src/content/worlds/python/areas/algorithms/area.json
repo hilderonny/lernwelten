@@ -1,0 +1,30 @@
+{
+  "id": "algorithms",
+  "title": "Algorithmen-Arena",
+  "description": "Suchen, Sortieren, Rekursion: Du verfolgst klassische Algorithmen Schritt für Schritt und vergleichst, wie schnell sie sind.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "theme": {
+    "icon": "🏆"
+  },
+  "unlock": {
+    "after": [
+      "python/data-structures",
+      "python/functions"
+    ]
+  },
+  "lessons": [
+    "what-is-algorithm",
+    "linear-search",
+    "binary-search",
+    "complexity",
+    "bubble-sort",
+    "selection-insertion",
+    "recursion",
+    "recursive-thinking",
+    "merge-sort",
+    "review-algorithms"
+  ]
+}

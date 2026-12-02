@@ -1,0 +1,173 @@
+{
+  "id": "salve",
+  "title": "Salve und Vale",
+  "intro": "Du lernst, wie du auf Latein grüßt, wie du die Wörter aussprichst und wer Quintus und Livia sind.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Salve!",
+      "text": "Die Römer grüßten mit „Salve!“. Das heißt „Sei gegrüßt!“ – oder einfach „Hallo!“.\n\nGrüßt du mehrere Leute auf einmal, sagst du „Salvete!“. Die Endung -te zeigt: Es sind mehrere.",
+      "tip": "salve = Hallo zu einer Person, salvete = Hallo zu mehreren."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was bedeutet „Salve!“?",
+      "options": [
+        "Hallo!",
+        "Tschüss!",
+        "Danke!",
+        "Bitte!"
+      ],
+      "answer": 0,
+      "explanation": "„Salve!“ ist der römische Gruß – wie unser „Hallo!“."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Grüßt Livia ihre beiden Freundinnen zusammen, sagt sie „Salvete!“.",
+      "answer": true,
+      "explanation": "Bei mehreren Personen hängst du -te an: salve → salvete."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Vale!",
+      "text": "Zum Abschied sagten die Römer „Vale!“. Das heißt „Leb wohl!“ – oder einfach „Tschüss!“.\n\nAuch hier gilt: Verabschiedest du dich von mehreren, sagst du „Valete!“.",
+      "tip": "vale = Tschüss zu einer Person, valete = Tschüss zu mehreren."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "salve",
+          "right": "Hallo (eine Person)"
+        },
+        {
+          "left": "salvete",
+          "right": "Hallo (mehrere)"
+        },
+        {
+          "left": "vale",
+          "right": "Tschüss (eine Person)"
+        },
+        {
+          "left": "valete",
+          "right": "Tschüss (mehrere)"
+        }
+      ],
+      "explanation": "Die Endung -te steht immer für mehrere Personen."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Livia verabschiedet sich von ihrem Vater. Was sagt sie auf Latein?",
+      "answers": [
+        "vale",
+        "vale!"
+      ],
+      "explanation": "Zu einer einzigen Person sagst du „Vale!“."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "So klingt Latein",
+      "text": "Latein sprichst du fast so, wie du es schreibst. Zwei Regeln helfen dir:\n\nDas c klingt immer wie k: Cornelia sprichst du „Kornelia“, Marcus „Markus“.\n\nDas v klingt wie w: vale sprichst du „wale“.",
+      "tip": "c klingt immer wie k, v klingt wie w."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Wie sprichst du „Cornelia“ aus?",
+      "options": [
+        "Kornelia",
+        "Zornelia",
+        "Tschornelia"
+      ],
+      "answer": 0,
+      "explanation": "Im Lateinischen klingt c immer wie k – auch vor e und i."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "In welchen Namen hörst du ein k? Mehrere Antworten sind richtig.",
+      "options": [
+        "Marcus",
+        "Cornelia",
+        "Livia",
+        "Syrus",
+        "Ferox"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Marcus und Cornelia schreibt man mit c – und c klingt wie k."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Die Familie",
+      "text": "Quintus und Livia sind Geschwister, etwa 12 Jahre alt. Sie leben um 100 n. Chr. in Rom. Ihr Vater heißt Marcus, ihre Mutter Cornelia.\n\nSyrus ist ein Sklave. Sklaven waren in Rom nicht frei und mussten ohne Lohn für ihre Besitzer arbeiten.\n\nDer Hund heißt Ferox – das bedeutet „wild“.",
+      "tip": "Quintus und Livia sind Geschwister. Marcus ist der Vater, Cornelia die Mutter, Syrus der Sklave, Ferox der Hund."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Wer ist wer?",
+      "pairs": [
+        {
+          "left": "Quintus",
+          "right": "Sohn"
+        },
+        {
+          "left": "Livia",
+          "right": "Tochter"
+        },
+        {
+          "left": "Marcus",
+          "right": "Vater"
+        },
+        {
+          "left": "Cornelia",
+          "right": "Mutter"
+        },
+        {
+          "left": "Ferox",
+          "right": "Hund"
+        }
+      ],
+      "explanation": "Diese Familie begleitet dich durch die ganze Lateinwelt."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Wer ist Syrus?",
+      "options": [
+        "ein Sklave der Familie",
+        "der Onkel der Kinder",
+        "ein Nachbarsjunge",
+        "der Lehrer von Quintus"
+      ],
+      "answer": 0,
+      "explanation": "Syrus ist Sklave: Er ist nicht frei und muss für die Familie arbeiten."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Quintus kommt nach Hause und grüßt Marcus und Cornelia zugleich. Was sagt er?",
+      "answers": [
+        "salvete",
+        "salvete!"
+      ],
+      "explanation": "Er grüßt zwei Personen, also „Salvete!“ mit -te."
+    }
+  ]
+}

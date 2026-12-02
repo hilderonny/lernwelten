@@ -11,7 +11,8 @@ const router = createRouter({
   routes: [
     { path: '/', component: () => import('./views/HomeView.vue') },
     { path: '/world/:worldId', component: () => import('./views/WorldView.vue'), props: true },
-    { path: '/world/:worldId/lesson/:lessonId', name: 'lesson', component: () => import('./views/LessonView.vue'), props: true },
+    { path: '/world/:worldId/:areaId', component: () => import('./views/AreaView.vue'), props: true },
+    { path: '/world/:worldId/:areaId/lesson/:lessonId', name: 'lesson', component: () => import('./views/LessonView.vue'), props: true },
     { path: '/profile', component: () => import('./views/ProfileView.vue') },
     // Unknown routes (e.g. dev-only pages in production) go home instead of a blank page.
     { path: '/:pathMatch(.*)*', redirect: '/' },

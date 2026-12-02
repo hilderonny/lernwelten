@@ -1,0 +1,143 @@
+{
+  "id": "image-links",
+  "title": "Bilder als Türen",
+  "intro": "Du lernst, wie ein Bild selbst zur Tür wird.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ein Fenster als Tür",
+      "text": "Du kannst ein Bild in einen Link stecken. Dann ist das Bild selbst klickbar, wie ein Fenster, das zugleich eine Tür ist.\n\nDas `img` steht dabei im `a`, dort wo sonst der Linktext steht.",
+      "code": "<a href=\"katzen.html\">\n  <img src=\"katze.jpg\" alt=\"Zu den Katzen\">\n</a>",
+      "tip": "img im a = ein Bild, auf das man klicken kann."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Steckt ein img in einem a, kann man auf das Bild klicken.",
+      "answer": true,
+      "explanation": "Alles im a gehört zur Tür. Steckt dort ein Bild, ist das Bild klickbar."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Was passiert beim Klick auf das Bild?",
+      "code": "<a href=\"katzen.html\">\n  <img src=\"katze.jpg\" alt=\"Zu den Katzen\">\n</a>",
+      "options": [
+        "Der Browser öffnet die Seite katzen.html.",
+        "Das Bild wird größer.",
+        "Der Browser öffnet nur die Datei katze.jpg.",
+        "Nichts passiert."
+      ],
+      "answer": 0,
+      "explanation": "Das Ziel der Tür steht im href des a: katzen.html. src sagt nur, welches Bild man sieht."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Richtig verschachteln",
+      "text": "Beim Bild-Link ist `a` die äußere Kiste. Das `img` steckt darin.\n\n`img` hat keinen End-Tag. Darum kommt direkt nach dem `img` der End-Tag `</a>`. Umgekehrt geht es nicht: In ein `img` kann nichts hinein.",
+      "tip": "Erst <a ...> öffnen, dann <img ...>, dann </a>."
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "prompt": "Bau den Bild-Link zur Seite hunde.html zusammen.",
+      "format": "code",
+      "items": [
+        "<a href=\"hunde.html\">",
+        "<img src=\"hund.jpg\" alt=\"Zu den Hunden\">",
+        "</a>"
+      ],
+      "explanation": "Die Tür a wird geöffnet, dann kommt das Bild hinein, zum Schluss wird a geschlossen."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Welcher Bild-Link ist richtig gebaut?",
+      "format": "code",
+      "options": [
+        "<a href=\"spiele.html\"><img src=\"ball.jpg\" alt=\"Zu den Spielen\"></a>",
+        "<img src=\"ball.jpg\" alt=\"Zu den Spielen\"><a href=\"spiele.html\"></a>",
+        "<a src=\"spiele.html\"><img href=\"ball.jpg\" alt=\"Zu den Spielen\"></a>"
+      ],
+      "answer": 0,
+      "explanation": "Das img muss im a stecken. Das Ziel steht in href, die Bilddatei in src."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Alt-Text bei Bild-Links",
+      "text": "Ein Bild-Link hat keinen Linktext aus Wörtern. Darum übernimmt der Alt-Text diese Aufgabe.\n\nEr sagt, wohin die Tür führt. Ein Vorleseprogramm liest ihn als Link vor, zum Beispiel „Zu den Katzen“.",
+      "tip": "Beim Bild-Link sagt der Alt-Text, wohin der Link führt."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Ein Bild von einem Fußball führt zur Seite sport.html. Welcher Alt-Text ist am besten?",
+      "options": [
+        "Zur Sport-Seite",
+        "Ball",
+        "fussball.jpg",
+        "Link"
+      ],
+      "answer": 0,
+      "explanation": "Beim Bild-Link ist der Alt-Text der Linktext. Er soll sagen, wohin der Klick führt."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Das Bild soll zur Seite rezepte.html führen. Ergänze.",
+      "format": "code",
+      "text": "<a href=\"___\">\n  <img src=\"pizza.jpg\" alt=\"Zu den Rezepten\">\n</a>",
+      "answers": [
+        "rezepte.html"
+      ],
+      "distractors": [
+        "pizza.jpg",
+        "https://rezepte",
+        "Rezepte"
+      ],
+      "explanation": "Das Ziel der Tür steht im href des a, hier der Dateiname rezepte.html."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Welche Seite öffnet sich beim Klick auf das Bild? Gib den Dateinamen an.",
+      "format": "code",
+      "code": "<a href=\"zoo.html\">\n  <img src=\"affe.jpg\" alt=\"Zum Zoo\">\n</a>",
+      "answers": [
+        "zoo.html"
+      ],
+      "explanation": "Das Ziel steht in href: zoo.html. affe.jpg ist nur das Bild, das man sieht."
+    },
+    {
+      "id": "e8",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "<a>",
+          "right": "die Tür"
+        },
+        {
+          "left": "<img>",
+          "right": "das Fenster"
+        },
+        {
+          "left": "href",
+          "right": "wohin die Tür führt"
+        },
+        {
+          "left": "src",
+          "right": "welche Bilddatei"
+        }
+      ],
+      "explanation": "Beim Bild-Link arbeiten Tür und Fenster zusammen: a mit href führt weiter, img mit src zeigt das Bild."
+    }
+  ]
+}

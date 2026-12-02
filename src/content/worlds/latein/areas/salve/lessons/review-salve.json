@@ -1,0 +1,160 @@
+{
+  "id": "review-salve",
+  "title": "Ein Tag mit Quintus und Livia",
+  "intro": "Du liest eine kurze Geschichte auf Latein und wendest alles an, was du in diesem Gebiet gelernt hast.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Teil 1: Zu Hause",
+      "text": "Lies den Anfang der Geschichte:\n\n„Salvete!“, clamat Marcus. Quintus et Livia rident. Syrus laborat. Ferox latrat.",
+      "tip": "Alles in diesem Text kennst du schon: Grüße, Namen und Verben auf -t und -nt."
+    },
+    {
+      "id": "e1",
+      "type": "input",
+      "prompt": "Übersetze: „Quintus et Livia rident.“",
+      "answers": [
+        "Quintus und Livia lachen.",
+        "Quintus und Livia lachen",
+        "Livia und Quintus lachen.",
+        "Livia und Quintus lachen"
+      ],
+      "explanation": "rident endet auf -nt: Mehrere lachen."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Wer arbeitet im Text?",
+      "options": [
+        "Syrus",
+        "Ferox",
+        "Marcus"
+      ],
+      "answer": 0,
+      "explanation": "Syrus laborat – Syrus arbeitet."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "In „Ferox latrat.“ steht Ferox im Nominativ.",
+      "answer": true,
+      "explanation": "Ferox antwortet auf „Wer bellt?“ – das ist der Nominativ."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Teil 2: Besuch",
+      "text": "Amicae hic sunt. Livia et amicae laetae sunt. Sed Quintus non ridet: Amicus hic non est.",
+      "tip": "Achte auf die Endungen: -ae und -i zeigen den Plural."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Welche Wörter aus Teil 2 stehen im Plural? Mehrere Antworten sind richtig.",
+      "options": [
+        "amicae",
+        "laetae",
+        "ridet",
+        "amicus",
+        "sunt"
+      ],
+      "answers": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "amicae und laetae enden auf -ae, sunt ist die Plural-Form von est."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Übersetze: „Amicus hic non est.“",
+      "answers": [
+        "Der Freund ist nicht hier.",
+        "Der Freund ist nicht hier",
+        "Ein Freund ist nicht hier.",
+        "Ein Freund ist nicht hier",
+        "Sein Freund ist nicht hier.",
+        "Sein Freund ist nicht hier"
+      ],
+      "explanation": "amicus = Freund, non est = ist nicht."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Bestimme die Formen.",
+      "pairs": [
+        {
+          "left": "puellae",
+          "right": "Nominativ Plural, weiblich"
+        },
+        {
+          "left": "amicus",
+          "right": "Nominativ Singular, männlich"
+        },
+        {
+          "left": "latrant",
+          "right": "Verb: mehrere tun etwas"
+        },
+        {
+          "left": "ridet",
+          "right": "Verb: einer tut etwas"
+        }
+      ],
+      "explanation": "-ae und -i = Plural, -us = Singular männlich; -t = einer, -nt = mehrere."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Teil 3: Endlich!",
+      "text": "Cornelia clamat: „Amicus hic est!“ Nunc Quintus laetus est. Pueri rident et clamant. Familia laeta est.\n\nNeues Wort: nunc = jetzt.",
+      "tip": "nunc = jetzt."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze: „Die Jungen lachen und rufen laut.“",
+      "text": "Pueri ___ et ___.",
+      "answers": [
+        "rident",
+        "clamant"
+      ],
+      "distractors": [
+        "ridet",
+        "clamat"
+      ],
+      "explanation": "pueri ist Plural, also beide Verben mit -nt."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Warum ist Quintus jetzt fröhlich?",
+      "options": [
+        "Sein Freund ist da.",
+        "Ferox bellt.",
+        "Die Sklaven arbeiten."
+      ],
+      "answer": 0,
+      "explanation": "„Amicus hic est!“ – sein Freund ist gekommen."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Übersetze: „Familia laeta est.“",
+      "answers": [
+        "Die Familie ist fröhlich.",
+        "Die Familie ist fröhlich",
+        "Die Familie ist froh.",
+        "Die Familie ist froh",
+        "Die Familie ist glücklich.",
+        "Die Familie ist glücklich"
+      ],
+      "explanation": "familia ist weiblich, darum laeta im Partnerlook."
+    }
+  ]
+}

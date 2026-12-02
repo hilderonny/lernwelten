@@ -1,0 +1,171 @@
+{
+  "id": "prep-abl",
+  "title": "Wo? Präpositionen mit Ablativ",
+  "intro": "Du lernst Präpositionen mit Ablativ und den Unterschied zwischen „in villam“ und „in villa“.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "in + Ablativ: wo?",
+      "text": "Steht in mit dem Ablativ, ist keine Bewegung im Spiel – wie ein Punkt auf der Karte. Es antwortet auf „Wo?“:\n\nQuintus in piscina est. – Quintus ist im Schwimmbecken.\nMarcus in villa sedet. – Marcus sitzt im Landhaus.",
+      "tip": "in + Ablativ = in (Wo?)."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was bedeutet „in villa“?",
+      "options": [
+        "im Landhaus",
+        "ins Landhaus hinein",
+        "zum Landhaus"
+      ],
+      "answer": 0,
+      "explanation": "villa ist hier Ablativ: Wo? Im Landhaus."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "In „Pueri in piscinam properant.“ steht in mit Akkusativ: Die Jungen eilen ins Becken.",
+      "answer": true,
+      "explanation": "piscinam hat -am: Akkusativ, also Richtung (Pfeil)."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "cum: mit",
+      "text": "cum + Ablativ = mit, zusammen mit\n\nLivia cum amicis ambulat. – Livia geht mit den Freundinnen spazieren.\n\ncum benutzt du für Begleiter. Für Werkzeuge reicht der Ablativ allein: aqua lavat = wäscht mit Wasser.",
+      "tip": "cum + Ablativ = mit (Begleitung)."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze: „Quintus geht mit dem Freund spazieren.“",
+      "text": "Quintus ___ amico ambulat.",
+      "answers": [
+        "cum"
+      ],
+      "distractors": [
+        "ad",
+        "per"
+      ],
+      "explanation": "Ein Begleiter: cum + Ablativ amico."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Übersetze: „Cornelia cum filia ambulat.“",
+      "answers": [
+        "Cornelia geht mit der Tochter spazieren.",
+        "Cornelia geht mit der Tochter spazieren",
+        "Cornelia geht mit ihrer Tochter spazieren.",
+        "Cornelia geht mit ihrer Tochter spazieren",
+        "Cornelia spaziert mit der Tochter.",
+        "Cornelia spaziert mit der Tochter",
+        "Cornelia spaziert mit ihrer Tochter.",
+        "Cornelia spaziert mit ihrer Tochter"
+      ],
+      "explanation": "cum filia = mit der Tochter."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Aus, von, über",
+      "text": "Diese Präpositionen stehen auch mit dem Ablativ:\n\ne/ex = aus: Quintus ex piscina properat. – Quintus eilt aus dem Becken.\na/ab = von … weg: a foro – vom Forum weg\nde = von … herab; über: Marcus de templis narrat. – Marcus erzählt über die Tempel.\n\nVor einem Vokal steht immer ex oder ab.",
+      "tip": "e/ex = aus, a/ab = von, de = über, von herab."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "ex",
+          "right": "aus"
+        },
+        {
+          "left": "ab",
+          "right": "von … weg"
+        },
+        {
+          "left": "de",
+          "right": "über"
+        },
+        {
+          "left": "cum",
+          "right": "mit"
+        }
+      ],
+      "explanation": "Alle vier stehen mit dem Ablativ."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Was bedeutet „Quintus ex piscina properat.“?",
+      "options": [
+        "Quintus eilt aus dem Becken.",
+        "Quintus eilt ins Becken.",
+        "Quintus ist im Becken."
+      ],
+      "answer": 0,
+      "explanation": "ex = aus. piscina ist Ablativ."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Pfeil oder Punkt?",
+      "text": "Bei in musst du genau auf die Endung schauen:\n\nin villam (Akkusativ) – ins Landhaus: Pfeil, Wohin?\nin villa (Ablativ) – im Landhaus: Punkt, Wo?\nin hortum – in den Garten / in horto – im Garten",
+      "tip": "in + Akkusativ = Wohin? (Pfeil), in + Ablativ = Wo? (Punkt)."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Ausdrücke antworten auf „Wo?“? Mehrere Antworten sind richtig.",
+      "options": [
+        "in villa",
+        "in villam",
+        "in horto",
+        "in hortum",
+        "in thermis"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Ablativ (-a, -o, -is) nach in heißt: Wo?"
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Ergänze: „Livia eilt ins Haus, Quintus ist im Garten.“",
+      "text": "Livia in ___ properat, Quintus in ___ est.",
+      "answers": [
+        "villam",
+        "horto"
+      ],
+      "distractors": [
+        "villa",
+        "hortum"
+      ],
+      "explanation": "ins Haus = Richtung → villam. im Garten = Ort → horto."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Übersetze: „Marcus cum amicis in thermis est.“",
+      "answers": [
+        "Marcus ist mit Freunden in den Thermen.",
+        "Marcus ist mit Freunden in den Thermen",
+        "Marcus ist mit den Freunden in den Thermen.",
+        "Marcus ist mit den Freunden in den Thermen",
+        "Marcus ist mit seinen Freunden in den Thermen.",
+        "Marcus ist mit seinen Freunden in den Thermen"
+      ],
+      "explanation": "cum amicis = mit Freunden, in thermis = in den Thermen (Wo?)."
+    }
+  ]
+}

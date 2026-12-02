@@ -1,0 +1,181 @@
+{
+  "id": "perfect-v",
+  "title": "Was geschah? Perfekt mit -v-",
+  "intro": "Du lernst das Perfekt der a-Konjugation, mit dem die Römer erzählten, was geschehen ist.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ein Foto aus der Vergangenheit",
+      "text": "Bisher geschah alles jetzt (Präsens). Für eine Handlung, die vorbei ist, hat Latein das Perfekt. Stell es dir wie ein Foto vor: Es hält einen abgeschlossenen Moment fest.\n\nIn der a-Konjugation erkennst du das Perfekt am -v-:\n\nvocat – er ruft\nvocavit – er rief / er hat gerufen",
+      "tip": "Perfekt der a-Konjugation: -v- vor der Endung (vocavit)."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was bedeutet vocavit?",
+      "options": [
+        "er rief",
+        "er ruft",
+        "sie rufen"
+      ],
+      "answer": 0,
+      "explanation": "Das -v- zeigt das Perfekt: Die Handlung ist vorbei."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "In laboravit zeigt das -v-, dass die Handlung vorbei ist.",
+      "answer": true,
+      "explanation": "labora-v-it: Das -v- macht aus „er arbeitet“ „er arbeitete“."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Mehrere: -verunt",
+      "text": "Haben mehrere etwas getan, endet das Perfekt auf -verunt:\n\nvocaverunt – sie riefen / sie haben gerufen\nServi laboraverunt. – Die Sklaven arbeiteten.",
+      "tip": "Perfekt Plural (sie): -verunt."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "vocat",
+          "right": "er ruft"
+        },
+        {
+          "left": "vocavit",
+          "right": "er rief"
+        },
+        {
+          "left": "vocant",
+          "right": "sie rufen"
+        },
+        {
+          "left": "vocaverunt",
+          "right": "sie riefen"
+        }
+      ],
+      "explanation": "Präsens ohne -v-, Perfekt mit -v-."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze: „Die Sklaven arbeiteten.“",
+      "text": "Servi ___.",
+      "answers": [
+        "laboraverunt"
+      ],
+      "distractors": [
+        "laborant",
+        "laboravit"
+      ],
+      "explanation": "Mehrere, vergangen: laboraverunt."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "So übersetzt du das Perfekt",
+      "text": "Im Deutschen hast du zwei Möglichkeiten:\n\nQuintus clamavit.\n– Quintus rief laut. (Präteritum, so klingen Geschichten)\n– Quintus hat laut gerufen. (Perfekt, so sprichst du im Alltag)\n\nBeides ist richtig.",
+      "tip": "Perfekt übersetzen: „rief“ oder „hat gerufen“."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Übersetze: „Quintus amicum exspectavit.“",
+      "answers": [
+        "Quintus erwartete den Freund.",
+        "Quintus erwartete den Freund",
+        "Quintus hat den Freund erwartet.",
+        "Quintus hat den Freund erwartet",
+        "Quintus wartete auf den Freund.",
+        "Quintus wartete auf den Freund",
+        "Quintus hat auf den Freund gewartet.",
+        "Quintus hat auf den Freund gewartet",
+        "Quintus erwartete seinen Freund.",
+        "Quintus erwartete seinen Freund",
+        "Quintus wartete auf seinen Freund.",
+        "Quintus wartete auf seinen Freund",
+        "Quintus hat auf seinen Freund gewartet.",
+        "Quintus hat auf seinen Freund gewartet",
+        "Quintus hat seinen Freund erwartet.",
+        "Quintus hat seinen Freund erwartet"
+      ],
+      "explanation": "exspectavit ist Perfekt: Das Warten ist vorbei."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Formen sind Perfekt? Mehrere Antworten sind richtig.",
+      "options": [
+        "portavit",
+        "portat",
+        "intraverunt",
+        "intrant",
+        "spectavit"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Perfekt erkennst du am -v-: portavit, intraverunt, spectavit."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Gestern oder heute?",
+      "text": "Zeitwörter helfen dir:\n\nheri = gestern\nhodie = heute\nnunc = jetzt\n\nHeri Marcus servos vocavit, hodie Cornelia servos vocat. – Gestern rief Marcus die Sklaven, heute ruft Cornelia sie.",
+      "tip": "heri = gestern, hodie = heute."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Welche Form passt? „Heri Livia amicas …“ (Gestern grüßte Livia die Freundinnen.)",
+      "options": [
+        "salutavit",
+        "salutat",
+        "salutant"
+      ],
+      "answer": 0,
+      "explanation": "heri (gestern) zeigt die Vergangenheit: Perfekt salutavit."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Übersetze: „Heri pueri in horto ambulaverunt.“",
+      "answers": [
+        "Gestern gingen die Jungen im Garten spazieren.",
+        "Gestern gingen die Jungen im Garten spazieren",
+        "Gestern sind die Jungen im Garten spazieren gegangen.",
+        "Gestern sind die Jungen im Garten spazieren gegangen",
+        "Die Jungen gingen gestern im Garten spazieren.",
+        "Die Jungen gingen gestern im Garten spazieren",
+        "Die Jungen sind gestern im Garten spazieren gegangen.",
+        "Die Jungen sind gestern im Garten spazieren gegangen"
+      ],
+      "explanation": "ambulaverunt = sie gingen spazieren (Perfekt, Plural)."
+    },
+    {
+      "id": "e9",
+      "type": "gap",
+      "prompt": "Ergänze: „Gestern arbeitete Syrus, heute arbeitet er nicht.“",
+      "text": "Heri Syrus ___, hodie non ___.",
+      "answers": [
+        "laboravit",
+        "laborat"
+      ],
+      "distractors": [
+        "laborant",
+        "laboraverunt"
+      ],
+      "explanation": "heri → Perfekt laboravit, hodie → Präsens laborat."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "nesting",
+  "title": "Kisten in Kisten",
+  "intro": "Du lernst, wie Elemente ineinander stecken und in welcher Reihenfolge sie schließen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Kisten in Kisten",
+      "text": "Elemente können in anderen Elementen stecken, wie eine kleine Kiste in einer großen. Das nennt man Verschachtelung.\n\nDu kennst das schon: `li` steckt in `ul`, und `strong` kann in `p` stecken.",
+      "code": "<p>Ich mag <strong>Eis</strong>.</p>",
+      "tip": "Ein Element kann in einem anderen stecken."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welches Element ist hier die äußere Kiste?",
+      "format": "code",
+      "code": "<ul>\n  <li>Ball</li>\n</ul>",
+      "options": [
+        "ul",
+        "li",
+        "Ball"
+      ],
+      "answer": 0,
+      "explanation": "ul umschließt alles. Das li steckt darin, und „Ball“ ist der Inhalt des li."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "In diesem Code steckt das em-Element im p-Element.",
+      "code": "<p>Ich mag <em>Kekse</em>.</p>",
+      "answer": true,
+      "explanation": "Das em wird nach <p> geöffnet und vor </p> geschlossen. Es liegt also in der p-Kiste."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die innere Kiste zuerst zu",
+      "text": "Bevor du die große Kiste schließt, musst du die kleine darin schließen. Was du zuletzt geöffnet hast, schließt du zuerst.\n\nRichtig ist: `<p><em>Hi</em></p>`. Falsch ist: `<p><em>Hi</p></em>`. Da wird die große Kiste zugemacht, während die kleine noch offen ist.",
+      "code": "<p>Ich mag <strong>Eis</strong>.</p>",
+      "tip": "Zuletzt geöffnet – zuerst geschlossen."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Welche Zeile ist richtig verschachtelt?",
+      "format": "code",
+      "options": [
+        "<p><em>Hallo</em></p>",
+        "<p><em>Hallo</p></em>",
+        "<p><em>Hallo<p></em>"
+      ],
+      "answer": 0,
+      "explanation": "em wurde zuletzt geöffnet, also wird es zuerst geschlossen: erst </em>, dann </p>."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Welche Zeilen sind falsch verschachtelt? Mehrere Antworten sind richtig.",
+      "format": "code",
+      "options": [
+        "<p><strong>Ja</strong></p>",
+        "<p><strong>Ja</p></strong>",
+        "<li><em>Nein</li></em>",
+        "<li><em>Nein</em></li>",
+        "<h1><em>Hi</h1></em>"
+      ],
+      "answers": [
+        1,
+        2,
+        4
+      ],
+      "explanation": "In den falschen Zeilen wird die äußere Kiste geschlossen, obwohl die innere noch offen ist."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Ordentlich einrücken",
+      "text": "Steckt ein Element in einem anderen, rückst du es im Code mit zwei Leerzeichen ein. So siehst du sofort, welche Kiste in welcher steckt.\n\nDer Browser achtet nicht auf die Leerzeichen. Sie sind nur für dich.",
+      "code": "<ul>\n  <li>Bretter</li>\n  <li><strong>Hammer</strong></li>\n</ul>",
+      "tip": "Einrücken macht sichtbar, was in was steckt."
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "prompt": "Die Kisten sind noch offen. Bring die End-Tags in die richtige Reihenfolge.",
+      "format": "code",
+      "code": "<ul>\n  <li><strong>Wichtig",
+      "items": [
+        "</strong>",
+        "</li>",
+        "</ul>"
+      ],
+      "explanation": "strong wurde zuletzt geöffnet und wird zuerst geschlossen. Dann li, zum Schluss die äußere Kiste ul."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze den fehlenden End-Tag.",
+      "format": "code",
+      "text": "<p>Das ist <em>toll___</p>",
+      "answers": [
+        "</em>"
+      ],
+      "distractors": [
+        "</p>",
+        "<em>",
+        "</strong>"
+      ],
+      "explanation": "Die innere Kiste em muss geschlossen werden, bevor </p> die äußere Kiste schließt."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Wie viele Kisten stecken hier ineinander? Gib die Zahl ein.",
+      "code": "<p><strong><em>Super</em></strong></p>",
+      "answers": [
+        "3",
+        "drei"
+      ],
+      "explanation": "p, strong und em: drei Kisten. Sie werden in umgekehrter Reihenfolge geschlossen."
+    }
+  ]
+}

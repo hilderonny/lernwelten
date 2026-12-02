@@ -1,0 +1,18 @@
+{
+  "id": "latein",
+  "title": "Salve! Latein mit Quintus und Livia",
+  "category": "language",
+  "description": "Begleite die Geschwister Quintus und Livia durch das alte Rom und lerne dabei Wörter, Grammatik und deine ersten lateinischen Sätze.",
+  "theme": {
+    "primary": "#9f1239",
+    "accent": "#b45309",
+    "background": "#fff1f2",
+    "icon": "📜"
+  },
+  "areas": [
+    "salve",
+    "forum",
+    "thermae",
+    "fabulae"
+  ]
+}

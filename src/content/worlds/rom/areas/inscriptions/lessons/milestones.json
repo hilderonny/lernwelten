@@ -1,0 +1,153 @@
+{
+  "id": "milestones",
+  "title": "Meilensteine",
+  "intro": "Du lernst, was auf römischen Meilensteinen steht und wozu sie dienten.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Straßen durch das Reich",
+      "text": "Die Römer bauten ein riesiges Netz aus gepflasterten Straßen. Die berühmteste ist die Via Appia, gebaut ab 312 v. Chr.\n\nAuf den Straßen kamen Soldaten, Boten und Händler schnell voran. Am Rand standen in regelmäßigen Abständen Meilensteine.",
+      "tip": "Römerstraßen: schnell vorankommen für Soldaten, Boten und Händler."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wozu bauten die Römer vor allem ihre Straßen?",
+      "options": [
+        "Damit Soldaten, Boten und Händler schnell vorankamen",
+        "Für Wagenrennen",
+        "Als Grenze zu den Nachbarn",
+        "Für Spaziergänge der Kaiser"
+      ],
+      "answer": 0,
+      "explanation": "Gute Straßen hielten das Reich zusammen: Truppen und Nachrichten kamen schnell ans Ziel."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Die Via Appia wurde ab 312 v. Chr. gebaut.",
+      "answer": true,
+      "explanation": "Richtig. Sie führte von Rom nach Süden. Teile davon kann man heute noch begehen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die römische Meile",
+      "text": "Ein passus ist ein Doppelschritt: der Weg, bis derselbe Fuß wieder aufsetzt. Das sind etwa 1,5 Meter.\n\nTausend Doppelschritte (mille passus) ergeben eine römische Meile: knapp 1,5 Kilometer. Auf Meilensteinen steht dafür M P – milia passuum, „tausend Doppelschritte“, also Meilen.",
+      "tip": "M P = milia passuum = Meilen. 1 Meile = 1000 Doppelschritte ≈ 1,5 km."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Wie viele Doppelschritte hat eine römische Meile? Schreib die Zahl.",
+      "answers": [
+        "1000",
+        "tausend",
+        "eintausend"
+      ],
+      "explanation": "Mille heißt tausend. Davon kommt unser Wort Meile."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze die Lücken.",
+      "text": "M P steht für milia ___. Eine römische Meile ist knapp ___ Kilometer lang.",
+      "answers": [
+        "passuum",
+        "1,5"
+      ],
+      "distractors": [
+        "annos",
+        "10",
+        "0,5"
+      ],
+      "explanation": "Milia passuum heißt „tausende Doppelschritte“. Eine Meile sind knapp 1,5 km."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Was auf einem Meilenstein steht",
+      "text": "Ein Meilenstein ist eine Steinsäule, oft über zwei Meter hoch. Oben steht meist der Name des Kaisers, der die Straße bauen oder ausbessern ließ, mit Titeln wie IMP und AVG.\n\nDarunter steht die Entfernung, zum Beispiel M P XII: 12 Meilen. Gezählt wurde ab einer Stadt oder ab dem Anfang der Straße.",
+      "tip": "Meilenstein: oben der Kaiser, unten die Entfernung in Meilen."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Erfundenes Beispiel nach echtem Muster: Welche Entfernung nennt dieser Meilenstein?",
+      "options": [
+        "12 Meilen",
+        "12 Kilometer",
+        "1200 Meilen",
+        "7 Meilen"
+      ],
+      "answer": 0,
+      "explanation": "M P XII: milia passuum XII = 12 Meilen.",
+      "code": "IMP·CAESAR\nAVGVSTVS\nM·P·XII"
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Wie viele Kilometer sind 12 römische Meilen ungefähr? Rechne mit 1,5 km pro Meile.",
+      "answers": [
+        "18",
+        "18 km",
+        "18 Kilometer"
+      ],
+      "explanation": "12 × 1,5 km = 18 km. Ein Fußgänger brauchte dafür etwa vier Stunden."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "IMP",
+          "right": "Imperator"
+        },
+        {
+          "left": "AVG",
+          "right": "Augustus"
+        },
+        {
+          "left": "M P",
+          "right": "Meilen"
+        },
+        {
+          "left": "XII",
+          "right": "zwölf"
+        }
+      ],
+      "explanation": "Kaiser-Titel und Entfernung: Das sind die zwei Teile eines typischen Meilensteins."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Wegweiser und Werbung",
+      "text": "Meilensteine halfen Reisenden: Sie zeigten, wo man war und wie weit es noch war.\n\nSie zeigten aber auch: Dieser Kaiser sorgt für gute Straßen! Ein Meilenstein war also Wegweiser und Werbung zugleich. Auf dem Forum in Rom ließ Kaiser Augustus sogar einen vergoldeten Meilenstein aufstellen.",
+      "tip": "Meilensteine: Orientierung für Reisende und Ruhm für den Kaiser."
+    },
+    {
+      "id": "e8",
+      "type": "multi",
+      "prompt": "Wozu dienten Meilensteine? Mehrere Antworten sind richtig.",
+      "options": [
+        "Sie zeigten die Entfernung an.",
+        "Sie zeigten, welcher Kaiser die Straße bauen ließ.",
+        "Sie halfen Reisenden bei der Orientierung.",
+        "Sie waren Grabsteine für Soldaten.",
+        "Sie zeigten die Uhrzeit an."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Meilensteine waren Wegweiser und zugleich Werbung für den Kaiser."
+    }
+  ]
+}

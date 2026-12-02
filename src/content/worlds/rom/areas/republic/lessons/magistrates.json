@@ -1,0 +1,159 @@
+{
+  "id": "magistrates",
+  "title": "Konsuln und Ämter",
+  "intro": "Du lernst, wie die Römer ihre Beamten wählten und welche Regeln deren Macht begrenzten.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Zwei Konsuln",
+      "text": "An der Spitze der Republik standen zwei Konsuln. Sie führten das Heer und leiteten die Regierung.\n\nJeder Konsul konnte eine Entscheidung des anderen stoppen. Stell dir zwei Klassensprecher vor, die sich einigen müssen: Keiner kann allein bestimmen wie ein König.",
+      "tip": "Rom hatte immer zwei Konsuln gleichzeitig."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wie viele Konsuln hatte Rom gleichzeitig?",
+      "options": [
+        "einen",
+        "zwei",
+        "drei",
+        "zehn"
+      ],
+      "answer": 1,
+      "explanation": "Es gab immer zwei Konsuln. So konnte keiner von ihnen so mächtig werden wie früher ein König."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Ein Konsul konnte eine Entscheidung des anderen Konsuls stoppen.",
+      "answer": true,
+      "explanation": "Dieses Einspruchsrecht sorgte dafür, dass die beiden Konsuln sich einigen mussten."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Annuität: nur ein Jahr",
+      "text": "Jedes Amt dauerte nur ein Jahr – wie das Amt einer Klassensprecherin, die für ein Schuljahr gewählt wird. Danach wurden neue Beamte gewählt.\n\nDiesen Grundsatz nennt man Annuität. Das Wort kommt vom lateinischen annus = Jahr.",
+      "tip": "Annuität: Jedes Amt dauert nur ein Jahr."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Wie heißt der Grundsatz, dass ein Amt nur ein Jahr lang dauert?",
+      "answers": [
+        "Annuität",
+        "Annuitaet",
+        "Annuitat",
+        "die Annuität"
+      ],
+      "explanation": "Annuität kommt von annus (Jahr). Wer nur ein Jahr regiert, kann seine Macht schwer ausbauen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Kollegialität: nie allein",
+      "text": "Jedes Amt hatten mindestens zwei Personen gleichzeitig. Diese Amtskollegen sollten sich gegenseitig kontrollieren.\n\nDiesen Grundsatz nennt man Kollegialität – vom lateinischen collega = Amtskollege.",
+      "tip": "Kollegialität: Jedes Amt teilen sich mindestens zwei Personen."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "Annuität",
+          "right": "Ein Amt dauert ein Jahr."
+        },
+        {
+          "left": "Kollegialität",
+          "right": "Mindestens zwei Personen teilen ein Amt."
+        },
+        {
+          "left": "annus",
+          "right": "lateinisch für „Jahr“"
+        },
+        {
+          "left": "Konsul",
+          "right": "führt Heer und Regierung"
+        }
+      ],
+      "explanation": "Annuität und Kollegialität waren die beiden wichtigsten Bremsen gegen zu viel Macht in einer Hand."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Damit keiner zu mächtig wurde, galt die ___: Jedes Amt hatten mindestens zwei Personen.",
+      "answers": [
+        "Kollegialität"
+      ],
+      "distractors": [
+        "Annuität",
+        "Diktatur",
+        "Monarchie"
+      ],
+      "explanation": "Die Annuität begrenzt die Zeit, die Kollegialität teilt die Macht auf mehrere Personen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Die Ämterlaufbahn",
+      "text": "Wer Konsul werden wollte, musste vorher niedrigere Ämter ausüben – wie Stufen einer Leiter. Die Römer nannten das cursus honorum.\n\nDie übliche Reihenfolge: Quästor (Staatskasse) → Ädil (Märkte, Straßen, Spiele; nicht Pflicht) → Prätor (Gerichte) → Konsul.",
+      "tip": "Quästor → Ädil → Prätor → Konsul"
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Bringe die Ämter in die Reihenfolge der Ämterlaufbahn, vom ersten bis zum höchsten.",
+      "items": [
+        "Quästor",
+        "Ädil",
+        "Prätor",
+        "Konsul"
+      ],
+      "explanation": "Man stieg Stufe für Stufe auf. So hatten die Konsuln schon viel Erfahrung, wenn sie das höchste Amt erreichten."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Welches Amt hatte welche Aufgabe?",
+      "pairs": [
+        {
+          "left": "Quästor",
+          "right": "kümmert sich um die Staatskasse"
+        },
+        {
+          "left": "Ädil",
+          "right": "beaufsichtigt Märkte und Straßen"
+        },
+        {
+          "left": "Prätor",
+          "right": "leitet Gerichte"
+        },
+        {
+          "left": "Konsul",
+          "right": "führt das Heer"
+        }
+      ],
+      "explanation": "Jedes Amt hatte seinen eigenen Bereich. Je höher das Amt, desto größer die Verantwortung."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Lucius war schon Quästor und Prätor. Welches Amt kann er als Nächstes anstreben?",
+      "options": [
+        "Konsul",
+        "Ädil",
+        "König",
+        "Quästor"
+      ],
+      "answer": 0,
+      "explanation": "Nach dem Prätor kam das Konsulat, das höchste reguläre Amt. Quästor und Ädil liegen auf der Leiter darunter – und einen König gab es nicht mehr."
+    }
+  ]
+}

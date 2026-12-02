@@ -30,3 +30,6 @@ Numbered, append-only. Each row states what was assumed and why. Reference by nu
 | 24 | World maps are generated deterministically from a biome tileset and the outline, not drawn by hand. | Owner decision: scales to many worlds. |
 | 25 | Learn cards are passed once and cannot be reopened during the lesson; the explanation after each answer serves as reminder. Re-reading means replaying the lesson. | Keeps the player simple; revisit in M4 (practice). |
 | 26 | A learn card's progress counts like an exercise in the progress bar; XP is still based on exercises only. | Progress should move while reading, XP must not be farmable by reading. |
+| 27 | A world is a subject area and contains areas (learning paths, e.g. Einsteiger → Fortgeschritten); an area is a flat lesson list without units. | Owner decision (M2c): related paths stay together, home stays clear. |
+| 28 | Worlds are always open; only areas can be locked (`minLevel`, `after` other areas, also across worlds). | Prerequisites belong to learning paths, not to whole subjects. |
+| 29 | All content before M2c was deleted; old saves keep profile, XP, streak and avatar but lose lesson progress. | Owner decision: worlds are rebuilt from scratch, no mapping of old lessons. |

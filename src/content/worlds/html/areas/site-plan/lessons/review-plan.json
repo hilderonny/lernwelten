@@ -1,0 +1,165 @@
+{
+  "id": "review-plan",
+  "title": "Dein Bauplan",
+  "intro": "Du liest den Bauplan einer ganzen Seite und findest Fehler darin.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Der ganze Bauplan",
+      "text": "So sieht der Bauplan einer ganzen Seite aus: Oben der `header` mit dem Namen und der Navigation `nav`. In der Mitte `main` mit den Zimmern `section`. Unten der `footer`.\n\nLies den Plan von außen nach innen: Welche Räume gibt es, und was steckt in ihnen?",
+      "code": "<body>\n  <header>\n    <h1>Lenas Baumhaus</h1>\n    <nav>\n      <ul>\n        <li><a href=\"index.html\">Start</a></li>\n        <li><a href=\"bilder.html\">Bilder</a></li>\n      </ul>\n    </nav>\n  </header>\n  <main>\n    <section>\n      <h2>So haben wir gebaut</h2>\n      <p>Mit Brettern und Nägeln.</p>\n    </section>\n  </main>\n  <footer>\n    <p>Gebaut von Lena</p>\n  </footer>\n</body>",
+      "tip": "header mit nav, main mit section, footer unten."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Was stimmt für Lenas Seite? Mehrere Antworten sind richtig.",
+      "code": "<body>\n  <header>\n    <h1>Lenas Baumhaus</h1>\n    <nav>\n      <ul>\n        <li><a href=\"index.html\">Start</a></li>\n        <li><a href=\"bilder.html\">Bilder</a></li>\n      </ul>\n    </nav>\n  </header>\n  <main>\n    <section>\n      <h2>So haben wir gebaut</h2>\n      <p>Mit Brettern und Nägeln.</p>\n    </section>\n  </main>\n  <footer>\n    <p>Gebaut von Lena</p>\n  </footer>\n</body>",
+      "options": [
+        "Die Navigation steht im header.",
+        "Die Navigation führt zu zwei eigenen Seiten.",
+        "Der footer steht im main.",
+        "„So haben wir gebaut“ ist eine Überschrift der Stufe 2."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "nav steckt im header und hat zwei interne Links. Der footer steht nach dem main, nicht darin."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "In welchem Bereich von Lenas Seite steht der Text? Ordne zu.",
+      "pairs": [
+        {
+          "left": "Lenas Baumhaus",
+          "right": "header"
+        },
+        {
+          "left": "Start und Bilder",
+          "right": "nav"
+        },
+        {
+          "left": "So haben wir gebaut",
+          "right": "main"
+        },
+        {
+          "left": "Gebaut von Lena",
+          "right": "footer"
+        }
+      ],
+      "explanation": "Der Name steht im header, die Links in nav, der Inhalt im main und die Info zur Erbauerin im footer."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Fehler im Bauplan",
+      "text": "Prüfe einen Bauplan mit dieser Liste: Hat jedes Bild einen `alt`? Hat jedes Feld ein `label`? Folgen die Überschriften-Stufen der Reihe nach?\n\nPrüfe auch: Hat jeder Link ein `href`? Sind alle Kisten richtig verschachtelt? Gibt es genau ein `main`?",
+      "tip": "alt, label, Stufen, href, Verschachtelung, ein main."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Was fehlt in diesem Formular?",
+      "code": "<form>\n  <input type=\"text\" id=\"spitzname\">\n  <button>Senden</button>\n</form>",
+      "options": [
+        "ein label für das Feld",
+        "ein End-Tag für input",
+        "ein alt für den button"
+      ],
+      "answer": 0,
+      "explanation": "Das Feld hat keine Beschriftung. Ein label mit for=\"spitzname\" würde das beheben."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Welche Fehler stecken in diesem Bauplan? Mehrere Antworten sind richtig.",
+      "code": "<header>\n  <h1>Tierheim</h1>\n</header>\n<main>\n  <h3>Unsere Hunde</h3>\n  <img src=\"bello.jpg\">\n</main>",
+      "options": [
+        "Nach h1 wird die Stufe h2 übersprungen.",
+        "Das Bild hat keinen alt.",
+        "Der header steht an der falschen Stelle.",
+        "Im main darf kein Bild stehen."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "„Unsere Hunde“ sollte eine h2 sein, und das Bild braucht einen Alt-Text. header oben und ein Bild im main sind richtig."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze die fehlenden Tags im Kontaktformular.",
+      "format": "code",
+      "text": "<form>\n  <___ for=\"nachricht\">Nachricht</label>\n  <___ id=\"nachricht\"></textarea>\n</form>",
+      "answers": [
+        "label",
+        "textarea"
+      ],
+      "distractors": [
+        "input",
+        "select"
+      ],
+      "explanation": "Die Beschriftung ist ein label. Das Feld hat einen End-Tag </textarea>, also ist es ein textarea."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Das passende Feld",
+      "text": "Für Formulare wählst du das Feld nach der Antwort, die du erwartest: `textarea` für lange Texte, `select` für eine Wahl aus einer langen Liste.\n\n`checkbox` erlaubt mehrere Kreuze, `radio` genau eine Wahl in einer Gruppe.",
+      "tip": "Wähle das Feld nach der erwarteten Antwort."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Welches Feld passt? Ordne zu.",
+      "format": "code",
+      "pairs": [
+        {
+          "left": "eine lange Nachricht",
+          "right": "<textarea>"
+        },
+        {
+          "left": "genau ein Land aus einer langen Liste",
+          "right": "<select>"
+        },
+        {
+          "left": "mehrere Lieblingsspiele ankreuzen",
+          "right": "type=\"checkbox\""
+        },
+        {
+          "left": "genau eine Antwort: Ja oder Nein",
+          "right": "type=\"radio\""
+        }
+      ],
+      "explanation": "Lange Texte in textarea, eine Wahl aus vielen per select, mehrere Kreuze mit checkbox, eine Wahl mit radio."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "Diese Navigation ist richtig verschachtelt.",
+      "code": "<nav>\n  <ul>\n    <a href=\"index.html\"><li>Start</li></a>\n  </ul>\n</nav>",
+      "answer": false,
+      "explanation": "Das li muss direkt in der ul stecken und den Link enthalten: <li><a href=\"index.html\">Start</a></li>."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Welches Element passt für einen Blog-Eintrag, der auch allein verständlich ist? Schreib nur den Namen.",
+      "format": "code",
+      "answers": [
+        "article",
+        "<article>"
+      ],
+      "explanation": "Ein eigenständiger Beitrag ist ein article, wie ein Zeitungsartikel an der Pinnwand."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "empire",
+  "title": "Caesar und die Kaiser",
+  "description": "Vom Bürgerkrieg zur Kaiserzeit: Caesar, Augustus, die Pax Romana und der Limes in Germanien.",
+  "audience": {
+    "minAge": 13,
+    "maxAge": 16
+  },
+  "theme": {
+    "icon": "👑"
+  },
+  "unlock": {
+    "after": [
+      "rom/republic"
+    ]
+  },
+  "lessons": [
+    "crisis",
+    "caesar",
+    "augustus",
+    "pax-romana",
+    "emperors",
+    "germania",
+    "romanization",
+    "review-empire"
+  ]
+}

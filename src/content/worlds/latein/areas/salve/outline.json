@@ -1,0 +1,79 @@
+{
+  "worldId": "latein",
+  "areaId": "salve",
+  "lessons": [
+    {
+      "id": "salve",
+      "title": "Salve und Vale",
+      "topic": "Begrüßung und Abschied, Aussprache und die Familie von Quintus und Livia.",
+      "goals": [
+        "Du kannst auf Latein grüßen und sich verabschieden.",
+        "Du kannst lateinische Wörter richtig aussprechen (c wie k).",
+        "Du kannst die Figuren Quintus, Livia, Marcus, Cornelia, Syrus und Ferox zuordnen."
+      ]
+    },
+    {
+      "id": "est-sunt",
+      "title": "Wer ist das? est und sunt",
+      "topic": "Sätze mit est (ist) und sunt (sind).",
+      "goals": [
+        "Du kannst est und sunt unterscheiden.",
+        "Du kannst Sätze wie „Quintus puer est.“ übersetzen."
+      ]
+    },
+    {
+      "id": "nouns-a",
+      "title": "Wörter auf -a",
+      "topic": "Substantive der a-Deklination im Nominativ Singular; meist weiblich.",
+      "goals": [
+        "Du kannst Wörter wie puella, via, villa übersetzen.",
+        "Du kannst erkennen, dass Wörter auf -a meist weiblich sind."
+      ]
+    },
+    {
+      "id": "nouns-us",
+      "title": "Wörter auf -us",
+      "topic": "Substantive der o-Deklination auf -us im Nominativ Singular; meist männlich.",
+      "goals": [
+        "Du kannst Wörter wie servus, amicus, dominus übersetzen.",
+        "Du kannst erkennen, dass Wörter auf -us meist männlich sind."
+      ]
+    },
+    {
+      "id": "plural",
+      "title": "Viele: -ae und -i",
+      "topic": "Nominativ Plural: -a wird -ae, -us wird -i.",
+      "goals": [
+        "Du kannst Singular und Plural im Nominativ bilden.",
+        "Du kannst Sätze mit sunt und Pluralformen übersetzen."
+      ]
+    },
+    {
+      "id": "verbs-third",
+      "title": "Was tun sie?",
+      "topic": "Verben in der 3. Person Singular und Plural: vocat/vocant, ridet/rident.",
+      "goals": [
+        "Du kannst Verben auf -t und -nt unterscheiden.",
+        "Du kannst einfache Sätze mit Subjekt und Verb übersetzen."
+      ]
+    },
+    {
+      "id": "adjectives",
+      "title": "Wie ist das?",
+      "topic": "Adjektive wie bonus, bona passen sich dem Substantiv an.",
+      "goals": [
+        "Du kannst die passende Adjektivform wählen.",
+        "Du kannst Sätze mit Adjektiven übersetzen."
+      ]
+    },
+    {
+      "id": "review-salve",
+      "title": "Ein Tag mit Quintus und Livia",
+      "topic": "Kurze Texte mit allem aus diesem Gebiet lesen und übersetzen.",
+      "goals": [
+        "Du kannst einen kurzen lateinischen Text verstehen.",
+        "Du kannst Formen von Substantiven und Verben bestimmen."
+      ]
+    }
+  ]
+}

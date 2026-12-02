@@ -1,0 +1,134 @@
+{
+  "id": "tags",
+  "title": "Tags: Kisten mit Deckel",
+  "intro": "Du lernst, wie ein Tag eine Kiste öffnet und wieder schließt.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Kiste mit Deckel",
+      "text": "Ein Tag-Paar ist wie eine Kiste mit Deckel. Der Start-Tag `<p>` öffnet die Kiste. Der End-Tag `</p>` schließt sie wieder.\n\nDer End-Tag sieht fast gleich aus. Er hat nur zusätzlich einen Schrägstrich `/` nach der spitzen Klammer.",
+      "code": "<p>Ich mag Pizza.</p>",
+      "tip": "End-Tag = Start-Tag mit Schrägstrich, z. B. </p>."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welcher davon ist ein End-Tag?",
+      "format": "code",
+      "options": [
+        "<p>",
+        "</p>",
+        "<\\p>",
+        "(/p)"
+      ],
+      "answer": 1,
+      "explanation": "Der End-Tag hat einen Schrägstrich / direkt nach der spitzen Klammer: </p>. Der Strich muss in diese Richtung zeigen."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Ordne jedem Teil seinen Namen zu.",
+      "pairs": [
+        {
+          "left": "<h1>",
+          "right": "Start-Tag"
+        },
+        {
+          "left": "</h1>",
+          "right": "End-Tag"
+        },
+        {
+          "left": "/",
+          "right": "Schrägstrich"
+        },
+        {
+          "left": "< >",
+          "right": "spitze Klammern"
+        }
+      ],
+      "explanation": "Der Start-Tag öffnet die Kiste, der End-Tag mit Schrägstrich schließt sie. Beide stehen in spitzen Klammern."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Der Inhalt",
+      "text": "Alles zwischen Start-Tag und End-Tag ist der Inhalt. Das ist das, was in der Kiste liegt. Den Inhalt zeigt der Browser an.\n\nStart-Tag, Inhalt und End-Tag zusammen heißen Element. `p` steht für „paragraph“, das ist Englisch für Absatz.",
+      "code": "<p>Wir bauen ein Baumhaus.</p>",
+      "tip": "Element = Start-Tag + Inhalt + End-Tag."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Welcher Text ist der Inhalt dieses Elements? Schreib ihn ab.",
+      "format": "code",
+      "code": "<p>Mein Hund heißt Bello.</p>",
+      "answers": [
+        "Mein Hund heißt Bello.",
+        "Mein Hund heißt Bello"
+      ],
+      "explanation": "Der Inhalt ist alles zwischen <p> und </p>. Die Tags selbst gehören nicht dazu."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Der End-Tag gehört zum Inhalt des Elements.",
+      "answer": false,
+      "explanation": "Der End-Tag ist der Deckel der Kiste, nicht ihr Inhalt. Der Inhalt liegt zwischen Start-Tag und End-Tag."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Den Deckel nicht vergessen",
+      "text": "Jede Kiste braucht ihren Deckel. Fehlt der End-Tag, weiß der Browser nicht sicher, wo das Element aufhört.\n\nBei einer Überschrift kann dann der ganze Text danach auch zur Überschrift werden. Prüfe deshalb immer: Hat jeder Start-Tag seinen End-Tag?",
+      "code": "<h1>Mein Baumhaus</h1>\n<p>Es steht im Garten.</p>",
+      "tip": "Jeder Start-Tag braucht seinen passenden End-Tag."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den fehlenden End-Tag.",
+      "format": "code",
+      "text": "<h1>Willkommen___",
+      "answers": [
+        "</h1>"
+      ],
+      "distractors": [
+        "<h1>",
+        "<\\h1>",
+        "</p>"
+      ],
+      "explanation": "Die Kiste h1 wird mit </h1> geschlossen: gleicher Name, mit Schrägstrich."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Welche Zeile ist richtig geschrieben?",
+      "format": "code",
+      "options": [
+        "<p>Hallo</p>",
+        "<p>Hallo<p>",
+        "<p>Hallo</h1>",
+        "p>Hallo</p"
+      ],
+      "answer": 0,
+      "explanation": "Der End-Tag muss zum Start-Tag passen: gleicher Name, mit Schrägstrich, in spitzen Klammern."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Bring die Teile des Elements in die richtige Reihenfolge.",
+      "format": "code",
+      "items": [
+        "<p>",
+        "Kuchen ist lecker.",
+        "</p>"
+      ],
+      "explanation": "Erst wird die Kiste geöffnet, dann kommt der Inhalt, zuletzt der Deckel."
+    }
+  ]
+}

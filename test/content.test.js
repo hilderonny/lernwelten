@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs'
 import { checkContent } from '../scripts/lib/check-content.mjs'
 import { EXERCISE_TYPES, Exercise } from '../src/content/schema.js'
 import { items, SLOTS } from '../src/content/items.js'
-import { worlds } from '../src/content/index.js'
+import { worlds, areasOf } from '../src/content/index.js'
 
 const src = (p) => readFileSync(new URL(`../${p}`, import.meta.url), 'utf8')
 
@@ -14,9 +14,8 @@ describe('content', () => {
     expect(problems).toEqual([])
   })
 
-  it('world unlock rules reference existing worlds', async () => {
-    const ids = new Set(worlds.map((w) => w.id))
-    for (const w of worlds) if (w.unlock.afterWorld) expect(ids.has(w.unlock.afterWorld)).toBe(true)
+  it('every world lists only loadable areas', () => {
+    for (const w of worlds) expect(areasOf(w).map((a) => a.id)).toEqual(w.areas)
   })
 })
 

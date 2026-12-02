@@ -1,0 +1,147 @@
+{
+  "id": "box-model",
+  "title": "Jede Kiste hat Polster",
+  "intro": "Du lernst, dass jedes Element eine Kiste mit Polster, Rahmen und Abstand ist.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Polster in der Kiste: padding",
+      "text": "Für den Browser ist jedes Element eine rechteckige Kiste. Stell dir ein Paket vor: Innen liegt der Inhalt, drumherum ist Polster.\n\nDieses Polster heißt `padding`. Es ist der Innenabstand zwischen dem Inhalt und dem Rand der Kiste.",
+      "code": "p {\n  padding: 20px;\n}",
+      "tip": "padding = Innenabstand zwischen Inhalt und Rand."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was ist padding?",
+      "options": [
+        "der Abstand zwischen Inhalt und Rand",
+        "der Abstand zu anderen Elementen",
+        "die Farbe des Rahmens"
+      ],
+      "answer": 0,
+      "explanation": "padding ist das Polster innen: Es liegt zwischen dem Inhalt und dem Rand."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Mit mehr padding rückt der Rand weiter vom Inhalt weg.",
+      "answer": true,
+      "explanation": "Mehr Polster bedeutet mehr Platz zwischen Inhalt und Rand."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Der Rahmen: border",
+      "text": "`border` ist der Rand der Kiste, wie die Wand eines Kartons. Er braucht drei Werte:\n\nDie Dicke, zum Beispiel `2px`. Die Art der Linie: `solid` (durchgezogen), `dashed` (gestrichelt) oder `dotted` (gepunktet). Und die Farbe, zum Beispiel `black`.",
+      "code": "p {\n  border: 2px solid black;\n}",
+      "tip": "border: Dicke Art Farbe, z. B. 2px solid black."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Was bedeuten die Werte in border: 2px solid black;? Ordne zu.",
+      "format": "code",
+      "pairs": [
+        {
+          "left": "2px",
+          "right": "Dicke"
+        },
+        {
+          "left": "solid",
+          "right": "Art der Linie"
+        },
+        {
+          "left": "black",
+          "right": "Farbe"
+        }
+      ],
+      "explanation": "Der Rahmen ist 2 Pixel dick, durchgezogen und schwarz."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Welche Angabe macht einen roten, gestrichelten Rahmen, der 3px dick ist?",
+      "format": "code",
+      "options": [
+        "border: 3px dashed red;",
+        "border: 3px solid red;",
+        "border: 3px dotted red;",
+        "border: 3px dashed blue;"
+      ],
+      "answer": 0,
+      "explanation": "dashed heißt gestrichelt. solid wäre durchgezogen, dotted gepunktet."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Abstand nach außen: margin",
+      "text": "`margin` ist der Außenabstand. Das ist der Platz zwischen dem Rand der Kiste und den Kisten daneben, wie der Abstand zwischen zwei Paketen im Regal.\n\nDie Hintergrundfarbe reicht nur bis zum Rahmen. Der margin außen bleibt durchsichtig.",
+      "code": "p {\n  padding: 10px;\n  border: 2px solid black;\n  margin: 30px;\n}",
+      "tip": "margin = Außenabstand zu anderen Elementen."
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "prompt": "Bring die Teile der Kiste in die richtige Reihenfolge: von innen nach außen.",
+      "format": "code",
+      "items": [
+        "Inhalt",
+        "padding",
+        "border",
+        "margin"
+      ],
+      "explanation": "Innen der Inhalt, dann das Polster, dann der Rahmen und außen der Abstand zu anderen Kisten."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Außerhalb des Rahmens sollen 30px Platz sein. Ergänze die Eigenschaft.",
+      "format": "code",
+      "text": "p {\n  ___: 30px;\n}",
+      "answers": [
+        "margin"
+      ],
+      "distractors": [
+        "padding",
+        "border",
+        "font-size"
+      ],
+      "explanation": "Platz außerhalb des Rahmens ist der Außenabstand margin. padding wäre innen."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Was stimmt für diese Regel? Mehrere Antworten sind richtig.",
+      "code": ".karte {\n  padding: 10px;\n  border: 1px dotted blue;\n  margin: 20px;\n}",
+      "options": [
+        "Der Rahmen ist gepunktet.",
+        "Der Rahmen ist blau.",
+        "Zwischen Inhalt und Rahmen sind 20px.",
+        "Der Rahmen ist 10px dick."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "dotted heißt gepunktet, blue blau. Innen sind 10px (padding), außen 20px (margin), der Rahmen ist 1px dick."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Wie viel Innenabstand hat die Karte? Schreib die Zahl mit Einheit.",
+      "format": "code",
+      "code": ".karte {\n  padding: 10px;\n  border: 1px dotted blue;\n  margin: 20px;\n}",
+      "answers": [
+        "10px",
+        "10 px"
+      ],
+      "explanation": "Der Innenabstand ist padding, hier 10px."
+    }
+  ]
+}

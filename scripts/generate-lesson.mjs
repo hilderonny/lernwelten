@@ -3,8 +3,8 @@
 // with the app). Output is validated against the shared Zod schema.
 //
 // Usage:
-//   node scripts/generate-lesson.mjs --world physics-mechanics --id lever \
-//     --topic "Das Hebelgesetz" --age 12-14 [--exercises 8] [--add-to u1]
+//   node scripts/generate-lesson.mjs --world physics --area mechanics --id lever \
+//     --topic "Das Hebelgesetz" --age 12-14 [--exercises 8] [--add]
 //
 // Requires ANTHROPIC_API_KEY (or an `ant auth login` profile).
 import Anthropic from '@anthropic-ai/sdk'
@@ -19,27 +19,31 @@ import { checkLesson } from '../src/content/checks.js'
 const { values: args } = parseArgs({
   options: {
     world: { type: 'string' },
+    area: { type: 'string' },
     id: { type: 'string' },
     topic: { type: 'string' },
     age: { type: 'string' },
     exercises: { type: 'string', default: '8' },
-    'add-to': { type: 'string' },
+    add: { type: 'boolean', default: false },
     force: { type: 'boolean', default: false },
   },
 })
-if (!args.world || !args.id || !args.topic) {
-  console.error('Usage: --world <id> --id <lessonId> --topic "<topic>" [--age 10-12] [--exercises 8] [--add-to <unitId>]')
+if (!args.world || !args.area || !args.id || !args.topic) {
+  console.error('Usage: --world <id> --area <id> --id <lessonId> --topic "<topic>" [--age 10-12] [--exercises 8] [--add]')
   process.exit(1)
 }
 
 const worldDir = new URL(`../src/content/worlds/${args.world}/`, import.meta.url).pathname
+const areaDir = join(worldDir, 'areas', args.area)
 const worldPath = join(worldDir, 'world.json')
-if (!existsSync(worldPath)) throw new Error(`World not found: ${worldPath}`)
+const areaPath = join(areaDir, 'area.json')
+if (!existsSync(areaPath)) throw new Error(`Area not found: ${areaPath}`)
 const world = JSON.parse(await readFile(worldPath, 'utf8'))
-const outPath = join(worldDir, 'lessons', `${args.id}.json`)
+const area = JSON.parse(await readFile(areaPath, 'utf8'))
+const outPath = join(areaDir, 'lessons', `${args.id}.json`)
 if (existsSync(outPath) && !args.force) throw new Error(`${outPath} exists (use --force to overwrite)`)
 
-const [minAge, maxAge] = (args.age ?? `${world.audience.minAge}-${world.audience.maxAge}`).split('-').map(Number)
+const [minAge, maxAge] = (args.age ?? `${area.audience.minAge}-${area.audience.maxAge}`).split('-').map(Number)
 
 const guide = await readFile(new URL('../docs/content-guide.md', import.meta.url), 'utf8')
 const system = `You write short, game-like learning lessons for a mobile learning app.
@@ -49,17 +53,18 @@ Follow this content guide exactly:
 ${guide}`
 
 // Optional curriculum context: the whole outline plus this lesson's entry.
-const outlinePath = join(worldDir, 'outline.json')
+const outlinePath = join(areaDir, 'outline.json')
 let outlineContext = ''
 if (existsSync(outlinePath)) {
   const outline = Outline.parse(JSON.parse(await readFile(outlinePath, 'utf8')))
-  const entry = outline.units.flatMap((u) => u.lessons).find((l) => l.id === args.id)
-  outlineContext = `\n\nWorld outline (curriculum; only use concepts from this lesson or earlier ones):
+  const entry = outline.lessons.find((l) => l.id === args.id)
+  outlineContext = `\n\nArea outline (curriculum; only use concepts from this lesson or earlier ones):
 ${JSON.stringify(outline, null, 2)}`
   if (entry) outlineContext += `\n\nThis lesson's outline entry — cover all goals:\n${JSON.stringify(entry, null, 2)}`
 }
 
 const user = `World: "${world.title}" (${world.category}) — ${world.description}
+Area (learning path): "${area.title}" — ${area.description}
 Lesson id: "${args.id}"
 Topic: ${args.topic}
 Target age: ${minAge}-${maxAge}
@@ -83,15 +88,13 @@ if (response.stop_reason === 'max_tokens') throw new Error('Output truncated (ma
 
 const lesson = Lesson.parse({ ...response.parsed_output, id: args.id })
 for (const msg of checkLesson(lesson)) console.warn(`⚠ ${msg}`)
-await mkdir(join(worldDir, 'lessons'), { recursive: true })
+await mkdir(join(areaDir, 'lessons'), { recursive: true })
 await writeFile(outPath, JSON.stringify(lesson, null, 2) + '\n')
 console.log(`✓ Wrote ${outPath} (${exercisesOf(lesson).length} exercises)`)
 
-if (args['add-to']) {
-  const unit = world.units.find((u) => u.id === args['add-to'])
-  if (!unit) throw new Error(`Unit ${args['add-to']} not in world`)
-  if (!unit.lessons.includes(args.id)) unit.lessons.push(args.id)
-  await writeFile(worldPath, JSON.stringify(world, null, 2) + '\n')
-  console.log(`✓ Added to unit ${unit.id}`)
+if (args.add && !area.lessons.includes(args.id)) {
+  area.lessons.push(args.id)
+  await writeFile(areaPath, JSON.stringify(area, null, 2) + '\n')
+  console.log(`✓ Added to ${args.world}/${args.area} (check that the order follows the outline)`)
 }
 console.log('Review the file before committing — AI content can contain errors.')

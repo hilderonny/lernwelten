@@ -1,0 +1,77 @@
+{
+  "worldId": "html",
+  "areaId": "css-style",
+  "lessons": [
+    {
+      "id": "what-is-css",
+      "title": "Was ist CSS?",
+      "topic": "CSS ist die Farbe des Hauses: Eine Regel besteht aus Selektor, Eigenschaft und Wert und steht im style-Element.",
+      "goals": [
+        "Du kannst Selektor, Eigenschaft und Wert in einer Regel benennen.",
+        "Du kannst eine Regel mit geschweiften Klammern, Doppelpunkt und Semikolon richtig schreiben."
+      ]
+    },
+    {
+      "id": "colors",
+      "title": "Farben",
+      "topic": "color färbt Text, background-color den Hintergrund; Farben gehen als Namen oder Hex-Codes.",
+      "goals": [
+        "Du kannst color und background-color unterscheiden.",
+        "Du kannst Farbnamen und Hex-Codes wie #ff0000 lesen."
+      ]
+    },
+    {
+      "id": "fonts",
+      "title": "Schrift",
+      "topic": "font-size, font-family, font-weight und text-align gestalten Text.",
+      "goals": [
+        "Du kannst Schriftgröße, Schriftart und Ausrichtung setzen.",
+        "Du kannst vorhersagen, wie Text mit einer Regel aussieht."
+      ]
+    },
+    {
+      "id": "classes",
+      "title": "Klassen",
+      "topic": "Mit dem Attribut class und dem Selektor .name gestaltet man nur ausgewählte Elemente.",
+      "goals": [
+        "Du kannst einem Element eine Klasse geben.",
+        "Du kannst vorhersagen, welche Elemente eine Klassenregel trifft."
+      ]
+    },
+    {
+      "id": "box-model",
+      "title": "Jede Kiste hat Polster",
+      "topic": "Jedes Element ist eine Box mit Innenabstand (padding), Rahmen (border) und Außenabstand (margin).",
+      "goals": [
+        "Du kannst padding, border und margin unterscheiden.",
+        "Du kannst eine border-Angabe wie 2px solid black lesen."
+      ]
+    },
+    {
+      "id": "sizes",
+      "title": "Größen und Einheiten",
+      "topic": "Breiten und Abstände werden in px oder % angegeben.",
+      "goals": [
+        "Du kannst px und % unterscheiden.",
+        "Du kannst vorhersagen, wie breit ein Element mit width: 50% ist."
+      ]
+    },
+    {
+      "id": "cascade",
+      "title": "Wer gewinnt?",
+      "topic": "Treffen zwei Regeln dasselbe Element, gewinnt die genauere (Klasse vor Tag), bei Gleichstand die spätere.",
+      "goals": [
+        "Du kannst vorhersagen, welche Farbe ein Element bei zwei Regeln bekommt."
+      ]
+    },
+    {
+      "id": "review-css",
+      "title": "Wiederholung: Farbe drauf!",
+      "topic": "Ein Stylesheet für eine ganze kleine Seite lesen und verstehen.",
+      "goals": [
+        "Du kannst ein kurzes Stylesheet lesen und das Aussehen der Seite beschreiben.",
+        "Du kannst Fehler in CSS-Regeln finden."
+      ]
+    }
+  ]
+}

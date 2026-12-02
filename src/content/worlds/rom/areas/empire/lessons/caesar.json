@@ -1,0 +1,135 @@
+{
+  "id": "caesar",
+  "title": "Gaius Iulius Caesar",
+  "intro": "Du lernst, wie Caesar zum mächtigsten Mann Roms wurde und warum er ermordet wurde.",
+  "audience": {
+    "minAge": 13,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ein ehrgeiziger Politiker",
+      "text": "Gaius Iulius Caesar wurde um 100 v. Chr. in eine alte Patrizierfamilie geboren. Er stieg die Ämterlaufbahn hinauf und wurde 59 v. Chr. Konsul.\n\nDanach erhielt er als Statthalter Provinzen in Gallien und ein großes Heer.",
+      "tip": "59 v. Chr.: Caesar wird Konsul."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welches Amt übte Caesar 59 v. Chr. aus?",
+      "options": [
+        "Konsul",
+        "König",
+        "Volkstribun",
+        "Quästor"
+      ],
+      "answer": 0,
+      "explanation": "Das Konsulat war das höchste reguläre Amt. Danach erhielt Caesar wie üblich eine Provinz."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die Eroberung Galliens",
+      "text": "Von 58 bis 50 v. Chr. eroberte Caesar Gallien – etwa das heutige Frankreich und Belgien – bis zum Rhein. Der Krieg war sehr grausam: Sehr viele Gallier wurden getötet oder versklavt. Die genauen Zahlen kennen wir nicht.\n\nCaesar wurde reich, und seine Soldaten waren ihm treu. Er schrieb selbst einen Bericht über den Krieg, in dem er sich gut darstellt.",
+      "tip": "58–50 v. Chr.: Caesar erobert Gallien und gewinnt ein treues Heer."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Caesars eigener Bericht über den Gallischen Krieg ist eine neutrale Quelle.",
+      "answer": false,
+      "explanation": "Caesar schrieb über seine eigenen Taten und wollte in Rom gut dastehen. Historiker lesen seinen Bericht deshalb kritisch."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Der Rubikon",
+      "text": "Der Senat verlangte, dass Caesar sein Heer abgibt. Im Januar 49 v. Chr. überschritt Caesar mit Soldaten den Rubikon, einen kleinen Grenzfluss zwischen seiner Provinz und Italien. Das war verboten – und der Beginn eines Bürgerkriegs.\n\nBis heute heißt „den Rubikon überschreiten“: einen Schritt tun, den man nicht mehr rückgängig machen kann.",
+      "tip": "49 v. Chr.: Caesar überschreitet den Rubikon – Bürgerkrieg."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Wie hieß der Grenzfluss, den Caesar 49 v. Chr. mit seinem Heer überschritt?",
+      "answers": [
+        "Rubikon",
+        "Rubicon",
+        "der Rubikon"
+      ],
+      "explanation": "Ein Feldherr durfte sein Heer nicht nach Italien führen. Mit dem Überschreiten erklärte Caesar dem Senat praktisch den Krieg."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Was bedeutet die Redewendung „den Rubikon überschreiten“ heute?",
+      "options": [
+        "einen Schritt tun, der nicht mehr rückgängig zu machen ist",
+        "einen Fluss schwimmend durchqueren",
+        "eine Grenze aus Versehen übertreten",
+        "eine Prüfung knapp bestehen"
+      ],
+      "answer": 0,
+      "explanation": "Nach dem Rubikon gab es für Caesar kein Zurück mehr: Er musste den Bürgerkrieg gewinnen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Diktator auf Lebenszeit",
+      "text": "Caesar besiegte seinen Gegner Pompeius und dessen Anhänger. Er ließ sich zum Diktator ernennen. Eigentlich war das ein Notamt für höchstens ein halbes Jahr.\n\nAnfang 44 v. Chr. wurde Caesar Diktator auf Lebenszeit. Das ist, als würde ein Klassensprecher erklären, dass er nie mehr abgewählt werden kann. Viele fürchteten: Caesar will König werden.",
+      "tip": "44 v. Chr.: Caesar wird Diktator auf Lebenszeit."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Warum ermordeten Senatoren Caesar? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Sie fürchteten, er wolle König werden.",
+        "Er war Diktator auf Lebenszeit geworden.",
+        "Sie wollten die Republik retten.",
+        "Er hatte Gallien an Karthago verloren.",
+        "Er wollte die Sklaverei abschaffen."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Ein Diktator auf Lebenszeit widersprach der Annuität. Die Verschwörer sahen darin das Ende der Republik."
+    },
+    {
+      "id": "l5",
+      "type": "learn",
+      "title": "Die Iden des März",
+      "text": "Am 15. März 44 v. Chr. – die Römer nannten den Tag „Iden des März“ – töteten Senatoren Caesar in einer Senatssitzung. Zu ihnen gehörten Brutus und Cassius.\n\nSie wollten die Republik retten. Doch es folgten neue Bürgerkriege, und die Republik kehrte nicht zurück.",
+      "tip": "15. März 44 v. Chr. (Iden des März): Ermordung Caesars"
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Caesar wurde an den Iden des ___ 44 v. Chr. ermordet.",
+      "answers": [
+        "März"
+      ],
+      "distractors": [
+        "April",
+        "Januar",
+        "Juli"
+      ],
+      "explanation": "Die Iden waren ein fester Tag im römischen Monat; im März war es der 15."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Bringe Caesars Weg in die richtige Reihenfolge.",
+      "items": [
+        "59 v. Chr.: Konsul",
+        "58–50 v. Chr.: Eroberung Galliens",
+        "49 v. Chr.: Überschreiten des Rubikon",
+        "44 v. Chr.: Ermordung"
+      ],
+      "explanation": "In nur 15 Jahren wurde Caesar vom Konsul zum Alleinherrscher – und dann ermordet."
+    }
+  ]
+}

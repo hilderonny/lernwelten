@@ -1,0 +1,146 @@
+{
+  "id": "seven-hills",
+  "title": "Sieben Hügel am Tiber",
+  "intro": "Du lernst, wo Rom liegt und warum dieser Ort so günstig war.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Rom in Italien",
+      "text": "Italien sieht auf der Karte aus wie ein Stiefel. Rom liegt etwa in der Mitte des Stiefels, nahe der Westküste.\n\nDie Landschaft rund um Rom heißt Latium. Von ihr hat die Sprache der Römer ihren Namen: Latein.",
+      "tip": "Rom liegt in Mittelitalien, in der Landschaft Latium, nahe der Westküste."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wo liegt Rom auf der Karte Italiens?",
+      "options": [
+        "Etwa in der Mitte, nahe der Westküste",
+        "Ganz im Norden, an den Alpen",
+        "Ganz im Süden, an der Stiefelspitze",
+        "Auf der Insel Sizilien"
+      ],
+      "answer": 0,
+      "explanation": "Rom liegt in Mittelitalien. Zum Meer im Westen ist es nicht weit."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Wie heißt die Landschaft rund um Rom, nach der die Sprache Latein benannt ist?",
+      "answers": [
+        "Latium"
+      ],
+      "explanation": "Latium ist die Landschaft um Rom. Latein bedeutet ursprünglich „die Sprache von Latium“."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Der Fluss Tiber",
+      "text": "Rom liegt am Fluss Tiber. Bis zum Meer sind es nur etwa 25 Kilometer. Kleine Schiffe brachten auf dem Tiber Waren vom Meer heran.\n\nMitten im Fluss liegt bei Rom eine Insel. Dort war das Wasser flach genug, um den Fluss zu durchqueren – wie auf Trittsteinen in einem Bach. So eine flache Stelle heißt Furt.",
+      "tip": "An der Tiberinsel lag eine Furt: eine flache Stelle, an der man den Fluss durchqueren konnte."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Eine Furt ist eine flache Stelle in einem Fluss, an der man ihn durchqueren kann.",
+      "answer": true,
+      "explanation": "Richtig. Brücken gab es anfangs nicht. Darum war eine Furt sehr wertvoll."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze die Lücken.",
+      "text": "Rom liegt am Fluss ___. Bis zum ___ sind es nur etwa 25 Kilometer.",
+      "answers": [
+        "Tiber",
+        "Meer"
+      ],
+      "distractors": [
+        "Nil",
+        "Rhein",
+        "Gebirge"
+      ],
+      "explanation": "Der Tiber verbindet Rom mit dem nahen Meer. So konnten Schiffe Waren bringen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Sieben Hügel",
+      "text": "Rom wurde auf Hügeln gebaut. Die Römer zählten sieben: Palatin, Kapitol, Aventin, Quirinal, Viminal, Esquilin und Caelius.\n\nAuf den Hügeln war man sicher, wenn der Tiber Hochwasser hatte. Und von oben sah man Feinde schon von weitem. Ein Hügel ließ sich gut verteidigen.",
+      "tip": "Hügel schützten vor Hochwasser und vor Feinden."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Warum waren die Hügel ein guter Platz zum Wohnen? Mehrere Antworten sind richtig.",
+      "options": [
+        "Sie lagen sicher vor Hochwasser.",
+        "Man sah Feinde früh kommen.",
+        "Auf den Hügeln gab es Goldminen.",
+        "Sie ließen sich gut verteidigen.",
+        "Auf den Hügeln regnete es nie."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Hügel boten Schutz: vor dem Wasser des Tibers und vor Angreifern."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Welcher Name gehört zu den sieben Hügeln Roms?",
+      "options": [
+        "Palatin",
+        "Vesuv",
+        "Olymp",
+        "Ätna"
+      ],
+      "answer": 0,
+      "explanation": "Der Palatin ist einer der sieben Hügel. Vesuv und Ätna sind Vulkane, der Olymp ist ein Berg in Griechenland."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Wo Wege sich kreuzen",
+      "text": "Denk an eine Kreuzung auf deinem Schulweg: Dort treffen viele Leute aufeinander. So war es bei Rom.\n\nHändler brachten Salz von der Küste ins Landesinnere. Ihr Weg hieß Salzstraße (Via Salaria) und führte bei Rom über den Tiber. Andere Wege führten von Norden nach Süden durch Italien. Wo sich Wege kreuzen, kann man gut handeln.",
+      "tip": "Rom lag an einer Kreuzung von Handelswegen: Fluss, Furt und Salzstraße."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Ordne jedem Merkmal von Roms Lage seinen Vorteil zu.",
+      "pairs": [
+        {
+          "left": "Hügel",
+          "right": "Schutz vor Hochwasser"
+        },
+        {
+          "left": "Furt",
+          "right": "Fluss zu Fuß überqueren"
+        },
+        {
+          "left": "Tiber",
+          "right": "Schiffe bringen Waren vom Meer"
+        },
+        {
+          "left": "Salzstraße",
+          "right": "Handel mit Salz"
+        }
+      ],
+      "explanation": "Jedes Merkmal half Rom auf seine Weise. Zusammen machten sie den Ort besonders günstig."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "Rom lag weit weg von allen Handelswegen.",
+      "answer": false,
+      "explanation": "Falsch. Rom lag genau dort, wo sich Fluss, Furt und Salzstraße trafen. Das brachte Händler in die Stadt."
+    }
+  ]
+}

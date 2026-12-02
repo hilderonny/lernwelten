@@ -1,0 +1,79 @@
+{
+  "worldId": "html",
+  "areaId": "links-images",
+  "lessons": [
+    {
+      "id": "links",
+      "title": "Türen: Links",
+      "topic": "Das Element a mit dem Attribut href verbindet Seiten; der Inhalt ist der klickbare Linktext.",
+      "goals": [
+        "Du kannst einen Link mit a und href schreiben.",
+        "Du kannst Linktext und Ziel eines Links unterscheiden.",
+        "Du kannst erklären, was ein Attribut ist."
+      ]
+    },
+    {
+      "id": "link-targets",
+      "title": "Wohin führt die Tür?",
+      "topic": "Links führen zu anderen Websites (vollständige Adresse) oder zu eigenen Seiten (Dateiname).",
+      "goals": [
+        "Du kannst externe und interne Links unterscheiden.",
+        "Du kannst einen Link auf eine eigene Unterseite wie spiele.html schreiben."
+      ]
+    },
+    {
+      "id": "images",
+      "title": "Fenster: Bilder",
+      "topic": "img bindet mit src ein Bild ein und ist ein leeres Element ohne End-Tag.",
+      "goals": [
+        "Du kannst ein Bild mit img und src einbinden.",
+        "Du kannst erklären, warum img keinen End-Tag braucht."
+      ]
+    },
+    {
+      "id": "alt-text",
+      "title": "Alt-Text: Fenster beschreiben",
+      "topic": "Das Attribut alt beschreibt ein Bild für Menschen, die es nicht sehen können, und erscheint, wenn das Bild fehlt.",
+      "goals": [
+        "Du kannst einen passenden Alt-Text formulieren.",
+        "Du kannst erklären, wer den Alt-Text braucht."
+      ]
+    },
+    {
+      "id": "image-links",
+      "title": "Bilder als Türen",
+      "topic": "Ein img kann in einem a stecken, dann ist das Bild klickbar.",
+      "goals": [
+        "Du kannst einen Bild-Link richtig verschachteln.",
+        "Du kannst vorhersagen, was beim Klick auf einen Bild-Link passiert."
+      ]
+    },
+    {
+      "id": "tables",
+      "title": "Tabellen",
+      "topic": "table, tr und td ordnen Inhalte in Zeilen und Zellen.",
+      "goals": [
+        "Du kannst eine einfache Tabelle aus Zeilen und Zellen lesen.",
+        "Du kannst sagen, wie viele Zeilen und Spalten eine Tabelle hat."
+      ]
+    },
+    {
+      "id": "table-headers",
+      "title": "Tabellenköpfe",
+      "topic": "th markiert Überschriftszellen, caption gibt der Tabelle einen Titel.",
+      "goals": [
+        "Du kannst th und td unterscheiden.",
+        "Du kannst eine Tabelle mit Kopfzeile vervollständigen."
+      ]
+    },
+    {
+      "id": "review-links",
+      "title": "Wiederholung: Türen und Fenster",
+      "topic": "Links, Bilder und Tabellen zusammen auf einer kleinen Seite.",
+      "goals": [
+        "Du kannst eine Seite mit Links, Bildern und Tabelle lesen.",
+        "Du kannst fehlende Attribute und falsche Verschachtelung finden."
+      ]
+    }
+  ]
+}

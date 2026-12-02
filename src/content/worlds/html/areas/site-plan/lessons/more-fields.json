@@ -1,0 +1,147 @@
+{
+  "id": "more-fields",
+  "title": "Mehr Felder",
+  "intro": "Du lernst große Textfelder und Auswahllisten kennen.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Lange Texte: textarea",
+      "text": "Für eine längere Nachricht ist ein `input` zu klein. Dafür gibt es `textarea`: ein großes Feld mit mehreren Zeilen, wie ein leerer Briefbogen.\n\nAnders als `input` hat `textarea` einen End-Tag.",
+      "code": "<label for=\"nachricht\">Deine Nachricht</label>\n<textarea id=\"nachricht\"></textarea>",
+      "tip": "textarea = großes Feld für lange Texte, mit End-Tag."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welches Feld passt am besten für eine lange Nachricht?",
+      "format": "code",
+      "options": [
+        "<textarea>",
+        "<input type=\"number\">",
+        "<input type=\"checkbox\">"
+      ],
+      "answer": 0,
+      "explanation": "textarea hat mehrere Zeilen und ist für längere Texte gemacht."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "textarea hat einen End-Tag, input nicht.",
+      "answer": true,
+      "explanation": "input ist ein leeres Element. textarea ist eine Kiste und wird mit </textarea> geschlossen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Auswahlliste: select",
+      "text": "`select` macht eine Liste zum Aufklappen. Jede Möglichkeit steckt in einem eigenen `option`.\n\nDas ist wie eine Speisekarte: Du siehst alle Gerichte und wählst eins aus.",
+      "code": "<label for=\"tier\">Lieblingstier</label>\n<select id=\"tier\">\n  <option>Hund</option>\n  <option>Katze</option>\n  <option>Pferd</option>\n</select>",
+      "tip": "select = Aufklappliste, option = eine Möglichkeit."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jedem Element seine Aufgabe zu.",
+      "pairs": [
+        {
+          "left": "<textarea>",
+          "right": "großes Feld für lange Texte"
+        },
+        {
+          "left": "<select>",
+          "right": "Liste zum Aufklappen"
+        },
+        {
+          "left": "<option>",
+          "right": "eine Möglichkeit in der Liste"
+        },
+        {
+          "left": "<input>",
+          "right": "Eingabefeld mit einem type"
+        }
+      ],
+      "explanation": "select ist die ganze Liste, option ein Eintrag darin. textarea und input sind Felder zum Eintragen."
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "prompt": "Die Liste soll erst „Rot“ und dann „Blau“ anbieten. Bring die Zeilen in die richtige Reihenfolge.",
+      "format": "code",
+      "items": [
+        "<select id=\"farbe\">",
+        "<option>Rot</option>",
+        "<option>Blau</option>",
+        "</select>"
+      ],
+      "explanation": "Die Möglichkeiten stehen in der Liste: erst select öffnen, dann die option-Elemente, dann select schließen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die Liste vervollständigen",
+      "text": "Jede `option` hat ihren eigenen Start- und End-Tag. Was darin steht, sieht der Besucher in der Liste.\n\nIn einem `select` wählt man genau eine Möglichkeit, ähnlich wie bei Radio-Knöpfen. Bei vielen Möglichkeiten spart die Aufklappliste aber viel Platz.",
+      "tip": "In select wählt man eine option; bei vielen Möglichkeiten spart das Platz."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze die fehlenden Tags.",
+      "format": "code",
+      "text": "<select id=\"klasse\">\n  <option>5a</option>\n  <___>5b</option>\n</___>",
+      "answers": [
+        "option",
+        "select"
+      ],
+      "distractors": [
+        "li",
+        "ul",
+        "input"
+      ],
+      "explanation": "Jede Möglichkeit ist eine option. Am Ende wird die Liste mit </select> geschlossen."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Besucher sollen aus den 16 Bundesländern genau eines wählen. Was spart am meisten Platz?",
+      "options": [
+        "eine Auswahlliste mit select",
+        "16 Kästchen mit checkbox",
+        "ein großes textarea"
+      ],
+      "answer": 0,
+      "explanation": "Mit select wählt man genau eine Möglichkeit, und die Liste klappt nur bei Bedarf auf."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Wie viele Möglichkeiten bietet diese Liste? Gib die Zahl ein.",
+      "code": "<select id=\"sport\">\n  <option>Fußball</option>\n  <option>Schwimmen</option>\n  <option>Turnen</option>\n</select>",
+      "answers": [
+        "3",
+        "drei"
+      ],
+      "explanation": "Jede option ist eine Möglichkeit. Hier gibt es drei."
+    },
+    {
+      "id": "e8",
+      "type": "multi",
+      "prompt": "Was stimmt? Mehrere Antworten sind richtig.",
+      "options": [
+        "option steht innerhalb von select.",
+        "textarea eignet sich für lange Nachrichten.",
+        "select hat keinen End-Tag.",
+        "In einem select wählt man so viele Möglichkeiten, wie man will."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "select ist eine Kiste mit option-Elementen und End-Tag. Man wählt darin eine Möglichkeit."
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": "review-algorithms",
+  "title": "Wiederholung: Algorithmen-Arena",
+  "intro": "Du wiederholst Suchen, Sortieren und Rekursion, wählst passende Algorithmen und findest Fehler im Code.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Rückblick: Suchen",
+      "text": "**Lineare Suche**: funktioniert mit jeder Liste, O(n).\n**Binäre Suche**: nur für **sortierte** Listen, halbiert den Bereich, O(log n).\n\nFür eine einzelne Suche in unsortierten Daten ist die lineare Suche richtig. Für viele Suchen in großen sortierten Daten die binäre.",
+      "tip": "Unsortiert: linear. Sortiert und oft: binär."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Du suchst einmal in einer unsortierten Liste mit 50 Namen nach „Ali“. Welches Verfahren passt?",
+      "options": [
+        "Lineare Suche",
+        "Binäre Suche",
+        "Merge Sort",
+        "Bubble Sort"
+      ],
+      "answer": 0,
+      "explanation": "Die Liste ist unsortiert, also scheidet die binäre Suche aus. Erst zu sortieren lohnt sich für eine einzige Suche nicht."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Ordne jedem Problem den passenden Algorithmus zu.",
+      "pairs": [
+        {
+          "left": "Oft in einer großen sortierten Liste suchen",
+          "right": "Binäre Suche"
+        },
+        {
+          "left": "Einmal in einer unsortierten Liste suchen",
+          "right": "Lineare Suche"
+        },
+        {
+          "left": "Eine große Liste schnell sortieren",
+          "right": "Merge Sort"
+        },
+        {
+          "left": "Eine fast sortierte kleine Liste sortieren",
+          "right": "Insertion Sort"
+        }
+      ],
+      "explanation": "Binäre Suche braucht Sortierung, Merge Sort ist O(n log n), und Insertion Sort ist bei fast sortierten Listen besonders schnell."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Rückblick: Sortieren",
+      "text": "**Bubble Sort** tauscht Nachbarn, **Selection Sort** holt das Minimum nach vorne, **Insertion Sort** fügt in den sortierten Anfang ein – alle drei sind O(n²).\n\n**Merge Sort** teilt rekursiv und führt zusammen: O(n log n).",
+      "tip": "Drei einfache Verfahren in O(n²), Merge Sort in O(n log n)."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Merge Sort und Bubble Sort brauchen für große Listen ungefähr gleich viele Vergleiche.",
+      "answer": false,
+      "explanation": "O(n log n) gegen O(n²): Bei einer Million Elementen sind das etwa 20 Millionen gegen 500 Milliarden Vergleiche."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Welche Zahl steht nach dem **ersten** Durchlauf von Bubble Sort bei `[2, 6, 3, 1]` an Index 1?",
+      "answers": [
+        "3"
+      ],
+      "explanation": "2<6 bleibt, 6>3 tauschen, 6>1 tauschen: [2, 3, 1, 6]. An Index 1 steht die 3."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Code verfolgen und Fehler finden",
+      "text": "Typische Fehler in Algorithmen sind **Grenzfehler**:\n- `while links < rechts` statt `<=` in der binären Suche: Ein Bereich mit nur einem Element wird nicht mehr geprüft.\n- `range(n - d)` statt `range(n - 1 - d)` in Bubble Sort: `liste[i + 1]` greift hinter das Ende (`IndexError`).\n- `return -1` in der Schleife statt danach.\n- Rekursion ohne erreichbaren Basisfall: `RecursionError`.",
+      "code": "def binaer(liste, ziel):\n    links = 0\n    rechts = len(liste) - 1\n    while links < rechts:\n        mitte = (links + rechts) // 2\n        if liste[mitte] == ziel:\n            return mitte\n        elif liste[mitte] < ziel:\n            links = mitte + 1\n        else:\n            rechts = mitte - 1\n    return -1",
+      "tip": "Grenzen prüfen: < oder <=, n − 1 oder n?"
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Was liefert die fehlerhafte Funktion von oben für `binaer([1, 3, 5], 5)`?",
+      "options": [
+        "-1",
+        "2",
+        "5",
+        "IndexError"
+      ],
+      "answer": 0,
+      "explanation": "Mitte 1 ist 3, zu klein: links = 2. Jetzt ist links == rechts == 2, aber 2 < 2 ist False. Die Schleife endet, ohne die 5 zu prüfen.",
+      "code": "def binaer(liste, ziel):\n    links = 0\n    rechts = len(liste) - 1\n    while links < rechts:\n        mitte = (links + rechts) // 2\n        if liste[mitte] == ziel:\n            return mitte\n        elif liste[mitte] < ziel:\n            links = mitte + 1\n        else:\n            rechts = mitte - 1\n    return -1",
+      "format": "code"
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze die Schleifenbedingung so, dass die binäre Suche richtig funktioniert.",
+      "text": "while links ___ rechts:",
+      "answers": [
+        "<="
+      ],
+      "distractors": [
+        "<",
+        "!=",
+        ">"
+      ],
+      "explanation": "Auch wenn nur noch ein Element übrig ist (links == rechts), muss es geprüft werden. Deshalb <=.",
+      "format": "code"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Welcher Fehler tritt bei diesem Bubble Sort auf?",
+      "options": [
+        "IndexError",
+        "RecursionError",
+        "KeyError",
+        "Keiner, die Liste wird sortiert"
+      ],
+      "answer": 0,
+      "explanation": "Im ersten Durchlauf läuft i bis n − 1. Dann greift liste[i + 1] auf Index n zu, der nicht existiert.",
+      "code": "def bubble(liste):\n    n = len(liste)\n    for d in range(n - 1):\n        for i in range(n - d):\n            if liste[i] > liste[i + 1]:\n                liste[i], liste[i + 1] = liste[i + 1], liste[i]\n\nbubble([3, 1, 2])",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Rückblick: Rekursion und Laufzeit",
+      "text": "Rekursion braucht einen **Basisfall** und einen **Rekursionsschritt**, der das Problem verkleinert. Halbiert jeder Aufruf das Problem, gibt es nur etwa log₂ n Aufrufe.\n\nDie Laufzeitklassen von langsamem zu schnellem Wachstum: O(1), O(log n), O(n), O(n log n), O(n²).",
+      "code": "def p(n):\n    if n <= 1:\n        return 1\n    return p(n // 2) + 1\n\nprint(p(4))   # 3",
+      "tip": "Halbieren pro Aufruf: etwa log₂ n Aufrufe."
+    },
+    {
+      "id": "e8",
+      "type": "order",
+      "prompt": "Ordne die Algorithmen nach ihrem Aufwand im schlechtesten Fall, vom geringsten zum größten.",
+      "items": [
+        "Binäre Suche",
+        "Lineare Suche",
+        "Merge Sort",
+        "Bubble Sort"
+      ],
+      "explanation": "O(log n) < O(n) < O(n log n) < O(n²)."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Was gibt `print(p(16))` mit der Funktion von oben aus?",
+      "answers": [
+        "5"
+      ],
+      "explanation": "p(16) = p(8) + 1 = p(4) + 2 = p(2) + 3 = p(1) + 4 = 1 + 4 = 5.",
+      "code": "def p(n):\n    if n <= 1:\n        return 1\n    return p(n // 2) + 1",
+      "format": "code"
+    },
+    {
+      "id": "e10",
+      "type": "multi",
+      "prompt": "Welche Aussagen stimmen? (Mehrere Antworten möglich)",
+      "options": [
+        "Die binäre Suche braucht eine sortierte Liste.",
+        "Eine rekursive Funktion braucht einen Basisfall.",
+        "Insertion Sort ist bei bereits sortierten Listen O(n).",
+        "Selection Sort ist im besten Fall O(log n).",
+        "Die lineare Suche ist O(n²)."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Selection Sort macht immer n · (n − 1) / 2 Vergleiche, also O(n²). Die lineare Suche ist O(n)."
+    }
+  ]
+}

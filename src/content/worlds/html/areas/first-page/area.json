@@ -1,0 +1,24 @@
+{
+  "id": "first-page",
+  "title": "Das Fundament",
+  "description": "Du schreibst deine erste Webseite mit Überschriften, Absätzen und Listen und weißt, wie Tags funktionieren.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "theme": {
+    "icon": "🧱"
+  },
+  "unlock": {},
+  "lessons": [
+    "what-is-html",
+    "tags",
+    "headings",
+    "paragraphs",
+    "emphasis",
+    "lists",
+    "nesting",
+    "page-skeleton",
+    "review-foundation"
+  ]
+}

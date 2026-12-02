@@ -3,20 +3,27 @@
 import { readdir, readFile } from 'node:fs/promises'
 import { existsSync } from 'node:fs'
 import { join } from 'node:path'
-import { World, Lesson, Outline } from '../../src/content/schema.js'
-import { checkExercise, checkLesson, checkOutline } from '../../src/content/checks.js'
+import { World, Area, Lesson, Outline } from '../../src/content/schema.js'
+import { checkExercise, checkLesson, checkOutline, checkAreaGraph } from '../../src/content/checks.js'
 
 export { checkExercise }
 export const WORLDS_DIR = new URL('../../src/content/worlds/', import.meta.url).pathname
 
 const readJson = async (p) => JSON.parse(await readFile(p, 'utf8'))
+const subdirs = async (p) => existsSync(p)
+  ? (await readdir(p, { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name)
+  : []
+const jsonIds = async (p) => existsSync(p)
+  ? (await readdir(p)).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5))
+  : []
 
 export async function checkContent(root = WORLDS_DIR) {
   const problems = []
   const add = (where, msg) => problems.push(`${where}: ${msg}`)
   const worldIds = new Set()
+  const graph = [] // { ref, unlock } of every valid area
 
-  for (const dir of (await readdir(root, { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name)) {
+  for (const dir of await subdirs(root)) {
     const worldPath = join(root, dir, 'world.json')
     if (!existsSync(worldPath)) { add(join(root, dir), 'missing world.json'); continue }
     const w = World.safeParse(await readJson(worldPath))
@@ -24,28 +31,39 @@ export async function checkContent(root = WORLDS_DIR) {
     worldIds.add(w.data.id)
     if (w.data.id !== dir) add(worldPath, `id "${w.data.id}" must match folder "${dir}"`)
 
-    const lessonIds = w.data.units.flatMap((u) => u.lessons)
-    if (new Set(lessonIds).size !== lessonIds.length) add(worldPath, 'duplicate lesson ids in units')
-    for (const id of lessonIds) {
-      const p = join(root, dir, 'lessons', `${id}.json`)
-      if (!existsSync(p)) { add(worldPath, `missing lesson file ${id}.json`); continue }
-      const l = Lesson.safeParse(await readJson(p))
-      if (!l.success) { add(p, l.error.message); continue }
-      if (l.data.id !== id) add(p, `id "${l.data.id}" must match file name`)
-      for (const msg of checkLesson(l.data)) add(p, msg)
-    }
+    const areasDir = join(root, dir, 'areas')
+    const folders = await subdirs(areasDir)
+    if (new Set(w.data.areas).size !== w.data.areas.length) add(worldPath, 'duplicate area ids')
+    for (const f of folders) if (!w.data.areas.includes(f)) add(worldPath, `area folder "${f}" is not listed in areas`)
 
-    // Outline is optional (old sample worlds have none).
-    const outlinePath = join(root, dir, 'outline.json')
-    if (existsSync(outlinePath)) {
-      const o = Outline.safeParse(await readJson(outlinePath))
-      if (!o.success) { add(outlinePath, o.error.message); continue }
-      const lessonsDir = join(root, dir, 'lessons')
-      const files = existsSync(lessonsDir)
-        ? (await readdir(lessonsDir)).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5))
-        : []
-      for (const msg of checkOutline(w.data, o.data, files)) add(outlinePath, msg)
+    for (const areaId of w.data.areas) {
+      const areaDir = join(areasDir, areaId)
+      const areaPath = join(areaDir, 'area.json')
+      if (!existsSync(areaPath)) { add(worldPath, `listed area "${areaId}" has no ${join('areas', areaId, 'area.json')}`); continue }
+      const a = Area.safeParse(await readJson(areaPath))
+      if (!a.success) { add(areaPath, a.error.message); continue }
+      if (a.data.id !== areaId) add(areaPath, `id "${a.data.id}" must match folder "${areaId}"`)
+      graph.push({ ref: `${dir}/${areaId}`, unlock: a.data.unlock })
+
+      if (new Set(a.data.lessons).size !== a.data.lessons.length) add(areaPath, 'duplicate lesson ids')
+      for (const id of a.data.lessons) {
+        const p = join(areaDir, 'lessons', `${id}.json`)
+        if (!existsSync(p)) { add(areaPath, `missing lesson file ${id}.json`); continue }
+        const l = Lesson.safeParse(await readJson(p))
+        if (!l.success) { add(p, l.error.message); continue }
+        if (l.data.id !== id) add(p, `id "${l.data.id}" must match file name`)
+        for (const msg of checkLesson(l.data)) add(p, msg)
+      }
+
+      const outlinePath = join(areaDir, 'outline.json')
+      if (existsSync(outlinePath)) {
+        const o = Outline.safeParse(await readJson(outlinePath))
+        if (!o.success) { add(outlinePath, o.error.message); continue }
+        const files = await jsonIds(join(areaDir, 'lessons'))
+        for (const msg of checkOutline(dir, a.data, o.data, files)) add(outlinePath, msg)
+      }
     }
   }
+  for (const msg of checkAreaGraph(graph)) add(root, msg)
   return { problems, worldIds }
 }

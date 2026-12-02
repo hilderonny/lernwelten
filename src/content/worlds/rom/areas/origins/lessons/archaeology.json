@@ -1,0 +1,171 @@
+{
+  "id": "archaeology",
+  "title": "Was die Funde sagen",
+  "intro": "Du lernst, was Archäologen über die Anfänge Roms herausgefunden haben.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Spurensuche im Boden",
+      "text": "Archäologen erforschen die Vergangenheit mit Funden aus dem Boden: Scherben, Knochen, Werkzeuge, Mauerreste. Sie graben vorsichtig Schicht für Schicht.\n\nDas ist wie bei einem Stapel Hefte, auf den du jede Woche ein neues legst: Unten liegt das älteste, oben das neueste.",
+      "tip": "Je tiefer eine Schicht liegt, desto älter ist sie meistens."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "In welcher Schicht einer Ausgrabung liegen meistens die ältesten Funde?",
+      "options": [
+        "In der untersten",
+        "In der obersten",
+        "In der mittleren",
+        "Alle Schichten sind gleich alt"
+      ],
+      "answer": 0,
+      "explanation": "Neue Schichten legen sich über alte. Darum ist unten meistens das Älteste."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Was können Archäologen bei einer Ausgrabung finden? Mehrere Antworten sind richtig.",
+      "options": [
+        "Scherben von Gefäßen",
+        "Mauerreste",
+        "Knochen",
+        "Tonaufnahmen von Gesprächen",
+        "Fotos aus der Römerzeit"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Archäologen finden nur, was im Boden erhalten blieb. Fotos und Tonaufnahmen gab es damals nicht."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Löcher im Felsen",
+      "text": "Auf dem Palatin fanden Archäologen Löcher im Felsboden. Darin steckten einst die Holzpfosten von Hütten. Man nennt sie Pfostenlöcher.\n\nDas Holz ist längst verrottet, die Löcher blieben – wie ein Fußabdruck im Sand, wenn der Fuß längst weg ist. Die Hütten stammen aus dem 8. Jahrhundert v. Chr., also aus der Zeit zwischen 800 und 700 v. Chr.",
+      "tip": "Pfostenlöcher auf dem Palatin zeigen: Im 8. Jahrhundert v. Chr. standen dort Hütten."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze die Lücken.",
+      "text": "Auf dem ___ fanden Archäologen Pfostenlöcher von Hütten aus dem ___ Jahrhundert v. Chr.",
+      "answers": [
+        "Palatin",
+        "8."
+      ],
+      "distractors": [
+        "Vesuv",
+        "1.",
+        "20."
+      ],
+      "explanation": "Die Hütten auf dem Palatin gehören zu den ältesten Spuren einer Siedlung in Rom."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Wie nennt man die Löcher im Fels, in denen einst die Holzpfosten der Hütten steckten?",
+      "answers": [
+        "Pfostenlöcher",
+        "Pfostenloch"
+      ],
+      "explanation": "Pfostenlöcher verraten Form und Größe eines Hauses, auch wenn kein Holz mehr übrig ist."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Wie sahen die Hütten aus?",
+      "text": "Die Hütten waren klein und meist oval. Die Wände bestanden aus Ästen, die mit Lehm verschmiert waren. Das Dach war aus Stroh oder Schilf.\n\nWoher man das weiß? Man fand Urnen aus Ton, die wie kleine Hütten geformt sind. Darin bestatteten die Menschen die Asche ihrer Toten. Man nennt sie Hüttenurnen.",
+      "tip": "Hüttenurnen aus Ton zeigen, wie die Hütten aussahen."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Woher wissen Forscher, wie die frühen Hütten aussahen?",
+      "options": [
+        "Aus Urnen in Hüttenform",
+        "Aus alten Fotos",
+        "Aus Briefen von Romulus",
+        "Aus Bauplänen der Könige"
+      ],
+      "answer": 0,
+      "explanation": "Die Hüttenurnen sind wie kleine Modelle. Zusammen mit den Pfostenlöchern kann man die Hütten nachbauen."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "Die ersten Hütten auf dem Palatin waren aus Stein und hatten Ziegeldächer.",
+      "answer": false,
+      "explanation": "Falsch. Sie bestanden aus Holzpfosten, Ästen und Lehm, das Dach aus Stroh oder Schilf."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Sage oder Befund?",
+      "text": "Was Archäologen im Boden finden und untersuchen, nennt man Befund. Die Funde zeigen: Rom entstand langsam. Schon vor 1000 v. Chr. lebten Menschen in der Gegend.\n\nForscher vermuten, dass mehrere Dörfer auf den Hügeln nach und nach zu einer Stadt zusammenwuchsen. Die Hütten passen grob zur Zeit der Sage. Eine Gründung an einem einzigen Tag zeigen sie aber nicht.",
+      "tip": "Sage = weitererzählt. Befund = im Boden gefunden und untersucht."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Aussagen beruhen auf Funden im Boden? Mehrere Antworten sind richtig.",
+      "options": [
+        "Im 8. Jh. v. Chr. standen auf dem Palatin Hütten.",
+        "Eine Wölfin rettete Romulus und Remus.",
+        "Schon vor 1000 v. Chr. lebten Menschen in der Gegend.",
+        "Rom wurde an einem einzigen Tag gegründet.",
+        "Die Hütten hatten Wände aus Ästen und Lehm."
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Wölfin und Gründungstag stammen aus der Sage. Hütten und frühe Spuren sind durch Funde belegt."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Wie entstand Rom nach heutigem Wissen?",
+      "options": [
+        "Langsam, aus Dörfern auf den Hügeln",
+        "An einem Tag durch Romulus",
+        "Durch Trojaner, die eine Stadt bauten",
+        "Als fertige Stadt aus Stein"
+      ],
+      "answer": 0,
+      "explanation": "Die Funde zeigen ein langsames Wachsen. Wie genau die Dörfer zusammenwuchsen, erforschen Archäologen noch."
+    },
+    {
+      "id": "e9",
+      "type": "match",
+      "prompt": "Ordne jedem Begriff seine Bedeutung zu.",
+      "pairs": [
+        {
+          "left": "Pfostenloch",
+          "right": "Spur eines Holzpfostens"
+        },
+        {
+          "left": "Hüttenurne",
+          "right": "zeigt die Form der Hütten"
+        },
+        {
+          "left": "Erdschicht",
+          "right": "verrät, was älter ist"
+        },
+        {
+          "left": "Sage",
+          "right": "weitererzählte Geschichte"
+        }
+      ],
+      "explanation": "Mit solchen Spuren prüfen Archäologen, was an alten Geschichten stimmen kann."
+    }
+  ]
+}

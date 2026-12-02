@@ -1,0 +1,171 @@
+{
+  "id": "accumulate",
+  "title": "Schleifen mit Gedächtnis",
+  "intro": "Du lernst, wie Schleifen Summen, Zähler und Maxima über alle Durchläufe hinweg aufbauen.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Summen bilden",
+      "text": "Eine Schleife „vergisst“ nichts, wenn du eine Variable **vor** der Schleife anlegst und sie in jedem Durchlauf veränderst. So eine Variable heißt **Akkumulator**.\n\nFür eine Summe startest du mit `summe = 0` und rechnest in der Schleife `summe += i`.",
+      "code": "summe = 0\nfor i in range(1, 4):\n    summe += i\nprint(summe)   # 0+1+2+3 = 6",
+      "tip": "Startwert vor der Schleife, Änderung in der Schleife, Ausgabe danach."
+    },
+    {
+      "id": "e1",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "10"
+      ],
+      "explanation": "summe wächst 1, 3, 6, 10. range(1, 5) endet bei 4.",
+      "code": "summe = 0\nfor i in range(1, 5):\n    summe += i\nprint(summe)",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Hier steht `summe = 0` in der Schleife. Was gibt der Code aus?",
+      "options": [
+        "3",
+        "6",
+        "0",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "summe wird in jedem Durchlauf wieder auf 0 gesetzt. Am Ende bleibt nur 0 + 3 aus dem letzten Durchlauf.",
+      "code": "for i in range(1, 4):\n    summe = 0\n    summe += i\nprint(summe)",
+      "format": "code"
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Zählen mit Bedingung",
+      "text": "Ein **Zähler** beginnt bei 0 und wird um 1 erhöht, wenn etwas zutrifft. Dazu steht ein `if` in der Schleife – achte auf die doppelte Einrückung.",
+      "code": "anzahl = 0\nfor c in \"Banane\":\n    if c == \"n\":\n        anzahl += 1\nprint(anzahl)   # 2",
+      "tip": "Zähler: anzahl += 1 nur im if-Block."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "2"
+      ],
+      "explanation": "Nur die beiden kleinen a werden gezählt. Das große A am Anfang ist ein anderes Zeichen.",
+      "code": "anzahl = 0\nfor c in \"Ananas\":\n    if c == \"a\":\n        anzahl += 1\nprint(anzahl)",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Dieses Programm gibt `3` aus.",
+      "answer": true,
+      "explanation": "Zwischen 1 und 9 sind 3, 6 und 9 durch 3 teilbar, also wird dreimal hochgezählt.",
+      "code": "n = 0\nfor i in range(1, 10):\n    if i % 3 == 0:\n        n += 1\nprint(n)",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Maximum finden",
+      "text": "Für das Größte merkst du dir den bisher größten Wert und ersetzt ihn, sobald ein größerer kommt.\n\nAchtung beim Startwert: Er darf das Ergebnis nicht verfälschen. Suchst du das **Kleinste** und startest mit 0, bleibt 0 stehen, wenn alle Werte größer sind. Sicher ist es, mit dem **ersten Wert** zu starten.",
+      "code": "ziffern = \"47192\"\ngroesste = int(ziffern[0])\nfor z in ziffern:\n    if int(z) > groesste:\n        groesste = int(z)\nprint(groesste)   # 9",
+      "tip": "Starte mit dem ersten Wert, nicht mit 0."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze, damit das Programm die größte Ziffer `9` ausgibt.",
+      "text": "ziffern = \"47192\"\ng = int(ziffern[0])\nfor z in ziffern:\n    if int(z) ___ g:\n        g = int(z)\nprint(g)",
+      "answers": [
+        ">"
+      ],
+      "distractors": [
+        "<",
+        "==",
+        "="
+      ],
+      "explanation": "Nur wenn die neue Ziffer größer ist als das bisherige Maximum, wird sie gemerkt. Mit < würde das Minimum gesucht.",
+      "format": "code"
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Das Programm soll die kleinste Ziffer finden. Was gibt es aus?",
+      "options": [
+        "0",
+        "3",
+        "5",
+        "8"
+      ],
+      "answer": 0,
+      "explanation": "Der Startwert 0 ist kleiner als jede Ziffer in \"583\". Die Bedingung ist nie True, also bleibt 0 stehen – ein Fehler durch den Startwert.",
+      "code": "kleinste = 0\nfor z in \"583\":\n    if int(z) < kleinste:\n        kleinste = int(z)\nprint(kleinste)",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Strings sammeln",
+      "text": "Akkumulatoren funktionieren auch mit Strings: Start mit dem leeren String `\"\"`, dann verketten.\n\nDie Reihenfolge beim Verketten entscheidet: `ergebnis = ergebnis + c` hängt hinten an, `ergebnis = c + ergebnis` setzt vorne an und dreht den Text so um.",
+      "code": "ergebnis = \"\"\nfor c in \"abc\":\n    ergebnis = ergebnis + c + \"-\"\nprint(ergebnis)   # a-b-c-",
+      "tip": "Startwert für Text ist \"\", für Summen 0."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "regaL"
+      ],
+      "explanation": "Jedes Zeichen wird vorne angesetzt: L, aL, gaL, egaL, regaL. Das große L landet hinten.",
+      "code": "wort = \"Lager\"\nrueck = \"\"\nfor c in wort:\n    rueck = c + rueck\nprint(rueck)",
+      "format": "code"
+    },
+    {
+      "id": "e8",
+      "type": "order",
+      "prompt": "Welche Werte hat `s` nach jedem Durchlauf? Bringe sie in die richtige Reihenfolge.",
+      "items": [
+        "-1",
+        "1",
+        "0",
+        "4",
+        "3"
+      ],
+      "explanation": "i = 1: ungerade, s = -1. i = 2: s = 1. i = 3: s = 0. i = 4: s = 4. i = 5: s = 3.",
+      "code": "s = 0\nfor i in range(1, 6):\n    if i % 2 == 0:\n        s += i\n    else:\n        s -= 1",
+      "format": "code"
+    },
+    {
+      "id": "e9",
+      "type": "match",
+      "prompt": "Ordne jeder Zeile in einer Schleife ihren Zweck zu.",
+      "pairs": [
+        {
+          "left": "summe += x",
+          "right": "Summe bilden"
+        },
+        {
+          "left": "anzahl += 1",
+          "right": "Zählen"
+        },
+        {
+          "left": "if x > m: m = x",
+          "right": "Maximum finden"
+        },
+        {
+          "left": "s = c + s",
+          "right": "Text umdrehen"
+        }
+      ],
+      "explanation": "Alle vier Muster nutzen eine Variable, die vor der Schleife einen Startwert bekommt und in jedem Durchlauf aktualisiert wird.",
+      "format": "code"
+    }
+  ]
+}

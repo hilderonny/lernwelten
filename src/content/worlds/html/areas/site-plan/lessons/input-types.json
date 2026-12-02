@@ -1,0 +1,160 @@
+{
+  "id": "input-types",
+  "title": "Verschiedene Eingabefelder",
+  "intro": "Du lernst, wie das Attribut type verschiedene Eingabefelder macht.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Text oder E-Mail",
+      "text": "Das Attribut `type` bestimmt, was für ein Feld ein `input` ist. `type=\"text\"` ist ein normales Textfeld.\n\n`type=\"email\"` ist für E-Mail-Adressen. Beim Absenden prüft der Browser, ob die Eingabe wie eine E-Mail-Adresse aussieht. Auf Handys erscheint oft eine Tastatur mit @.",
+      "code": "<label for=\"mail\">E-Mail</label>\n<input type=\"email\" id=\"mail\">",
+      "tip": "type=\"email\" ist für E-Mail-Adressen."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welcher type passt am besten für eine E-Mail-Adresse?",
+      "format": "code",
+      "options": [
+        "email",
+        "text",
+        "number"
+      ],
+      "answer": 0,
+      "explanation": "Mit type=\"email\" prüft der Browser die Eingabe und zeigt auf Handys eine passende Tastatur."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Bei type=\"email\" prüft der Browser beim Absenden, ob die Eingabe wie eine E-Mail-Adresse aussieht.",
+      "answer": true,
+      "explanation": "Fehlt zum Beispiel das @, meldet der Browser das, bevor das Formular abgeschickt wird."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Zahlen: number",
+      "text": "`type=\"number\"` ist ein Feld für Zahlen. Oft zeigt der Browser kleine Pfeile, mit denen man hoch- und runterzählen kann.\n\nDas passt gut für ein Alter oder eine Anzahl.",
+      "code": "<label for=\"alter\">Dein Alter</label>\n<input type=\"number\" id=\"alter\">",
+      "tip": "type=\"number\" ist für Zahlen."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze den passenden type für das Alter.",
+      "format": "code",
+      "text": "<label for=\"alter\">Dein Alter</label>\n<input type=\"___\" id=\"alter\">",
+      "answers": [
+        "number"
+      ],
+      "distractors": [
+        "email",
+        "checkbox",
+        "age"
+      ],
+      "explanation": "Ein Alter ist eine Zahl, also passt type=\"number\"."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Kästchen: checkbox",
+      "text": "`type=\"checkbox\"` macht ein Kästchen zum Ankreuzen, wie auf einem Umfragebogen. Jedes Kästchen ist für sich: Du kannst keins, eins oder mehrere ankreuzen.\n\nDas label steht hier meist hinter dem Kästchen.",
+      "code": "<input type=\"checkbox\" id=\"pizza\">\n<label for=\"pizza\">Pizza</label>\n<input type=\"checkbox\" id=\"nudeln\">\n<label for=\"nudeln\">Nudeln</label>",
+      "tip": "checkbox: keins, eins oder mehrere ankreuzen."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Was stimmt für Kästchen mit type=\"checkbox\"? Mehrere Antworten sind richtig.",
+      "options": [
+        "Man kann mehrere Kästchen ankreuzen.",
+        "Man kann auch gar keins ankreuzen.",
+        "Man kann nur Zahlen eintippen.",
+        "Es zeigt Pfeile zum Hochzählen."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Jede checkbox ist ein eigenes Kästchen. Zahlen und Pfeile gehören zu number."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Nur eine Wahl: radio",
+      "text": "`type=\"radio\"` macht runde Knöpfe. Der Name kommt von alten Radios: Drückte man eine Taste, sprang die andere heraus.\n\nVon mehreren Radio-Knöpfen mit gleichem `name` kann nur einer gewählt sein. Das Attribut `name` hält die Gruppe zusammen.",
+      "code": "<input type=\"radio\" id=\"ja\" name=\"antwort\">\n<label for=\"ja\">Ja</label>\n<input type=\"radio\" id=\"nein\" name=\"antwort\">\n<label for=\"nein\">Nein</label>",
+      "tip": "radio: nur eine Wahl pro Gruppe mit gleichem name."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Bei der Frage „Welche Hobbys hast du?“ darf man mehrere ankreuzen. Welcher type passt?",
+      "format": "code",
+      "options": [
+        "checkbox",
+        "radio",
+        "email"
+      ],
+      "answer": 0,
+      "explanation": "Mehrere Antworten erlaubt: checkbox. Bei radio könnte man nur eine wählen."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Welcher type passt? Ordne zu.",
+      "format": "code",
+      "pairs": [
+        {
+          "left": "deine E-Mail-Adresse",
+          "right": "email"
+        },
+        {
+          "left": "Wie viele Geschwister hast du?",
+          "right": "number"
+        },
+        {
+          "left": "Genau eine Lieblingsfarbe von dreien",
+          "right": "radio"
+        },
+        {
+          "left": "Welche Sportarten magst du? (mehrere)",
+          "right": "checkbox"
+        },
+        {
+          "left": "dein Spitzname",
+          "right": "text"
+        }
+      ],
+      "explanation": "Wähle den type nach der Antwort: Zahl, E-Mail, eine Wahl, mehrere Wahlen oder freier Text."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Beide Knöpfe sollen zu einer Gruppe gehören, damit man nur einen wählen kann. Ergänze.",
+      "format": "code",
+      "text": "<input type=\"radio\" id=\"klein\" name=\"groesse\">\n<input type=\"radio\" id=\"gross\" name=\"___\">",
+      "answers": [
+        "groesse"
+      ],
+      "distractors": [
+        "gross",
+        "radio",
+        "klein"
+      ],
+      "explanation": "Radio-Knöpfe gehören zusammen, wenn sie denselben name haben. Die id ist bei jedem Knopf anders."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "Bei Radio-Knöpfen mit demselben name kann man mehrere gleichzeitig wählen.",
+      "answer": false,
+      "explanation": "Wie beim alten Radio springt der andere Knopf heraus: Pro Gruppe ist nur eine Wahl möglich."
+    }
+  ]
+}

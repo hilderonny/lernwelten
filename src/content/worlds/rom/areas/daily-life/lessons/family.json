@@ -1,0 +1,132 @@
+{
+  "id": "family",
+  "title": "Die römische Familie",
+  "intro": "Du lernst, wer zu einer römischen Familie gehörte und wer darin bestimmte.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die familia",
+      "text": "Zur römischen familia gehörten mehr Menschen als zu einer Familie heute: die Eltern, die Kinder, oft die Ehefrauen der Söhne und deren Kinder. Auch die Sklaven des Hauses zählten dazu, doch sie hatten keine Rechte.\n\nAlle lebten unter einem Oberhaupt: dem pater familias.",
+      "tip": "Familia = alle Menschen eines Haushalts, auch die Sklaven."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Wer gehörte zur römischen familia? Mehrere Antworten sind richtig.",
+      "options": [
+        "Die Kinder",
+        "Die Sklaven des Hauses",
+        "Die Ehefrau",
+        "Die Nachbarn",
+        "Die Händler auf dem Markt"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Die familia umfasste den ganzen Haushalt. Nachbarn und Händler gehörten nicht dazu."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Der pater familias",
+      "text": "Stell dir einen Mannschaftskapitän vor, der für alle allein entscheidet – sogar für die Erwachsenen im Team. So war der pater familias: der älteste Mann der Familie.\n\nEr verwaltete das ganze Vermögen. Er bestimmte, wen seine Kinder heirateten – auch wenn sie längst erwachsen waren. Nach dem Gesetz hatte er sogar das Recht, über Leben und Tod zu entscheiden. Genutzt wurde das aber selten.",
+      "tip": "Der pater familias hatte die Macht über alle in seiner familia."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Ein erwachsener Sohn war frei von der Macht seines Vaters, sobald er heiratete.",
+      "answer": false,
+      "explanation": "Falsch. Solange der pater familias lebte, blieb auch ein erwachsener Sohn unter seiner Macht."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Was durfte der pater familias bestimmen?",
+      "options": [
+        "Wen seine Kinder heirateten",
+        "Wer Konsul wurde",
+        "Wann die Spiele im Circus begannen",
+        "Welche Götter es gab"
+      ],
+      "answer": 0,
+      "explanation": "Seine Macht galt in der Familie. Über den Staat entschieden andere."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Frauen in Rom",
+      "text": "Frauen durften in Rom nicht wählen und keine Ämter übernehmen. Mädchen wurden oft schon als Jugendliche verheiratet.\n\nIm Haus hatte die Ehefrau, die matrona, aber viel zu sagen: Sie leitete den Haushalt und die Sklaven und erzog die Kinder. Anders als im alten Griechenland ging sie mit zu Gastmählern, ins Theater und in die Stadt. Manche Frauen besaßen eigenes Vermögen oder führten Geschäfte.",
+      "tip": "Frauen: keine Wahl, keine Ämter – aber Herrin im Haus und in der Öffentlichkeit sichtbar."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Was traf auf römische Frauen zu? Mehrere Antworten sind richtig.",
+      "options": [
+        "Sie leiteten den Haushalt.",
+        "Sie durften Konsul werden.",
+        "Sie gingen zu Gastmählern und ins Theater.",
+        "Manche besaßen eigenes Vermögen.",
+        "Sie durften in der Volksversammlung wählen."
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Politische Rechte hatten Frauen nicht. Im Haus und im Alltag waren sie aber wichtig und sichtbar."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Wie nennt man die römische Ehefrau und Hausherrin?",
+      "answers": [
+        "matrona",
+        "Matrone"
+      ],
+      "explanation": "Matrona kommt von mater, „Mutter“. Eine matrona war hoch geachtet."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Kinder in der Familie",
+      "text": "Freigeborene Jungen trugen eine bulla um den Hals, eine Kapsel mit einem Schutzamulett. Mit etwa 14 bis 16 Jahren legten sie die bulla ab. Dann galten sie als Männer.\n\nViele Kinder starben früh an Krankheiten. Wer erwachsen wurde, sollte die Familie fortführen und den Eltern im Alter helfen.",
+      "tip": "Die bulla schützte freigeborene Jungen, bis sie als Männer galten."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze die Lücken.",
+      "text": "Das Oberhaupt der Familie hieß ___ familias. Freigeborene Jungen trugen als Schutz eine ___.",
+      "answers": [
+        "pater",
+        "bulla"
+      ],
+      "distractors": [
+        "mater",
+        "toga",
+        "domus"
+      ],
+      "explanation": "Pater heißt „Vater“. Die bulla legte ein Junge ab, wenn er erwachsen wurde."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Ordne die Personen nach ihrer Macht in der Familie: von der größten zur kleinsten.",
+      "items": [
+        "pater familias",
+        "erwachsener Sohn",
+        "Sklave des Hauses"
+      ],
+      "explanation": "Der pater familias bestimmte über alle. Ein Sohn wurde selbst pater familias, wenn sein Vater starb. Sklaven hatten keine Rechte."
+    }
+  ]
+}

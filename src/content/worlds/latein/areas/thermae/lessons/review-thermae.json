@@ -1,0 +1,151 @@
+{
+  "id": "review-thermae",
+  "title": "Ein Nachmittag in den Thermen",
+  "intro": "Du liest eine Geschichte über einen Besuch in den Thermen und wendest alle Fälle und Präpositionen an.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Teil 1: Auf dem Weg",
+      "text": "Marcus cum Quinto et Syro ad thermas properat. Syrus oleum portat. In thermis multi Romani sunt.\n\nNeues Wort: multi = viele.",
+      "tip": "multi = viele."
+    },
+    {
+      "id": "e1",
+      "type": "input",
+      "prompt": "Übersetze: „Marcus cum Quinto ad thermas properat.“",
+      "answers": [
+        "Marcus eilt mit Quintus zu den Thermen.",
+        "Marcus eilt mit Quintus zu den Thermen"
+      ],
+      "explanation": "cum Quinto = mit Quintus (Ablativ), ad thermas = zu den Thermen (Akkusativ)."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Welche Ausdrücke stehen im Ablativ? Mehrere Antworten sind richtig.",
+      "options": [
+        "cum Quinto",
+        "ad thermas",
+        "in thermis",
+        "oleum"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "cum und in (Wo?) stehen mit Ablativ. ad thermas ist Akkusativ, oleum ist Akkusativ."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Was trägt Syrus?",
+      "options": [
+        "Öl",
+        "Wasser",
+        "Geld"
+      ],
+      "answer": 0,
+      "explanation": "Syrus oleum portat – oleum = Öl."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Teil 2: Spiel und Ruhe",
+      "text": "Quintus et amici in palaestra pila ludunt. Quintus pilam amico dat. Marcus in caldario sedet et cum amicis de foro narrat.\n\nNeue Wörter: palaestra = Sportplatz, pila = Ball, caldarium = Warmbad.",
+      "tip": "palaestra = Sportplatz, pila = Ball, caldarium = Warmbad."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze: „Quintus gibt dem Freund den Ball.“",
+      "text": "Quintus pilam ___ dat.",
+      "answers": [
+        "amico"
+      ],
+      "distractors": [
+        "amicum",
+        "amicus"
+      ],
+      "explanation": "Wem gibt Quintus den Ball? Dativ: amico."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "In „in palaestra“ steht palaestra im Ablativ: Es geht um einen Ort (Wo?).",
+      "answer": true,
+      "explanation": "Die Jungen spielen auf dem Sportplatz – Punkt, nicht Pfeil."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Übersetze: „Marcus in caldario sedet.“",
+      "answers": [
+        "Marcus sitzt im Warmbad.",
+        "Marcus sitzt im Warmbad",
+        "Marcus sitzt im Caldarium.",
+        "Marcus sitzt im Caldarium"
+      ],
+      "explanation": "in + Ablativ (caldario) = Wo?"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Teil 3: Wo ist der Ball?",
+      "text": "Tum Quintus ex aqua venit et rogat: „Ubi est pila?“ Syrus ridet: „Ecce, pila in piscina est!“ Nunc pueri ludunt et rident.\n\nNeues Wort: tum = dann.",
+      "tip": "tum = dann."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Wo ist der Ball?",
+      "options": [
+        "im Schwimmbecken",
+        "im Warmbad",
+        "auf dem Forum"
+      ],
+      "answer": 0,
+      "explanation": "pila in piscina est – der Ball ist im Schwimmbecken."
+    },
+    {
+      "id": "e8",
+      "type": "match",
+      "prompt": "Bestimme die Formen aus der Geschichte.",
+      "pairs": [
+        {
+          "left": "in thermis",
+          "right": "Ablativ Plural"
+        },
+        {
+          "left": "ad thermas",
+          "right": "Akkusativ Plural"
+        },
+        {
+          "left": "pilam",
+          "right": "Akkusativ Singular"
+        },
+        {
+          "left": "pueri (ludunt)",
+          "right": "Nominativ Plural"
+        }
+      ],
+      "explanation": "Präpositionen zeigen den Fall an; das Verb zeigt das Subjekt."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Übersetze: „Tum Quintus ex aqua venit.“",
+      "answers": [
+        "Dann kommt Quintus aus dem Wasser.",
+        "Dann kommt Quintus aus dem Wasser",
+        "Dann kam Quintus aus dem Wasser.",
+        "Dann kam Quintus aus dem Wasser"
+      ],
+      "explanation": "tum = dann, ex aqua = aus dem Wasser, venit = er kommt."
+    }
+  ]
+}

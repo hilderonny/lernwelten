@@ -1,28 +1,59 @@
-// Loads all worlds and lessons from src/content/worlds/<world>/.
-// Lessons are lazy-loaded so each world becomes its own chunk.
-import { World, Lesson } from './schema.js'
+// Loads worlds, areas and lessons from src/content/worlds/<world>/areas/<area>/.
+// Lessons are lazy-loaded (code splitting per lesson file).
+import { World, Area, Lesson } from './schema.js'
 
 const worldFiles = import.meta.glob('./worlds/*/world.json', { eager: true, import: 'default' })
-const lessonFiles = import.meta.glob('./worlds/*/lessons/*.json', { import: 'default' })
+const areaFiles = import.meta.glob('./worlds/*/areas/*/area.json', { eager: true, import: 'default' })
+const lessonFiles = import.meta.glob('./worlds/*/areas/*/lessons/*.json', { import: 'default' })
 
 export const worlds = Object.values(worldFiles).map((w) => World.parse(w))
+
+// "world/area" -> Area
+const areas = Object.fromEntries(
+  Object.entries(areaFiles).map(([path, data]) => {
+    const [, , worldId, , areaId] = path.split('/')
+    return [`${worldId}/${areaId}`, Area.parse(data)]
+  }),
+)
 
 export function getWorld(id) {
   return worlds.find((w) => w.id === id)
 }
 
-export function hasLesson(worldId, lessonId) {
-  return `./worlds/${worldId}/lessons/${lessonId}.json` in lessonFiles
+export function getArea(worldId, areaId) {
+  return areas[`${worldId}/${areaId}`]
 }
 
-// Ids of all lesson files of a world (listed in world.json or not).
-export function lessonFileIds(worldId) {
-  const prefix = `./worlds/${worldId}/lessons/`
+/** Areas of a world in display order. */
+export function areasOf(world) {
+  return world.areas.map((id) => getArea(world.id, id)).filter(Boolean)
+}
+
+/** World theme with the area's overrides applied field by field. */
+export function areaTheme(world, area) {
+  return { ...world.theme, ...area?.theme }
+}
+
+const lessonPath = (worldId, areaId, lessonId) => `./worlds/${worldId}/areas/${areaId}/lessons/${lessonId}.json`
+
+export function hasLesson(worldId, areaId, lessonId) {
+  return lessonPath(worldId, areaId, lessonId) in lessonFiles
+}
+
+// Ids of all lesson files of an area (listed in area.json or not).
+export function lessonFileIds(worldId, areaId) {
+  const prefix = `./worlds/${worldId}/areas/${areaId}/lessons/`
   return Object.keys(lessonFiles).filter((p) => p.startsWith(prefix)).map((p) => p.slice(prefix.length, -5))
 }
 
-export async function loadLesson(worldId, lessonId) {
-  const loader = lessonFiles[`./worlds/${worldId}/lessons/${lessonId}.json`]
-  if (!loader) throw new Error(`Lesson not found: ${worldId}/${lessonId}`)
+export async function loadLesson(worldId, areaId, lessonId) {
+  const loader = lessonFiles[lessonPath(worldId, areaId, lessonId)]
+  if (!loader) throw new Error(`Lesson not found: ${worldId}/${areaId}/${lessonId}`)
   return Lesson.parse(await loader())
+}
+
+/** Display name of an area reference "world/area", e.g. "Python · Einsteiger". */
+export function areaLabel(ref) {
+  const [worldId, areaId] = ref.split('/')
+  return `${getWorld(worldId)?.title ?? worldId} · ${getArea(worldId, areaId)?.title ?? areaId}`
 }

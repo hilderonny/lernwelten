@@ -1,0 +1,175 @@
+{
+  "id": "linear-search",
+  "title": "Lineare Suche",
+  "intro": "Du lernst, wie die lineare Suche Element für Element vorgeht und wie viele Vergleiche sie braucht.",
+  "audience": {
+    "minAge": 16,
+    "maxAge": 19
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Idee",
+      "text": "Die **lineare Suche** prüft die Elemente von vorne nach hinten. Beim ersten Treffer gibt sie dessen **Index** zurück. Ist das Ziel nicht enthalten, gibt sie **-1** zurück – ein Wert, der als Index nie vorkommt.",
+      "code": "def suche(liste, ziel):\n    for i in range(len(liste)):\n        if liste[i] == ziel:\n            return i\n    return -1\n\nprint(suche([4, 8, 15], 8))\nprint(suche([4, 8, 15], 7))",
+      "tip": "Treffer: Index. Kein Treffer: -1."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was liefert `suche([4, 8, 15, 16], 15)`?",
+      "options": [
+        "2",
+        "3",
+        "15",
+        "-1"
+      ],
+      "answer": 0,
+      "explanation": "Gesucht wird der Index, nicht der Wert. 15 steht an Index 2.",
+      "code": "def suche(liste, ziel):\n    for i in range(len(liste)):\n        if liste[i] == ziel:\n            return i\n    return -1",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Was liefert `suche([\"a\", \"b\"], \"c\")`?",
+      "answers": [
+        "-1"
+      ],
+      "explanation": "\"c\" kommt nicht vor. Die Schleife läuft durch, danach wird -1 zurückgegeben.",
+      "code": "def suche(liste, ziel):\n    for i in range(len(liste)):\n        if liste[i] == ziel:\n            return i\n    return -1",
+      "format": "code"
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Vergleiche zählen",
+      "text": "Steht das Ziel an Index i, braucht die Suche **i + 1** Vergleiche. Bestenfalls steht es vorne: 1 Vergleich. Schlimmstenfalls steht es hinten oder fehlt: **n** Vergleiche bei n Elementen.",
+      "tip": "Index i: i + 1 Vergleiche; nicht gefunden: n Vergleiche."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "`[5, 3, 9, 1, 7]` wird linear durchsucht. Ordne jedem Ziel die Anzahl der Vergleiche zu.",
+      "pairs": [
+        {
+          "left": "5",
+          "right": "1"
+        },
+        {
+          "left": "9",
+          "right": "3"
+        },
+        {
+          "left": "1",
+          "right": "4"
+        },
+        {
+          "left": "4 (fehlt)",
+          "right": "5"
+        }
+      ],
+      "explanation": "Bis zum Treffer an Index i sind es i + 1 Vergleiche. Fehlt das Ziel, wird jedes der 5 Elemente einmal verglichen."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Fehlt das Ziel in einer Liste mit 1000 Elementen, braucht die lineare Suche 1000 Vergleiche.",
+      "answer": true,
+      "explanation": "Ohne Treffer muss jedes Element einmal geprüft werden, bevor feststeht, dass das Ziel fehlt."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Wo steht return -1?",
+      "text": "`return -1` muss **nach** der Schleife stehen: Erst wenn alle Elemente geprüft sind, steht fest, dass das Ziel fehlt.\n\nEin typischer Fehler ist ein `else: return -1` **in** der Schleife. Dann endet die Suche schon nach dem ersten Element.",
+      "code": "def falsch(liste, ziel):\n    for i in range(len(liste)):\n        if liste[i] == ziel:\n            return i\n        else:\n            return -1   # Fehler!",
+      "tip": "„Nicht gefunden“ steht erst nach der Schleife fest."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Vervollständige die lineare Suche.",
+      "text": "def suche(liste, ziel):\n    for i in range(___(liste)):\n        if liste[i] == ziel:\n            return ___\n    return -1\n\nprint(suche([4, 8, 15], 15))",
+      "answers": [
+        "len",
+        "i"
+      ],
+      "distractors": [
+        "ziel",
+        "liste[i]",
+        "-1"
+      ],
+      "explanation": "range(len(liste)) liefert alle Indizes. Zurückgegeben wird der Index i, nicht der Wert liste[i].",
+      "format": "code"
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Was liefert `falsch([4, 8, 15], 8)` (Code von oben)?",
+      "options": [
+        "-1",
+        "1",
+        "8",
+        "None"
+      ],
+      "answer": 0,
+      "explanation": "Schon beim ersten Element ist 4 == 8 False, und der else-Zweig gibt sofort -1 zurück. Die 8 wird nie erreicht.",
+      "code": "def falsch(liste, ziel):\n    for i in range(len(liste)):\n        if liste[i] == ziel:\n            return i\n        else:\n            return -1",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Varianten",
+      "text": "Soll nur geprüft werden, **ob** das Ziel vorkommt, gibt die Suche `True` oder `False` zurück. Pythons `ziel in liste` macht intern genau das: eine lineare Suche.\n\nSollen **alle** Fundstellen gefunden werden, darf die Suche nicht beim ersten Treffer abbrechen; sie sammelt die Indizes in einer Liste.",
+      "code": "def alle_positionen(liste, ziel):\n    treffer = []\n    for i, x in enumerate(liste):\n        if x == ziel:\n            treffer.append(i)\n    return treffer",
+      "tip": "Alle Treffer: kein return in der Schleife."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Was liefert `alle_positionen([1, 2, 1, 3, 1], 1)`?",
+      "answers": [
+        "[0, 2, 4]",
+        "[0,2,4]"
+      ],
+      "explanation": "Die 1 steht an den Indizes 0, 2 und 4. Alle Treffer werden gesammelt.",
+      "code": "def alle_positionen(liste, ziel):\n    treffer = []\n    for i, x in enumerate(liste):\n        if x == ziel:\n            treffer.append(i)\n    return treffer",
+      "format": "code"
+    },
+    {
+      "id": "e8",
+      "type": "order",
+      "prompt": "Bringe die Zeilen der Funktion `enthaelt` in die richtige Reihenfolge.",
+      "items": [
+        "def enthaelt(liste, ziel):",
+        "for x in liste:",
+        "if x == ziel:",
+        "return True",
+        "return False"
+      ],
+      "explanation": "return True steht im if in der Schleife, return False erst nach der Schleife.",
+      "format": "code"
+    },
+    {
+      "id": "e9",
+      "type": "multi",
+      "prompt": "Welche Aussagen über die lineare Suche stimmen? (Mehrere Antworten möglich)",
+      "options": [
+        "Sie funktioniert auch bei unsortierten Listen.",
+        "Sie bricht beim ersten Treffer ab.",
+        "Sie braucht immer genau n Vergleiche.",
+        "`x in liste` durchsucht eine Liste ebenfalls Element für Element.",
+        "Sie funktioniert nur mit Zahlen."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Die lineare Suche braucht keine Sortierung und keinen bestimmten Typ. n Vergleiche braucht sie nur im schlechtesten Fall."
+    }
+  ]
+}

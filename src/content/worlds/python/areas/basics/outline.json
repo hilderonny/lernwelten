@@ -1,0 +1,97 @@
+{
+  "worldId": "python",
+  "areaId": "basics",
+  "lessons": [
+    {
+      "id": "print-values",
+      "title": "Ausgabe und Werte",
+      "topic": "print gibt Werte aus; Zahlen und Strings sind die ersten Datentypen.",
+      "goals": [
+        "Du kannst die Ausgabe von print mit mehreren Argumenten exakt vorhersagen.",
+        "Du kannst Zahlen und Strings im Code unterscheiden."
+      ]
+    },
+    {
+      "id": "variables-types",
+      "title": "Variablen und Typen",
+      "topic": "Variablen sind Namen für Werte; Python bestimmt den Typ (int, float, str, bool) zur Laufzeit.",
+      "goals": [
+        "Du kannst den Wert einer Variablen nach mehreren Zuweisungen bestimmen.",
+        "Du kannst den Typ eines Werts mit type() vorhersagen."
+      ]
+    },
+    {
+      "id": "operators",
+      "title": "Rechnen mit Operatoren",
+      "topic": "Arithmetische Operatoren inklusive //, % und ** sowie Rangfolge.",
+      "goals": [
+        "Du kannst Ergebnisse mit /, // und % exakt vorhersagen.",
+        "Du kannst erkennen, wann das Ergebnis ein float ist.",
+        "Du kannst die Rangfolge der Operatoren anwenden."
+      ]
+    },
+    {
+      "id": "strings",
+      "title": "Strings",
+      "topic": "Verkettung, Wiederholung, Indexierung, Slicing, len() und f-Strings.",
+      "goals": [
+        "Du kannst Index und Slice eines Strings bestimmen.",
+        "Du kannst die Ausgabe eines f-Strings vorhersagen."
+      ]
+    },
+    {
+      "id": "conversion-input",
+      "title": "Eingabe und Typumwandlung",
+      "topic": "input liefert immer str; int(), float() und str() wandeln um.",
+      "goals": [
+        "Du kannst erklären, warum \"3\" + \"4\" nicht 7 ergibt.",
+        "Du kannst erkennen, welche Umwandlung einen Fehler auslöst."
+      ]
+    },
+    {
+      "id": "conditions",
+      "title": "Bedingungen",
+      "topic": "if, elif, else mit Vergleichen und and, or, not.",
+      "goals": [
+        "Du kannst den ausgeführten Zweig einer if-elif-else-Kette bestimmen.",
+        "Du kannst zusammengesetzte Bedingungen auswerten."
+      ]
+    },
+    {
+      "id": "while-loops",
+      "title": "while-Schleifen",
+      "topic": "while wiederholt, solange eine Bedingung gilt; break beendet vorzeitig.",
+      "goals": [
+        "Du kannst zählen, wie oft eine while-Schleife läuft.",
+        "Du kannst eine Endlosschleife erkennen."
+      ]
+    },
+    {
+      "id": "for-range",
+      "title": "for und range",
+      "topic": "for durchläuft Folgen; range(start, stop, step) erzeugt Zahlenfolgen.",
+      "goals": [
+        "Du kannst die Zahlen eines range-Aufrufs aufzählen.",
+        "Du kannst Off-by-one-Fehler erkennen."
+      ]
+    },
+    {
+      "id": "accumulate",
+      "title": "Schleifen mit Gedächtnis",
+      "topic": "Akkumulator-Muster: Summen, Zähler und Maxima in Schleifen, auch mit Bedingungen darin.",
+      "goals": [
+        "Du kannst den Endwert einer Summen- oder Zählvariablen bestimmen.",
+        "Du kannst Schleife und Bedingung kombiniert verfolgen."
+      ]
+    },
+    {
+      "id": "review-basics",
+      "title": "Wiederholung: Startrampe",
+      "topic": "Kurze Programme mit allem aus diesem Gebiet lesen und vorhersagen.",
+      "goals": [
+        "Du kannst die Ausgabe gemischter Programme exakt vorhersagen.",
+        "Du kannst Fehler in kurzen Programmen finden."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": "def-call",
+  "title": "Funktionen definieren",
+  "intro": "Du lernst, Funktionen mit `def` zu definieren, sie aufzurufen und Parameter von Argumenten zu unterscheiden.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "def und Aufruf",
+      "text": "Mit `def name():` definierst du eine **Funktion**: einen benannten Block Code. Die Definition allein führt **nichts** aus – Python merkt sich den Block nur.\n\nErst der **Aufruf** `name()` führt den Block aus, und zwar bei jedem Aufruf erneut.",
+      "code": "def gruss():\n    print(\"Hallo!\")\n\ngruss()\ngruss()",
+      "tip": "def definiert, name() führt aus."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "Nichts",
+        "Hi",
+        "gruss",
+        "Fehler"
+      ],
+      "answer": 0,
+      "explanation": "Die Funktion wird nur definiert, aber nie aufgerufen. Dafür fehlt die Zeile gruss().",
+      "code": "def gruss():\n    print(\"Hi\")",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Wie viele Zeilen gibt dieser Code aus? Antworte mit einer Zahl.",
+      "answers": [
+        "2",
+        "zwei"
+      ],
+      "explanation": "Jeder der zwei Aufrufe führt den Block einmal aus.",
+      "code": "def hallo():\n    print(\"Hallo\")\n\nhallo()\nhallo()"
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Parameter und Argumente",
+      "text": "In den Klammern der Definition stehen **Parameter**: Namen für Werte, die die Funktion braucht. Beim Aufruf übergibst du **Argumente**: die konkreten Werte.\n\nDie Argumente werden den Parametern **der Reihe nach** zugeordnet. Fehlt ein Argument oder ist eins zu viel, gibt es einen `TypeError`.",
+      "code": "def info(name, alter):\n    print(name, \"ist\", alter)\n\ninfo(\"Tom\", 16)",
+      "tip": "Parameter in der Definition, Argumente im Aufruf – zugeordnet nach Position."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jedem Teil seinen Fachbegriff zu.",
+      "pairs": [
+        {
+          "left": "name in def gruss(name):",
+          "right": "Parameter"
+        },
+        {
+          "left": "\"Mia\" in gruss(\"Mia\")",
+          "right": "Argument"
+        },
+        {
+          "left": "gruss(\"Mia\")",
+          "right": "Aufruf"
+        },
+        {
+          "left": "def",
+          "right": "leitet eine Definition ein"
+        }
+      ],
+      "explanation": "Parameter stehen in der Definition, Argumente im Aufruf. Der Aufruf ist der Name mit runden Klammern.",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "16 ist Tom",
+        "Tom ist 16",
+        "Fehler",
+        "name ist alter"
+      ],
+      "answer": 0,
+      "explanation": "Die Zuordnung geht nur nach Position: Das erste Argument 16 landet in name, \"Tom\" in alter.",
+      "code": "def info(name, alter):\n    print(name, \"ist\", alter)\n\ninfo(16, \"Tom\")",
+      "format": "code"
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Bei `def f(a, b):` setzt der Aufruf `f(1)` den Parameter `b` automatisch auf 0.",
+      "answer": false,
+      "explanation": "Fehlt ein Argument, meldet Python einen TypeError. Es gibt keinen automatischen Wert."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Ablauf",
+      "text": "Python liest das Programm von oben nach unten. Bei `def` wird die Funktion gespeichert, beim Aufruf **springt** Python in den Funktionsblock und danach **zurück** hinter den Aufruf.\n\nEine Funktion muss definiert sein, **bevor** sie aufgerufen wird, sonst gibt es einen `NameError`.",
+      "code": "def a():\n    print(\"A\")\n\nprint(\"1\")\na()\nprint(\"2\")",
+      "tip": "Aufruf: hineinspringen, ausführen, zurückkehren."
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Bringe die Ausgabezeilen in die richtige Reihenfolge.",
+      "items": [
+        "Start",
+        "B",
+        "A",
+        "Ende"
+      ],
+      "explanation": "Die Definitionen geben nichts aus. Danach läuft der Code der Reihe nach: Start, dann b() und a() in Aufrufreihenfolge, dann Ende.",
+      "code": "def a():\n    print(\"A\")\n\ndef b():\n    print(\"B\")\n\nprint(\"Start\")\nb()\na()\nprint(\"Ende\")",
+      "format": "code"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Was passiert bei diesem Programm?",
+      "options": [
+        "NameError",
+        "Es gibt Hi aus",
+        "TypeError",
+        "Es gibt nichts aus"
+      ],
+      "answer": 0,
+      "explanation": "In der ersten Zeile ist gruss noch nicht definiert, denn die def-Zeile kommt erst danach. Python kennt den Namen also nicht.",
+      "code": "gruss()\n\ndef gruss():\n    print(\"Hi\")",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Funktionen nutzen Funktionen",
+      "text": "Im Funktionsblock kannst du mit den Parametern wie mit Variablen arbeiten: rechnen, Schleifen, Bedingungen – und auch **andere Funktionen aufrufen**. Jeder Aufruf bekommt dabei seine eigenen Parameterwerte.",
+      "code": "def linie(n):\n    print(\"-\" * n)\n\ndef kasten(text):\n    linie(len(text))\n    print(text)\n    linie(len(text))\n\nkasten(\"Hallo\")",
+      "tip": "Jeder Aufruf hat eigene Parameterwerte."
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Ergänze, damit `---` und dann `-----` ausgegeben wird.",
+      "text": "def linie(n):\n    print(\"-\" * ___)\n\nlinie(3)\nlinie(5)",
+      "answers": [
+        "n"
+      ],
+      "distractors": [
+        "5",
+        "\"n\"",
+        "linie"
+      ],
+      "explanation": "Der Parameter n hat bei jedem Aufruf den übergebenen Wert, erst 3, dann 5. Eine feste Zahl wäre bei beiden Aufrufen gleich.",
+      "format": "code"
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Was steht in der **zweiten** Zeile der Ausgabe?",
+      "answers": [
+        "8"
+      ],
+      "explanation": "zweimal(3) ruft doppelt(3) und doppelt(4) auf. Das ergibt 6 und 8.",
+      "code": "def doppelt(x):\n    print(x * 2)\n\ndef zweimal(x):\n    doppelt(x)\n    doppelt(x + 1)\n\nzweimal(3)",
+      "format": "code"
+    }
+  ]
+}

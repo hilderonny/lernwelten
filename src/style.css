@@ -33,15 +33,14 @@ button:disabled { opacity: .5; cursor: default; }
 .world-card.locked { filter: grayscale(.8); opacity: .7; }
 .world-card h2 { margin: .3rem 0; }
 .world-icon { font-size: 2.2rem; }
-.tags { display: flex; gap: .4rem; }
-.tag { font-size: .8rem; background: #fff8; border-radius: 99px; padding: .1rem .6rem; }
+.tags { display: flex; flex-wrap: wrap; gap: .4rem; }
+.tag { white-space: nowrap; font-size: .8rem; background: #fff8; border-radius: 99px; padding: .1rem .6rem; }
 .tag.warn { background: #fde68a; }
 .lock { font-weight: 600; }
 
 .world { color: #0f172a; }
 .back { font-weight: 600; }
 .note { background: #fff9; padding: .5rem .8rem; border-radius: 10px; }
-.unit h2 { text-align: center; }
 .path { display: flex; flex-direction: column; align-items: center; gap: 1rem; padding: 1rem 0; }
 .node { width: 72px; height: 72px; border-radius: 50%; display: grid; place-items: center; font-size: 1.2rem; font-weight: 700;
   background: var(--primary); color: #fff; box-shadow: 0 6px 0 #0003; }

@@ -1,0 +1,183 @@
+{
+  "id": "hercules",
+  "title": "Herkules",
+  "intro": "Du liest eine Geschichte über den Helden Herkules und übersetzt sie Satz für Satz.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Teil 1: Ein starker Held",
+      "text": "Herkules (lateinisch Hercules) war ein Held aus griechischen Sagen. Auch die Römer erzählten gern von ihm.\n\nOlim Hercules in Graecia habitabat. Hercules validus erat et saepe monstra superabat.\n\nolim = einst, Graecia = Griechenland, habitare = wohnen, validus = stark, monstrum = Ungeheuer, superare = besiegen",
+      "tip": "Hercules validus erat – Herkules war stark."
+    },
+    {
+      "id": "e1",
+      "type": "input",
+      "prompt": "Übersetze: „Olim Hercules in Graecia habitabat.“",
+      "answers": [
+        "Einst wohnte Herkules in Griechenland.",
+        "Einst wohnte Herkules in Griechenland",
+        "Einst lebte Herkules in Griechenland.",
+        "Einst lebte Herkules in Griechenland",
+        "Herkules wohnte einst in Griechenland.",
+        "Herkules wohnte einst in Griechenland",
+        "Herkules lebte einst in Griechenland.",
+        "Herkules lebte einst in Griechenland",
+        "Einst wohnte Hercules in Griechenland.",
+        "Einst wohnte Hercules in Griechenland",
+        "Einst wohnte Herakles in Griechenland.",
+        "Einst wohnte Herakles in Griechenland",
+        "Einst lebte Hercules in Griechenland.",
+        "Einst lebte Hercules in Griechenland",
+        "Einst lebte Herakles in Griechenland.",
+        "Einst lebte Herakles in Griechenland",
+        "Hercules wohnte einst in Griechenland.",
+        "Hercules wohnte einst in Griechenland",
+        "Herakles wohnte einst in Griechenland.",
+        "Herakles wohnte einst in Griechenland",
+        "Hercules lebte einst in Griechenland.",
+        "Hercules lebte einst in Griechenland",
+        "Herakles lebte einst in Griechenland.",
+        "Herakles lebte einst in Griechenland"
+      ],
+      "explanation": "habitabat ist Imperfekt: der Hintergrund der Geschichte."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "In „superabat“ zeigt -ba-: Herkules besiegte immer wieder Ungeheuer.",
+      "answer": true,
+      "explanation": "Imperfekt mit saepe (oft): Das geschah immer wieder."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "validus",
+          "right": "stark"
+        },
+        {
+          "left": "monstrum",
+          "right": "Ungeheuer"
+        },
+        {
+          "left": "superare",
+          "right": "besiegen"
+        },
+        {
+          "left": "habitare",
+          "right": "wohnen"
+        }
+      ],
+      "explanation": "Diese Wörter brauchst du für die ganze Geschichte."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Teil 2: Die Ställe des Augeas",
+      "text": "König Augeas hatte riesige Ställe, die lange niemand gesäubert hatte. Herkules sollte sie reinigen.\n\nStabula Augeae magna et sordida erant. Hercules aqua fluviorum stabula purgavit.\n\nstabulum = Stall, sordidus = schmutzig, fluvius = Fluss, purgare = reinigen",
+      "tip": "purgavit = er reinigte."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Womit reinigte Herkules die Ställe?",
+      "options": [
+        "mit dem Wasser der Flüsse",
+        "mit dem Wasser der Thermen",
+        "mit Öl"
+      ],
+      "answer": 0,
+      "explanation": "aqua (Ablativ: womit?) fluviorum (Genitiv: wessen?) – mit dem Wasser der Flüsse."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze: „Die Ställe waren groß und schmutzig.“",
+      "text": "Stabula magna et sordida ___.",
+      "answers": [
+        "erant"
+      ],
+      "distractors": [
+        "erat",
+        "fuit"
+      ],
+      "explanation": "stabula ist Plural (Neutrum), also erant."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Welcher Fall ist fluviorum?",
+      "options": [
+        "Genitiv Plural",
+        "Dativ Plural",
+        "Akkusativ Plural"
+      ],
+      "answer": 0,
+      "explanation": "-orum ist die Endung des Genitiv Plural der o-Deklination."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Teil 3: Der Wächter der Unterwelt",
+      "text": "Zuletzt sollte Herkules den Hund Kerberos (lateinisch Cerberus) holen. Der Hund hatte drei Köpfe.\n\nPostea Hercules in Orcum descendit. Ibi Cerberus, canis Orci, portam servabat. Hercules Cerberum superavit et in terram portavit. Postea Cerberum iterum in Orcum portavit.\n\npostea = später, Orcus = Unterwelt, descendit = stieg hinab, ibi = dort, porta = Tor, servare = bewachen, terra = Erde, iterum = wieder",
+      "tip": "servabat = er bewachte."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Übersetze: „Ibi Cerberus portam servabat.“",
+      "answers": [
+        "Dort bewachte Kerberos das Tor.",
+        "Dort bewachte Kerberos das Tor",
+        "Kerberos bewachte dort das Tor.",
+        "Kerberos bewachte dort das Tor",
+        "Dort bewachte Cerberus das Tor.",
+        "Dort bewachte Cerberus das Tor",
+        "Dort bewachte Zerberus das Tor.",
+        "Dort bewachte Zerberus das Tor",
+        "Cerberus bewachte dort das Tor.",
+        "Cerberus bewachte dort das Tor",
+        "Zerberus bewachte dort das Tor.",
+        "Zerberus bewachte dort das Tor"
+      ],
+      "explanation": "servabat ist Imperfekt: Kerberos bewachte das Tor die ganze Zeit."
+    },
+    {
+      "id": "e8",
+      "type": "order",
+      "prompt": "Bring die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "Herkules lebte in Griechenland und besiegte Ungeheuer.",
+        "Herkules reinigte die Ställe des Augeas.",
+        "Herkules stieg in die Unterwelt hinab.",
+        "Herkules brachte Kerberos zurück in die Unterwelt."
+      ],
+      "explanation": "So erzählt es der Text: erst der Hintergrund, dann die Taten."
+    },
+    {
+      "id": "e9",
+      "type": "multi",
+      "prompt": "Welche Formen aus dem Text sind Perfekt? Mehrere Antworten sind richtig.",
+      "options": [
+        "superavit",
+        "servabat",
+        "portavit",
+        "erant",
+        "purgavit"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Das -v- zeigt das Perfekt. servabat und erant sind Imperfekt."
+    }
+  ]
+}

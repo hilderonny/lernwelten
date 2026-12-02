@@ -1,0 +1,78 @@
+{
+  "worldId": "rom",
+  "areaId": "legacy",
+  "lessons": [
+    {
+      "id": "third-century",
+      "title": "Die Reichskrise",
+      "topic": "Das 3. Jahrhundert: schnelle Kaiserwechsel, Angriffe an den Grenzen, Geldentwertung.",
+      "goals": [
+        "Du kannst Merkmale der Reichskrise nennen.",
+        "Du kannst Ursachen und Folgen verbinden."
+      ]
+    },
+    {
+      "id": "diocletian-constantine",
+      "title": "Diokletian und Konstantin",
+      "topic": "Tetrarchie, Konstantinopel und Konstantins Wende zum Christentum.",
+      "goals": [
+        "Du kannst die Reformen Diokletians beschreiben.",
+        "Du kannst die Bedeutung Konstantinopels erklären."
+      ]
+    },
+    {
+      "id": "christianity",
+      "title": "Vom Verbot zur Staatsreligion",
+      "topic": "Christenverfolgungen, Toleranz ab 313 und Staatsreligion 380.",
+      "goals": [
+        "Du kannst die Stellung des Christentums zeitlich ordnen.",
+        "Du kannst Gründe für die Verfolgungen nennen."
+      ]
+    },
+    {
+      "id": "fall-west",
+      "title": "Das Ende Westroms",
+      "topic": "Reichsteilung 395, Völkerwanderung und Absetzung des letzten Kaisers 476.",
+      "goals": [
+        "Du kannst die Ereignisse bis 476 ordnen.",
+        "Du kannst mehrere Gründe für das Ende Westroms nennen."
+      ]
+    },
+    {
+      "id": "east-rome",
+      "title": "Ostrom lebt weiter",
+      "topic": "Das Oströmische Reich bestand bis 1453.",
+      "goals": [
+        "Du kannst erklären, dass Ostrom fast tausend Jahre weiterbestand.",
+        "Du kannst Ostrom zeitlich einordnen."
+      ]
+    },
+    {
+      "id": "legacy-language",
+      "title": "Erbe: Sprache und Schrift",
+      "topic": "Romanische Sprachen, Lehnwörter im Deutschen und das lateinische Alphabet.",
+      "goals": [
+        "Du kannst romanische Sprachen nennen.",
+        "Du kannst deutsche Lehnwörter aus dem Latein erkennen."
+      ]
+    },
+    {
+      "id": "legacy-law-cities",
+      "title": "Erbe: Recht, Bauten, Kalender",
+      "topic": "Römisches Recht, Städte, Straßen, Kalender und Bautechnik bis heute.",
+      "goals": [
+        "Du kannst Spuren Roms im heutigen Alltag nennen.",
+        "Du kannst erklären, warum der Juli nach Caesar heißt."
+      ]
+    },
+    {
+      "id": "review-legacy",
+      "title": "Wiederholung: Untergang und Erbe",
+      "topic": "Gemischte Aufgaben zur Spätantike und zum Erbe Roms.",
+      "goals": [
+        "Du kannst Ereignisse der Spätantike ordnen.",
+        "Du kannst das Erbe Roms an Beispielen erklären."
+      ]
+    }
+  ]
+}

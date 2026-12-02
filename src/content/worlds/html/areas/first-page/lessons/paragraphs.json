@@ -1,0 +1,128 @@
+{
+  "id": "paragraphs",
+  "title": "Absätze und Zeilenumbrüche",
+  "intro": "Du lernst, wie du Text in Absätze und Zeilen teilst.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Absätze mit p",
+      "text": "Längere Texte teilst du in Absätze. Jeder Absatz steckt in einer eigenen `p`-Kiste.\n\nZwischen zwei Absätzen lässt der Browser etwas Platz. So kann man den Text leichter lesen.",
+      "code": "<p>Heute bauen wir.</p>\n<p>Morgen streichen wir.</p>",
+      "tip": "Jeder Absatz bekommt sein eigenes p-Element."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wie viele Absätze zeigt der Browser?",
+      "code": "<p>Ich habe einen Hund.</p>\n<p>Er heißt Bello.</p>\n<p>Er bellt gern.</p>",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Jedes p-Element ist ein Absatz. Hier gibt es drei p-Kisten, also drei Absätze."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Teile den Text in zwei Absätze. Ergänze den fehlenden Tag.",
+      "format": "code",
+      "text": "<p>Ich spiele Fußball.</p>\n___Ich mag Tore.</p>",
+      "answers": [
+        "<p>"
+      ],
+      "distractors": [
+        "</p>",
+        "<h1>",
+        "</h1>"
+      ],
+      "explanation": "Der zweite Absatz braucht seinen eigenen Start-Tag <p>. Der End-Tag </p> steht schon da."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Der Browser spart Platz",
+      "text": "Der Browser ist sparsam. Viele Leerzeichen hintereinander zeigt er als ein einziges Leerzeichen.\n\nAuch wenn du im Code Enter drückst, beginnt keine neue Zeile. Der Browser macht daraus nur ein Leerzeichen.",
+      "code": "<p>Hallo      Welt</p>",
+      "tip": "Mehrere Leerzeichen und Umbrüche im Code zeigt der Browser als ein Leerzeichen."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Was zeigt der Browser für diesen Code?",
+      "code": "<p>Ich    mag\nKekse.</p>",
+      "options": [
+        "Ich mag Kekse. (in einer Zeile)",
+        "Ich    mag Kekse. (mit vielen Leerzeichen)",
+        "„Ich mag“ und „Kekse.“ in zwei Zeilen"
+      ],
+      "answer": 0,
+      "explanation": "Die vielen Leerzeichen und der Umbruch im Code werden jeweils zu einem Leerzeichen."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Drückst du im Code Enter, beginnt im Browser eine neue Zeile.",
+      "answer": false,
+      "explanation": "Ein Umbruch im Code wird im Browser nur zu einem Leerzeichen. Für eine neue Zeile brauchst du einen Tag."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Neue Zeile mit br",
+      "text": "Für eine neue Zeile ohne neuen Absatz nimmst du `<br>`. Das kommt von „break“, Englisch für Umbruch. Das passt gut für Gedichte.\n\n`br` ist ein leeres Element. Es ist keine Kiste, sondern ein einzelner Baustein: Es hat keinen Inhalt und darum auch keinen End-Tag.",
+      "code": "<p>Rosen sind rot,<br>\nVeilchen sind blau.</p>",
+      "tip": "br macht eine neue Zeile und hat keinen End-Tag."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Welche Aussagen über br stimmen? Mehrere Antworten sind richtig.",
+      "options": [
+        "Es beginnt eine neue Zeile.",
+        "Es hat keinen End-Tag.",
+        "Es beginnt einen neuen Absatz.",
+        "Es braucht </br> am Ende."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "br bricht nur die Zeile um, der Absatz bleibt derselbe. Als leeres Element hat es keinen End-Tag."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "In wie vielen Zeilen zeigt der Browser diesen Absatz? Gib die Zahl ein.",
+      "code": "<p>Sonne scheint,<br>\nWind weht,<br>\nBaumhaus steht.</p>",
+      "answers": [
+        "3",
+        "drei"
+      ],
+      "explanation": "Zwei br machen zwei Umbrüche, also stehen drei Zeilen untereinander."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "„Rot“ und „Blau“ sollen im selben Absatz in zwei Zeilen stehen. Ergänze.",
+      "format": "code",
+      "text": "<p>Rot___Blau</p>",
+      "answers": [
+        "<br>"
+      ],
+      "distractors": [
+        "</br>",
+        "</p>",
+        "<p>"
+      ],
+      "explanation": "<br> macht eine neue Zeile im selben Absatz. </br> gibt es nicht, weil br keinen End-Tag hat."
+    }
+  ]
+}

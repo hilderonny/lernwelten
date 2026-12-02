@@ -1,0 +1,153 @@
+{
+  "id": "review-links",
+  "title": "Wiederholung: Türen und Fenster",
+  "intro": "Du wiederholst Links, Bilder und Tabellen an einer kleinen Seite.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Türen und Fenster zusammen",
+      "text": "Links sind Türen: `a` mit dem Ziel in `href`. Bilder sind Fenster: `img` mit der Datei in `src` und der Beschreibung in `alt`.\n\nEigene Seiten erreichst du mit dem Dateinamen, fremde Websites mit der Adresse mit `https://`.",
+      "code": "<h1>Mein Zoo-Besuch</h1>\n<p>Hier siehst du <a href=\"tiere.html\">alle Tiere</a>.</p>\n<img src=\"giraffe.jpg\" alt=\"Eine Giraffe frisst Blätter\">",
+      "tip": "a + href = Tür, img + src + alt = Fenster."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Was stimmt für diesen Code? Mehrere Antworten sind richtig.",
+      "code": "<p>Hier siehst du <a href=\"tiere.html\">alle Tiere</a>.</p>\n<img src=\"giraffe.jpg\" alt=\"Eine Giraffe frisst Blätter\">",
+      "options": [
+        "„alle Tiere“ ist ein Link zur Seite tiere.html.",
+        "Fehlt das Bild, steht dort „Eine Giraffe frisst Blätter“.",
+        "Der Browser zeigt den Text „giraffe.jpg“ an.",
+        "Ein Klick auf das Bild öffnet tiere.html."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Nur „alle Tiere“ steckt im a. Das Bild steht nicht im a und ist darum kein Link."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welches Ziel führt zu einer eigenen Seite?",
+      "format": "code",
+      "options": [
+        "href=\"tiere.html\"",
+        "href=\"https://www.example.com\"",
+        "href=\"https://www.example.org\""
+      ],
+      "answer": 0,
+      "explanation": "Für eine eigene Seite reicht der Dateiname. Mit https:// geht es zu einer anderen Website."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Fehlende Attribute finden",
+      "text": "Prüfe jeden Link und jedes Bild: Jeder Link braucht `href`. Jedes Bild braucht `src` und `alt`.\n\nWerte stehen in Anführungszeichen. Und `img` hat keinen End-Tag.",
+      "tip": "Link: href. Bild: src und alt."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Was fehlt in diesem Code?",
+      "code": "<img src=\"hase.jpg\">",
+      "options": [
+        "das Attribut alt",
+        "der End-Tag </img>",
+        "das Attribut href"
+      ],
+      "answer": 0,
+      "explanation": "Jedes Bild braucht einen Alt-Text. Einen End-Tag hat img nicht, und href gehört zu Links."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze die fehlenden Attribute.",
+      "format": "code",
+      "text": "<a ___=\"spiele.html\">Spiele</a>\n<img ___=\"ball.jpg\" alt=\"Ein bunter Ball\">",
+      "answers": [
+        "href",
+        "src"
+      ],
+      "distractors": [
+        "alt",
+        "link"
+      ],
+      "explanation": "Das Ziel eines Links steht in href, die Bilddatei in src."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Dieser Link führt zu einer anderen Website.",
+      "code": "<a href=\"https://www.example.com\">Beispiel</a>",
+      "answer": true,
+      "explanation": "Das Ziel beginnt mit https://. Das ist eine vollständige Adresse, also eine Tür nach draußen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Verschachtelung prüfen",
+      "text": "Auch bei Türen, Fenstern und Tabellen gilt: Die innere Kiste wird zuerst geschlossen.\n\nBeim Bild-Link steckt `img` im `a`. In Tabellen stecken `td` und `th` in `tr`, und `tr` steckt in `table`.",
+      "tip": "Zelle in Zeile, Zeile in Tabelle, Bild in Link."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Welcher Code ist richtig verschachtelt?",
+      "format": "code",
+      "options": [
+        "<table><tr><td>Eis</td></tr></table>",
+        "<table><td><tr>Eis</tr></td></table>",
+        "<tr><table><td>Eis</td></table></tr>"
+      ],
+      "answer": 0,
+      "explanation": "Die Zelle td steckt in der Zeile tr, und die Zeile steckt in der Tabelle table."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Bau eine Tabelle mit einer Zeile: Hase | Möhre.",
+      "format": "code",
+      "items": [
+        "<table>",
+        "<tr>",
+        "<td>Hase</td>",
+        "<td>Möhre</td>",
+        "</tr>",
+        "</table>"
+      ],
+      "explanation": "Erst Tabelle, dann Zeile öffnen, die Zellen von links nach rechts, dann Zeile und Tabelle schließen."
+    },
+    {
+      "id": "e8",
+      "type": "match",
+      "prompt": "Jede Zeile hat einen Fehler. Ordne den passenden Fehler zu.",
+      "format": "code",
+      "pairs": [
+        {
+          "left": "<img src=\"hase.jpg\">",
+          "right": "alt fehlt"
+        },
+        {
+          "left": "<a>Start</a>",
+          "right": "href fehlt"
+        },
+        {
+          "left": "<img src=\"b.jpg\" alt=\"Ball\"></img>",
+          "right": "img hat keinen End-Tag"
+        },
+        {
+          "left": "<td><tr>Eis</tr></td>",
+          "right": "falsch verschachtelt"
+        }
+      ],
+      "explanation": "Bilder brauchen alt, Links brauchen href, img hat keinen End-Tag, und die Zelle steckt in der Zeile, nicht umgekehrt."
+    }
+  ]
+}

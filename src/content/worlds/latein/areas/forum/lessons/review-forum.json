@@ -1,0 +1,159 @@
+{
+  "id": "review-forum",
+  "title": "Einkauf auf dem Forum",
+  "intro": "Du liest eine Geschichte über einen Einkauf auf dem Forum und wendest alles aus diesem Gebiet an.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Teil 1: Auf dem Weg",
+      "text": "Cornelia et Livia forum intrant. Syrus pecuniam portat. Livia: „Ubi est taberna?“ Cornelia: „Ecce taberna!“\n\nNeues Wort: ecce = sieh da!, schau!",
+      "tip": "ecce = sieh da!"
+    },
+    {
+      "id": "e1",
+      "type": "input",
+      "prompt": "Übersetze: „Cornelia et Livia forum intrant.“",
+      "answers": [
+        "Cornelia und Livia betreten das Forum.",
+        "Cornelia und Livia betreten das Forum",
+        "Cornelia und Livia betreten den Marktplatz.",
+        "Cornelia und Livia betreten den Marktplatz",
+        "Livia und Cornelia betreten das Forum.",
+        "Livia und Cornelia betreten das Forum"
+      ],
+      "explanation": "forum ist hier Akkusativ: Was betreten sie? intrant zeigt: mehrere."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Wer trägt das Geld?",
+      "options": [
+        "Syrus",
+        "Livia",
+        "Cornelia"
+      ],
+      "answer": 0,
+      "explanation": "Syrus pecuniam portat – Syrus trägt das Geld."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Bestimme die Person.",
+      "pairs": [
+        {
+          "left": "intrant",
+          "right": "3. Person Plural"
+        },
+        {
+          "left": "portat",
+          "right": "3. Person Singular"
+        },
+        {
+          "left": "specto",
+          "right": "1. Person Singular"
+        },
+        {
+          "left": "habemus",
+          "right": "1. Person Plural"
+        }
+      ],
+      "explanation": "-o/-mus = 1. Person, -t/-nt = 3. Person."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Teil 2: Im Laden",
+      "text": "Ein Händler (mercator) grüßt sie.\n\nMercator: „Salvete! Quid spectatis?“\nLivia: „Dona specto. Habesne dona parva?“\nMercator: „Dona parva et magna habeo. Specta!“",
+      "tip": "mercator = Händler."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Übersetze: „Quid spectatis?“",
+      "answers": [
+        "Was schaut ihr an?",
+        "Was schaut ihr an",
+        "Was betrachtet ihr?",
+        "Was betrachtet ihr",
+        "Was seht ihr an?",
+        "Was seht ihr an"
+      ],
+      "explanation": "quid = was, spectatis = ihr schaut an."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Welche Formen aus Teil 2 stehen in der 1. Person Singular (ich)? Mehrere Antworten sind richtig.",
+      "options": [
+        "specto",
+        "habeo",
+        "spectatis",
+        "habes",
+        "specta"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "specto und habeo enden auf -o: ich."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "„Specta!“ ist ein Befehl an eine Person.",
+      "answer": true,
+      "explanation": "spectare ohne -re ergibt den Imperativ Singular specta!"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Teil 3: Das Geschenk",
+      "text": "Cornelia pecuniam dat. Livia donum parvum portat et ridet. Domi Quintus rogat: „Quis donum habet?“\n\nNeue Wörter: dat = gibt, rogat = fragt, domi = zu Hause.",
+      "tip": "dat = gibt, rogat = fragt."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Was bedeutet „Cornelia pecuniam dat.“?",
+      "options": [
+        "Cornelia gibt das Geld.",
+        "Cornelia hat kein Geld.",
+        "Cornelia sucht das Geld."
+      ],
+      "answer": 0,
+      "explanation": "dat = gibt, pecuniam ist das Objekt."
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Ergänze: „‚Wer hat das Geschenk?‘, fragt Quintus.“",
+      "text": "„Quis donum ___?“, ___ Quintus.",
+      "answers": [
+        "habet",
+        "rogat"
+      ],
+      "distractors": [
+        "habes",
+        "rogant"
+      ],
+      "explanation": "Gefragt wird nach einer Person: habet. Quintus allein fragt: rogat."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Übersetze: „Livia donum parvum portat et ridet.“",
+      "answers": [
+        "Livia trägt ein kleines Geschenk und lacht.",
+        "Livia trägt ein kleines Geschenk und lacht",
+        "Livia trägt das kleine Geschenk und lacht.",
+        "Livia trägt das kleine Geschenk und lacht"
+      ],
+      "explanation": "donum parvum ist Akkusativ: Was trägt Livia? Ein kleines Geschenk."
+    }
+  ]
+}

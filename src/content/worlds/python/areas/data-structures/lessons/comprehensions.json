@@ -1,0 +1,178 @@
+{
+  "id": "comprehensions",
+  "title": "Comprehensions",
+  "intro": "Du lernst, Listen und Dictionaries mit Comprehensions in einer Zeile zu erzeugen.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "List-Comprehension",
+      "text": "Eine **List-Comprehension** baut eine Liste in einer Zeile: `[ausdruck for x in folge]`. Für jedes x wird der Ausdruck berechnet und das Ergebnis in die neue Liste gelegt.\n\nSie ersetzt das Muster „leere Liste anlegen, Schleife, append“.",
+      "code": "a = [1, 2, 3]\ndoppelt = [x * 2 for x in a]\nprint(doppelt)",
+      "tip": "[ausdruck for x in folge] erzeugt eine neue Liste."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "[2, 4, 6]",
+        "[1, 2, 3, 1, 2, 3]",
+        "[1, 2, 3]",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "Für jedes x wird x * 2 berechnet: 2, 4, 6.",
+      "code": "print([x * 2 for x in [1, 2, 3]])",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "[2, 5]",
+        "[2,5]"
+      ],
+      "explanation": "Der Ausdruck ist len(w): \"Hi\" hat 2 Zeichen, \"Hallo\" hat 5.",
+      "code": "print([len(w) for w in [\"Hi\", \"Hallo\"]])",
+      "format": "code"
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Mit Bedingung",
+      "text": "Hinten kannst du ein `if` anhängen: `[ausdruck for x in folge if bedingung]`. Dann kommen nur die x in die Liste, für die die Bedingung True ist – der Ausdruck wird nur für sie berechnet.",
+      "code": "print([x for x in range(10) if x % 2 == 0])",
+      "tip": "Das if am Ende filtert."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "[0, 3, 6, 9]",
+        "[3, 6, 9]",
+        "[0, 3, 6]",
+        "[True, False, False, True]"
+      ],
+      "answer": 0,
+      "explanation": "range(10) liefert 0 bis 9. Durch 3 teilbar sind 0, 3, 6 und 9 – auch die 0.",
+      "code": "print([x for x in range(10) if x % 3 == 0])",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Dieser Code gibt `[1, 9]` aus.",
+      "answer": true,
+      "explanation": "Ungerade sind nur 1 und 3. Für sie wird x * x berechnet: 1 und 9.",
+      "code": "print([x * x for x in range(4) if x % 2 == 1])",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Schleife übersetzen",
+      "text": "Eine Schleife der Form\n`ergebnis = []`\n`for x in folge:`\n`    if bedingung:`\n`        ergebnis.append(ausdruck)`\nwird zu `ergebnis = [ausdruck for x in folge if bedingung]`.\n\nDer Ausdruck aus `append` wandert nach vorne, Schleifenkopf und Bedingung folgen in derselben Reihenfolge.",
+      "code": "zahlen = [3, -1, 4]\npositiv = []\nfor z in zahlen:\n    if z > 0:\n        positiv.append(z)\nprint(positiv)\nprint([z for z in zahlen if z > 0])",
+      "tip": "Vorne steht, was angehängt wird."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Übersetze die Schleife in eine Comprehension mit demselben Ergebnis `[2, 4]`.",
+      "text": "zahlen = [1, 2, 3, 4]\ngerade = [___ for z in zahlen ___ z % 2 == 0]\nprint(gerade)",
+      "answers": [
+        "z",
+        "if"
+      ],
+      "distractors": [
+        "z % 2",
+        "and",
+        "while"
+      ],
+      "explanation": "Angehängt wird z selbst, also steht z vorne. Gefiltert wird mit if, nicht mit while oder and.",
+      "format": "code",
+      "code": "gerade = []\nfor z in zahlen:\n    if z % 2 == 0:\n        gerade.append(z)"
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Bringe die Teile der Comprehension in die richtige Reihenfolge.",
+      "items": [
+        "[",
+        "x * 10",
+        "for x in a",
+        "if x > 0",
+        "]"
+      ],
+      "explanation": "Zuerst der Ausdruck, dann der Schleifenkopf, zuletzt die Bedingung – alles in eckigen Klammern.",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Dict-Comprehension",
+      "text": "Mit geschweiften Klammern und `schluessel: wert` entsteht ein Dictionary: `{w: len(w) for w in woerter}`.\n\nÜber ein bestehendes dict läufst du dabei meist mit `items()` und kannst wie gewohnt mit `if` filtern.",
+      "code": "woerter = [\"Hi\", \"Hallo\"]\nprint({w: len(w) for w in woerter})\npreise = {\"A\": 2, \"B\": 5}\nprint({k: v + 1 for k, v in preise.items()})",
+      "tip": "{k: v for ...} erzeugt ein dict."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "{'ab': 2, 'c': 1}",
+        "['ab', 'c']",
+        "{2: 'ab', 1: 'c'}",
+        "[2, 1]"
+      ],
+      "answer": 0,
+      "explanation": "Schlüssel ist das Wort, Wert seine Länge. Die geschweiften Klammern machen daraus ein dict.",
+      "code": "print({w: len(w) for w in [\"ab\", \"c\"]})",
+      "format": "code"
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "{'B': 10}",
+        "{'B':10}"
+      ],
+      "explanation": "Nur B hat einen Wert über 3. Sein Wert wird verdoppelt.",
+      "code": "preise = {\"A\": 2, \"B\": 5}\nteuer = {k: v * 2 for k, v in preise.items() if v > 3}\nprint(teuer)",
+      "format": "code"
+    },
+    {
+      "id": "e9",
+      "type": "match",
+      "prompt": "Ordne jeder Comprehension ihr Ergebnis zu.",
+      "pairs": [
+        {
+          "left": "[c for c in \"abc\"]",
+          "right": "['a', 'b', 'c']"
+        },
+        {
+          "left": "[i for i in range(3)]",
+          "right": "[0, 1, 2]"
+        },
+        {
+          "left": "{i: i * i for i in range(3)}",
+          "right": "{0: 0, 1: 1, 2: 4}"
+        },
+        {
+          "left": "[n for n in [3, 8, 1] if n > 2]",
+          "right": "[3, 8]"
+        }
+      ],
+      "explanation": "Eckige Klammern erzeugen Listen, geschweifte mit Doppelpunkt ein dict. Das if filtert die 1 heraus.",
+      "format": "code"
+    }
+  ]
+}

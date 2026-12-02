@@ -1,0 +1,133 @@
+{
+  "id": "germania",
+  "title": "Rom und Germanien",
+  "intro": "Du lernst, was in der Varusschlacht geschah und wozu der Limes diente.",
+  "audience": {
+    "minAge": 13,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Germanien",
+      "text": "Östlich des Rheins und nördlich der Donau lebten viele verschiedene Stämme, zum Beispiel Cherusker und Chatten. Die Römer nannten sie alle „Germanen“. Ein einheitliches Volk mit gemeinsamem Staat waren sie nicht.\n\nAb 12 v. Chr. führten römische Heere Feldzüge in Germanien. Augustus wollte dort eine Provinz bis zur Elbe schaffen.",
+      "tip": "„Germanen“ war ein römischer Sammelname für viele verschiedene Stämme."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Die Germanen waren ein einheitliches Volk mit einem gemeinsamen König.",
+      "answer": false,
+      "explanation": "Es gab viele Stämme mit eigenen Anführern, die sich oft auch untereinander bekämpften."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die Varusschlacht",
+      "text": "9 n. Chr. zog der Statthalter Varus mit drei Legionen durch Germanien. Arminius, ein Anführer der Cherusker, lockte ihn in einen Hinterhalt. Arminius kannte die Römer gut: Er hatte selbst im römischen Heer gedient.\n\nIn mehrtägigen Kämpfen wurden die drei Legionen vernichtet. Tausende Soldaten starben.",
+      "tip": "9 n. Chr.: Arminius vernichtet drei Legionen unter Varus."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Wer führte die Germanen in der Varusschlacht an?",
+      "options": [
+        "Arminius, ein Anführer der Cherusker",
+        "Hannibal aus Karthago",
+        "Varus, ein römischer Statthalter",
+        "Kaiser Augustus"
+      ],
+      "answer": 0,
+      "explanation": "Varus war der römische Befehlshaber. Arminius nutzte sein Wissen über das römische Heer gegen die Römer."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "In welchem Jahr fand die Varusschlacht statt? (Nur die Zahl)",
+      "answers": [
+        "9",
+        "9 n. Chr.",
+        "9 n.Chr."
+      ],
+      "explanation": "Die Varusschlacht war im Jahr 9 n. Chr., also kurz nach Christi Geburt und noch zu Lebzeiten des Augustus."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Wo war die Schlacht?",
+      "text": "Ein römischer Geschichtsschreiber nannte den Ort „Teutoburger Wald“. Wo genau das war, ist bis heute unsicher.\n\nSeit 1987 fanden Archäologen in Kalkriese bei Osnabrück viele römische Waffenteile, Münzen und Knochen. Viele Forscher vermuten, dass dort ein Teil der Schlacht stattfand. Im 19. Jahrhundert wurde Arminius als „Hermann“ zum Nationalhelden gemacht – das ist eine spätere Deutung, keine Quelle.",
+      "tip": "Funde in Kalkriese deuten auf einen Schlachtort hin – sicher ist er nicht."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Welche Aussagen beruhen auf archäologischen Funden? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "In Kalkriese wurden römische Waffenteile gefunden.",
+        "In Kalkriese wurden römische Münzen gefunden.",
+        "Arminius hieß in Wahrheit Hermann.",
+        "Der genaue Schlachtort ist durch eine Inschrift bewiesen."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Funde sind Belege aus dem Boden. Der Name „Hermann“ stammt aus viel späterer Zeit, und eine Inschrift zum Schlachtort gibt es nicht."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Rhein und Donau als Grenze",
+      "text": "Nach der Niederlage gab Rom den Plan einer Provinz bis zur Elbe auf. Rhein und Donau wurden zur Grenze.\n\nZwischen beiden Flüssen baute Rom ab dem späten 1. Jahrhundert n. Chr. den Limes: eine etwa 550 Kilometer lange Grenzanlage mit Palisaden, Wall und Graben, Wachtürmen und Kastellen.",
+      "tip": "Der Limes war die römische Grenzanlage zwischen Rhein und Donau."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Die römische Grenzanlage zwischen Rhein und Donau heißt ___.",
+      "answers": [
+        "Limes"
+      ],
+      "distractors": [
+        "Forum",
+        "Kastell",
+        "Aquädukt"
+      ],
+      "explanation": "Ein Kastell war ein Lager am Limes. Der Limes selbst war die ganze Grenzlinie."
+    },
+    {
+      "id": "l5",
+      "type": "learn",
+      "title": "Wozu der Limes diente",
+      "text": "Der Limes war keine undurchdringliche Mauer gegen große Heere. Er funktionierte wie die Einlasskontrolle an einem Stadion: Wer hinein wollte, musste durch einen Durchgang. Dort kontrollierten Soldaten Menschen und Waren und erhoben Zoll.\n\nUm 260 n. Chr. gab Rom den Limes auf. Heute ist er UNESCO-Welterbe.",
+      "tip": "Der Limes kontrollierte Menschen und Handel an der Grenze."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Was war die Hauptaufgabe des Limes?",
+      "options": [
+        "Menschen und Handel an der Grenze zu kontrollieren",
+        "jedes feindliche Heer sicher aufzuhalten",
+        "Wasser in die Städte zu leiten",
+        "Rom vor Hochwasser zu schützen"
+      ],
+      "answer": 0,
+      "explanation": "Ein großes Heer hätte der Limes nicht aufgehalten. Aber er machte heimliches Überqueren schwer und regelte den Handel."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Bringe die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "ab 12 v. Chr.: römische Feldzüge in Germanien",
+        "9 n. Chr.: Varusschlacht",
+        "ab dem späten 1. Jh. n. Chr.: Bau des Limes",
+        "um 260 n. Chr.: Rom gibt den Limes auf"
+      ],
+      "explanation": "Erst Eroberungspläne, dann die Niederlage, dann eine feste Grenze – die Rom nach rund 150 Jahren wieder aufgab."
+    }
+  ]
+}

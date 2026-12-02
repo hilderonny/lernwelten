@@ -1,0 +1,146 @@
+{
+  "id": "link-targets",
+  "title": "Wohin führt die Tür?",
+  "intro": "Du lernst, wie Links zu fremden Websites und zu deinen eigenen Seiten führen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Türen nach draußen",
+      "text": "Ein Link kann zu einer anderen Website führen. Das ist wie die Haustür: Sie führt nach draußen, zu einem anderen Haus.\n\nDann schreibst du die vollständige Adresse in `href`, mit `https://` am Anfang. So einen Link nennt man externen Link.",
+      "code": "<a href=\"https://www.example.com\">Beispiel-Seite</a>",
+      "tip": "Externer Link: vollständige Adresse mit https://."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welches Ziel führt zu einer anderen Website?",
+      "format": "code",
+      "options": [
+        "https://www.example.com",
+        "spiele.html",
+        "tiere.html"
+      ],
+      "answer": 0,
+      "explanation": "Eine andere Website braucht die vollständige Adresse mit https:// am Anfang."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Bei einem Link zu einer anderen Website beginnt die Adresse mit https://.",
+      "answer": true,
+      "explanation": "Die vollständige Adresse mit https:// zeigt dem Browser, auf welcher fremden Website er suchen soll."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Türen im eigenen Haus",
+      "text": "Ein Link kann auch zu einer deiner eigenen Seiten führen. Das ist wie eine Zimmertür im eigenen Haus. So einen Link nennt man internen Link.\n\nLiegt die Seite im selben Ordner, reicht der Dateiname, zum Beispiel `spiele.html`.",
+      "code": "<a href=\"spiele.html\">Meine Spiele</a>",
+      "tip": "Interner Link: nur der Dateiname, z. B. spiele.html."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Welches Ziel passt? Ordne zu.",
+      "format": "code",
+      "pairs": [
+        {
+          "left": "zur Startseite deiner Website",
+          "right": "index.html"
+        },
+        {
+          "left": "zu deiner Seite über Spiele",
+          "right": "spiele.html"
+        },
+        {
+          "left": "zu einer fremden Website",
+          "right": "https://www.example.com"
+        }
+      ],
+      "explanation": "Eigene Seiten erreichst du mit dem Dateinamen, fremde Websites mit der vollständigen Adresse."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Welche Links führen zu deinen eigenen Seiten? Mehrere Antworten sind richtig.",
+      "format": "code",
+      "options": [
+        "href=\"tiere.html\"",
+        "href=\"https://www.example.org\"",
+        "href=\"index.html\"",
+        "href=\"https://www.example.com/tiere.html\""
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Nur ein Dateiname wie tiere.html führt zu einer eigenen Seite. Beginnt die Adresse mit https://, geht es zu einer anderen Website."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Eine Tür selbst bauen",
+      "text": "So baust du einen Link: `<a href=\"ziel\">Linktext</a>`. Für eine eigene Seite setzt du ihren Dateinamen als Ziel ein.\n\nAm besten schreibst du Dateinamen klein, ohne Leerzeichen und ohne Umlaute. Vergiss die Endung `.html` nicht.",
+      "code": "<a href=\"hunde.html\">Alles über Hunde</a>",
+      "tip": "Ziel einer eigenen Seite = ihr Dateiname mit .html."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Der Link soll zu deiner Seite spiele.html führen. Ergänze das Ziel.",
+      "format": "code",
+      "text": "<a href=\"___\">Spiele</a>",
+      "answers": [
+        "spiele.html"
+      ],
+      "distractors": [
+        "spiele",
+        "https://spiele",
+        "<spiele.html>"
+      ],
+      "explanation": "Für eine eigene Seite schreibst du den Dateinamen mit Endung in href: spiele.html."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Deine Seite über Pferde heißt pferde.html. Was schreibst du als Wert in href?",
+      "format": "code",
+      "answers": [
+        "pferde.html",
+        "\"pferde.html\""
+      ],
+      "explanation": "Für eine eigene Seite im selben Ordner reicht der Dateiname: pferde.html."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Bau den Link zur Seite tiere.html zusammen.",
+      "format": "code",
+      "items": [
+        "<a",
+        "href=\"tiere.html\">",
+        "Meine Tiere",
+        "</a>"
+      ],
+      "explanation": "Erst kommt der Tag-Name, dann das Attribut im Start-Tag, dann der Linktext und zum Schluss der End-Tag."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Was passiert, wenn du auf diesen Link klickst?",
+      "code": "<a href=\"https://www.example.com\">Beispiel</a>",
+      "options": [
+        "Der Browser öffnet die Website www.example.com.",
+        "Der Browser öffnet deine Seite beispiel.html.",
+        "Das Wort „Beispiel“ wird fett."
+      ],
+      "answer": 0,
+      "explanation": "Das Ziel ist eine vollständige Adresse. Darum führt die Tür nach draußen zu dieser Website."
+    }
+  ]
+}

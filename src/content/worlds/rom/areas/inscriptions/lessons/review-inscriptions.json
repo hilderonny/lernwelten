@@ -1,0 +1,148 @@
+{
+  "id": "review-inscriptions",
+  "title": "Wiederholung: Steine erzählen",
+  "intro": "Du entzifferst unbekannte Inschriften mit allem, was du gelernt hast.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Werkzeug: Buchstaben und Zahlen",
+      "text": "V kann U oder V sein, I kann I oder J sein. Punkte trennen die Wörter.\n\nZahlen: I 1, V 5, X 10, L 50, C 100, D 500, M 1000. Groß vor klein: zusammenzählen. Klein vor groß: abziehen.",
+      "tip": "V = U/V, I = I/J. Groß vor klein: plus. Klein vor groß: minus."
+    },
+    {
+      "id": "e1",
+      "type": "input",
+      "prompt": "Welche Zahl ist XLVIII? Schreib sie mit Ziffern.",
+      "answers": [
+        "48"
+      ],
+      "explanation": "XL = 40, VIII = 8. Zusammen 48."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Wie liest man POPVLVS?",
+      "options": [
+        "populus",
+        "popvlvs",
+        "popolus",
+        "pupulus"
+      ],
+      "answer": 0,
+      "explanation": "Beide V sind hier ein U: populus, „das Volk“."
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "prompt": "Ordne die Zahlen von klein nach groß.",
+      "items": [
+        "XIX",
+        "XXIV",
+        "XLI",
+        "LXX"
+      ],
+      "explanation": "XIX = 19, XXIV = 24, XLI = 41, LXX = 70."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Werkzeug: Abkürzungen",
+      "text": "SPQR = Senat und Volk von Rom. IMP = Imperator, AVG = Augustus, COS = Konsul. M. = Marcus, C. = Gaius, Q. = Quintus. F = filius.\n\nGrabstein: D M, VIX ANN, H S E, S T T L. Meilenstein: M P. Bauinschrift: FECIT.",
+      "tip": "Erst die Abkürzungen auflösen, dann übersetzen."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne jeder Abkürzung ihre Bedeutung zu.",
+      "pairs": [
+        {
+          "left": "SPQR",
+          "right": "Senat und Volk von Rom"
+        },
+        {
+          "left": "H S E",
+          "right": "hier liegt er begraben"
+        },
+        {
+          "left": "M P",
+          "right": "Meilen"
+        },
+        {
+          "left": "FECIT",
+          "right": "hat gebaut"
+        }
+      ],
+      "explanation": "Jede Art von Inschrift hat ihre typischen Abkürzungen."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Was steht auf diesem Grabstein (erfundenes Beispiel)? Mehrere Antworten sind richtig.",
+      "options": [
+        "Der Mann hieß Gaius Iulius.",
+        "Er wurde 40 Jahre alt.",
+        "Er liegt hier begraben.",
+        "Er war Konsul.",
+        "Er wurde 60 Jahre alt."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "C. = Gaius, XL = 40, H S E = hic situs est. Ein Amt nennt der Stein nicht.",
+      "code": "D·M\nC·IVLIVS\nVIX·ANN·XL\nH·S·E"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Schritt für Schritt",
+      "text": "So entzifferst du jede kurze Inschrift:\n\n1. An den Punkten in Wörter trennen.\n2. V und I richtig lesen.\n3. Abkürzungen auflösen.\n4. Zahlen umrechnen.\n5. Übersetzen und fragen: Ist es ein Grabstein, ein Meilenstein oder eine Bauinschrift?",
+      "tip": "Trennen – lesen – auflösen – rechnen – übersetzen."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Lies den Meilenstein (erfundenes Beispiel) und ergänze.",
+      "text": "Der Stein nennt den ___ und eine Entfernung von ___ Meilen.",
+      "answers": [
+        "Kaiser",
+        "30"
+      ],
+      "distractors": [
+        "Konsul",
+        "3",
+        "300"
+      ],
+      "explanation": "IMP, CAESAR und AVG sind Kaisertitel. M P XXX = 30 Meilen.",
+      "code": "IMP·CAESAR·AVG\nM·P·XXX"
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "Laut dieser Inschrift war Agrippa der Sohn eines Marcus.",
+      "answer": false,
+      "explanation": "Falsch. L F heißt Lucii filius: Sohn des Lucius. M ist Agrippas eigener Vorname, Marcus.",
+      "code": "M·AGRIPPA·L·F·COS·TERTIVM·FECIT"
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Was sagt diese Bauinschrift (erfundenes Beispiel)?",
+      "options": [
+        "Quintus Valerius hat als Konsul zum zweiten Mal gebaut.",
+        "Quintus Valerius lebte zwei Jahre.",
+        "Quintus Valerius liegt hier begraben.",
+        "Quintus Valerius war zweimal Kaiser."
+      ],
+      "answer": 0,
+      "explanation": "Q. = Quintus, COS II = zum zweiten Mal Konsul, FECIT = hat gebaut.",
+      "code": "Q·VALERIVS·COS·II·FECIT"
+    }
+  ]
+}

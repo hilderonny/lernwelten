@@ -1,0 +1,149 @@
+{
+  "id": "senate",
+  "title": "Der Senat",
+  "intro": "Du lernst, wer im Senat saß und warum er so mächtig war.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Der Rat der Erfahrenen",
+      "text": "Das Wort Senat kommt von senex = alter Mann. Im Senat saßen vor allem ehemalige Beamte, meist bis zu ihrem Tod. In der Republik waren es lange etwa 300 Senatoren.\n\nStell dir einen Rat aus allen früheren Klassensprechern vor, der die neuen berät: Sie kennen sich aus und haben großes Ansehen.",
+      "tip": "Im Senat saßen ehemalige Beamte, meist auf Lebenszeit."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wer wurde in der Republik normalerweise Senator?",
+      "options": [
+        "ehemalige Beamte",
+        "jeder Bürger durch Los",
+        "nur Priester",
+        "Soldaten nach einem Sieg"
+      ],
+      "answer": 0,
+      "explanation": "Wer ein Amt ausgeübt hatte, kam in den Senat. Darum saßen dort Männer mit viel Erfahrung in Politik und Krieg."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Senat kommt vom lateinischen Wort senex. Was heißt senex?",
+      "answers": [
+        "alter Mann",
+        "der alte Mann",
+        "Greis",
+        "ein alter Mann",
+        "Alter"
+      ],
+      "explanation": "Der Senat war ursprünglich ein Rat der Älteren. Alter galt in Rom als Zeichen von Erfahrung."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Rat statt Befehl",
+      "text": "Offiziell gab der Senat nur Ratschläge. Gesetze beschlossen die Volksversammlungen.\n\nTrotzdem hielten sich die Beamten fast immer an den Rat des Senats. Die Senatoren hatten großes Ansehen (auctoritas). Und jeder Beamte wollte später selbst Senator werden – Streit mit dem Senat schadete ihm.",
+      "tip": "Der Senat beriet offiziell nur, war aber das mächtigste Gremium der Republik."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Der Senat beschloss offiziell keine Gesetze, sondern gab Ratschläge.",
+      "answer": true,
+      "explanation": "Gesetze beschloss das Volk in seinen Versammlungen. Der Senat lenkte die Politik vor allem durch sein Ansehen."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Warum folgten die Beamten meist dem Rat des Senats?",
+      "options": [
+        "Die Senatoren hatten großes Ansehen und die Beamten wollten später selbst Senatoren werden.",
+        "Der Senat konnte jeden Beamten sofort ins Gefängnis werfen.",
+        "Die Senatoren waren alle Könige.",
+        "Die Beamten wurden vom Senat bezahlt."
+      ],
+      "answer": 0,
+      "explanation": "Die Macht des Senats beruhte auf Ansehen und Erfahrung, nicht auf Gesetzen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Aufgaben des Senats",
+      "text": "Der Senat wachte über die Staatskasse und beriet die Konsuln. Er empfing Gesandte fremder Staaten und beriet über Krieg und Frieden.\n\nAußerdem verteilte er Aufgaben an die Beamten, zum Beispiel welches Heer ein Konsul führen sollte.",
+      "tip": "Der Senat lenkte Finanzen und Außenpolitik."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Welche Aufgaben hatte der Senat? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Gesandte fremder Staaten empfangen",
+        "über die Staatskasse wachen",
+        "die Konsuln beraten",
+        "jedes Jahr einen König wählen",
+        "Gerichtsprozesse als Richter leiten"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Einen König gab es nicht mehr, und Gerichte leiteten die Prätoren. Der Senat lenkte Geld und Außenpolitik."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "SPQR",
+      "text": "Auf vielen römischen Bauwerken steht SPQR. Das ist die Abkürzung für Senatus Populusque Romanus: „Senat und Volk von Rom“.\n\nDie Buchstaben zeigen: In der Republik teilten sich Senat und Volk die Macht. Das Volk wählte in Volksversammlungen die Beamten und beschloss Gesetze.",
+      "tip": "SPQR = Senatus Populusque Romanus = Senat und Volk von Rom"
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze die Übersetzung von SPQR.",
+      "text": "Senatus Populusque Romanus heißt „der ___ und das Volk von Rom“.",
+      "answers": [
+        "Senat"
+      ],
+      "distractors": [
+        "König",
+        "Kaiser",
+        "Konsul"
+      ],
+      "explanation": "S steht für Senatus, P für Populus (Volk), Q für -que (und), R für Romanus (römisch)."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Wer machte was?",
+      "pairs": [
+        {
+          "left": "Senat",
+          "right": "berät und lenkt die Politik"
+        },
+        {
+          "left": "Volksversammlung",
+          "right": "wählt Beamte und beschließt Gesetze"
+        },
+        {
+          "left": "Konsuln",
+          "right": "führen Heer und Regierung"
+        },
+        {
+          "left": "Senator",
+          "right": "ehemaliger Beamter"
+        }
+      ],
+      "explanation": "In der Republik war die Macht verteilt: Das Volk wählte, die Beamten handelten, der Senat beriet."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "Die Senatoren wurden jedes Jahr neu gewählt.",
+      "answer": false,
+      "explanation": "Senatoren blieben meist ihr Leben lang im Senat. Nur die Beamten wechselten jedes Jahr."
+    }
+  ]
+}

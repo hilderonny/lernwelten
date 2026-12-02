@@ -55,3 +55,13 @@ export function activeStreak(streak, day = today()) {
   if (!streak.lastDay) return 0
   return daysBetween(streak.lastDay, day) <= 1 + STREAK_GRACE_DAYS ? streak.count : 0
 }
+
+/**
+ * Whether an area can be entered: `minLevel` reached and every area in
+ * `unlock.after` ("world/area") fully done. `isAreaDone(ref)` is injected.
+ */
+export function isAreaUnlocked(area, { level, isAreaDone }) {
+  const { minLevel, after = [] } = area.unlock ?? {}
+  if (minLevel && level < minLevel) return false
+  return after.every((ref) => isAreaDone(ref))
+}

@@ -1,0 +1,123 @@
+{
+  "id": "alt-text",
+  "title": "Alt-Text: Fenster beschreiben",
+  "intro": "Du lernst, wie du Bilder mit dem Alt-Text für alle beschreibst.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Das Fenster beschreiben",
+      "text": "Nicht jeder kann Bilder sehen. Blinde Menschen lassen sich Webseiten von einem Vorleseprogramm vorlesen.\n\nDas Programm kann ein Bild nicht anschauen. Es liest stattdessen den Text aus dem Attribut `alt` vor. Das kommt von „alternative“, also Ersatz.",
+      "code": "<img src=\"hund.jpg\" alt=\"Ein brauner Hund spielt mit einem Ball\">",
+      "tip": "alt beschreibt das Bild mit Worten."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wer braucht den Alt-Text besonders?",
+      "options": [
+        "Menschen, die das Bild nicht sehen können",
+        "Menschen mit einem großen Bildschirm",
+        "Menschen, die schnell klicken"
+      ],
+      "answer": 0,
+      "explanation": "Wer das Bild nicht sehen kann, erfährt über den vorgelesenen Alt-Text, was darauf ist."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Ein Vorleseprogramm liest den Alt-Text eines Bildes vor.",
+      "answer": true,
+      "explanation": "Das Programm kann Bilder nicht anschauen. Darum liest es den Text aus alt vor."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Wenn das Fenster fehlt",
+      "text": "Manchmal findet der Browser die Bilddatei nicht, zum Beispiel bei einem Tippfehler im Dateinamen.\n\nDann zeigt er an der Stelle des Bildes den Alt-Text. So weiß man trotzdem, was dort sein sollte.",
+      "tip": "Fehlt das Bild, zeigt der Browser den Alt-Text."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Die Bilddatei heißt eigentlich hund.jpg. Was zeigt der Browser an dieser Stelle?",
+      "code": "<img src=\"hnud.jpg\" alt=\"Ein Hund am Strand\">",
+      "options": [
+        "den Text „Ein Hund am Strand“",
+        "das Bild vom Hund",
+        "den Text „hnud.jpg“",
+        "die ganze Zeile Code"
+      ],
+      "answer": 0,
+      "explanation": "Wegen des Tippfehlers findet der Browser die Datei nicht. Darum zeigt er den Alt-Text."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Welchen Text liest ein Vorleseprogramm für dieses Bild vor?",
+      "code": "<img src=\"kuchen.jpg\" alt=\"Ein Schokokuchen mit Kerzen\">",
+      "answers": [
+        "Ein Schokokuchen mit Kerzen"
+      ],
+      "explanation": "Vorgelesen wird der Wert des Attributs alt, nicht der Dateiname."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Guter Alt-Text",
+      "text": "Beschreibe kurz, was auf dem Bild wichtig ist. Stell dir vor, du erklärst das Bild einer Freundin am Telefon.\n\nSchreib nicht nur „Bild“ oder den Dateinamen. Auch „Bild von …“ ist unnötig: Das Vorleseprogramm sagt meist selbst, dass ein Bild kommt.",
+      "code": "<img src=\"tor.jpg\" alt=\"Ein Kind schießt den Ball ins Tor\">",
+      "tip": "Beschreibe kurz und genau, was man sieht."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Ein Foto zeigt ein Baumhaus aus Holz mit einer roten Leiter in einem Apfelbaum. Welche Alt-Texte sind gut? Mehrere Antworten sind richtig.",
+      "options": [
+        "Baumhaus aus Holz in einem Apfelbaum",
+        "Baumhaus mit roter Leiter im Apfelbaum",
+        "Bild",
+        "baumhaus.jpg",
+        "hier klicken"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Gute Alt-Texte beschreiben, was man sieht. „Bild“ oder ein Dateiname helfen niemandem weiter."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze das Attribut für die Bildbeschreibung.",
+      "format": "code",
+      "text": "<img src=\"eis.jpg\" ___=\"Ein Erdbeereis in der Waffel\">",
+      "answers": [
+        "alt"
+      ],
+      "distractors": [
+        "src",
+        "href",
+        "text"
+      ],
+      "explanation": "Die Beschreibung steht in alt. src nennt die Datei."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Ein Foto zeigt ein Mädchen, das auf einem Pferd reitet. Welcher Alt-Text passt am besten?",
+      "options": [
+        "Ein Mädchen reitet auf einem Pferd",
+        "Foto",
+        "Pferd.jpg",
+        "Schönes Bild von etwas"
+      ],
+      "answer": 0,
+      "explanation": "Dieser Alt-Text sagt kurz und genau, was auf dem Bild passiert."
+    }
+  ]
+}

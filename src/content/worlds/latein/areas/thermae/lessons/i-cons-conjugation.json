@@ -1,0 +1,164 @@
+{
+  "id": "i-cons-conjugation",
+  "title": "Neue Verbgruppen",
+  "intro": "Du lernst zwei neue Verb-Familien kennen: audire und currere.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die i-Konjugation",
+      "text": "Verben mit dem Infinitiv auf -ire bilden die i-Konjugation. audire = hören:\n\naudio – ich höre\naudis – du hörst\naudit – er/sie/es hört\naudimus – wir hören\nauditis – ihr hört\naudiunt – sie hören\n\nAchtung: In der 3. Person Plural steht -iunt.",
+      "tip": "i-Konjugation: audio, audis, audit … audiunt."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was bedeutet audimus?",
+      "options": [
+        "wir hören",
+        "ihr hört",
+        "sie hören"
+      ],
+      "answer": 0,
+      "explanation": "-mus steht für „wir“."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Ergänze: „Sie hören die Freunde.“",
+      "text": "Amicos ___.",
+      "answers": [
+        "audiunt"
+      ],
+      "distractors": [
+        "audint",
+        "audit"
+      ],
+      "explanation": "Die 3. Person Plural der i-Konjugation endet auf -iunt."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Mehr Verben auf -ire",
+      "text": "venire = kommen\ndormire = schlafen\n\nAmici veniunt. – Die Freunde kommen.\nFerox dormit. – Ferox schläft.",
+      "tip": "venire = kommen, dormire = schlafen."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Übersetze: „Amici veniunt.“",
+      "answers": [
+        "Die Freunde kommen.",
+        "Die Freunde kommen",
+        "Freunde kommen.",
+        "Freunde kommen"
+      ],
+      "explanation": "veniunt = sie kommen (3. Person Plural)."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "„dormio“ heißt „ich schlafe“.",
+      "answer": true,
+      "explanation": "Die Endung -o zeigt „ich“: dormio = ich schlafe."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die konsonantische Konjugation",
+      "text": "currere = laufen. Hier endet der Stamm auf einen Konsonanten (curr-). Darum braucht es einen Hilfsvokal:\n\ncurro, curris, currit, currimus, curritis, currunt\n\nGenauso: ludere = spielen (ludo, ludit, ludunt).",
+      "tip": "konsonantische Konjugation: curro, curris, currit … currunt."
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "prompt": "Bring die Formen von currere in die Reihenfolge: ich, du, er/sie/es, wir, ihr, sie.",
+      "items": [
+        "curro",
+        "curris",
+        "currit",
+        "currimus",
+        "curritis",
+        "currunt"
+      ],
+      "explanation": "Die Personalendungen bleiben gleich: -o, -s, -t, -mus, -tis, -nt."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Was bedeutet „Pueri in hortum currunt.“?",
+      "options": [
+        "Die Jungen laufen in den Garten.",
+        "Die Jungen laufen im Garten.",
+        "Die Jungen laufen aus dem Garten."
+      ],
+      "answer": 0,
+      "explanation": "in + Akkusativ (hortum) = Wohin? In den Garten."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Welche Familie?",
+      "text": "videre und currere enden beide auf -ere. Der Unterschied zeigt sich in den Formen:\n\nvidere → videt, videmus (e-Konjugation)\ncurrere → currit, currimus (konsonantisch)\n\nDarum lernst du Verben am besten mit der ich-Form: video, curro.",
+      "tip": "Gleicher Infinitiv auf -ere? Schau auf die Formen: videt oder currit."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Ordne jedes Verb seiner Familie zu.",
+      "pairs": [
+        {
+          "left": "vocare",
+          "right": "a-Konjugation"
+        },
+        {
+          "left": "videre",
+          "right": "e-Konjugation"
+        },
+        {
+          "left": "audire",
+          "right": "i-Konjugation"
+        },
+        {
+          "left": "currere",
+          "right": "konsonantische Konjugation"
+        }
+      ],
+      "explanation": "Infinitiv und Formen zeigen die Familie."
+    },
+    {
+      "id": "e8",
+      "type": "multi",
+      "prompt": "Welche Formen gehören zur konsonantischen Konjugation? Mehrere Antworten sind richtig.",
+      "options": [
+        "currit",
+        "ludunt",
+        "audit",
+        "videt",
+        "currimus"
+      ],
+      "answers": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "currit, ludunt und currimus kommen von currere und ludere."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Übersetze: „Livia et Quintus in thermis ludunt.“",
+      "answers": [
+        "Livia und Quintus spielen in den Thermen.",
+        "Livia und Quintus spielen in den Thermen",
+        "Quintus und Livia spielen in den Thermen.",
+        "Quintus und Livia spielen in den Thermen"
+      ],
+      "explanation": "ludunt = sie spielen, in thermis = in den Thermen (Wo?)."
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "fall-west",
+  "title": "Das Ende Westroms",
+  "intro": "Du lernst, wie das Weströmische Reich zerfiel und warum es dafür mehrere Gründe gab.",
+  "audience": {
+    "minAge": 14,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Reichsteilung 395",
+      "text": "Als Kaiser Theodosius 395 starb, teilten seine beiden Söhne das Reich: Arcadius herrschte im Osten mit der Hauptstadt Konstantinopel, Honorius im Westen.\n\nEs gab nun zwei Reichshälften mit eigenen Kaisern: Westrom und Ostrom. Sie wurden nie wieder dauerhaft vereint.",
+      "tip": "395: Teilung in Westrom und Ostrom."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was geschah 395?",
+      "options": [
+        "Das Reich wurde in Westrom und Ostrom geteilt.",
+        "Rom wurde gegründet.",
+        "Caesar überschritt den Rubikon.",
+        "Konstantinopel fiel an die Osmanen."
+      ],
+      "answer": 0,
+      "explanation": "Nach dem Tod des Theodosius regierten seine Söhne getrennt. Die Teilung wurde dauerhaft."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die Völkerwanderung",
+      "text": "Um 375 drangen die Hunnen aus Asien nach Westen vor. Viele Goten flohen und überquerten 376 die Donau ins Reich. 378 besiegten sie bei Adrianopel ein römisches Heer; Kaiser Valens fiel.\n\nIn den folgenden Jahrzehnten zogen viele Gruppen ins Reich, oft mit ihren Familien. Sie suchten Land und Sicherheit. Viele dienten im römischen Heer. Diese Zeit nennt man Völkerwanderung.",
+      "tip": "Ab 375: Völkerwanderung – viele Gruppen ziehen ins Römische Reich."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Die Völkerwanderung begann, als die Hunnen um 375 nach Westen vordrangen.",
+      "answer": true,
+      "explanation": "Der Druck der Hunnen setzte andere Gruppen wie die Goten in Bewegung. Man spricht deshalb von einer Kettenreaktion."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Wie nennt man die Zeit, in der ab etwa 375 viele Gruppen ins Römische Reich zogen?",
+      "answers": [
+        "Völkerwanderung",
+        "die Völkerwanderung",
+        "Voelkerwanderung"
+      ],
+      "explanation": "Der Begriff ist vereinfachend: Es wanderten nicht ganze Völker auf einmal, sondern sehr unterschiedliche Gruppen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Rom wird geplündert",
+      "text": "410 eroberten und plünderten Westgoten unter Alarich die Stadt Rom. Das war ein Schock: Seit 800 Jahren war das keinem Feind gelungen.\n\n455 plünderten Vandalen aus Nordafrika die Stadt erneut. Die Kaiser in Westrom hatten kaum noch eigene Macht; germanische Heerführer bestimmten die Politik.",
+      "tip": "410: Westgoten plündern Rom. 455: Vandalen plündern Rom."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne die Ereignisse zu.",
+      "pairs": [
+        {
+          "left": "376",
+          "right": "Goten überqueren die Donau"
+        },
+        {
+          "left": "378",
+          "right": "Niederlage bei Adrianopel"
+        },
+        {
+          "left": "410",
+          "right": "Westgoten plündern Rom"
+        },
+        {
+          "left": "455",
+          "right": "Vandalen plündern Rom"
+        }
+      ],
+      "explanation": "Innerhalb von 80 Jahren verlor Westrom die Kontrolle über große Teile seines Gebiets."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "476: Das Ende Westroms",
+      "text": "476 setzte Odoaker, ein germanischer Anführer des Heeres in Italien, den jungen Kaiser Romulus ab. Einen neuen Kaiser im Westen gab es danach nicht.\n\nDie Zeitgenossen sahen darin noch keinen großen Einschnitt. Erst später wählten Historiker 476 als Ende des Weströmischen Reiches.",
+      "tip": "476: Absetzung des letzten weströmischen Kaisers – Ende Westroms."
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "prompt": "Bringe die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "Die Hunnen dringen nach Westen vor.",
+        "Niederlage bei Adrianopel",
+        "Teilung des Reiches",
+        "Westgoten plündern Rom",
+        "Odoaker setzt den letzten Kaiser im Westen ab"
+      ],
+      "explanation": "375, 378, 395, 410, 476 – fast genau ein Jahrhundert."
+    },
+    {
+      "id": "l5",
+      "type": "learn",
+      "title": "Warum ging Westrom unter?",
+      "text": "Es gab nicht den einen Grund. Mehrere Ursachen wirkten zusammen: Druck von außen durch die Völkerwanderung, Machtkämpfe und Bürgerkriege im Inneren, hohe Steuern und wirtschaftliche Schwäche. Westrom hing immer stärker von fremden Truppen ab, und das reichere Ostrom half nur begrenzt.\n\nWie stark jeder Grund wog, darüber streiten Forscher bis heute.",
+      "tip": "Westrom ging aus mehreren Gründen unter – über ihr Gewicht streiten Forscher."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Gründe trugen zum Ende Westroms bei? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Druck durch die Völkerwanderung",
+        "Machtkämpfe im Inneren",
+        "wirtschaftliche Schwäche und hohe Steuern",
+        "die Eroberung durch Hannibal",
+        "ein Verbot des Christentums"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Hannibal lebte über 600 Jahre früher, und das Christentum war längst Staatsreligion. Die Gründe lagen in der Spätantike selbst."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Welche Aussage über das Ende Westroms ist am besten belegt?",
+      "options": [
+        "Mehrere Ursachen wirkten zusammen; ihre Gewichtung ist umstritten.",
+        "Ein einziger Angriff zerstörte Westrom an einem Tag.",
+        "Westrom ging allein wegen des Christentums unter.",
+        "Alle Zeitgenossen erkannten 476 sofort als Weltende."
+      ],
+      "answer": 0,
+      "explanation": "Einfache Ein-Satz-Erklärungen greifen zu kurz. Historiker betonen, dass viele Entwicklungen zusammenkamen."
+    }
+  ]
+}

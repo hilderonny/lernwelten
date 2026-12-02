@@ -1,0 +1,185 @@
+{
+  "id": "strings",
+  "title": "Strings",
+  "intro": "Du lernst, Strings zu verketten, einzelne Zeichen und Abschnitte herauszuschneiden und f-Strings zu lesen.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Verketten und wiederholen",
+      "text": "`+` hängt zwei Strings aneinander (**Verkettung**), ohne Leerzeichen dazwischen. `*` mit einer ganzen Zahl wiederholt einen String: `\"Ha\" * 3` ist `\"HaHaHa\"`.\n\n`len(s)` liefert die Anzahl der Zeichen – Leerzeichen zählen mit.",
+      "code": "print(\"Py\" + \"thon\")\nprint(\"Ha\" * 3)\nprint(len(\"Hallo Welt\"))",
+      "tip": "+ verkettet ohne Leerzeichen; len zählt alle Zeichen."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "Python",
+        "Py thon",
+        "Py + thon",
+        "Fehler"
+      ],
+      "answer": 0,
+      "explanation": "+ hängt die Strings direkt aneinander. Ein Leerzeichen entsteht nur, wenn es in einem der Strings steht.",
+      "code": "print(\"Py\" + \"thon\")",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "ababab"
+      ],
+      "explanation": "* 3 wiederholt den String dreimal ohne Trenner.",
+      "code": "print(\"ab\" * 3)",
+      "format": "code"
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "`len(\"Hallo Welt\")` ergibt `10`.",
+      "answer": true,
+      "explanation": "Hallo hat 5 Zeichen, Welt 4, dazu kommt das Leerzeichen: 10."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Indexierung",
+      "text": "Mit `s[i]` holst du ein einzelnes Zeichen. Gezählt wird **ab 0**: `s[0]` ist das erste Zeichen.\n\nNegative Indizes zählen von hinten: `s[-1]` ist das letzte, `s[-2]` das vorletzte Zeichen. Ein Index außerhalb des Strings löst einen `IndexError` aus.",
+      "code": "s = \"Python\"\nprint(s[0])\nprint(s[1])\nprint(s[-1])",
+      "tip": "Der erste Index ist 0, der letzte ist -1 (oder len(s) - 1)."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "y",
+        "P",
+        "t",
+        "Py"
+      ],
+      "answer": 0,
+      "explanation": "Index 0 ist P, Index 1 ist y. Die Zählung beginnt bei 0.",
+      "code": "s = \"Python\"\nprint(s[1])",
+      "format": "code"
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "`s = \"Banane\"`. Ordne jedem Ausdruck das Zeichen zu.",
+      "pairs": [
+        {
+          "left": "s[0]",
+          "right": "B"
+        },
+        {
+          "left": "s[-1]",
+          "right": "e"
+        },
+        {
+          "left": "s[2]",
+          "right": "n"
+        },
+        {
+          "left": "s[3]",
+          "right": "a"
+        }
+      ],
+      "explanation": "Die Indizes sind B=0, a=1, n=2, a=3, n=4, e=5. -1 zeigt auf das letzte Zeichen.",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Slicing",
+      "text": "`s[start:stop]` schneidet einen Abschnitt heraus: von `start` **bis vor** `stop`. Das Zeichen bei `stop` gehört nicht dazu, der Abschnitt hat also `stop - start` Zeichen.\n\nFehlt `start`, beginnt der Slice am Anfang; fehlt `stop`, geht er bis zum Ende.",
+      "code": "s = \"Programm\"\nprint(s[0:3])\nprint(s[3:])\nprint(s[:2])",
+      "tip": "Der stop-Index ist nicht mehr enthalten."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "Pro"
+      ],
+      "explanation": "Index 0, 1 und 2 sind P, r, o. Index 3 ist der stop und gehört nicht mehr dazu.",
+      "code": "s = \"Programm\"\nprint(s[0:3])",
+      "format": "code"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "gramm",
+        "ogramm",
+        "rogramm",
+        "Prog"
+      ],
+      "answer": 0,
+      "explanation": "Ab Index 3 (g) bis zum Ende. P=0, r=1, o=2 bleiben weg.",
+      "code": "s = \"Programm\"\nprint(s[3:])",
+      "format": "code"
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Die Ausgabe soll `welt` sein. Ergänze die Indizes.",
+      "text": "s = \"Lernwelten\"\nprint(s[___:___])",
+      "answers": [
+        "4",
+        "8"
+      ],
+      "distractors": [
+        "3",
+        "7",
+        "9"
+      ],
+      "explanation": "w steht bei Index 4, t bei Index 7. Da stop nicht enthalten ist, muss stop 8 sein.",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "f-Strings",
+      "text": "Ein **f-String** beginnt mit `f` vor dem Anführungszeichen. Alles in geschweiften Klammern `{...}` wird ausgewertet und als Text eingesetzt – Variablen, aber auch Rechnungen und Ausdrücke wie `len(name)`.",
+      "code": "name = \"Mia\"\nalter = 16\nprint(f\"{name} ist {alter} Jahre alt.\")\nprint(f\"Nächstes Jahr: {alter + 1}\")",
+      "tip": "In {} steht Python-Code, dessen Ergebnis eingesetzt wird."
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "Mia ist 17",
+        "Mia ist 16 + 1",
+        "{name} ist {alter + 1}",
+        "Mia ist 161"
+      ],
+      "answer": 0,
+      "explanation": "Der Ausdruck in den Klammern wird berechnet: 16 + 1 = 17. Erst das Ergebnis landet im Text.",
+      "code": "name = \"Mia\"\nalter = 16\nprint(f\"{name} ist {alter + 1}\")",
+      "format": "code"
+    },
+    {
+      "id": "e10",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "C4"
+      ],
+      "explanation": "wort[0] ist C, len(wort) ist 4. Die beiden Klammern stehen direkt nebeneinander, also ohne Leerzeichen.",
+      "code": "wort = \"Code\"\nprint(f\"{wort[0]}{len(wort)}\")",
+      "format": "code"
+    }
+  ]
+}

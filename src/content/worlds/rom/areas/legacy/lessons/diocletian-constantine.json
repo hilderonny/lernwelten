@@ -1,0 +1,127 @@
+{
+  "id": "diocletian-constantine",
+  "title": "Diokletian und Konstantin",
+  "intro": "Du lernst, wie Diokletian und Konstantin das Reich umbauten.",
+  "audience": {
+    "minAge": 14,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Diokletian und die Tetrarchie",
+      "text": "Diokletian, Kaiser von 284 bis 305 n. Chr., beendete die Zeit der Soldatenkaiser. Ab 293 teilte er die Herrschaft auf vier Männer auf: zwei ranghöhere Kaiser (Augusti) und zwei jüngere (Caesares). Jeder war für einen Teil des Reiches zuständig.\n\nDiese Viererherrschaft heißt Tetrarchie (griechisch tetra = vier). Wie in einer Klasse, in der sich vier die Klassendienste teilen, statt dass einer alles macht.",
+      "tip": "Tetrarchie (ab 293): Herrschaft von vier Kaisern, je zwei Augusti und Caesares."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was war die Tetrarchie?",
+      "options": [
+        "eine Herrschaft von vier Kaisern",
+        "ein neues Gesetzbuch",
+        "eine Stadt am Bosporus",
+        "die Wahl der Kaiser durch das Volk"
+      ],
+      "answer": 0,
+      "explanation": "Vier Kaiser konnten an mehreren Grenzen zugleich sein. Genau das hatte im 3. Jahrhundert gefehlt."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Wie viele Herrscher gab es in der Tetrarchie?",
+      "answers": [
+        "4",
+        "vier"
+      ],
+      "explanation": "Tetra heißt vier: zwei Augusti und zwei Caesares."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Weitere Reformen",
+      "text": "Diokletian teilte das Reich in mehr und kleinere Provinzen. Er vergrößerte das Heer und führte ein neues Steuersystem ein.\n\n301 legte er Höchstpreise für viele Waren fest, um die steigenden Preise zu bremsen. Das gelang kaum. Nach seinem Rücktritt 305 zerfiel die Tetrarchie in neuen Kämpfen um die Macht.",
+      "tip": "Diokletian: kleinere Provinzen, größeres Heer, neue Steuern, Höchstpreise."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Welche Reformen führte Diokletian durch? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Er schuf mehr und kleinere Provinzen.",
+        "Er vergrößerte das Heer.",
+        "Er legte Höchstpreise fest.",
+        "Er machte das Christentum zur Staatsreligion.",
+        "Er gab den Limes auf."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Den Limes hatte Rom schon um 260 aufgegeben. Und Diokletian verfolgte die Christen sogar – Staatsreligion wurde das Christentum erst 380."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Konstantin",
+      "text": "Konstantin kämpfte nach dem Ende der Tetrarchie um die Macht. 312 siegte er an der Milvischen Brücke bei Rom. Er führte den Sieg auf den Gott der Christen zurück.\n\n313 vereinbarte er mit seinem Mitkaiser Licinius Religionsfreiheit für alle, auch für Christen. 324 wurde Konstantin Alleinherrscher. Er förderte die Kirche und ließ sich kurz vor seinem Tod 337 taufen.",
+      "tip": "312: Sieg an der Milvischen Brücke. 313: Religionsfreiheit auch für Christen."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Konstantin führte seinen Sieg an der Milvischen Brücke auf den Gott der Christen zurück.",
+      "answer": true,
+      "explanation": "Diesen Wechsel zur Förderung des Christentums nennt man Konstantinische Wende."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Konstantinopel",
+      "text": "Konstantin ließ an der Stelle der griechischen Stadt Byzantion eine neue Hauptstadt bauen und weihte sie 330 ein: Konstantinopel, die „Stadt Konstantins“. Heute heißt sie Istanbul.\n\nDie Lage war klug: am Bosporus zwischen Europa und Asien, nahe den bedrohten Grenzen im Osten und an der Donau, an wichtigen Handelswegen und von Wasser gut geschützt.",
+      "tip": "330: Konstantinopel, neue Hauptstadt am Bosporus (heute Istanbul)"
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Konstantin weihte 330 seine neue Hauptstadt ___ ein.",
+      "answers": [
+        "Konstantinopel"
+      ],
+      "distractors": [
+        "Ravenna",
+        "Karthago",
+        "Trier"
+      ],
+      "explanation": "Die Stadt trug seinen Namen. Sie wurde für über tausend Jahre das Zentrum des Ostens."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Warum war die Lage Konstantinopels günstig?",
+      "options": [
+        "Sie lag zwischen Europa und Asien nahe den bedrohten Grenzen.",
+        "Sie lag mitten in den Alpen.",
+        "Sie war die älteste Stadt Italiens.",
+        "Dort gab es keine Handelswege."
+      ],
+      "answer": 0,
+      "explanation": "Von Konstantinopel aus erreichte der Kaiser die Donau und den Osten schneller als von Rom aus."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Bringe die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "293: Beginn der Tetrarchie",
+        "312: Schlacht an der Milvischen Brücke",
+        "313: Religionsfreiheit auch für Christen",
+        "330: Einweihung Konstantinopels"
+      ],
+      "explanation": "Alle Jahre sind n. Chr. Diokletians Reformen kamen zuerst, dann Konstantins Wende und die neue Hauptstadt."
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": "italy",
+  "title": "Rom erobert Italien",
+  "intro": "Du lernst, wie Rom ganz Italien unter seine Kontrolle brachte und warum Straßen dabei wichtig waren.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Von der Stadt zur Vormacht",
+      "text": "Um 500 v. Chr. war Rom eine Stadt unter vielen in Mittelitalien. In vielen Kriegen über rund 200 Jahre kämpfte Rom gegen seine Nachbarn: gegen Latiner, Etrusker und die Samniten im Bergland.\n\nUm 270 v. Chr. beherrschte Rom ganz Italien südlich der Poebene.",
+      "tip": "Um 270 v. Chr. beherrschte Rom fast ganz Italien."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Ab wann beherrschte Rom fast ganz Italien?",
+      "options": [
+        "um 270 v. Chr.",
+        "um 753 v. Chr.",
+        "um 509 v. Chr.",
+        "um 100 n. Chr."
+      ],
+      "answer": 0,
+      "explanation": "753 ist das Gründungsjahr aus der Sage, 509 der Beginn der Republik. Die Eroberung Italiens dauerte bis etwa 270 v. Chr."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Rom eroberte Italien in einem einzigen kurzen Krieg.",
+      "answer": false,
+      "explanation": "Es waren viele Kriege über etwa 200 Jahre. Rom verlor dabei auch Schlachten, gab aber nicht auf."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Bundesgenossen",
+      "text": "Rom vernichtete besiegte Gemeinden meist nicht. Es schloss Verträge mit ihnen: Sie wurden Bundesgenossen (lateinisch socii).\n\nSie behielten ihre eigene Verwaltung und zahlten Rom keine Steuern. Aber sie mussten Soldaten für Roms Kriege stellen und durften keine eigene Außenpolitik machen. Rom war wie der Kapitän, der die Aufstellung bestimmt.",
+      "tip": "Bundesgenossen verwalteten sich selbst, mussten aber Soldaten für Rom stellen."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Was galt für die Bundesgenossen? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Sie behielten ihre eigene Verwaltung.",
+        "Sie stellten Soldaten für Rom.",
+        "Sie durften eigene Kriege gegen andere Städte führen.",
+        "Sie wählten den König von Rom."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Die Bundesgenossen blieben im Inneren selbstständig, aber nach außen bestimmte Rom."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Warum war das System der Bundesgenossen für Rom so nützlich?",
+      "options": [
+        "Rom bekam viele Soldaten, ohne alle Gemeinden selbst verwalten zu müssen.",
+        "Rom musste nie mehr Krieg führen.",
+        "Die Bundesgenossen zahlten hohe Steuern an Rom.",
+        "Rom konnte so einen neuen König einsetzen."
+      ],
+      "answer": 0,
+      "explanation": "Mit den Soldaten der Bundesgenossen wurde Roms Heer sehr groß. Die Verwaltung blieb bei den Gemeinden selbst."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Kolonien",
+      "text": "An wichtigen Orten gründete Rom Kolonien: neue Städte mit römischen oder latinischen Siedlern.\n\nSie sicherten das eroberte Land wie Stützpunkte. Die Siedler bekamen dort Ackerland. Das Wort kommt vom lateinischen colonia.",
+      "tip": "Kolonie = neue Stadt mit römischen Siedlern, die das Land sichert"
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Neue Städte mit römischen Siedlern hießen ___.",
+      "answers": [
+        "Kolonien"
+      ],
+      "distractors": [
+        "Provinzen",
+        "Legionen",
+        "Tribune"
+      ],
+      "explanation": "Kolonien waren römische Stützpunkte mitten im eroberten Gebiet. Manche heutige Städte gehen auf solche Gründungen zurück."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Die Via Appia",
+      "text": "312 v. Chr. ließ der Beamte Appius Claudius eine Straße von Rom nach Capua bauen: die Via Appia. Später führte sie bis Brundisium (heute Brindisi).\n\nGepflasterte Straßen waren wie die Adern Italiens: Auf ihnen kamen Soldaten, Händler und Nachrichten schnell an jedes Ziel – bei jedem Wetter.",
+      "tip": "Die Via Appia (ab 312 v. Chr.) war die erste große Römerstraße."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Wie hieß die berühmte Straße, die ab 312 v. Chr. von Rom nach Capua gebaut wurde?",
+      "answers": [
+        "Via Appia",
+        "Appia",
+        "Appische Straße",
+        "die Via Appia"
+      ],
+      "explanation": "Die Straße trägt den Namen ihres Erbauers Appius Claudius. Teile von ihr kann man in Rom noch heute begehen."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "Via Appia",
+          "right": "Straße ab 312 v. Chr."
+        },
+        {
+          "left": "Bundesgenossen",
+          "right": "stellen Soldaten für Rom"
+        },
+        {
+          "left": "Kolonie",
+          "right": "neue Stadt mit römischen Siedlern"
+        },
+        {
+          "left": "Samniten",
+          "right": "Volk im Bergland, gegen das Rom kämpfte"
+        }
+      ],
+      "explanation": "Krieg, Verträge, Kolonien und Straßen: Mit diesen Mitteln sicherte Rom seine Macht in Italien."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Warum waren die Straßen für Roms Herrschaft so wichtig?",
+      "options": [
+        "Das Heer konnte schnell überall hinziehen.",
+        "Auf ihnen wurden Wagenrennen veranstaltet.",
+        "Sie hielten Feinde wie eine Mauer ab.",
+        "Nur Senatoren durften sie benutzen."
+      ],
+      "answer": 0,
+      "explanation": "Wenn irgendwo ein Aufstand drohte, konnten Truppen auf den Straßen schnell dorthin marschieren."
+    }
+  ]
+}

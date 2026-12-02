@@ -12,7 +12,7 @@ so changes here directly change generated content. Change deliberately.
 - **Teach before you test:** every fact, term or rule an exercise asks for must have been taught on a learn card of this lesson or in an earlier lesson. Explanations after answering only deepen; they never introduce what is tested.
 
 ## Age-appropriate teaching
-Write for the **lower end** of the world's age range. What the learner can be expected to know and think:
+Write for the **lower end** of the area's age range. What the learner can be expected to know and think:
 | Age | Thinking | How to teach |
 |---|---|---|
 | 8–10 | Concrete; abstract terms need something tangible. | One idea per card, sentences ≤ 12 words. Every new concept gets an everyday **analogy** (box, note, light switch). Avoid symbols and jargon beyond what is taught. |
@@ -66,18 +66,19 @@ Write for the **lower end** of the world's age range. What the learner can be ex
 - No real persons in invented anecdotes. No brands as examples unless the topic requires it.
 - AI-literacy worlds teach responsible use (fact checking, privacy, no sharing of personal data).
 
-## World design (for authors)
-- A world has one subject area, a recommended age range (advisory only) and its own theme colours/icon.
-- Units group 3–8 lessons along a learning path; the last lesson of a unit may be a review.
+## World and area design (for authors)
+- A **world** is one subject area (Python, Geschichte, …) with its own theme colours/icon.
+- An **area** is one learning path in a world (e.g. „Einsteiger“, „Fortgeschritten“) with a recommended age range (advisory only) and optional prerequisites (`unlock.after`, also areas of other worlds). An area may override single theme fields.
+- Order areas from basic to advanced; a follow-up area starts where its prerequisites end and does not repeat them.
 
 ## Outline
-The curriculum of a world lives in `outline.json` (schema `Outline`) and is approved by the owner before lessons are written.
-- **Learning path:** the first lesson needs no prior knowledge; every lesson builds only on earlier ones. Order units from basic to advanced.
-- **Progression:** one new idea per lesson; later lessons combine earlier ideas. Plan a review lesson at the end of a longer unit.
-- **Size:** 3–8 lessons per unit.
-- **Ids:** short kebab-case English, unique within the world, never changed once a lesson file exists (save games reference them). Units are `u1`, `u2`, …
+The curriculum of an area lives in `areas/<area>/outline.json` (schema `Outline`) and is approved by the owner before lessons are written.
+- **Learning path:** the first lesson needs only the prerequisite areas (or no prior knowledge); every lesson builds only on earlier ones.
+- **Progression:** one new idea per lesson; later lessons combine earlier ideas. Plan a review lesson every 5–8 lessons and at the end of the area.
+- **Size:** 6–10 lessons per new area; extend later rather than planning everything at once.
+- **Ids:** short kebab-case English, unique within the area, never changed once a lesson file exists (save games reference them).
 - `topic`: one sentence what the lesson covers. `goals`: 2–4 checkable statements starting with „Du kannst …" (e.g. „Du kannst vorhersagen, was `print("Hi")` ausgibt."). Every goal must be testable by exercises.
-- `world.json` lists the same units in the same order; each unit lists only lessons whose file exists, in outline order.
+- `area.json` `lessons` lists only lessons whose file exists, in outline order.
 
 ## Subject rules
 
@@ -88,7 +89,7 @@ The curriculum of a world lives in `outline.json` (schema `Outline`) and is appr
 - Use `code` + `format: "code"` for all code and outputs. Use German example values (names, words) but English Python keywords and built-ins.
 - Typical tasks: predict output (`choice`/`input`), find the bug, complete code (`gap`), order lines (`order`), match code to output (`match`).
 - Run every snippet without `input` in a real Python 3 interpreter and compare with the stated output.
-- **Analogies in use** (world `python`; reuse them, add new ones here):
+- **Analogies in use** (world `python`, all areas; reuse them, add new ones here):
   | Concept | Analogy |
   |---|---|
   | Program | recipe (Rezept), executed top to bottom |
@@ -99,14 +100,89 @@ The curriculum of a world lives in `outline.json` (schema `Outline`) and is appr
   | Comparison | yes/no question, answered with the light switch |
   | `and` / `or` / `not` | pool only with sun *and* holidays / ice cream if strawberry *or* chocolate / flip the switch |
   | `if` / `else` / `elif` | bouncer (Türsteher) / second door / several doors, the first that opens |
+  | Binary search | looking up a word in a dictionary (Wörterbuch): open in the middle, discard one half |
+  | Bubble sort / insertion sort | largest element rises like a bubble / sorting playing cards in your hand |
+
+### HTML and CSS (world `html`)
+- HTML5 and plain CSS only; no JavaScript, no frameworks. Learners **read, complete and predict** markup („Was zeigt der Browser?“); they never need an editor.
+- Use `code` + `format: "code"` for all markup. Lowercase tags, double-quoted attributes, 2-space indentation, valid nesting; German example texts.
+- Teach semantic tags (`header`, `nav`, `main`, `footer`) instead of `div` soup; images always with a meaningful `alt`.
+- Describe browser output in words or as a short text sketch; never claim pixel-exact rendering.
+- Running image: **building a house** – HTML is the frame/walls (Gerüst), tags are building blocks with an opening and a closing part, links are doors, images are windows, CSS is paint and furniture, the site plan is the floor plan (Bauplan).
+- **Analogies in use** (reuse them, add new ones here):
+  | Concept | Analogy |
+  |---|---|
+  | Tag pair | box with lid: `<p>` opens, `</p>` closes |
+  | Nesting | boxes inside boxes; the inner one must close first |
+  | Attribute | label on the box with extra information |
+  | Heading levels `h1`–`h6` | table of contents in a school book: chapter → sub-chapter |
+  | Empty element (`br`, `img`) | a single building block, not a box: nothing inside, so no lid |
+  | `ul` / `ol` | shopping list (order doesn't matter) / steps of a recipe (order matters) |
+  | `head` / `body` | sign at the building site with information about the house / the rooms you walk through |
+  | External / internal link | front door to another house (full address with `https://`) / room door inside your own house (file name) |
+  | Image link (`img` in `a`) | a window that is also a door |
+  | `alt` text | describing the picture to a friend on the phone |
+  | Table (`table`, `tr`, `td`) | school timetable (Stundenplan): rows, columns, boxes |
+  | CSS rule (selector, property, value) | an order to the painter: which parts / what to change / how |
+  | Hex colour `#rrggbb` | three paint pots red, green, blue: `00` = nothing, `ff` = full (screen mixes light, so all full = white) |
+  | Class (`class`, `.name`) | a sticker on the box; the painter only paints boxes with that sticker |
+  | Box model (`padding`, `border`, `margin`) | a parcel: padding inside, cardboard wall, space to the next parcel on the shelf |
+  | `%` widths | pizza: 100 % whole, 50 % half, 25 % quarter of the surrounding box |
+  | Cascade (later rule wins) | painting a wall twice: the last coat is on top; a more exact order (sticker) beats a general one |
+  | `header` / `main` / `footer` | entrance with name plate / living area / small print at the bottom of a poster |
+  | `section` / `article` | a room with one topic / a newspaper article you could cut out and pin up |
+  | `nav` | hallway leading to all rooms |
+  | Form (`form`, `label`, `button`) | letterbox: name plate on it, dropping the letter in |
+  | `checkbox` / `radio` | survey sheet with several crosses / old radio buttons: pressing one pops the other out |
+  | `select` / `textarea` | menu card, pick one dish / blank sheet of letter paper |
+  | Accessibility | a ramp next to the stairs |
+
+### Python, area ages 15+
+- The world `python` targets ages 15–18: state rules directly, compare cases, analogies optional (the table below is for younger audiences). Faster pace: one lesson may cover a small group of related ideas (e.g. `while` and `for`).
+- Include typical pitfalls as exercises: mutable default values, integer vs float division, off-by-one in `range`, aliasing of lists.
 
 ### Latin
+- World `latein`: lessons follow the invented siblings **Quintus and Livia** (about 12 years old) and their family in Rome around 100 n. Chr.; their parents are **Marcus** and **Cornelia**, the slave **Syrus**, the dog **Ferox**. Example sentences use these characters where it fits. Never take characters or texts from published textbooks.
 - School Latin, first year of learning (vocabulary and grammar as in common German textbooks for year 1). No macrons (write `amare`, not `amāre`).
 - Translations are `input` exercises with **several accepted variants** in `answers` (synonyms, word order, with/without article: "der Sklave", "Sklave").
 - Grammar terms in German school terminology (Nominativ, Akkusativ, a-Deklination, Infinitiv …).
 - Introduce every word before testing it; repeat vocabulary from earlier lessons.
+- Address forms: avoid the vocative of names in -us (it would be `Quinte`, `Marce`); address Livia/Cornelia or use no name.
+- **Analogies in use** (world `latein`, all areas; reuse them, add new ones here):
+  | Concept | Analogy |
+  |---|---|
+  | Declension / conjugation | word family (Familie): words with the same ending change by the same rules |
+  | Cases as roles | football match: Nominativ = player at the ball (Wer?), Akkusativ = the ball (Wen/was?), Dativ = teammate who receives the pass (Wem?) |
+  | Genitiv | name tag on your gym bag (Turnbeutel): whose is it? |
+  | Ablativ | toolbox (Werkzeugkasten): womit? |
+  | Personal endings | signature (Unterschrift) under a message: the ending tells who acts |
+  | Adjective agreement | partner look (Partnerlook) |
+  | Neuter Nom = Akk | twins (Zwillinge) |
+  | `-ne` | a question mark hung on the first word |
+  | Imperativ | coach shouting commands (Trainer) |
+  | Preposition + case | sign on the door that decides the case; `in` + Akk = arrow (Pfeil, wohin?), `in` + Abl = point (Punkt, wo?) |
+  | Perfekt / Imperfekt | photo (one event) / film running in the background |
 
 ### History
+- World `rom` (ancient Rome, ages 12–16): areas are chronological (`origins` → `republic` → `empire` → `legacy`) plus the parallel `daily-life`. Clearly separate **legend** (Romulus and Remus, Aeneas) from **archaeological evidence**. Slavery, violence and war are treated factually and without glorification (see Safety). Area `inscriptions` uses only Latin taught in area `latein/salve` plus abbreviations taught on its learn cards; quote real inscriptions only with exact, verified wording (e.g. SPQR, D M = Dis Manibus).
+- **Analogies in use** (world `rom`, all areas; reuse them, add new ones here):
+  | Concept | Analogy |
+  |---|---|
+  | Legend (Sage) | Stille Post |
+  | Ford (Furt) / soil layers / post hole | stepping stones in a brook / a stack of exercise books / a footprint in the sand |
+  | Republic, annual and paired offices, dictator | class representative elected for one year |
+  | Senate / veto / cursus honorum | council of former class representatives / referee's whistle / rungs of a ladder |
+  | pater familias / toga | team captain / club jersey |
+  | Insula / impluvium / hypocaust | apartment block / rain barrel / underfloor heating |
+  | Garum / wax tablet | ketchup or soy sauce / whiteboard |
+  | Circus factions | football fans |
+  | Legion and centuria / three battle lines / camp | school and classes / substitutions in sport / class trip with a fixed room plan |
+  | Roads / allies | veins / the captain sets the line-up |
+  | Soldiers loyal to their general | players loyal to their coach rather than the club |
+  | Principate | captain who is also coach, referee and treasurer |
+  | Biased sources | match report written by the opposing fans |
+  | Limes / currency debasement / tetrarchy | stadium entrance control / watered-down juice / shared class duties |
+  | Roman numerals / interpunct | paying with notes and coins / the space bar |
 - German curriculum, grades 6/7. Start with early civilisations (Stone Age to early advanced civilisations, Egypt) and Ancient Greece; Rome comes later.
 - Dates use the German convention „v. Chr." / „n. Chr."; give approximate dates as such („um 3000 v. Chr.").
 - Only well-established facts; mark uncertainty in the explanation („Forscher vermuten …"). No legends presented as facts.

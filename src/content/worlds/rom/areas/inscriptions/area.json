@@ -1,0 +1,27 @@
+{
+  "id": "inscriptions",
+  "title": "Steine erzählen",
+  "description": "Mit deinem Latein entzifferst du echte römische Inschriften auf Grabsteinen, Meilensteinen und Triumphbögen.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 16
+  },
+  "theme": {
+    "icon": "🪨"
+  },
+  "unlock": {
+    "after": [
+      "rom/daily-life",
+      "latein/salve"
+    ]
+  },
+  "lessons": [
+    "letters",
+    "numerals",
+    "abbreviations",
+    "tombstones",
+    "milestones",
+    "buildings",
+    "review-inscriptions"
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": "colors",
+  "title": "Farben",
+  "intro": "Du lernst, wie du Text und Hintergrund mit Farbnamen und Hex-Codes färbst.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Textfarbe mit color",
+      "text": "Die Eigenschaft `color` färbt den Text eines Elements.\n\nAls Wert kannst du englische Farbnamen nehmen, zum Beispiel `red` (rot), `blue` (blau), `green` (grün) oder `yellow` (gelb).",
+      "code": "p {\n  color: red;\n}",
+      "tip": "color ändert die Textfarbe."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Die Eigenschaft color ändert die Farbe des Textes.",
+      "answer": true,
+      "explanation": "color ist für die Textfarbe zuständig, also für die Buchstaben selbst."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Ordne jedem Farbnamen die deutsche Farbe zu.",
+      "format": "code",
+      "pairs": [
+        {
+          "left": "red",
+          "right": "rot"
+        },
+        {
+          "left": "blue",
+          "right": "blau"
+        },
+        {
+          "left": "green",
+          "right": "grün"
+        },
+        {
+          "left": "yellow",
+          "right": "gelb"
+        }
+      ],
+      "explanation": "CSS versteht englische Farbnamen. Diese vier sind die wichtigsten."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Hintergrund mit background-color",
+      "text": "Die Eigenschaft `background-color` färbt den Hintergrund eines Elements. Das ist wie die Wand hinter einem Bild.\n\nDie Textfarbe bleibt dabei, wie sie ist. Du kannst beides in einer Regel setzen.",
+      "code": "h1 {\n  color: white;\n  background-color: black;\n}",
+      "tip": "color = Textfarbe, background-color = Hintergrundfarbe."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Wie sieht die Überschrift mit dieser Regel aus?",
+      "code": "h1 {\n  color: yellow;\n  background-color: blue;\n}",
+      "options": [
+        "gelbe Schrift auf blauem Hintergrund",
+        "blaue Schrift auf gelbem Hintergrund",
+        "alles gelb"
+      ],
+      "answer": 0,
+      "explanation": "color färbt die Schrift gelb, background-color färbt den Hintergrund blau."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Der Absatz soll einen grünen Hintergrund bekommen. Ergänze die Eigenschaft.",
+      "format": "code",
+      "text": "p {\n  ___: green;\n}",
+      "answers": [
+        "background-color"
+      ],
+      "distractors": [
+        "color",
+        "background-green",
+        "colour"
+      ],
+      "explanation": "Für den Hintergrund nimmst du background-color. color würde den Text grün machen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Farben als Hex-Code",
+      "text": "Ein Hex-Code beginnt mit `#`, dann folgen sechs Zeichen. Stell dir drei Farbtöpfe vor: Rot, Grün, Blau. Je zwei Zeichen sagen, wie viel du aus einem Topf nimmst: `00` heißt nichts, `ff` heißt alles.\n\n`#ff0000` ist also reines Rot. Alle Töpfe leer, `#000000`, ergibt Schwarz. Alle voll, `#ffffff`, ergibt Weiß. Denn am Bildschirm mischst du Licht, nicht Wasserfarbe.",
+      "code": "p {\n  color: #ff0000;\n}",
+      "tip": "Hex-Code #rrggbb: Rot, Grün, Blau. 00 = nichts, ff = voll."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Welche Farbe hat der Hex-Code #00ff00?",
+      "format": "code",
+      "options": [
+        "grün",
+        "rot",
+        "blau",
+        "schwarz"
+      ],
+      "answer": 0,
+      "explanation": "Nur der mittlere Topf ist voll: Rot 00, Grün ff, Blau 00. Das ergibt reines Grün."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Ordne jedem Hex-Code seine Farbe zu.",
+      "format": "code",
+      "pairs": [
+        {
+          "left": "#ff0000",
+          "right": "rot"
+        },
+        {
+          "left": "#0000ff",
+          "right": "blau"
+        },
+        {
+          "left": "#000000",
+          "right": "schwarz"
+        },
+        {
+          "left": "#ffffff",
+          "right": "weiß"
+        }
+      ],
+      "explanation": "Die drei Paare stehen für Rot, Grün, Blau. Alle leer ist Schwarz, alle voll ist Weiß."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Schreib den Hex-Code für reines Blau.",
+      "format": "code",
+      "answers": [
+        "#0000ff"
+      ],
+      "explanation": "Rot und Grün sind leer (00), Blau ist voll (ff): #0000ff."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "Im Hex-Code #ff0000 stehen die ersten zwei Zeichen nach # für Rot.",
+      "answer": true,
+      "explanation": "Die Reihenfolge ist immer Rot, Grün, Blau. ff ganz vorne heißt: voll Rot."
+    }
+  ]
+}

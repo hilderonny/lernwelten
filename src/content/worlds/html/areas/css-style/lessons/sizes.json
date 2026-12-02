@@ -1,0 +1,140 @@
+{
+  "id": "sizes",
+  "title": "Größen und Einheiten",
+  "intro": "Du lernst, wie du Breiten in px und in % angibst.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Breite in Pixeln",
+      "text": "Mit `width` legst du die Breite eines Elements fest. Width heißt Breite.\n\nMit `px` ist die Breite fest: `width: 200px;` ist immer 200 Pixel breit, egal wie groß das Browserfenster ist.",
+      "code": "img {\n  width: 200px;\n}",
+      "tip": "width legt die Breite fest; px ist eine feste Größe."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "width: 300px; ist immer 300 Pixel breit, egal wie groß das Fenster ist.",
+      "answer": true,
+      "explanation": "px ist eine feste Einheit. Die Breite ändert sich nicht mit dem Fenster."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welche Eigenschaft legt die Breite eines Elements fest?",
+      "format": "code",
+      "options": [
+        "width",
+        "font-size",
+        "border",
+        "color"
+      ],
+      "answer": 0,
+      "explanation": "width heißt Breite. font-size ist die Schriftgröße."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Prozent: ein Teil vom Ganzen",
+      "text": "Breiten gehen auch in Prozent `%`. Denk an eine Pizza: 100 % ist die ganze Pizza, 50 % die Hälfte, 25 % ein Viertel.\n\nDie Prozent beziehen sich auf die Kiste, in der das Element steckt. Ist sie 600px breit, dann ist `width: 50%;` genau 300px.",
+      "code": "img {\n  width: 50%;\n}",
+      "tip": "% = Anteil von der Breite der äußeren Kiste."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "format": "code",
+      "pairs": [
+        {
+          "left": "width: 100%;",
+          "right": "ganze Breite"
+        },
+        {
+          "left": "width: 50%;",
+          "right": "halbe Breite"
+        },
+        {
+          "left": "width: 25%;",
+          "right": "ein Viertel der Breite"
+        }
+      ],
+      "explanation": "100 % ist alles, 50 % die Hälfte und 25 % ein Viertel – wie bei der Pizza."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Die äußere Kiste ist 800px breit. Wie breit ist ein Element darin mit width: 50%;?",
+      "options": [
+        "400px",
+        "50px",
+        "800px",
+        "1600px"
+      ],
+      "answer": 0,
+      "explanation": "50 % ist die Hälfte. Die Hälfte von 800px ist 400px."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "px oder %?",
+      "text": "Eine Breite in `px` bleibt immer gleich. Eine Breite in `%` passt sich an: Wird die äußere Kiste schmaler, zum Beispiel auf einem Handy, wird auch das Element schmaler.\n\nFür kleine feste Dinge wie Rahmen passt `px` gut, für Breiten oft `%`.",
+      "tip": "px bleibt gleich, % passt sich der äußeren Kiste an."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Was stimmt? Mehrere Antworten sind richtig.",
+      "options": [
+        "% richtet sich nach der äußeren Kiste.",
+        "px ist eine feste Größe.",
+        "50% ist immer genau 50px.",
+        "Eine Breite in % bleibt gleich, wenn die äußere Kiste schmaler wird."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "px ist fest, % ist ein Anteil der äußeren Kiste. Wird die schmaler, wird auch das Element schmaler."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Die äußere Kiste ist 600px breit. Wie breit ist ein Element darin mit width: 25%;? Schreib die Zahl mit px.",
+      "answers": [
+        "150px",
+        "150 px",
+        "150"
+      ],
+      "explanation": "25 % ist ein Viertel. Ein Viertel von 600px ist 150px."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Das Bild soll immer halb so breit sein wie die Kiste, in der es steckt. Ergänze den Wert.",
+      "format": "code",
+      "text": "img {\n  width: ___;\n}",
+      "answers": [
+        "50%"
+      ],
+      "distractors": [
+        "50px",
+        "2%",
+        "half"
+      ],
+      "explanation": "50% passt sich an die äußere Kiste an. 50px wäre immer gleich breit."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "Mit dieser Regel ist das Bild so breit wie die Kiste, in der es steckt.",
+      "code": "img {\n  width: 100%;\n}",
+      "answer": true,
+      "explanation": "100 % ist die ganze Breite der äußeren Kiste."
+    }
+  ]
+}

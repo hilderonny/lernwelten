@@ -1,0 +1,174 @@
+{
+  "id": "for-range",
+  "title": "for und range",
+  "intro": "Du lernst, wie `for` eine Folge durchläuft und welche Zahlen `range` erzeugt.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "for",
+      "text": "`for x in folge:` führt den Block **einmal für jedes Element** der Folge aus. `x` bekommt dabei nacheinander jedes Element. Ein String ist eine Folge von Zeichen.\n\nAnders als bei while musst du hier keinen Zähler selbst erhöhen.",
+      "code": "for buchstabe in \"Hallo\":\n    print(buchstabe)",
+      "tip": "for durchläuft jedes Element genau einmal, der Reihe nach."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "a-b-c-",
+        "a-b-c",
+        "abc-",
+        "a b c"
+      ],
+      "answer": 0,
+      "explanation": "Nach jedem Zeichen steht end=\"-\", auch nach dem letzten. Deshalb endet die Ausgabe mit einem Strich.",
+      "code": "for c in \"abc\":\n    print(c, end=\"-\")",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Die Schleife `for c in \"Hund\":` läuft genau 4-mal.",
+      "answer": true,
+      "explanation": "Der String hat 4 Zeichen, also gibt es 4 Durchläufe."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "range",
+      "text": "`range(stop)` erzeugt die Zahlen 0, 1, …, stop − 1. `range(start, stop)` beginnt bei start. Der **stop-Wert ist nie enthalten** – wie beim Slicing.\n\n`range(start, stop)` liefert also `stop - start` Zahlen.",
+      "code": "for i in range(3):\n    print(i, end=\" \")   # 0 1 2\nprint()\nfor i in range(2, 6):\n    print(i, end=\" \")   # 2 3 4 5",
+      "tip": "range(a, b) zählt von a bis b − 1."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Welche Zahlen gibt dieser Code aus? Schreibe sie mit Leerzeichen getrennt.",
+      "answers": [
+        "3 4 5"
+      ],
+      "explanation": "range(3, 6) beginnt bei 3 und endet vor 6 – die 6 ist nicht dabei.",
+      "code": "for i in range(3, 6):\n    print(i, end=\" \")",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Wie oft läuft `for i in range(1, 10):`?",
+      "options": [
+        "9-mal",
+        "10-mal",
+        "11-mal",
+        "8-mal"
+      ],
+      "answer": 0,
+      "explanation": "Die Zahlen sind 1 bis 9. Das sind 10 − 1 = 9 Durchläufe."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Schrittweite",
+      "text": "`range(start, stop, step)` zählt in Schritten von step. Mit negativem step zählt range **rückwärts**; dann muss start größer als stop sein. Auch hier ist stop nicht enthalten.",
+      "code": "for i in range(0, 10, 3):\n    print(i, end=\" \")   # 0 3 6 9\nprint()\nfor i in range(5, 0, -1):\n    print(i, end=\" \")   # 5 4 3 2 1",
+      "tip": "Auch rückwärts gilt: stop wird nicht erreicht."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne jedem range die erzeugten Zahlen zu.",
+      "pairs": [
+        {
+          "left": "range(0, 10, 3)",
+          "right": "0 3 6 9"
+        },
+        {
+          "left": "range(5, 0, -1)",
+          "right": "5 4 3 2 1"
+        },
+        {
+          "left": "range(1, 6, 2)",
+          "right": "1 3 5"
+        },
+        {
+          "left": "range(3)",
+          "right": "0 1 2"
+        }
+      ],
+      "explanation": "Start ist immer dabei, stop nie. Bei range(5, 0, -1) fehlt deshalb die 0.",
+      "format": "code"
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze, damit `10 8 6 4 2` ausgegeben wird.",
+      "text": "for i in range(10, ___, -2):\n    print(i, end=\" \")",
+      "answers": [
+        "0"
+      ],
+      "distractors": [
+        "2",
+        "-2",
+        "4"
+      ],
+      "explanation": "Rückwärts in Zweierschritten: 10, 8, 6, 4, 2. Die 0 ist der stop-Wert und wird nicht mehr ausgegeben. Mit 2 als stop fehlte die 2.",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Off-by-one",
+      "text": "Der häufigste Schleifenfehler ist, **eins zu weit oder eins zu kurz** zu zählen („off by one“). Willst du 1 bis 10, brauchst du `range(1, 11)`. Willst du n Durchläufe, nimm `range(n)`.\n\nPrüfe immer den ersten und den letzten Wert, den die Schleife erzeugt.",
+      "code": "for i in range(1, 11):\n    print(i, end=\" \")   # 1 bis 10",
+      "tip": "Für die Zahlen a bis b brauchst du range(a, b + 1)."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Schleifen geben genau die Zahlen 1 bis 5 aus? (Mehrere Antworten möglich)",
+      "options": [
+        "for i in range(1, 5): print(i)",
+        "for i in range(1, 6): print(i)",
+        "for i in range(5): print(i)",
+        "for i in range(5): print(i + 1)",
+        "for i in range(1, 6, 1): print(i)"
+      ],
+      "answers": [
+        1,
+        3,
+        4
+      ],
+      "explanation": "range(1, 5) endet bei 4, range(5) beginnt bei 0. range(5) mit i + 1 gibt 1 bis 5 aus, ebenso range(1, 6) mit oder ohne Schrittweite 1.",
+      "format": "code"
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Ein Countdown soll `3 2 1 0` ausgeben. Welches range ist richtig?",
+      "options": [
+        "range(3, -1, -1)",
+        "range(3, 0, -1)",
+        "range(0, 4)",
+        "range(3, 0)"
+      ],
+      "answer": 0,
+      "explanation": "Damit 0 noch dabei ist, muss stop eins dahinter liegen, rückwärts also bei -1. range(3, 0) ohne negativen Schritt ist sogar leer.",
+      "format": "code"
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Wie viele `#` stehen insgesamt in der Ausgabe? Antworte mit einer Zahl.",
+      "answers": [
+        "6",
+        "sechs"
+      ],
+      "explanation": "i ist 1, 2, 3. Die Zeilen haben 1, 2 und 3 Zeichen: 1 + 2 + 3 = 6.",
+      "code": "for i in range(1, 4):\n    print(i * \"#\")"
+    }
+  ]
+}

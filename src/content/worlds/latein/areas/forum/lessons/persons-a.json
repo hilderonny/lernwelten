@@ -1,0 +1,166 @@
+{
+  "id": "persons-a",
+  "title": "Ich, du, wir: Personalendungen",
+  "intro": "Du lernst, an der Endung eines Verbs zu erkennen, wer etwas tut: ich, du, er, wir, ihr oder sie.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Verb-Familie auf -are",
+      "text": "Auch Verben bilden Familien. Ihre Grundform heißt Infinitiv: vocare = rufen.\n\nVerben mit dem Infinitiv auf -are gehören zur a-Konjugation: vocare, laborare, amare, portare, spectare.\n\nAus vocare wird vocat, so wie du es schon kennst.",
+      "tip": "Infinitiv auf -are = a-Konjugation."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "laborare ist ein Infinitiv der a-Konjugation.",
+      "answer": true,
+      "explanation": "laborare endet auf -are – also a-Konjugation."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Was bedeutet portare?",
+      "options": [
+        "tragen",
+        "er trägt",
+        "ich trage"
+      ],
+      "answer": 0,
+      "explanation": "Der Infinitiv ist die Grundform: portare = tragen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Ich und du",
+      "text": "Die Endung verrät, wer etwas tut – wie eine Unterschrift:\n\nvoco = ich rufe (-o)\nvocas = du rufst (-s)\nvocat = er/sie/es ruft (-t)\n\nBeim ich fällt das a weg: voco, nicht vocao.",
+      "tip": "-o = ich, -s = du, -t = er/sie/es."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Was bedeutet laboro?",
+      "options": [
+        "ich arbeite",
+        "du arbeitest",
+        "er arbeitet"
+      ],
+      "answer": 0,
+      "explanation": "Die Endung -o steht für „ich“."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Übersetze: „Vocas.“",
+      "answers": [
+        "Du rufst.",
+        "Du rufst"
+      ],
+      "explanation": "Die Endung -s steht für „du“."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Wir und ihr",
+      "text": "Für mehrere gibt es drei Formen:\n\nvocamus = wir rufen (-mus)\nvocatis = ihr ruft (-tis)\nvocant = sie rufen (-nt)",
+      "tip": "-mus = wir, -tis = ihr, -nt = sie."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze: „Wir tragen das Wasser.“",
+      "text": "Aquam ___.",
+      "answers": [
+        "portamus"
+      ],
+      "distractors": [
+        "portatis",
+        "portant"
+      ],
+      "explanation": "Die Endung -mus steht für „wir“."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Übersetze: „Amicum exspectatis.“",
+      "answers": [
+        "Ihr erwartet den Freund.",
+        "Ihr erwartet den Freund",
+        "Ihr wartet auf den Freund.",
+        "Ihr wartet auf den Freund",
+        "Ihr erwartet einen Freund.",
+        "Ihr erwartet einen Freund",
+        "Ihr wartet auf einen Freund.",
+        "Ihr wartet auf einen Freund"
+      ],
+      "explanation": "-tis steht für „ihr“, amicum ist das Objekt."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Alle sechs Personen",
+      "text": "Die sechs Formen heißen Personen:\n\n1. Person: voco (ich) – vocamus (wir)\n2. Person: vocas (du) – vocatis (ihr)\n3. Person: vocat (er/sie/es) – vocant (sie)\n\nLinks steht der Singular, rechts der Plural.",
+      "tip": "ich/wir = 1. Person, du/ihr = 2. Person, er/sie/es/sie = 3. Person."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Ordne die Formen zu.",
+      "pairs": [
+        {
+          "left": "voco",
+          "right": "ich"
+        },
+        {
+          "left": "vocas",
+          "right": "du"
+        },
+        {
+          "left": "vocamus",
+          "right": "wir"
+        },
+        {
+          "left": "vocatis",
+          "right": "ihr"
+        },
+        {
+          "left": "vocant",
+          "right": "sie (mehrere)"
+        }
+      ],
+      "explanation": "-o, -s, -t, -mus, -tis, -nt – das sind die Personalendungen."
+    },
+    {
+      "id": "e8",
+      "type": "order",
+      "prompt": "Bring die Formen von amare in die Reihenfolge: ich, du, er/sie/es, wir, ihr, sie.",
+      "items": [
+        "amo",
+        "amas",
+        "amat",
+        "amamus",
+        "amatis",
+        "amant"
+      ],
+      "explanation": "Erst die drei Personen im Singular, dann die drei im Plural."
+    },
+    {
+      "id": "e9",
+      "type": "input",
+      "prompt": "Livia sagt: „Tabernam intro.“ Übersetze.",
+      "answers": [
+        "Ich betrete den Laden.",
+        "Ich betrete den Laden",
+        "Ich betrete einen Laden.",
+        "Ich betrete einen Laden",
+        "Ich gehe in den Laden.",
+        "Ich gehe in den Laden"
+      ],
+      "explanation": "intro hat die Endung -o: ich betrete."
+    }
+  ]
+}
