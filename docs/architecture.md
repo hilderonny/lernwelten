@@ -10,7 +10,7 @@
 | — Start worlds via skills: `python` (39 lessons), `latein` (32), `rom` (48), `html` (33), `ki` (AI literacy, ages 16–19, 28), `tierschutz` (animal welfare, ages 10–16, 22) | ✔ | `docs/inhalte-erstellen.md` |
 | M3 Pixel-art look + area maps (whole UI, avatar and items as pixel art, four biomes) | ✔ | `plans/M3-pixel-map.md` |
 | M3b Area badges: badge + celebration for a completed area | ✔ | `plans/M3b-area-badges.md` |
-| M4 Practice & review (mistake pool, spaced repetition light) | open | |
+| M4 Practice & review | dropped (owner decision, assumption 47): wrong answers are only re-queued within the lesson | |
 | M5 Rewards: currency (anti-farming), shop for cosmetics, achievements, level-up | open | |
 | M6 Media exercises (pixel illustrations, speech synthesis for listening) | open | |
 | M7 Release polish (install/update UX, a11y, save migrations) — deployed to GitHub Pages from M2 on | open | |
