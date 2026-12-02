@@ -1,0 +1,146 @@
+{
+  "id": "emperors",
+  "title": "Kaiser und ihr Ruf",
+  "intro": "Du lernst vier Kaiser kennen und warum man Berichten über Kaiser nicht blind glauben sollte.",
+  "audience": {
+    "minAge": 13,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Nero",
+      "text": "Nero herrschte von 54 bis 68 n. Chr. 64 n. Chr. zerstörte ein großer Brand weite Teile Roms. Schon damals ging das Gerücht, Nero habe ihn legen lassen – bewiesen ist das nicht.\n\nNero gab den Christen in Rom die Schuld und ließ viele von ihnen hinrichten. 68 n. Chr. verlor er nach Aufständen die Macht und starb.",
+      "tip": "Nero (54–68 n. Chr.): Brand Roms 64 n. Chr., Verfolgung der Christen in Rom."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Es ist bewiesen, dass Nero den Brand Roms selbst legen ließ.",
+      "answer": false,
+      "explanation": "Das war ein Gerücht. Der Geschichtsschreiber Tacitus berichtet sogar, dass Nero beim Ausbruch des Feuers gar nicht in Rom war."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Vespasian",
+      "text": "Nach Neros Tod kämpften im Jahr 69 n. Chr. mehrere Feldherren um die Macht. Vespasian setzte sich durch und herrschte bis 79 n. Chr.\n\nEr ließ in Rom ein riesiges Amphitheater bauen, das wir heute Kolosseum nennen. Sein Sohn Titus eröffnete es 80 n. Chr.",
+      "tip": "Vespasian (69–79 n. Chr.) begann den Bau des Kolosseums."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Der Bau des Kolosseums begann unter Kaiser ___.",
+      "answers": [
+        "Vespasian"
+      ],
+      "distractors": [
+        "Nero",
+        "Augustus",
+        "Hadrian"
+      ],
+      "explanation": "Vespasian baute es auf einem Gelände, das vorher zu Neros Palast gehört hatte – ein Zeichen für den Neuanfang."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Trajan",
+      "text": "Trajan herrschte von 98 bis 117 n. Chr. Er eroberte Dakien, etwa das heutige Rumänien. Eine hohe Säule in Rom, die Trajanssäule, zeigt Bilder dieser Kriege.\n\nUnter Trajan erreichte das Reich um 117 n. Chr. seine größte Ausdehnung: von Britannien bis Mesopotamien.",
+      "tip": "Um 117 n. Chr., unter Trajan: größte Ausdehnung des Reiches."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Wann erreichte das Römische Reich seine größte Ausdehnung?",
+      "options": [
+        "um 117 n. Chr.",
+        "um 509 v. Chr.",
+        "um 44 v. Chr.",
+        "um 476 n. Chr."
+      ],
+      "answer": 0,
+      "explanation": "Unter Trajan war das Reich am größten. Danach ging es vor allem darum, die Grenzen zu halten."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Hadrian",
+      "text": "Hadrian herrschte von 117 bis 138 n. Chr. Er eroberte nichts Neues, sondern sicherte die Grenzen. Einige Eroberungen Trajans im Osten gab er sogar auf.\n\nIm Norden Britanniens ließ er ab 122 n. Chr. eine lange Mauer bauen, den Hadrianswall. Er reiste selbst durch viele Provinzen.",
+      "tip": "Hadrian (117–138 n. Chr.) sicherte die Grenzen, z. B. mit dem Hadrianswall."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Wie heißt die Mauer, die Hadrian im Norden Britanniens bauen ließ?",
+      "answers": [
+        "Hadrianswall",
+        "Hadrianwall",
+        "Hadrians Wall",
+        "der Hadrianswall"
+      ],
+      "explanation": "Reste des Walls stehen noch heute in Nordengland. Er sollte die Grenze kontrollieren."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Welcher Kaiser gehört zu welcher Tat?",
+      "pairs": [
+        {
+          "left": "Nero",
+          "right": "Brand Roms 64 n. Chr."
+        },
+        {
+          "left": "Vespasian",
+          "right": "Baubeginn des Kolosseums"
+        },
+        {
+          "left": "Trajan",
+          "right": "Eroberung Dakiens"
+        },
+        {
+          "left": "Hadrian",
+          "right": "Mauer in Britannien"
+        }
+      ],
+      "explanation": "Jeder dieser Kaiser ist mit einem Ereignis oder Bauwerk verbunden, das man bis heute kennt."
+    },
+    {
+      "id": "l5",
+      "type": "learn",
+      "title": "Wer erzählt hier?",
+      "text": "Fast alles, was wir über Nero wissen, schrieben Männer wie Tacitus und Sueton. Sie gehörten zur Oberschicht, standen dem Senat nahe und schrieben Jahrzehnte nach Neros Tod.\n\nKaiser, die mit dem Senat stritten, kommen bei ihnen schlecht weg. Das ist wie ein Spielbericht, den nur Fans der anderen Mannschaft geschrieben haben.",
+      "tip": "Quellen über Kaiser sind oft parteiisch – frag immer: Wer schreibt, wann und warum?"
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Warum können antike Berichte über Kaiser parteiisch sein? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Die Autoren standen oft dem Senat nahe.",
+        "Sie schrieben oft Jahrzehnte später.",
+        "Sie mochten Kaiser nicht, die mit dem Senat stritten.",
+        "Die Kaiser schrieben alle Berichte selbst."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Wer mit Abstand und aus Sicht einer Gruppe schreibt, färbt seine Darstellung. Deshalb vergleichen Historiker mehrere Quellen."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Bringe die Kaiser in die zeitliche Reihenfolge.",
+      "items": [
+        "Nero",
+        "Vespasian",
+        "Trajan",
+        "Hadrian"
+      ],
+      "explanation": "Nero bis 68, Vespasian ab 69, Trajan ab 98, Hadrian ab 117 n. Chr."
+    }
+  ]
+}

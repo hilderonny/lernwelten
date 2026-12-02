@@ -1,0 +1,135 @@
+{
+  "id": "augustus",
+  "title": "Augustus",
+  "intro": "Du lernst, wie Augustus Alleinherrscher wurde, ohne sich König zu nennen.",
+  "audience": {
+    "minAge": 13,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Octavian siegt",
+      "text": "Caesar hatte seinen Großneffen Octavian im Testament als Sohn angenommen. Nach Caesars Tod kämpfte Octavian um die Macht, zuletzt gegen Marcus Antonius. Dieser hatte sich mit Kleopatra, der Königin von Ägypten, verbündet.\n\n31 v. Chr. siegte Octavian in der Seeschlacht bei Actium. Ein Jahr später wurde Ägypten römische Provinz.",
+      "tip": "31 v. Chr.: Octavian siegt bei Actium und ist der mächtigste Mann Roms."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wer siegte 31 v. Chr. in der Seeschlacht bei Actium?",
+      "options": [
+        "Octavian",
+        "Marcus Antonius",
+        "Kleopatra",
+        "Caesar"
+      ],
+      "answer": 0,
+      "explanation": "Caesar war schon 13 Jahre tot. Octavian besiegte Antonius und Kleopatra und beendete damit die Bürgerkriege."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Marcus Antonius hatte sich mit Kleopatra, der Königin von Ägypten, verbündet.",
+      "answer": true,
+      "explanation": "Octavian stellte den Krieg in Rom als Kampf gegen eine fremde Königin dar – geschickte Propaganda."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Der Name Augustus",
+      "text": "27 v. Chr. erklärte Octavian, er gebe die Macht an Senat und Volk zurück. Der Senat verlieh ihm dafür den Ehrennamen Augustus, „der Erhabene“.\n\nEr selbst nannte sich princeps, „der Erste“ unter den Bürgern. Darum nennt man seine Herrschaftsform Prinzipat. Es begann 27 v. Chr.",
+      "tip": "27 v. Chr.: Octavian heißt nun Augustus – Beginn des Prinzipats."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Was bedeutet der Ehrenname Augustus?",
+      "answers": [
+        "der Erhabene",
+        "Erhabene",
+        "Erhabener",
+        "erhaben"
+      ],
+      "explanation": "Der Name klang feierlich, aber nicht nach König. Genau das wollte Augustus."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Augustus nannte sich princeps, das heißt „der ___“.",
+      "answers": [
+        "Erste"
+      ],
+      "distractors": [
+        "König",
+        "Kaiser",
+        "Letzte"
+      ],
+      "explanation": "Als „Erster“ unter Bürgern wirkte er bescheiden. Daher kommt das Wort Prinzipat."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Mehr Macht, als es aussah",
+      "text": "Senat, Konsuln und Wahlen gab es weiter. Aber Augustus befehligte fast alle Legionen, kontrollierte die wichtigsten Provinzen und hatte riesige Geldmittel.\n\nStell dir einen Spieler vor, der offiziell nur Kapitän ist, aber zugleich Trainer, Schiedsrichter und Kassenwart. So war das Prinzipat: eine Alleinherrschaft hinter der Fassade der Republik.",
+      "tip": "Prinzipat: Alleinherrschaft hinter der Fassade der Republik."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Was kontrollierte Augustus tatsächlich? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "fast alle Legionen",
+        "die wichtigsten Provinzen",
+        "riesige Geldmittel",
+        "nichts mehr, weil er alle Macht abgegeben hatte"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Die Rückgabe der Macht war vor allem ein Zeichen. Wer Heer und Geld kontrollierte, bestimmte die Politik."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Warum nannte sich Augustus nicht König?",
+      "options": [
+        "Die Römer lehnten Könige seit der Vertreibung des letzten Königs ab.",
+        "Das Wort König gab es im Latein nicht.",
+        "Kleopatra hatte es ihm verboten.",
+        "Er wollte wirklich keine Macht haben."
+      ],
+      "answer": 0,
+      "explanation": "Caesar war ermordet worden, weil man ihn für einen künftigen König hielt. Augustus vermied diesen Fehler."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Der erste Kaiser",
+      "text": "Augustus herrschte bis zu seinem Tod 14 n. Chr., rund 40 Jahre lang. Sein Nachfolger Tiberius stammte aus seiner Familie. So wurde die Herrschaft praktisch vererbt.\n\nHeute nennen wir Augustus den ersten römischen Kaiser. Das Wort „Kaiser“ kommt übrigens von Caesar.",
+      "tip": "Augustus gilt als erster römischer Kaiser (27 v. Chr. – 14 n. Chr.)."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Bringe die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "44 v. Chr.: Ermordung Caesars",
+        "31 v. Chr.: Schlacht bei Actium",
+        "27 v. Chr.: Octavian erhält den Namen Augustus",
+        "14 n. Chr.: Tod des Augustus"
+      ],
+      "explanation": "Achtung beim Wechsel: Nach 1 v. Chr. kommt 1 n. Chr. – 14 n. Chr. ist also das späteste Ereignis."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "Das deutsche Wort „Kaiser“ kommt von Caesar.",
+      "answer": true,
+      "explanation": "Spätere Herrscher trugen Caesar als Titel. Daraus wurde im Deutschen „Kaiser“."
+    }
+  ]
+}

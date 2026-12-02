@@ -1,0 +1,140 @@
+{
+  "id": "romanization",
+  "title": "Römer an Rhein und Donau",
+  "intro": "Du lernst römische Städte in Deutschland kennen und was Romanisierung bedeutet.",
+  "audience": {
+    "minAge": 13,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Romanisierung",
+      "text": "In den Provinzen übernahmen viele Menschen nach und nach römische Lebensweise: Latein, römische Kleidung, Häuser aus Stein, Bäder, römisches Recht. Das nennt man Romanisierung.\n\nOft geschah das freiwillig und über Generationen. Einheimisches blieb erhalten und mischte sich mit Römischem – wie wenn eine neue Mitschülerin eure Spiele lernt und ihre eigenen mitbringt.",
+      "tip": "Romanisierung: Menschen in den Provinzen übernehmen nach und nach römische Lebensweise."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was bedeutet Romanisierung?",
+      "options": [
+        "Menschen in den Provinzen übernehmen nach und nach römische Lebensweise.",
+        "Alle Bewohner einer Provinz müssen nach Rom umziehen.",
+        "Römer übernehmen die Sprache der Germanen.",
+        "Rom zerstört alle Städte einer Provinz."
+      ],
+      "answer": 0,
+      "explanation": "Romanisierung war ein langsamer Wandel. Viele Einheimische sahen Vorteile darin, römisch zu leben."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Köln",
+      "text": "Am Rhein entstand eine Siedlung, die 50 n. Chr. zur römischen Kolonie erhoben wurde: Colonia Claudia Ara Agrippinensium. Sie war Hauptstadt der Provinz Niedergermanien.\n\nAus dem Wort Colonia wurde der Name Köln. Ein Aquädukt brachte Wasser aus der Eifel in die Stadt.",
+      "tip": "Köln kommt von Colonia (Kolonie)."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Aus welchem lateinischen Wort entstand der Name Köln?",
+      "answers": [
+        "Colonia",
+        "colonia",
+        "Kolonie"
+      ],
+      "explanation": "Colonia heißt Kolonie, also Siedlung. Der lange Name der Stadt wurde im Alltag einfach zu „Colonia“ verkürzt."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Trier, Mainz, Augsburg",
+      "text": "Unter Augustus entstanden weitere Orte: Trier hieß Augusta Treverorum, Augsburg Augusta Vindelicum – beide tragen den Namen des Kaisers. Mainz entstand als Legionslager Mogontiacum.\n\nIn Trier steht bis heute die Porta Nigra, ein römisches Stadttor.",
+      "tip": "Trier, Augsburg und Mainz gehen auf römische Gründungen zurück."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne die heutigen Städte ihren römischen Namen zu.",
+      "pairs": [
+        {
+          "left": "Köln",
+          "right": "Colonia Claudia Ara Agrippinensium"
+        },
+        {
+          "left": "Trier",
+          "right": "Augusta Treverorum"
+        },
+        {
+          "left": "Augsburg",
+          "right": "Augusta Vindelicum"
+        },
+        {
+          "left": "Mainz",
+          "right": "Mogontiacum"
+        }
+      ],
+      "explanation": "In Augsburg steckt der Name des Augustus noch deutlich drin: Augusta – Augsburg."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Der Name Augsburg geht auf Kaiser Augustus zurück.",
+      "answer": true,
+      "explanation": "Die römische Stadt hieß Augusta Vindelicum. Aus Augusta wurde Augs-burg."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "In welcher Stadt steht die Porta Nigra?",
+      "options": [
+        "Trier",
+        "Köln",
+        "Mainz",
+        "Augsburg"
+      ],
+      "answer": 0,
+      "explanation": "Die Porta Nigra („schwarzes Tor“) ist eines der besterhaltenen römischen Stadttore nördlich der Alpen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Was die Römer mitbrachten",
+      "text": "Mit den Römern kamen Steinhäuser, Thermen, gepflasterte Straßen, Wasserleitungen und Münzgeld an Rhein und Donau. Auch der Weinbau an Mosel und Rhein geht auf die Römer zurück.\n\nViele Menschen lernten Latein – und blieben dabei Treverer, Ubier oder Vindeliker.",
+      "tip": "Bauten, Straßen, Wein und Latein: Spuren der Romanisierung."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Was kam mit den Römern an Rhein und Donau? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Thermen",
+        "Weinbau",
+        "gepflasterte Straßen",
+        "Kartoffeln",
+        "Eisenbahnen"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Kartoffeln kamen erst nach der Entdeckung Amerikas nach Europa, Eisenbahnen im 19. Jahrhundert."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Wenn Menschen in einer Provinz nach und nach Sprache und Lebensweise der Römer übernehmen, nennt man das ___.",
+      "answers": [
+        "Romanisierung"
+      ],
+      "distractors": [
+        "Völkerwanderung",
+        "Republik",
+        "Pax Romana"
+      ],
+      "explanation": "Das Wort enthält „Roma“: römisch werden."
+    }
+  ]
+}
