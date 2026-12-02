@@ -15,7 +15,6 @@ const inLesson = computed(() => route.name === 'lesson')
   <header v-if="!inLesson" class="topbar">
     <RouterLink to="/" class="brand">Lernwelten</RouterLink>
     <div class="stats">
-      <span title="Lerntage in Folge">🔥 {{ game.currentStreak }}</span>
       <span class="level" :title="`${lp.current}/${lp.needed} XP bis zum nächsten Level`">
         Lv {{ lp.level }}
         <span class="bar"><span :style="{ width: (lp.current / lp.needed) * 100 + '%' }" /></span>

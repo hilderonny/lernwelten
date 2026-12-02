@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { lessonXp, xpForLevel, levelFromXp, levelProgress, updateStreak, activeStreak } from '../src/lib/progression.js'
+import { lessonXp, xpForLevel, levelFromXp, levelProgress, visibleRewards } from '../src/lib/progression.js'
 
 describe('levels', () => {
   it('starts at level 1 with 0 XP', () => {
@@ -25,30 +25,18 @@ describe('lesson XP', () => {
   })
 })
 
-describe('streak', () => {
-  const s0 = { count: 0, lastDay: null, best: 0 }
-  it('starts at 1', () => {
-    expect(updateStreak(s0, '2026-01-10')).toEqual({ count: 1, lastDay: '2026-01-10', best: 1 })
+describe('visibleRewards', () => {
+  const items = [
+    { id: 'a', minLevel: 1 }, { id: 'b', minLevel: 2 }, { id: 'c', minLevel: 2 },
+    { id: 'd', minLevel: 4 }, { id: 'e', minLevel: 8 },
+  ]
+  const view = (level) => visibleRewards(items, level).map((i) => `${i.id}${i.locked ? '?' : ''}`)
+  it('shows unlocked items and only the next level\'s rewards as locked', () => {
+    expect(view(1)).toEqual(['a', 'b?', 'c?'])
+    expect(view(2)).toEqual(['a', 'b', 'c', 'd?'])
+    expect(view(3)).toEqual(['a', 'b', 'c', 'd?'])
   })
-  it('does not count the same day twice', () => {
-    const s = updateStreak(s0, '2026-01-10')
-    expect(updateStreak(s, '2026-01-10')).toBe(s)
-  })
-  it('continues on the next day and forgives one missed day', () => {
-    let s = updateStreak(s0, '2026-01-10')
-    s = updateStreak(s, '2026-01-11')
-    s = updateStreak(s, '2026-01-13') // 12th missed
-    expect(s.count).toBe(3)
-  })
-  it('resets after two missed days but keeps best', () => {
-    let s = updateStreak(s0, '2026-01-10')
-    s = updateStreak(s, '2026-01-11')
-    s = updateStreak(s, '2026-01-14')
-    expect(s).toEqual({ count: 1, lastDay: '2026-01-14', best: 2 })
-  })
-  it('displays 0 once the streak has lapsed', () => {
-    const s = { count: 4, lastDay: '2026-01-10', best: 4 }
-    expect(activeStreak(s, '2026-01-12')).toBe(4)
-    expect(activeStreak(s, '2026-01-13')).toBe(0)
+  it('shows nothing locked once everything is unlocked', () => {
+    expect(view(8)).toEqual(['a', 'b', 'c', 'd', 'e'])
   })
 })

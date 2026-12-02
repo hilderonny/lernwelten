@@ -1,10 +1,9 @@
-// Pure game rules: XP, levels, hearts, streaks.
+// Pure game rules: XP, levels, hearts, rewards, area unlocks.
 
 export const XP_PER_CORRECT = 10
 export const XP_PERFECT_BONUS = 20
 export const MAX_HEARTS = 5
-export const HEART_REGEN_STREAK = 5 // correct answers in a row to regain a heart
-export const STREAK_GRACE_DAYS = 1 // missed days that do not break the streak
+export const HEART_REGEN_RUN = 5 // correct answers in a row to regain a heart
 
 /**
  * XP for finishing a lesson. Only the first successful completion earns XP
@@ -33,27 +32,16 @@ export function levelProgress(xp) {
   return { level, current: xp - start, needed: end - start }
 }
 
-export function today() {
-  return new Date().toISOString().slice(0, 10)
-}
-
-function daysBetween(a, b) {
-  return Math.round((Date.parse(b) - Date.parse(a)) / 86400000)
-}
-
-/** Returns the updated streak after learning on `day`. */
-export function updateStreak(streak, day = today()) {
-  if (!streak.lastDay) return { count: 1, lastDay: day, best: Math.max(streak.best ?? 0, 1) }
-  const gap = daysBetween(streak.lastDay, day)
-  if (gap <= 0) return streak
-  const count = gap <= 1 + STREAK_GRACE_DAYS ? streak.count + 1 : 1
-  return { count, lastDay: day, best: Math.max(streak.best ?? 0, count) }
-}
-
-/** Streak as currently displayed (0 if it already lapsed). */
-export function activeStreak(streak, day = today()) {
-  if (!streak.lastDay) return 0
-  return daysBetween(streak.lastDay, day) <= 1 + STREAK_GRACE_DAYS ? streak.count : 0
+/**
+ * Rewards shown in the profile: all unlocked items plus the items of the
+ * next level that unlocks something (shown as a surprise, not by name).
+ * Items of later levels stay hidden.
+ */
+export function visibleRewards(items, level) {
+  const nextLevel = Math.min(...items.filter((i) => i.minLevel > level).map((i) => i.minLevel))
+  return items
+    .filter((i) => i.minLevel <= level || i.minLevel === nextLevel)
+    .map((i) => ({ ...i, locked: i.minLevel > level }))
 }
 
 /**

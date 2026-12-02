@@ -35,3 +35,5 @@ Numbered, append-only. Each row states what was assumed and why. Reference by nu
 | 29 | All content before M2c was deleted; old saves keep profile, XP, streak and avatar but lose lesson progress. | Owner decision: worlds are rebuilt from scratch, no mapping of old lessons. |
 | 30 | World `ki` targets ages 16–19 with Gymnasium background (supersedes the age of #13 for this world); four consecutive areas of 7 lessons each (6 + review). | Owner decision. |
 | 31 | World `tierschutz` (animal welfare) targets ages 10–16 in three consecutive areas matching the owner's three questions (what it is / what you can do / a task for society), with rising age ranges. | Owner decision (questions and age span); split of ages per area assumed. |
+| 32 | Streaks are removed (supersedes #4): no daily counter in the UI or save game; v2 saves lose `streak` on migration. | Owner decision: no pressure to play daily. |
+| 33 | The wardrobe shows only the rewards of the next level that unlocks something, as „???“ with the level; rewards of later levels are hidden. | Owner decision: suspense without overview of all future rewards. |

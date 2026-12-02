@@ -2,7 +2,7 @@
 <script setup>
 import { ref } from 'vue'
 import { useGameStore } from '../stores/game.js'
-import { items, SLOTS, skinTones } from '../content/items.js'
+import { SLOTS, skinTones } from '../content/items.js'
 import { levelProgress } from '../lib/progression.js'
 import AvatarFigure from '../components/AvatarFigure.vue'
 
@@ -38,7 +38,7 @@ function onReset() {
           <input :value="game.profile.age ?? ''" type="number" min="3" max="120" class="text-input"
             @input="game.profile.age = $event.target.value ? +$event.target.value : null" />
         </label>
-        <p>Level {{ levelProgress(game.xp).level }} · {{ game.xp }} XP · Bester Streak {{ game.streak.best }} Tage</p>
+        <p>Level {{ levelProgress(game.xp).level }} · {{ game.xp }} XP</p>
       </div>
     </section>
 
@@ -52,10 +52,12 @@ function onReset() {
         <h3>{{ slotNames[slot] }}</h3>
         <div class="row wrap">
           <button class="item" :class="{ sel: !game.avatar.equipped[slot] }" @click="game.equip(slot, null)">Nichts</button>
-          <button v-for="it in items.filter((i) => i.slot === slot)" :key="it.id" class="item"
-            :class="{ sel: game.avatar.equipped[slot] === it.id }" :disabled="it.minLevel > game.level"
+          <button v-for="it in game.visibleItems.filter((i) => i.slot === slot)" :key="it.id" class="item"
+            :class="{ sel: game.avatar.equipped[slot] === it.id }" :disabled="it.locked"
+            :aria-label="it.locked ? `Überraschung ab Level ${it.minLevel}` : undefined"
             @click="game.equip(slot, it.id)">
-            {{ it.name }}<small v-if="it.minLevel > game.level"> 🔒 Lv {{ it.minLevel }}</small>
+            <template v-if="it.locked">???<small> 🔒 Lv {{ it.minLevel }}</small></template>
+            <template v-else>{{ it.name }}</template>
           </button>
         </div>
       </div>

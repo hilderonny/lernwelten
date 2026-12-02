@@ -1,18 +1,17 @@
 // Single-profile save game, persisted in localStorage with JSON export/import.
 import { defineStore } from 'pinia'
 import { z } from 'zod'
-import { levelFromXp, updateStreak, activeStreak, lessonXp, isAreaUnlocked } from '../lib/progression.js'
+import { levelFromXp, lessonXp, isAreaUnlocked, visibleRewards } from '../lib/progression.js'
 import { items } from '../content/items.js'
 import { getArea } from '../content/index.js'
 
 const STORAGE_KEY = 'lernwelten.save'
-export const SAVE_VERSION = 2
+export const SAVE_VERSION = 3
 
 export const SaveGame = z.object({
   version: z.literal(SAVE_VERSION),
   profile: z.object({ name: z.string(), age: z.number().int().nullable() }),
   xp: z.number().int().nonnegative(),
-  streak: z.object({ count: z.number(), lastDay: z.string().nullable(), best: z.number() }),
   completed: z.record(z.string(), z.object({ stars: z.number().int().min(1).max(3) })),
   avatar: z.object({ skin: z.string(), equipped: z.record(z.string(), z.string().nullable()) }),
 })
@@ -22,7 +21,6 @@ function freshSave() {
     version: SAVE_VERSION,
     profile: { name: 'Entdecker', age: null },
     xp: 0,
-    streak: { count: 0, lastDay: null, best: 0 },
     completed: {}, // key: "<worldId>/<areaId>/<lessonId>"
     avatar: { skin: '#f5d0b0', equipped: { shirt: 'shirt-blue', hat: null, accessory: null } },
   }
@@ -31,10 +29,15 @@ function freshSave() {
 /**
  * Brings an older save to the current shape, then validates it.
  * v1 → v2: worlds were restructured into areas and all content was rebuilt,
- * so lesson progress (`completed`) is dropped; profile, XP, streak and avatar stay.
+ * so lesson progress (`completed`) is dropped; profile, XP and avatar stay.
+ * v2 → v3: streaks were removed, so `streak` is dropped.
  */
 export function migrateSave(data) {
   if (data?.version === 1) data = { ...data, version: 2, completed: {} }
+  if (data?.version === 2) {
+    const { streak, ...rest } = data
+    data = { ...rest, version: 3 }
+  }
   return SaveGame.parse(data)
 }
 
@@ -52,9 +55,9 @@ export const useGameStore = defineStore('game', {
   state: load,
   getters: {
     level: (s) => levelFromXp(s.xp),
-    currentStreak: (s) => activeStreak(s.streak),
-    unlockedItems() {
-      return items.filter((i) => i.minLevel <= this.level)
+    /** Unlocked items plus the next level's rewards (`locked: true`). */
+    visibleItems() {
+      return visibleRewards(items, this.level)
     },
     isLessonDone: (s) => (worldId, areaId, lessonId) => !!s.completed[`${worldId}/${areaId}/${lessonId}`],
     starsOf: (s) => (worldId, areaId, lessonId) => s.completed[`${worldId}/${areaId}/${lessonId}`]?.stars ?? 0,
@@ -91,7 +94,6 @@ export const useGameStore = defineStore('game', {
       const prev = this.completed[key]?.stars ?? 0
       this.completed[key] = { stars: Math.max(prev, stars) }
       this.xp += xp
-      this.streak = updateStreak(this.streak)
       return xp
     },
     equip(slot, itemId) {
