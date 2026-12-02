@@ -165,6 +165,24 @@ The curriculum of an area lives in `areas/<area>/outline.json` (schema `Outline`
 
 ### History
 - World `rom` (ancient Rome, ages 12–16): areas are chronological (`origins` → `republic` → `empire` → `legacy`) plus the parallel `daily-life`. Clearly separate **legend** (Romulus and Remus, Aeneas) from **archaeological evidence**. Slavery, violence and war are treated factually and without glorification (see Safety). Area `inscriptions` uses only Latin taught in area `latein/salve` plus abbreviations taught on its learn cards; quote real inscriptions only with exact, verified wording (e.g. SPQR, D M = Dis Manibus).
+- **Analogies in use** (world `rom`, all areas; reuse them, add new ones here):
+  | Concept | Analogy |
+  |---|---|
+  | Legend (Sage) | Stille Post |
+  | Ford (Furt) / soil layers / post hole | stepping stones in a brook / a stack of exercise books / a footprint in the sand |
+  | Republic, annual and paired offices, dictator | class representative elected for one year |
+  | Senate / veto / cursus honorum | council of former class representatives / referee's whistle / rungs of a ladder |
+  | pater familias / toga | team captain / club jersey |
+  | Insula / impluvium / hypocaust | apartment block / rain barrel / underfloor heating |
+  | Garum / wax tablet | ketchup or soy sauce / whiteboard |
+  | Circus factions | football fans |
+  | Legion and centuria / three battle lines / camp | school and classes / substitutions in sport / class trip with a fixed room plan |
+  | Roads / allies | veins / the captain sets the line-up |
+  | Soldiers loyal to their general | players loyal to their coach rather than the club |
+  | Principate | captain who is also coach, referee and treasurer |
+  | Biased sources | match report written by the opposing fans |
+  | Limes / currency debasement / tetrarchy | stadium entrance control / watered-down juice / shared class duties |
+  | Roman numerals / interpunct | paying with notes and coins / the space bar |
 - German curriculum, grades 6/7. Start with early civilisations (Stone Age to early advanced civilisations, Egypt) and Ancient Greece; Rome comes later.
 - Dates use the German convention „v. Chr." / „n. Chr."; give approximate dates as such („um 3000 v. Chr.").
 - Only well-established facts; mark uncertainty in the explanation („Forscher vermuten …"). No legends presented as facts.
