@@ -50,10 +50,10 @@
       "type": "input",
       "prompt": "Welche Zahlen gibt dieser Code aus? Schreibe sie mit Leerzeichen getrennt.",
       "answers": [
-        "2 3 4 5"
+        "3 4 5"
       ],
-      "explanation": "range(2, 6) beginnt bei 2 und endet vor 6.",
-      "code": "for i in range(2, 6):\n    print(i, end=\" \")",
+      "explanation": "range(3, 6) beginnt bei 3 und endet vor 6 – die 6 ist nicht dabei.",
+      "code": "for i in range(3, 6):\n    print(i, end=\" \")",
       "format": "code"
     },
     {
