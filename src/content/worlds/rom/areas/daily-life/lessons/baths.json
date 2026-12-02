@@ -1,0 +1,138 @@
+{
+  "id": "baths",
+  "title": "In den Thermen",
+  "intro": "Du lernst, wie die römischen Thermen aufgebaut waren und warum man sich dort traf.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Öffentliche Bäder",
+      "text": "Die meisten Römer hatten zu Hause kein Bad. Darum gingen sie in die Thermen, große öffentliche Bäder. Der Eintritt war sehr billig, manchmal sogar frei.\n\nIn der Stadt Rom gab es viele Thermen. Männer und Frauen badeten getrennt: zu verschiedenen Zeiten oder in eigenen Bereichen.",
+      "tip": "Thermen = große öffentliche Bäder, für fast jeden bezahlbar."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Der Eintritt in die Thermen war so teuer, dass nur Reiche hingehen konnten.",
+      "answer": false,
+      "explanation": "Falsch. Der Eintritt kostete fast nichts. Darum kamen Arm und Reich."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Kalt, lauwarm, heiß",
+      "text": "Thermen hatten Räume mit verschiedenen Temperaturen:\n\nIm Apodyterium zog man sich um. Das Frigidarium war das Kaltbad (frigidus = kalt). Im Tepidarium war es lauwarm (tepidus = lauwarm). Im Caldarium war es heiß, mit Becken voll warmem Wasser (calidus = heiß).",
+      "tip": "Frigidarium = kalt, Tepidarium = lauwarm, Caldarium = heiß."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Ordne jedem Raum seine Aufgabe zu.",
+      "pairs": [
+        {
+          "left": "Apodyterium",
+          "right": "Umkleide"
+        },
+        {
+          "left": "Frigidarium",
+          "right": "Kaltbad"
+        },
+        {
+          "left": "Tepidarium",
+          "right": "lauwarmer Raum"
+        },
+        {
+          "left": "Caldarium",
+          "right": "Heißbad"
+        }
+      ],
+      "explanation": "Die Raumnamen verraten die Temperatur: frigidus, tepidus, calidus."
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "prompt": "Ordne die Räume nach der Temperatur: von kalt nach heiß.",
+      "items": [
+        "Frigidarium",
+        "Tepidarium",
+        "Caldarium"
+      ],
+      "explanation": "Kalt – lauwarm – heiß. Viele Badegäste gingen vom warmen Raum langsam in den heißen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die Fußbodenheizung",
+      "text": "Wie wurden die Räume warm? In einem Ofen brannte Holz. Die heiße Luft strömte unter den Fußboden. Der Boden stand auf vielen kleinen Säulen aus Ziegeln. Durch Röhren in den Wänden stieg die Luft weiter auf.\n\nDas ist eine Fußbodenheizung – sie heißt Hypokaustum. Sklaven mussten den Ofen ständig mit Holz füttern, in großer Hitze.",
+      "tip": "Hypokaustum = Fußbodenheizung mit heißer Luft unter dem Boden."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Wie heißt die römische Fußbodenheizung?",
+      "answers": [
+        "Hypokaustum",
+        "Hypokausten",
+        "Hypocaustum"
+      ],
+      "explanation": "Unter dem Caldarium war es am heißesten, denn der Ofen lag direkt daneben."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Wer sorgte dafür, dass die Öfen der Thermen brannten?",
+      "options": [
+        "Sklaven",
+        "Die Badegäste selbst",
+        "Die Senatoren",
+        "Niemand, sie brannten von allein"
+      ],
+      "answer": 0,
+      "explanation": "Die Arbeit an den Öfen war heiß und schwer. Sie wurde meist von Sklaven gemacht."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Mehr als ein Bad",
+      "text": "Thermen waren wie Schwimmbad, Sporthalle und Café zugleich. Auf einem Hof trieb man Sport. Man traf Freunde, erzählte Neuigkeiten, schloss Geschäfte ab oder spielte Brettspiele. Händler verkauften Snacks.\n\nSeife kannte man kaum. Man rieb sich mit Öl ein und schabte es mit einem gebogenen Metallstab ab, der Strigilis.",
+      "tip": "Thermen waren Treffpunkte: Baden, Sport, Gespräche, Geschäfte."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Was konnte man in den Thermen außer Baden tun? Mehrere Antworten sind richtig.",
+      "options": [
+        "Sport treiben",
+        "Freunde treffen",
+        "Neuigkeiten erfahren",
+        "Im Senat abstimmen",
+        "Wagenrennen fahren"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Abstimmungen und Wagenrennen fanden an anderen Orten statt. Die Thermen waren ein Ort für Freizeit und Gespräche."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze die Lücke.",
+      "text": "Statt mit Seife reinigte man sich mit Öl und einer ___.",
+      "answers": [
+        "Strigilis"
+      ],
+      "distractors": [
+        "Bulla",
+        "Stola",
+        "Toga"
+      ],
+      "explanation": "Mit der Strigilis schabte man Öl, Schweiß und Schmutz von der Haut."
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": "slavery",
+  "title": "Sklaverei",
+  "intro": "Du lernst, wie Menschen in Rom versklavt wurden, wie sie lebten und wie sie frei werden konnten.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Menschen als Besitz",
+      "text": "In Rom gab es sehr viele versklavte Menschen. Nach dem Gesetz galten sie als Besitz ihres Herrn, wie ein Gegenstand. Sie hatten keine Rechte.\n\nSie konnten verkauft, bestraft und von ihren Familien getrennt werden. Ihre Kinder gehörten ebenfalls dem Herrn. Sklaverei gab es damals in fast allen Reichen. Heute ist sie überall verboten und gilt als schweres Unrecht.",
+      "tip": "Versklavte Menschen galten in Rom als Besitz und hatten keine Rechte."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Versklavte Menschen hatten in Rom dieselben Rechte wie Bürger.",
+      "answer": false,
+      "explanation": "Falsch. Sie galten als Besitz. Ihr Herr konnte über sie bestimmen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Wie wurde man versklavt?",
+      "text": "Die meisten Versklavten waren Kriegsgefangene. Nach Siegen brachten römische Heere oft Tausende Menschen nach Italien und verkauften sie.\n\nWer als Kind einer versklavten Mutter geboren wurde, war ebenfalls unfrei. Auch Seeräuber entführten Menschen und verkauften sie. Manchmal wurden ausgesetzte Kinder gefunden und versklavt.",
+      "tip": "Hauptweg in die Sklaverei: Kriegsgefangenschaft."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Wie konnten Menschen in die Sklaverei geraten? Mehrere Antworten sind richtig.",
+      "options": [
+        "Als Kriegsgefangene",
+        "Als Kind einer versklavten Mutter",
+        "Durch Entführung von Seeräubern",
+        "Durch einen Besuch in den Thermen",
+        "Durch das Tragen einer Toga"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Krieg war der wichtigste Weg. Jeder Sieg Roms brachte viele Menschen in die Sklaverei."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Was war der häufigste Weg in die Sklaverei?",
+      "options": [
+        "Kriegsgefangenschaft",
+        "Eine schlechte Note in der Schule",
+        "Ein Umzug nach Rom",
+        "Die Wahl zum Konsul"
+      ],
+      "answer": 0,
+      "explanation": "Roms Kriege brachten Hunderttausende Gefangene, die verkauft wurden."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Sehr verschiedene Leben",
+      "text": "Das Leben Versklavter war sehr unterschiedlich. Am schlimmsten war es in Bergwerken und auf großen Gütern. Dort arbeiteten Menschen oft in Ketten, bis zur Erschöpfung. Viele starben früh.\n\nIm Haushalt putzten, kochten und bedienten Versklavte. Manche waren gebildet und arbeiteten als Lehrer, Ärzte oder Schreiber. Doch auch sie waren nicht frei. Immer wieder wehrten sich Versklavte – der bekannteste Aufstand war der von Spartacus.",
+      "tip": "Bergwerk und Landgut: am härtesten. Haushalt: leichter, aber nie frei."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne jedem Arbeitsort die passende Beschreibung zu.",
+      "pairs": [
+        {
+          "left": "Bergwerk",
+          "right": "schwerste Arbeit, oft in Ketten"
+        },
+        {
+          "left": "Haushalt",
+          "right": "putzen, kochen, bedienen"
+        },
+        {
+          "left": "Schule",
+          "right": "gebildete Versklavte als Lehrer"
+        },
+        {
+          "left": "Thermen",
+          "right": "Öfen heizen in großer Hitze"
+        }
+      ],
+      "explanation": "Wo jemand arbeiten musste, bestimmte der Herr. Die Versklavten hatten darüber keine Wahl."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Wie hieß der Anführer des bekanntesten Sklavenaufstands?",
+      "answers": [
+        "Spartacus",
+        "Spartakus"
+      ],
+      "explanation": "Spartacus war ein Gladiator. Sein Aufstand von 73 bis 71 v. Chr. wurde vom römischen Heer niedergeschlagen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Freigelassene",
+      "text": "Ein Herr konnte einen Versklavten freilassen. Manche Versklavte durften Geld sparen und sich damit freikaufen.\n\nWer freigelassen wurde, hieß Freigelassener (libertus, bei Frauen liberta). Wurde er von einem römischen Bürger freigelassen, war er nun selbst Bürger. Er blieb seinem früheren Herrn aber verpflichtet. Seine Kinder waren ganz frei.",
+      "tip": "Freigelassener (libertus): früher versklavt, jetzt frei und oft Bürger."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze die Lücken.",
+      "text": "Ein freigelassener Mann hieß ___, eine freigelassene Frau ___.",
+      "answers": [
+        "libertus",
+        "liberta"
+      ],
+      "distractors": [
+        "servus",
+        "serva",
+        "dominus"
+      ],
+      "explanation": "Libertus kommt von liber, „frei“. Servus heißt „Sklave“."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "Die Kinder eines Freigelassenen waren frei geboren.",
+      "answer": true,
+      "explanation": "Richtig. Die Unfreiheit endete mit der Freilassung. Manche Kinder von Freigelassenen stiegen weit auf."
+    }
+  ]
+}

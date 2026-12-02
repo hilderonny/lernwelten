@@ -10,5 +10,16 @@
     "icon": "🍇"
   },
   "unlock": {},
-  "lessons": []
+  "lessons": [
+    "housing",
+    "family",
+    "school",
+    "food",
+    "clothing",
+    "baths",
+    "games",
+    "slavery",
+    "religion",
+    "review-daily"
+  ]
 }

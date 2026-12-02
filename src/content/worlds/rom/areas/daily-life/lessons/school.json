@@ -1,0 +1,138 @@
+{
+  "id": "school",
+  "title": "Kindheit und Schule",
+  "intro": "Du lernst, wie römische Kinder spielten und lernten.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Spielen wie römische Kinder",
+      "text": "Römische Kinder spielten mit Puppen aus Ton, Holz oder Knochen, mit Bällen, Reifen und kleinen Tierfiguren.\n\nBeliebt waren Spiele mit Nüssen: Man rollte oder warf sie auf ein Ziel, ähnlich wie Murmeln. Auch mit kleinen Knochen von Schafen spielte man Geschicklichkeitsspiele. Solches Spielzeug haben Archäologen gefunden.",
+      "tip": "Römische Kinder spielten mit Puppen, Bällen, Nüssen und Knöchelchen."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Womit spielten römische Kinder? Mehrere Antworten sind richtig.",
+      "options": [
+        "Mit Nüssen",
+        "Mit Puppen aus Ton oder Holz",
+        "Mit Plastikbausteinen",
+        "Mit Bällen",
+        "Mit einer Spielkonsole"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Plastik und Strom gab es nicht. Gespielt wurde mit Naturmaterialien – ganz ähnlich wie Murmeln oder Fangen heute."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Wer ging zur Schule?",
+      "text": "Eine Schulpflicht gab es nicht. Schule kostete Geld. Darum lernten vor allem Kinder aus Familien, die zahlen konnten – meist Jungen, aber auch manche Mädchen.\n\nKinder armer Familien mussten oft früh mitarbeiten. Reiche Familien ließen ihre Kinder auch zu Hause von einem Hauslehrer unterrichten.",
+      "tip": "Keine Schulpflicht: Schule kostete Geld."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "In Rom mussten alle Kinder zur Schule gehen.",
+      "answer": false,
+      "explanation": "Falsch. Es gab keine Schulpflicht. Viele Kinder armer Familien gingen nie zur Schule."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Warum gingen viele Kinder in Rom nicht zur Schule?",
+      "options": [
+        "Schule kostete Geld.",
+        "Schulen waren verboten.",
+        "Es gab keine Lehrer.",
+        "Kinder durften nicht lesen."
+      ],
+      "answer": 0,
+      "explanation": "Eltern bezahlten den Lehrer selbst. Wer arm war, brauchte die Kinder als Arbeitskräfte."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Ein Schultag",
+      "text": "Mit etwa 7 Jahren ging es los. Der Unterricht begann früh am Morgen. Oft fand er in einem kleinen Raum an der Straße oder unter einem Säulengang statt.\n\nDer Lehrer brachte Lesen, Schreiben und Rechnen bei. Er war oft sehr streng und schlug Schüler mit einem Stock – das war damals üblich. Einen Sklaven, der Kinder zur Schule begleitete, nannte man Pädagogen.",
+      "tip": "Grundschule ab etwa 7: Lesen, Schreiben, Rechnen – früh am Morgen."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "Pädagoge",
+          "right": "Sklave, der das Kind begleitete"
+        },
+        {
+          "left": "Lehrer",
+          "right": "brachte Lesen und Schreiben bei"
+        },
+        {
+          "left": "Säulengang",
+          "right": "Ort für den Unterricht"
+        },
+        {
+          "left": "7 Jahre",
+          "right": "Alter zum Schulbeginn"
+        }
+      ],
+      "explanation": "Unser Wort Pädagoge kommt daher. Ursprünglich hieß es „Kinderführer“."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Wachstafel und Griffel",
+      "text": "Papier war teuer. Zum Schreiben benutzten Schüler eine Wachstafel: ein Holzbrett mit einer Schicht Wachs.\n\nMit dem spitzen Ende eines Griffels (stilus) ritzte man Buchstaben ins Wachs. Mit dem flachen Ende strich man sie wieder glatt – wie bei einem Whiteboard, das man abwischt. Zum Rechnen nahm man kleine Steine, lateinisch calculi.",
+      "tip": "Wachstafel + Griffel: spitz schreibt, flach löscht."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze die Lücken.",
+      "text": "Mit dem ___ Ende des Griffels schrieb man, mit dem ___ Ende löschte man.",
+      "answers": [
+        "spitzen",
+        "flachen"
+      ],
+      "distractors": [
+        "roten",
+        "nassen"
+      ],
+      "explanation": "So konnte man eine Wachstafel immer wieder benutzen."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Wie heißt der Griffel auf Lateinisch?",
+      "answers": [
+        "stilus"
+      ],
+      "explanation": "Vom stilus kommt unser Wort „Stil“: die Art, wie jemand schreibt."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Welches deutsche Wort kommt von calculi, den Rechensteinen?",
+      "options": [
+        "Kalkulation",
+        "Kalender",
+        "Kalk",
+        "Kakao"
+      ],
+      "answer": 0,
+      "explanation": "Kalkulieren heißt berechnen – ursprünglich mit Steinchen."
+    }
+  ]
+}
