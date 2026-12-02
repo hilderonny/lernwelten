@@ -69,6 +69,22 @@ export const Exercise = z.discriminatedUnion('type', [
 
 export const EXERCISE_TYPES = Exercise.options.map((o) => o.shape.type.value)
 
+// Teaching card shown between exercises; not graded, no hearts, no XP.
+export const LearnStep = z.object({
+  id: z.string().describe('Unique id within the lesson, e.g. "l1"'),
+  type: z.literal('learn'),
+  title: z.string().optional().describe('Short heading of the card'),
+  text: z.string().describe('Teaching text. A blank line starts a new paragraph; `backticks` mark inline code'),
+  code: z.string().optional().describe('Example code shown as a code block below the text'),
+  tip: z.string().optional().describe('"Merke" box: the one key fact of this card'),
+})
+
+// A lesson is a sequence of learn cards and exercises.
+export const Step = z.discriminatedUnion('type', [LearnStep, ...Exercise.options])
+
+export const isExercise = (step) => step.type !== 'learn'
+export const exercisesOf = (lesson) => lesson.steps.filter(isExercise)
+
 export const Audience = z.object({
   minAge: z.number().int(),
   maxAge: z.number().int(),
@@ -77,9 +93,9 @@ export const Audience = z.object({
 export const Lesson = z.object({
   id: z.string(),
   title: z.string(),
-  intro: z.string().describe('1-3 sentences introducing the topic'),
+  intro: z.string().describe('One sentence on the start screen: what you will learn'),
   audience: Audience.optional(),
-  exercises: z.array(Exercise).min(4),
+  steps: z.array(Step).min(5).describe('Learn cards and exercises in play order; starts with a learn card'),
 })
 
 export const World = z.object({

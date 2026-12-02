@@ -11,6 +11,29 @@ export function checkExercise(ex) {
   return problems
 }
 
+export const MAX_EXERCISES_IN_A_ROW = 4
+export const MAX_LEARN_TEXT = 600
+
+// Rules for a whole lesson: teach before testing, enough exercises, valid exercises.
+export function checkLesson(lesson) {
+  const problems = []
+  const ids = lesson.steps.map((s) => s.id)
+  if (new Set(ids).size !== ids.length) problems.push('duplicate step ids')
+  if (lesson.steps[0]?.type !== 'learn') problems.push('first step must be a learn card')
+  const exercises = lesson.steps.filter((s) => s.type !== 'learn')
+  if (exercises.length < 4) problems.push('needs at least 4 exercises')
+  if (lesson.steps.length - exercises.length < 2) problems.push('needs at least 2 learn cards')
+  let run = 0
+  for (const s of lesson.steps) {
+    run = s.type === 'learn' ? 0 : run + 1
+    if (run === MAX_EXERCISES_IN_A_ROW + 1) problems.push(`${s.id}: more than ${MAX_EXERCISES_IN_A_ROW} exercises without a learn card in between`)
+    if (s.type === 'learn' && s.text.length > MAX_LEARN_TEXT) problems.push(`${s.id}: learn text longer than ${MAX_LEARN_TEXT} characters`)
+  }
+  if (lesson.steps.at(-1)?.type === 'learn') problems.push('last step must be an exercise')
+  for (const ex of exercises) problems.push(...checkExercise(ex))
+  return problems
+}
+
 const isSubsequence = (sub, seq) => {
   let i = 0
   for (const x of seq) if (x === sub[i]) i++

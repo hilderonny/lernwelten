@@ -4,7 +4,7 @@ import { readdir, readFile } from 'node:fs/promises'
 import { existsSync } from 'node:fs'
 import { join } from 'node:path'
 import { World, Lesson, Outline } from '../../src/content/schema.js'
-import { checkExercise, checkOutline } from '../../src/content/checks.js'
+import { checkExercise, checkLesson, checkOutline } from '../../src/content/checks.js'
 
 export { checkExercise }
 export const WORLDS_DIR = new URL('../../src/content/worlds/', import.meta.url).pathname
@@ -32,9 +32,7 @@ export async function checkContent(root = WORLDS_DIR) {
       const l = Lesson.safeParse(await readJson(p))
       if (!l.success) { add(p, l.error.message); continue }
       if (l.data.id !== id) add(p, `id "${l.data.id}" must match file name`)
-      const exIds = l.data.exercises.map((e) => e.id)
-      if (new Set(exIds).size !== exIds.length) add(p, 'duplicate exercise ids')
-      for (const ex of l.data.exercises) for (const msg of checkExercise(ex)) add(p, msg)
+      for (const msg of checkLesson(l.data)) add(p, msg)
     }
 
     // Outline is optional (old sample worlds have none).

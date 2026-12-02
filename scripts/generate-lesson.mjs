@@ -13,7 +13,8 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises'
 import { existsSync } from 'node:fs'
 import { parseArgs } from 'node:util'
 import { join } from 'node:path'
-import { Lesson, Outline, EXERCISE_TYPES } from '../src/content/schema.js'
+import { Lesson, Outline, EXERCISE_TYPES, exercisesOf } from '../src/content/schema.js'
+import { checkLesson } from '../src/content/checks.js'
 
 const { values: args } = parseArgs({
   options: {
@@ -42,7 +43,7 @@ const [minAge, maxAge] = (args.age ?? `${world.audience.minAge}-${world.audience
 
 const guide = await readFile(new URL('../docs/content-guide.md', import.meta.url), 'utf8')
 const system = `You write short, game-like learning lessons for a mobile learning app.
-Available exercise types: ${EXERCISE_TYPES.join(', ')}.
+A lesson is a sequence of steps: learn cards (type "learn") that teach, and exercises (types: ${EXERCISE_TYPES.join(', ')}) that test what the cards taught.
 Follow this content guide exactly:
 
 ${guide}`
@@ -62,7 +63,7 @@ const user = `World: "${world.title}" (${world.category}) — ${world.descriptio
 Lesson id: "${args.id}"
 Topic: ${args.topic}
 Target age: ${minAge}-${maxAge}
-Number of exercises: ${args.exercises}
+Number of exercises (plus learn cards): ${args.exercises}
 Set "audience" to {"minAge": ${minAge}, "maxAge": ${maxAge}}.${outlineContext}`
 
 const client = new Anthropic()
@@ -81,9 +82,10 @@ if (response.stop_reason === 'refusal') throw new Error(`Refused: ${JSON.stringi
 if (response.stop_reason === 'max_tokens') throw new Error('Output truncated (max_tokens)')
 
 const lesson = Lesson.parse({ ...response.parsed_output, id: args.id })
+for (const msg of checkLesson(lesson)) console.warn(`⚠ ${msg}`)
 await mkdir(join(worldDir, 'lessons'), { recursive: true })
 await writeFile(outPath, JSON.stringify(lesson, null, 2) + '\n')
-console.log(`✓ Wrote ${outPath} (${lesson.exercises.length} exercises)`)
+console.log(`✓ Wrote ${outPath} (${exercisesOf(lesson).length} exercises)`)
 
 if (args['add-to']) {
   const unit = world.units.find((u) => u.id === args['add-to'])

@@ -6,6 +6,7 @@
 | M1 Scaffold: app shell, schemas, lesson player, avatar, save export/import, generator, tests | ✔ | (built before plans existed; decisions below) |
 | M2 Content tooling: outline, code exercises, review page, authoring skills, deployment | ✔ | `plans/M2-content-tooling.md` |
 | — Start worlds Python, Latin, History, AI basics (age 12), created via skills after M2 | open | `docs/inhalte-erstellen.md` |
+| M2b Teaching: learn cards between exercises | ✔ | `plans/M2b-teaching.md` |
 | M3 Pixel-art look + world map (whole UI, avatar and items as pixel art) | planned | `plans/M3-pixel-map.md` |
 | M4 Practice & review (mistake pool, spaced repetition light) | open | |
 | M5 Rewards: currency (anti-farming), shop for cosmetics, achievements, level-up | open | |
@@ -23,7 +24,9 @@
 
 ### Lesson player (`LessonView`, `ExerciseView`)
 - States: `intro → play → done | failed`. Lesson JSON is lazy-loaded per world (code splitting via `import.meta.glob`).
-- Queue of exercises; a wrong answer is re-queued at the end. Lesson is done when the queue is empty.
+- A lesson (`Lesson`): `id`, `title`, `intro` (one sentence on the start screen), `audience?`, `steps[]` = learn cards and exercises in play order.
+- **Learn cards** (`type: 'learn'`, `LearnCard.vue`): `id`, `title?`, `text` (blank line = paragraph, `` `x` `` = inline code, rendered as text nodes only), `code?`, `tip?` („Merke"). Shown with a „Verstanden" button; never re-queued, no hearts, no XP, not counted as exercises (`exercisesOf(lesson)` in `schema.js`).
+- Queue of steps; a wrong exercise is re-queued at the end. Lesson is done when the queue is empty. Progress bar counts all steps.
 - Hearts: start 5, wrong −1, every 5 correct in a row +1 (max 5). At 0 → `failed`, restart immediately.
 - Result: XP (first clear only) and stars (0 mistakes = 3, ≤ 2 = 2, else 1); best stars are kept on replay.
 - `ExerciseView` renders all types and emits `change(response | null)`; the player grades with `grade.js`.
@@ -58,7 +61,7 @@
 - **Outline** (`outline.json`, schema `Outline`): `{ worldId, units: [{ id, title, lessons: [{ id, title, topic, goals[] }] }] }`. Not loaded by the app (only checker, generator, review page). Optional; worlds without one stay valid.
 - **Outline ↔ world rules** (`checkOutline` in `src/content/checks.js`): same unit ids in the same order; each world unit lists a subsequence of its outline unit's lesson ids; no lesson file without outline entry; outline lesson ids unique. Listed lessons must have a file (`check-content.mjs`).
 - `generate-lesson.mjs` (optional, needs API key): Claude (structured output against `Lesson`, `docs/content-guide.md` as instructions, outline + this lesson's entry as context when present) → validated JSON → optionally appended to a unit.
-- `validate-content.mjs` / `lib/check-content.mjs`: schema, id/file consistency, duplicates, answer indices, gap placeholders, outline rules. Takes the worlds root as parameter (fixtures in `test/fixtures/`). Also run by the tests.
+- `validate-content.mjs` / `lib/check-content.mjs`: schema, id/file consistency, lesson rules (`checkLesson`: unique step ids, starts with a learn card, ends with an exercise, ≥ 2 learn cards, ≥ 4 exercises, ≤ 4 exercises in a row, learn text ≤ 600 chars), answer indices, gap placeholders, outline rules. Takes the worlds root as parameter (fixtures in `test/fixtures/`). Also run by the tests.
 - **Review page** `#/review[?world=<id>]` (`ReviewView.vue`): registered only when `import.meta.env.DEV`, so it and the outlines (`src/content/outlines.dev.js`) are absent from the production bundle. Shows worlds → units → lessons ("fehlt noch" for outline lessons without file) → exercises with solution, explanation and `checkExercise` warnings.
 
 ### Deployment
@@ -108,3 +111,7 @@ plans/                   milestone plans (English)
 - Review page dev-only (guarded route, tree-shaken from the build) instead of a separate tool.
 - Checks shared between Node validator and browser (`src/content/checks.js`, assumption 18).
 - Deployment by GitHub Actions to Pages on push to `main`.
+
+### M2b
+- Teaching via interleaved learn cards (`steps` with `type: 'learn'`) instead of a longer intro: teach one idea, test it right away.
+- `exercises` renamed to `steps`; no save change (saves store only lesson ids). Learn cards stay out of `Exercise`/`EXERCISE_TYPES`, so grading and type wiring are unchanged.

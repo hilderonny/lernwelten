@@ -28,3 +28,5 @@ Numbered, append-only. Each row states what was assumed and why. Reference by nu
 | 22 | Pixel art is stored as text sprites (character grid + fixed own palette) and written by sessions; no external art assets. | Owner decision (M3): consistent look, sessions can create art like content. |
 | 23 | No dark mode from M3 on; the game has one fixed look. | Owner decision: games usually have their own fixed style. |
 | 24 | World maps are generated deterministically from a biome tileset and the outline, not drawn by hand. | Owner decision: scales to many worlds. |
+| 25 | Learn cards are passed once and cannot be reopened during the lesson; the explanation after each answer serves as reminder. Re-reading means replaying the lesson. | Keeps the player simple; revisit in M4 (practice). |
+| 26 | A learn card's progress counts like an exercise in the progress bar; XP is still based on exercises only. | Progress should move while reading, XP must not be farmable by reading. |

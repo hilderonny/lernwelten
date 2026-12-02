@@ -93,3 +93,10 @@ button:disabled { opacity: .5; cursor: default; }
 .status { margin-left: .5rem; color: var(--muted); }
 .warn-box { background: color-mix(in srgb, var(--accent) 20%, var(--card)); border-radius: 10px; padding: .5rem .8rem; list-style: none; overflow-wrap: anywhere; }
 .fmt-code .answer, .fmt-code .gap-text { font-family: ui-monospace, 'Cascadia Mono', 'Consolas', 'Liberation Mono', monospace; white-space: pre-wrap; }
+
+/* Learn cards */
+.learn h2 { margin: .25rem 0 .75rem; }
+.learn p { line-height: 1.5; }
+.learn-label { font-size: .85rem; font-weight: 700; color: var(--primary); margin: 0; }
+.learn .tip { border-left: 4px solid var(--accent); background: color-mix(in srgb, var(--accent) 15%, var(--card)); padding: .5rem .8rem; border-radius: 0 10px 10px 0; }
+.learn code.mono { background: var(--code-bg); color: var(--code-fg); padding: 0 .25em; border-radius: 4px; }
