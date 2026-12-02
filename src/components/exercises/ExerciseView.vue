@@ -3,6 +3,7 @@
 <script setup>
 import { ref, computed, watch } from 'vue'
 import { shuffle } from '../../lib/grade.js'
+import InlineText from '../InlineText.vue'
 
 const props = defineProps({ exercise: Object, locked: Boolean })
 const emit = defineEmits(['change'])
@@ -83,20 +84,20 @@ function pairOfRight(r) {
 
 <template>
   <div class="exercise" :class="{ 'fmt-code': ex.format === 'code' }">
-    <p class="prompt">{{ ex.type === 'truefalse' ? 'Stimmt das?' : ex.prompt }}</p>
+    <p class="prompt"><InlineText :text="ex.type === 'truefalse' ? 'Stimmt das?' : ex.prompt" /></p>
     <pre v-if="ex.code" class="code-block"><code>{{ ex.code }}</code></pre>
 
     <template v-if="ex.type === 'choice'">
-      <button v-for="(o, i) in ex.options" :key="i" class="option" :class="{ sel: picked === i }" @click="choose(i)">{{ o }}</button>
+      <button v-for="(o, i) in ex.options" :key="i" class="option" :class="{ sel: picked === i }" @click="choose(i)"><InlineText v-if="ex.format !== 'code'" :text="o" /><template v-else>{{ o }}</template></button>
     </template>
 
     <template v-else-if="ex.type === 'multi'">
       <p class="hint">Mehrere Antworten möglich</p>
-      <button v-for="(o, i) in ex.options" :key="i" class="option" :class="{ sel: multi.includes(i) }" @click="toggleMulti(i)">{{ o }}</button>
+      <button v-for="(o, i) in ex.options" :key="i" class="option" :class="{ sel: multi.includes(i) }" @click="toggleMulti(i)"><InlineText v-if="ex.format !== 'code'" :text="o" /><template v-else>{{ o }}</template></button>
     </template>
 
     <template v-else-if="ex.type === 'truefalse'">
-      <p class="statement">{{ ex.statement }}</p>
+      <p class="statement"><InlineText v-if="ex.format !== 'code'" :text="ex.statement" /><template v-else>{{ ex.statement }}</template></p>
       <div class="row">
         <button class="option" :class="{ sel: picked === true }" @click="choose(true)">Richtig</button>
         <button class="option" :class="{ sel: picked === false }" @click="choose(false)">Falsch</button>

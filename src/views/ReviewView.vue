@@ -7,6 +7,7 @@ import { worlds, areasOf, hasLesson, lessonFileIds, loadLesson } from '../conten
 import { outlines } from '../content/outlines.dev.js'
 import { checkLesson, checkOutline } from '../content/checks.js'
 import LearnCard from '../components/LearnCard.vue'
+import InlineText from '../components/InlineText.vue'
 import { solutionText } from '../lib/grade.js'
 
 const route = useRoute()
@@ -84,7 +85,7 @@ watch([shown, areaFilter], async () => {
             <p class="warn-box">⚠ {{ lessons[key(w, a, l.id)].error }}</p>
           </template>
           <template v-else-if="lessons[key(w, a, l.id)]">
-            <p><em>{{ lessons[key(w, a, l.id)].lesson.intro }}</em></p>
+            <p><em><InlineText :text="lessons[key(w, a, l.id)].lesson.intro" /></em></p>
             <p v-for="m in checkLesson(lessons[key(w, a, l.id)].lesson)" :key="m" class="warn-box">⚠ {{ m }}</p>
             <ol class="review-exercises">
               <li v-for="ex in lessons[key(w, a, l.id)].lesson.steps" :key="ex.id" :class="{ 'fmt-code': ex.format === 'code' }">
@@ -94,7 +95,7 @@ watch([shown, areaFilter], async () => {
                 </template>
                 <template v-else>
                 <p><code>{{ ex.id }}</code> · {{ ex.type }}<template v-if="ex.format === 'code'"> · Code</template></p>
-                <p class="review-prompt">{{ ex.type === 'truefalse' ? ex.statement : ex.prompt }}</p>
+                <p class="review-prompt"><InlineText :text="ex.type === 'truefalse' ? ex.statement : ex.prompt" /></p>
                 <pre v-if="ex.code" class="code-block"><code>{{ ex.code }}</code></pre>
                 <p v-if="ex.type === 'gap'" class="gap-text">{{ ex.text }}</p>
                 <ul v-if="ex.type === 'choice' || ex.type === 'multi'">
@@ -104,7 +105,7 @@ watch([shown, areaFilter], async () => {
                 </ul>
                 <p v-if="ex.type === 'gap' && ex.distractors.length">Ablenker: <span class="answer">{{ ex.distractors.join(', ') }}</span></p>
                 <p><strong>Lösung:</strong> <span class="answer">{{ ex.type === 'input' ? ex.answers.join(' | ') : solutionText(ex) }}</span></p>
-                <p><strong>Erklärung:</strong> {{ ex.explanation }}</p>
+                <p><strong>Erklärung:</strong> <InlineText :text="ex.explanation" /></p>
                 </template>
               </li>
             </ol>

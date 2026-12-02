@@ -160,7 +160,8 @@ button:disabled { cursor: default; color: var(--muted); background: var(--c-4); 
 .learn p { line-height: 1.5; }
 .learn-label { font-weight: 700; color: var(--muted); margin: 0; display: flex; align-items: center; gap: .4rem; }
 .learn .tip { box-shadow: var(--frame), inset 8px 0 0 0 var(--accent); background: var(--c-S); padding: .6rem .8rem .6rem 1.4rem; margin: 1rem var(--px); }
-.learn code.mono { background: var(--c-4); padding: 0 .25em; }
+code.mono { background: var(--c-4); padding: 0 .25em; }
+.statement code.mono, .feedback code.mono, .option.sel code.mono { background: var(--paper); }
 
 /* Dev review page */
 .review nav .button { display: inline-flex; align-items: center; }
