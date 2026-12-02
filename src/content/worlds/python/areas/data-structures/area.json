@@ -14,5 +14,16 @@
       "python/basics"
     ]
   },
-  "lessons": []
+  "lessons": [
+    "lists",
+    "list-methods",
+    "slicing-iteration",
+    "aliasing",
+    "tuples",
+    "dicts",
+    "sets",
+    "comprehensions",
+    "choosing",
+    "review-data"
+  ]
 }

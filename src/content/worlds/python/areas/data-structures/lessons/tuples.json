@@ -1,0 +1,174 @@
+{
+  "id": "tuples",
+  "title": "Tupel",
+  "intro": "Du lernst, was Tupel von Listen unterscheidet und wie du Werte entpackst und vertauschst.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Tupel",
+      "text": "Ein **Tupel** ist eine Folge in runden Klammern: `(3, 4, 5)`. Index, Slicing, `len` und `in` funktionieren wie bei Listen.\n\nDer große Unterschied: Tupel sind **unveränderlich**. `t[0] = 9` löst einen `TypeError` aus, Methoden wie `append` gibt es nicht.\n\nAchtung: `(5)` ist nur die Zahl 5 in Klammern. Ein Tupel mit einem Element braucht ein Komma: `(5,)`.",
+      "code": "t = (3, 4, 5)\nprint(t[1], len(t))\nprint(type((5)), type((5,)))",
+      "tip": "Tupel sind wie Listen, aber unveränderlich."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "4",
+        "3",
+        "(4)",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "Wie bei Listen beginnt der Index bei 0: t[1] ist das zweite Element.",
+      "code": "t = (3, 4, 5)\nprint(t[1])",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "`(5)` ist ein Tupel mit einem Element.",
+      "answer": false,
+      "explanation": "Ohne Komma sind die Klammern nur Rechenklammern, (5) ist der int 5. Ein Ein-Element-Tupel schreibt man (5,)."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Liste oder Tupel?",
+      "text": "Ein Tupel nimmst du für Werte, die **zusammengehören und sich nicht ändern sollen**, z. B. eine Koordinate `(x, y)` oder ein Datum `(2, 12, 2026)`. Listen nimmst du für Sammlungen, die wachsen oder sich ändern.\n\nMit `+` entsteht ein **neues** Tupel; das alte bleibt unverändert.",
+      "code": "punkt = (3, 7)\nneu = punkt + (1,)\nprint(punkt, neu)",
+      "tip": "Feste Datensätze: Tupel. Veränderliche Sammlungen: Liste."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "`t = (1, 2, 3)`. Welche Ausdrücke funktionieren ohne Fehler? (Mehrere Antworten möglich)",
+      "options": [
+        "t[0]",
+        "t[1] = 5",
+        "len(t)",
+        "t.append(4)",
+        "t + (4,)"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Lesen, len und + (neues Tupel) gehen. Zuweisung an einen Index und append würden das Tupel verändern – das ist verboten.",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne jedem Ausdruck seinen Typ zu.",
+      "pairs": [
+        {
+          "left": "[1, 2]",
+          "right": "list"
+        },
+        {
+          "left": "(1, 2)",
+          "right": "tuple"
+        },
+        {
+          "left": "(1)",
+          "right": "int"
+        },
+        {
+          "left": "\"(1, 2)\"",
+          "right": "str"
+        }
+      ],
+      "explanation": "Eckige Klammern: list. Runde Klammern mit Komma: tuple. Ohne Komma nur Klammern um einen int. In Anführungszeichen ist alles ein str.",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Entpacken",
+      "text": "Ein Tupel kannst du auf mehrere Variablen **entpacken**: `x, y = (3, 4)` gibt x den Wert 3 und y den Wert 4. Die Anzahl muss genau passen, sonst gibt es einen `ValueError`.\n\nSchreibst du `t = 1, 2` ohne Klammern, entsteht ebenfalls ein Tupel.",
+      "code": "punkt = (3, 7)\nx, y = punkt\nprint(x, y)\nt = 1, 2\nprint(t)",
+      "tip": "Links genauso viele Namen wie rechts Werte."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "4"
+      ],
+      "explanation": "Entpacken gibt x = 3 und y = 7. 7 - 3 = 4.",
+      "code": "punkt = (3, 7)\nx, y = punkt\nprint(y - x)",
+      "format": "code"
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Was passiert bei dieser Zeile?",
+      "options": [
+        "ValueError",
+        "c bekommt None",
+        "c bekommt 0",
+        "TypeError"
+      ],
+      "answer": 0,
+      "explanation": "Drei Namen, aber nur zwei Werte: Python kann nicht entpacken und meldet einen ValueError.",
+      "code": "a, b, c = (1, 2)"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Vertauschen und Schleifen",
+      "text": "`a, b = b, a` vertauscht zwei Werte in einer Zeile: Python baut **zuerst** rechts das Tupel `(b, a)` aus den alten Werten und entpackt es **danach**.\n\nEntpacken klappt auch in for-Schleifen über Listen von Tupeln – so wie bei `enumerate`.",
+      "code": "a, b = 1, 2\na, b = b, a\nprint(a, b)\nfor name, alter in [(\"Ali\", 16), (\"Bea\", 17)]:\n    print(name, alter)",
+      "tip": "Rechts wird komplett ausgewertet, bevor links zugewiesen wird."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze, damit `2 1` ausgegeben wird.",
+      "text": "a = 1\nb = 2\na, b = ___\nprint(a, b)",
+      "answers": [
+        "b, a"
+      ],
+      "distractors": [
+        "a, b",
+        "(a, b)",
+        "b"
+      ],
+      "explanation": "Rechts entsteht das Tupel (2, 1) aus den alten Werten, dann wird es auf a und b entpackt.",
+      "format": "code"
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "5 8"
+      ],
+      "explanation": "Rechts wird mit den alten Werten gerechnet: (5, 3 + 5) = (5, 8). Erst danach werden a und b überschrieben.",
+      "code": "a, b = 3, 5\na, b = b, a + b\nprint(a, b)",
+      "format": "code"
+    },
+    {
+      "id": "e9",
+      "type": "order",
+      "prompt": "Bringe die Ausgabezeilen in die richtige Reihenfolge.",
+      "items": [
+        "Mia 6",
+        "Tom 10",
+        "Ali 8"
+      ],
+      "explanation": "Jedes Tupel wird in name und p entpackt, die Liste wird von vorne nach hinten durchlaufen.",
+      "code": "punkte = [(\"Mia\", 3), (\"Tom\", 5), (\"Ali\", 4)]\nfor name, p in punkte:\n    print(name, p * 2)",
+      "format": "code"
+    }
+  ]
+}

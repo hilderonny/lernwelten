@@ -1,0 +1,176 @@
+{
+  "id": "lists",
+  "title": "Listen",
+  "intro": "Du lernst, wie Listen mehrere Werte geordnet speichern und wie du auf einzelne Elemente zugreifst.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Listen",
+      "text": "Eine **Liste** speichert mehrere Werte in fester Reihenfolge: `[1, 2, 3]`. Die Werte heißen **Elemente** und dürfen verschiedene Typen haben. `[]` ist die leere Liste.\n\n`print` zeigt eine Liste mit eckigen Klammern und Kommas; Strings darin erscheinen in einfachen Anführungszeichen. `len(liste)` liefert die Anzahl der Elemente.",
+      "code": "namen = [\"Mia\", \"Tom\"]\nprint(namen)\nprint(len(namen))\nprint([1, \"a\", 2.5, True])",
+      "tip": "print zeigt Strings in Listen mit '...' an."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "['Mia', 'Tom']",
+        "Mia Tom",
+        "[\"Mia\", \"Tom\"]",
+        "[Mia, Tom]"
+      ],
+      "answer": 0,
+      "explanation": "print zeigt die Liste in Python-Schreibweise: eckige Klammern, Kommas und Strings in einfachen Anführungszeichen.",
+      "code": "print([\"Mia\", \"Tom\"])",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "`[]` ist eine leere Liste, `len([])` ist also `0`.",
+      "answer": true,
+      "explanation": "Eine Liste ohne Elemente hat die Länge 0. Leere Listen sind oft der Startwert, bevor man Elemente hinzufügt."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Index",
+      "text": "Elemente erreichst du wie bei Strings über den **Index** ab 0; `-1` ist das letzte Element. Ein Index außerhalb der Liste löst einen `IndexError` aus.\n\nAnders als Strings sind Listen **veränderlich**: `liste[1] = 9` ersetzt das Element an Index 1. Bei Strings ist das verboten (`TypeError`).",
+      "code": "zahlen = [5, 6, 7]\nprint(zahlen[0], zahlen[-1])\nzahlen[1] = 9\nprint(zahlen)",
+      "tip": "Listen lassen sich per Index ändern, Strings nicht."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "3"
+      ],
+      "explanation": "Index 0 ist 2, Index 1 ist 1, Index 2 ist 3.",
+      "code": "noten = [2, 1, 3, 2]\nprint(noten[2])",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "`x = [10, 20, 30, 40]`. Ordne jedem Ausdruck seinen Wert zu.",
+      "pairs": [
+        {
+          "left": "x[0]",
+          "right": "10"
+        },
+        {
+          "left": "x[-1]",
+          "right": "40"
+        },
+        {
+          "left": "x[1]",
+          "right": "20"
+        },
+        {
+          "left": "x[-2]",
+          "right": "30"
+        }
+      ],
+      "explanation": "Positive Indizes zählen ab 0 von vorne, negative ab -1 von hinten.",
+      "format": "code"
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "[5, 9, 7]",
+        "[9, 6, 7]",
+        "[5, 6, 7]",
+        "[5, 9]"
+      ],
+      "answer": 0,
+      "explanation": "zahlen[1] = 9 ersetzt das Element an Index 1. Die Länge der Liste bleibt gleich.",
+      "code": "zahlen = [5, 6, 7]\nzahlen[1] = 9\nprint(zahlen)",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "append",
+      "text": "`liste.append(wert)` hängt einen Wert **hinten** an die Liste an; die Liste wird dabei verändert und um 1 länger. So füllst du eine leere Liste in einer Schleife.\n\n`append` ist eine **Methode**: eine Funktion, die zu einem Wert gehört und mit Punkt aufgerufen wird.",
+      "code": "quadrate = []\nfor i in range(1, 4):\n    quadrate.append(i * i)\nprint(quadrate)",
+      "tip": "append verändert die Liste selbst."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze, damit `[0, 2, 4]` ausgegeben wird.",
+      "text": "liste = []\nfor i in range(3):\n    liste.___(i * 2)\nprint(liste)",
+      "answers": [
+        "append"
+      ],
+      "distractors": [
+        "add",
+        "push",
+        "len"
+      ],
+      "explanation": "Die Listenmethode zum Anhängen heißt append. add und push gibt es bei Listen nicht.",
+      "format": "code"
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "3"
+      ],
+      "explanation": "Die Liste ist am Ende [\"Apfel\", \"Birne\", \"Apfel\"]. Doppelte Werte sind erlaubt und zählen mit.",
+      "code": "obst = [\"Apfel\"]\nobst.append(\"Birne\")\nobst.append(\"Apfel\")\nprint(len(obst))",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "in und Grenzen",
+      "text": "`wert in liste` prüft, ob ein Wert vorkommt, und liefert `True` oder `False`. Dabei zählt auch der Typ: `\"1\"` ist nicht dasselbe wie `1`.\n\nGültige Indizes einer Liste der Länge n reichen von `0` bis `n - 1` und von `-1` bis `-n`.",
+      "code": "x = [3, 1, 4]\nprint(4 in x, 5 in x)\nprint(x[-3])   # erstes Element",
+      "tip": "Gültig: 0 bis n − 1 und −1 bis −n."
+    },
+    {
+      "id": "e8",
+      "type": "multi",
+      "prompt": "`x = [3, 1, 4]`. Welche Ausdrücke lösen einen IndexError aus? (Mehrere Antworten möglich)",
+      "options": [
+        "x[3]",
+        "x[-3]",
+        "x[2]",
+        "x[-4]",
+        "4 in x"
+      ],
+      "answers": [
+        0,
+        3
+      ],
+      "explanation": "Die Liste hat 3 Elemente: gültig sind 0 bis 2 und -1 bis -3. 3 und -4 liegen außerhalb. in liefert nur True oder False.",
+      "format": "code"
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "True False",
+        "True True",
+        "False False",
+        "False True"
+      ],
+      "answer": 0,
+      "explanation": "4 kommt in der Liste vor. \"1\" ist ein String, die Liste enthält aber die Zahl 1 – das ist ein anderer Wert.",
+      "code": "print(4 in [3, 1, 4], \"1\" in [3, 1, 4])",
+      "format": "code"
+    }
+  ]
+}

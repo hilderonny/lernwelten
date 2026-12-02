@@ -1,0 +1,190 @@
+{
+  "id": "review-data",
+  "title": "Wiederholung: Datenspeicher",
+  "intro": "Du wiederholst Listen, Tupel, Dictionaries und Mengen an Programmen mit mehreren Schritten und findest typische Fehler.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Rückblick: Listen",
+      "text": "`append`, `insert`, `remove`, `pop` und `sort()` verändern die Liste selbst; `sort()` liefert `None`, `sorted()` eine neue Liste.\n\n`b = a` macht `b` zum Alias. Eine eigene Liste entsteht mit `a.copy()`, `a[:]`, `list(a)` oder `a + []`.",
+      "code": "a = [3, 1, 2]\nb = a.copy()\na.sort()\nprint(a, b)",
+      "tip": "Alias teilt die Liste, Kopie trennt sie."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "[1, 2, 3]",
+        "[3, 1, 2]",
+        "None",
+        "[2, 1, 3]"
+      ],
+      "answer": 0,
+      "explanation": "b ist ein Alias von a. b.sort() sortiert die gemeinsame Liste, also ist auch a sortiert.",
+      "code": "a = [3, 1, 2]\nb = a\nb.sort()\nprint(a)",
+      "format": "code"
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Nach welcher Zeile verändert `b.append(9)` die Liste `a` **nicht**? (Mehrere Antworten möglich)",
+      "options": [
+        "b = a.copy()",
+        "b = a[:]",
+        "b = a",
+        "b = a + []"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "copy(), [:] und + erzeugen neue Listen. Nur b = a lässt beide Namen auf dieselbe Liste zeigen.",
+      "format": "code"
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Rückblick: Tupel, dict, set",
+      "text": "Tupel sind unveränderlich und lassen sich entpacken. dicts schlagen über Schlüssel nach; fehlt einer, gibt `d[k]` einen `KeyError`, `d.get(k, 0)` den Standardwert. Mengen entfernen Duplikate.\n\nFehlertypen: `IndexError` (Index zu groß), `KeyError` (Schlüssel fehlt), `TypeError` (Tupel ändern, Liste als Schlüssel), `ValueError` (falsche Anzahl beim Entpacken).",
+      "tip": "get(k, 0) ist das Muster zum Zählen."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "2"
+      ],
+      "explanation": "Jedes Wort wird mit get(w, 0) + 1 gezählt. \"der\" kommt zweimal vor.",
+      "code": "woerter = [\"der\", \"hund\", \"und\", \"der\", \"ball\"]\nzaehler = {}\nfor w in woerter:\n    zaehler[w] = zaehler.get(w, 0) + 1\nprint(zaehler[\"der\"])",
+      "format": "code"
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne jeder Zeile den Fehler zu, den sie auslöst.",
+      "pairs": [
+        {
+          "left": "{\"a\": 1}[\"x\"]",
+          "right": "KeyError"
+        },
+        {
+          "left": "[1, 2][5]",
+          "right": "IndexError"
+        },
+        {
+          "left": "(1, 2)[0] = 3",
+          "right": "TypeError"
+        },
+        {
+          "left": "a, b = [1, 2, 3]",
+          "right": "ValueError"
+        }
+      ],
+      "explanation": "Fehlender Schlüssel: KeyError. Index außerhalb: IndexError. Tupel verändern: TypeError. Drei Werte für zwei Namen: ValueError.",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Rückblick: Comprehensions",
+      "text": "`[ausdruck for x in folge if bedingung]` erzeugt eine Liste, `{k: v for ...}` ein dict. `set(...)` entfernt Duplikate, `len(set(...))` zählt verschiedene Werte.\n\nBei mehreren Schritten notierst du nach jeder Zeile den Zustand aller Strukturen.",
+      "code": "noten = {\"Ali\": [1, 3], \"Bea\": [2, 2]}\nprint({n: l[0] for n, l in noten.items()})",
+      "tip": "Zustand nach jeder Zeile notieren."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "{'Ali': 1}",
+        "{'Bea': 2}",
+        "{'Ali': 1, 'Bea': 2}",
+        "['Ali']"
+      ],
+      "answer": 0,
+      "explanation": "Für jeden Namen wird die erste Note genommen, aber nur, wenn sie kleiner als 2 ist. Das gilt nur für Ali.",
+      "code": "noten = {\"Ali\": [1, 3], \"Bea\": [2, 2]}\nprint({n: l[0] for n, l in noten.items() if l[0] < 2})",
+      "format": "code"
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze, damit die Anzahl **verschiedener** Farben (`3`) ausgegeben wird.",
+      "text": "farben = [\"rot\", \"blau\", \"rot\", \"grün\", \"blau\"]\nprint(len(___(farben)))",
+      "answers": [
+        "set"
+      ],
+      "distractors": [
+        "list",
+        "sorted",
+        "dict"
+      ],
+      "explanation": "set entfernt die doppelten Farben, übrig bleiben rot, blau und grün. list und sorted behielten alle 5 Einträge.",
+      "format": "code"
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Bringe die Ausgabezeilen in die richtige Reihenfolge.",
+      "items": [
+        "Stift 2",
+        "Heft 1",
+        "Lineal 4"
+      ],
+      "explanation": "Die Reihenfolge entspricht dem ersten Einfügen. Das Ändern von \"Stift\" verschiebt den Eintrag nicht.",
+      "code": "lager = {\"Stift\": 3}\nlager[\"Heft\"] = 1\nlager[\"Stift\"] -= 1\nlager[\"Lineal\"] = 4\nfor k, v in lager.items():\n    print(k, v)",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Typische Fehler",
+      "text": "Eine heimtückische Falle: Elemente aus einer Liste **entfernen, während du über sie läufst**. Die Schleife geht intern per Index weiter; nach einem `remove` rutscht das nächste Element nach vorne und wird **übersprungen**. Besser: eine neue Liste mit einer Comprehension bauen.\n\nWeitere Klassiker: `{}` ist keine Menge, `a = a.sort()` ergibt `None`, `b = a` ist keine Kopie.",
+      "code": "a = [2, 4, 5]\nfor x in a:\n    if x % 2 == 0:\n        a.remove(x)\nprint(a)   # [4, 5] – die 4 wurde übersprungen",
+      "tip": "Nie die Liste verändern, über die du gerade läufst."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "[4, 5]",
+        "[5]",
+        "[2, 4, 5, 6]",
+        "[5, 6]"
+      ],
+      "answer": 0,
+      "explanation": "Nach dem Entfernen der 2 rutscht die 4 an Index 0 und wird übersprungen. Später wird die 6 entfernt. Richtig wäre [x for x in a if x % 2 != 0].",
+      "code": "a = [2, 4, 5, 6]\nfor x in a:\n    if x % 2 == 0:\n        a.remove(x)\nprint(a)",
+      "format": "code"
+    },
+    {
+      "id": "e9",
+      "type": "truefalse",
+      "statement": "Dieser Code fügt die 1 zu einer leeren Menge hinzu.",
+      "answer": false,
+      "explanation": "{} ist ein leeres dict, und dicts haben keine Methode add. Python meldet einen AttributeError. Richtig wäre s = set().",
+      "code": "s = {}\ns.add(1)",
+      "format": "code"
+    },
+    {
+      "id": "e10",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "8"
+      ],
+      "explanation": "Ali bekommt erst 5, dann 5 + 3 = 8. Bea wird separat gezählt.",
+      "code": "punkte = [(\"Ali\", 5), (\"Bea\", 8), (\"Ali\", 3)]\nsumme = {}\nfor name, p in punkte:\n    summe[name] = summe.get(name, 0) + p\nprint(summe[\"Ali\"])",
+      "format": "code"
+    }
+  ]
+}

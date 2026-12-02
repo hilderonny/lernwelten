@@ -1,0 +1,185 @@
+{
+  "id": "choosing",
+  "title": "Die richtige Struktur",
+  "intro": "Du lernst, für ein Problem die passende Datenstruktur zu wählen und verschachtelte Strukturen zu lesen.",
+  "audience": {
+    "minAge": 15,
+    "maxAge": 18
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Vier Strukturen im Vergleich",
+      "text": "**Liste**: geordnet, veränderlich, Duplikate erlaubt, Zugriff per Index.\n**Tupel**: geordnet, unveränderlich – ein fester Datensatz.\n**Dictionary**: Werte über einen Schlüssel nachschlagen.\n**Menge**: keine Duplikate, keine Reihenfolge, schnelles `in` und Mengenoperationen.\n\nFrage dich: Zählt die Reihenfolge? Ändert sich etwas? Suche ich über einen Namen? Dürfen Werte doppelt vorkommen?",
+      "tip": "Reihenfolge → Liste, fest → Tupel, nachschlagen → dict, eindeutig → set."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne jedem Problem die passende Struktur zu.",
+      "pairs": [
+        {
+          "left": "Einkaufsliste, Einträge kommen dazu",
+          "right": "Liste"
+        },
+        {
+          "left": "Geburtsdatum (Tag, Monat, Jahr)",
+          "right": "Tupel"
+        },
+        {
+          "left": "Telefonbuch: Name → Nummer",
+          "right": "Dictionary"
+        },
+        {
+          "left": "Besuchte Länder ohne Doppelte",
+          "right": "Menge"
+        }
+      ],
+      "explanation": "Die Einkaufsliste ist geordnet und wächst. Ein Datum ändert sich nicht. Ein Telefonbuch schlägt über Namen nach. Länder sollen nur einmal vorkommen."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Du willst schnell nachsehen, wie viele Punkte ein bestimmter Spieler hat. Welche Struktur passt am besten?",
+      "options": [
+        "Dictionary",
+        "Liste",
+        "Menge",
+        "Tupel"
+      ],
+      "answer": 0,
+      "explanation": "Mit dem Spielernamen als Schlüssel liefert punkte[\"Ali\"] den Wert direkt, ohne die Daten durchsuchen zu müssen."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Für eine Rangliste, bei der die Reihenfolge wichtig ist, eignet sich eine Menge gut.",
+      "answer": false,
+      "explanation": "Mengen haben keine Reihenfolge und keinen Index. Für eine Rangliste brauchst du eine Liste."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Verschachtelt lesen",
+      "text": "Strukturen lassen sich verschachteln, z. B. eine **Liste von Dictionaries**. Gelesen wird **von außen nach innen**: `schueler[1]` ist das zweite dict, `schueler[1][\"name\"]` der Name darin.\n\nEbenso gibt es dicts mit Listen als Werten: `kurse[\"Mathe\"][0]`.",
+      "code": "schueler = [\n    {\"name\": \"Ali\", \"note\": 2},\n    {\"name\": \"Bea\", \"note\": 1},\n]\nprint(schueler[1][\"name\"])",
+      "tip": "Von außen nach innen: erst Index, dann Schlüssel."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "3"
+      ],
+      "explanation": "schueler[2] ist das dritte dict (Cem), darin hat \"note\" den Wert 3.",
+      "code": "schueler = [\n    {\"name\": \"Ali\", \"note\": 2},\n    {\"name\": \"Bea\", \"note\": 1},\n    {\"name\": \"Cem\", \"note\": 3},\n]\nprint(schueler[2][\"note\"])",
+      "format": "code"
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Was gibt dieser Code aus?",
+      "options": [
+        "Bea",
+        "Ali",
+        "Cem",
+        "['Ali', 'Bea']"
+      ],
+      "answer": 0,
+      "explanation": "kurse[\"Mathe\"] ist die Liste [\"Ali\", \"Bea\"], davon ist [-1] das letzte Element.",
+      "code": "kurse = {\"Mathe\": [\"Ali\", \"Bea\"], \"Kunst\": [\"Cem\"]}\nprint(kurse[\"Mathe\"][-1])",
+      "format": "code"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Schleifen über Verschachteltes",
+      "text": "In einer Schleife über eine Liste von dicts ist die Schleifenvariable jeweils **ein dict**. Darauf greifst du mit Schlüsseln zu.",
+      "code": "schueler = [{\"name\": \"Ali\", \"note\": 2}, {\"name\": \"Bea\", \"note\": 1}]\nfor s in schueler:\n    if s[\"note\"] <= 1:\n        print(s[\"name\"])",
+      "tip": "Die Schleifenvariable ist das innere Element."
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Bringe die Ausgabezeilen in die richtige Reihenfolge.",
+      "items": [
+        "Ali 2",
+        "Cem 1",
+        "Dan 2"
+      ],
+      "explanation": "Bea wird übersprungen, weil 3 <= 2 False ist. Die anderen erscheinen in der Reihenfolge der Liste.",
+      "code": "schueler = [\n    {\"name\": \"Ali\", \"note\": 2},\n    {\"name\": \"Bea\", \"note\": 3},\n    {\"name\": \"Cem\", \"note\": 1},\n    {\"name\": \"Dan\", \"note\": 2},\n]\nfor s in schueler:\n    if s[\"note\"] <= 2:\n        print(s[\"name\"], s[\"note\"])",
+      "format": "code"
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze, damit die Summe aller Noten (`6`) ausgegeben wird.",
+      "text": "schueler = [{\"name\": \"Ali\", \"note\": 2}, {\"name\": \"Bea\", \"note\": 4}]\nsumme = 0\nfor s in schueler:\n    summe += s[___]\nprint(summe)",
+      "answers": [
+        "\"note\""
+      ],
+      "distractors": [
+        "note",
+        "\"name\"",
+        "1"
+      ],
+      "explanation": "Der Schlüssel ist der String \"note\". Ohne Anführungszeichen sucht Python eine Variable namens note, ein Index wie 1 passt nicht zu einem dict.",
+      "format": "code"
+    },
+    {
+      "id": "e8",
+      "type": "multi",
+      "prompt": "Welche Ausdrücke liefern `\"Cem\"`? (Mehrere Antworten möglich)",
+      "options": [
+        "daten[\"schueler\"][1][0]",
+        "daten[\"schueler\"][-1][0]",
+        "daten[\"schueler\"][0][1]",
+        "daten[1][0]"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "daten[\"schueler\"] ist die Liste der Tupel; [1] und [-1] sind beide (\"Cem\", 17), [0] daraus der Name. daten[1] ist ein KeyError, weil es keinen Schlüssel 1 gibt.",
+      "code": "daten = {\n    \"klasse\": \"10b\",\n    \"schueler\": [(\"Ali\", 16), (\"Cem\", 17)],\n}",
+      "format": "code"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Schlüssel müssen unveränderlich sein",
+      "text": "Als Schlüssel eines dicts (und als Element einer Menge) sind nur **unveränderliche** Werte erlaubt: Zahlen, Strings, Tupel. Eine Liste als Schlüssel löst einen `TypeError` aus.\n\nDeshalb sind Tupel praktisch als zusammengesetzte Schlüssel, z. B. Koordinaten auf einem Spielfeld.",
+      "code": "felder = {(0, 0): \"Start\", (2, 1): \"Ziel\"}\nprint(felder[(0, 0)])\n# {[1, 2]: \"a\"}  -> TypeError",
+      "tip": "Tupel ja, Listen nein als Schlüssel."
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": "Was passiert bei dieser Zeile?",
+      "options": [
+        "TypeError",
+        "KeyError",
+        "Es entsteht ein dict mit einem Paar",
+        "ValueError"
+      ],
+      "answer": 0,
+      "explanation": "Listen sind veränderlich und dürfen kein Schlüssel sein. Mit dem Tupel (1, 2) würde es funktionieren.",
+      "code": "d = {[1, 2]: \"a\"}",
+      "format": "code"
+    },
+    {
+      "id": "e10",
+      "type": "input",
+      "prompt": "Was gibt dieser Code aus?",
+      "answers": [
+        "Ziel"
+      ],
+      "explanation": "Der Schlüssel ist das Tupel (2, 1), sein Wert ist \"Ziel\".",
+      "code": "felder = {(0, 0): \"Start\", (2, 1): \"Ziel\"}\nprint(felder[(2, 1)])",
+      "format": "code"
+    }
+  ]
+}
