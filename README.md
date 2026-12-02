@@ -12,6 +12,29 @@ begehbare Pixel-Karte – vom Dschungel bis zur Wüstenpyramide.
 Die App läuft komplett im Browser, auch offline, ohne Anmeldung und ohne
 Server. Dein Spielstand bleibt auf deinem Gerät.
 
+<table>
+  <tr>
+    <td><img src="docs/screenshots/home.png" width="240" alt="Startseite mit den Welten"></td>
+    <td><img src="docs/screenshots/map.png" width="240" alt="Pixel-Karte eines Lernpfads mit Avatar"></td>
+    <td><img src="docs/screenshots/learn.png" width="240" alt="Lernkarte mit Pixel-Illustration"></td>
+  </tr>
+  <tr>
+    <td align="center">Welten</td>
+    <td align="center">Lernpfad als Karte</td>
+    <td align="center">Lernkarte</td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/exercise.png" width="240" alt="Übung mit Rückmeldung"></td>
+    <td><img src="docs/screenshots/profile.png" width="240" alt="Profil mit Pixel-Avatar"></td>
+    <td><img src="docs/screenshots/achievements.png" width="240" alt="Erfolge mit Fortschritt"></td>
+  </tr>
+  <tr>
+    <td align="center">Übung</td>
+    <td align="center">Profil und Avatar</td>
+    <td align="center">Erfolge</td>
+  </tr>
+</table>
+
 ## Fair spielen – ohne Druck
 
 Lernwelten verzichtet bewusst auf die üblichen Tricks von Spiele-Apps:

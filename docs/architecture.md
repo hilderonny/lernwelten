@@ -129,7 +129,7 @@ scripts/                 generate-lesson, validate-content, lib/check-content, l
 test/                    vitest (+ fixtures/)
 .claude/skills/          authoring skills
 .github/workflows/       GitHub Pages deployment
-docs/                    architecture, assumptions, content-guide, inhalte-erstellen
+docs/                    architecture, assumptions, content-guide, inhalte-erstellen, screenshots/ (README images)
 plans/                   milestone plans (English)
 ```
 
