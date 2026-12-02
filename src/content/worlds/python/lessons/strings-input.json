@@ -1,0 +1,25 @@
+{
+  "id": "strings-input",
+  "title": "Texte und Eingaben",
+  "intro": "Du lernst, wie du Texte verbindest, Eingaben einliest und in Zahlen umwandelst.",
+  "audience": { "minAge": 11, "maxAge": 14 },
+  "steps": [
+    { "id": "l1", "type": "learn", "title": "Texte verbinden", "text": "Mit `+` kannst du Texte aneinanderhängen. Das nennt man verketten.\n\nPython fügt dabei keine Leerzeichen ein. Brauchst du eins, musst du es selbst in einen Text schreiben, zum Beispiel `\" \"`.", "code": "print(\"Hal\" + \"lo\")\nprint(\"Hallo\" + \" \" + \"Mia\")\n# Ausgabe:\n# Hallo\n# Hallo Mia", "tip": "`+` hängt Texte ohne Leerzeichen aneinander." },
+    { "id": "e1", "type": "input", "prompt": "Was gibt dieses Programm aus?", "code": "print(\"Fuß\" + \"ball\")", "format": "code", "answers": ["Fußball", "Fussball"], "explanation": "+ hängt die beiden Texte direkt aneinander: Fußball." },
+    { "id": "e2", "type": "choice", "prompt": "Was gibt dieses Programm aus?", "code": "print(\"Guten\" + \"Tag\")", "format": "code", "options": ["GutenTag", "Guten Tag", "\"Guten\" + \"Tag\""], "answer": 0, "explanation": "Python fügt kein Leerzeichen ein. Dafür bräuchte es \"Guten \" oder ein extra \" \"." },
+    { "id": "l2", "type": "learn", "title": "Zettel oder Zahl?", "text": "Ob `+` rechnet oder verkettet, hängt vom Datentyp ab. Zwei Zahlen werden addiert: `3 + 4` ergibt `7`. Zwei Texte werden verkettet: `\"3\" + \"4\"` ergibt `34`.\n\nText und Zahl kannst du nicht mit `+` verbinden. `\"3\" + 4` führt zu einem Fehler.", "code": "print(3 + 4)\nprint(\"3\" + \"4\")\n# Ausgabe:\n# 7\n# 34", "tip": "Zahl + Zahl rechnet, Text + Text verkettet, Text + Zahl ist ein Fehler." },
+    { "id": "e3", "type": "match", "prompt": "Was ergibt jeder Ausdruck?", "format": "code", "pairs": [
+      { "left": "3 + 4", "right": "7" },
+      { "left": "\"3\" + \"4\"", "right": "34" },
+      { "left": "\"3\" + 4", "right": "Fehler" },
+      { "left": "\"a\" + \"b\"", "right": "ab" }
+    ], "explanation": "Zahlen werden addiert, Texte verkettet. Text und Zahl passen nicht zusammen, das gibt einen Fehler." },
+    { "id": "e4", "type": "truefalse", "statement": "\"5\" + 5 ergibt 10.", "format": "code", "answer": false, "explanation": "\"5\" ist Text, 5 ist eine Zahl. Beides mit + zu verbinden, führt zu einem Fehler." },
+    { "id": "l3", "type": "learn", "title": "Eingaben mit input", "text": "Mit `input` stellt ein Programm eine Frage. Der Text in den Klammern erscheint auf dem Bildschirm. Dann wartet das Programm, bis du etwas tippst und Enter drückst.\n\nDeine Antwort kommt immer als Zettel an, also als `str`. Auch wenn du `12` tippst, entsteht der Zettel `\"12\"`.", "code": "name = input(\"Wie heißt du? \")\nprint(\"Hallo \" + name)", "tip": "`input` liefert immer Text (`str`)." },
+    { "id": "e5", "type": "choice", "prompt": "Du tippst 12 ein. Welchen Datentyp hat alter danach?", "code": "alter = input(\"Wie alt bist du? \")", "options": ["str", "int", "float"], "format": "code", "answer": 0, "explanation": "input liefert immer Text. alter enthält also \"12\", einen str." },
+    { "id": "e6", "type": "input", "prompt": "Du tippst Ali ein. Was gibt der print-Befehl aus?", "code": "name = input(\"Name? \")\nprint(\"Hallo \" + name)", "format": "code", "answers": ["Hallo Ali"], "explanation": "name enthält \"Ali\". \"Hallo \" endet mit einem Leerzeichen, darum entsteht Hallo Ali." },
+    { "id": "l4", "type": "learn", "title": "Text in Zahl umwandeln", "text": "Mit einem Zettel kann Python nicht rechnen. Willst du mit einer Eingabe rechnen, machst du aus dem Zettel erst eine Zahl. Das macht `int()`: Aus `\"12\"` wird `12`.\n\nOft schreibt man beides in eine Zeile: `int(input(...))`. Dann ist die Antwort sofort eine Zahl.", "code": "alter = int(input(\"Alter? \"))\nprint(alter + 1)", "tip": "Zum Rechnen mit Eingaben: `int(input(...))`." },
+    { "id": "e7", "type": "choice", "prompt": "Du tippst 4 ein. Was gibt das Programm aus?", "code": "zahl = input(\"Zahl? \")\nprint(zahl + zahl)", "format": "code", "options": ["44", "8", "Fehler"], "answer": 0, "explanation": "zahl ist der Text \"4\". Text + Text wird verkettet, also 44. Zum Rechnen fehlt int()." },
+    { "id": "e8", "type": "gap", "prompt": "Ergänze so, dass das Programm mit der Eingabe rechnen kann.", "text": "zahl = ___(input(\"Zahl? \"))\nprint(zahl * 2)", "answers": ["int"], "distractors": ["str", "print", "type"], "format": "code", "explanation": "int() wandelt den eingegebenen Text in eine ganze Zahl um. Erst dann rechnet zahl * 2 richtig." }
+  ]
+}

@@ -8,6 +8,7 @@ description: Create or revise a learning world for Lernwelten – world.json (ti
 Goal: a reviewed curriculum (outline) for one world. **No lesson files are written here** – that is `/lektionen-erstellen`.
 
 ## 1. Read first
+- `docs/inhalte-erstellen.md` (ids, extending worlds).
 - `CLAUDE.md`, `docs/content-guide.md` (especially "Outline" and the subject section under "Subject rules"), `src/content/schema.js` (`World`, `Outline`).
 - If the world already exists: its `world.json`, `outline.json` and the list of existing lesson files. Existing lesson ids must stay unchanged (saves reference them); never reorder or remove lessons that already have a file unless the owner explicitly says so.
 - One existing world as a format example.
@@ -26,6 +27,7 @@ If the owner already gave this information, skip the question.
   - Lesson ids: short kebab-case English, unique in the world, stable.
   - `topic`: one sentence what the lesson covers. `goals`: 2–4 checkable statements "Du kannst …".
   - Progression: each lesson builds only on earlier ones; first lesson needs no prior knowledge.
+  - Fit the age (content guide, „Age-appropriate teaching“): the younger the audience, the smaller the steps (one concept per lesson, more lessons rather than denser ones) and the more concrete the goals. Only plan topics the youngest learner can grasp with the prior knowledge of that age.
 
 ## 4. Check
 `npm run validate` and `npm test` must be green (the validator checks outline ↔ world consistency). Fix and repeat. Optional: `npm run dev`, then `#/review?world=<id>` shows the outline with all lessons as "fehlt noch".

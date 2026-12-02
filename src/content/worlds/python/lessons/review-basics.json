@@ -1,0 +1,24 @@
+{
+  "id": "review-basics",
+  "title": "Wiederholung",
+  "intro": "Du lernst, alles bisher Gelernte in kleinen Programmen zu kombinieren.",
+  "audience": { "minAge": 11, "maxAge": 14 },
+  "steps": [
+    { "id": "l1", "type": "learn", "title": "Rückblick: Werte und Rechnen", "text": "Variablen speichern Werte mit `=`. Jeder Wert hat einen Datentyp: `int`, `float`, `str` oder `bool`.\n\nPython rechnet mit `+ - * / // %`, Punkt vor Strich. `/` liefert immer einen `float`. Texte verbindest du mit `+`.", "code": "preis = 2\nanzahl = 3\nprint(preis * anzahl)\n# Ausgabe: 6", "tip": "Erst Werte merken, dann Zeile für Zeile nachrechnen." },
+    { "id": "e1", "type": "input", "prompt": "Was gibt dieses Programm aus?", "code": "preis = 3\nanzahl = 4\nprint(preis * anzahl)", "format": "code", "answers": ["12"], "explanation": "preis ist 3, anzahl ist 4. 3 * 4 ergibt 12." },
+    { "id": "e2", "type": "match", "prompt": "Ordne jeder Zeile ihre Ausgabe zu.", "format": "code", "pairs": [
+      { "left": "print(7 // 2)", "right": "3" },
+      { "left": "print(\"7\" + \"2\")", "right": "72" },
+      { "left": "print(7 > 2)", "right": "True" },
+      { "left": "print(type(7.2))", "right": "<class 'float'>" }
+    ], "explanation": "// teilt ganzzahlig, Texte werden verkettet, ein Vergleich ergibt True oder False, und 7.2 ist ein float." },
+    { "id": "l2", "type": "learn", "title": "Rückblick: Entscheidungen", "text": "Vergleiche wie `==`, `!=`, `<` oder `>=` ergeben `True` oder `False`. Mit `and`, `or` und `not` kombinierst du sie.\n\n`if`, `elif` und `else` führen je nach Bedingung andere Zeilen aus. Es läuft nur der erste passende Teil. Die Einrückung zeigt, was dazugehört.", "code": "x = 6\nif x > 5 and x < 10:\n    print(\"Treffer\")", "tip": "Bedingung ausrechnen, dann den passenden Teil suchen." },
+    { "id": "e3", "type": "truefalse", "statement": "Dieses Programm gibt Treffer aus.", "code": "x = 10\nif x > 5 and x < 8:\n    print(\"Treffer\")", "answer": false, "explanation": "x > 5 stimmt, aber x < 8 nicht. Bei and müssen beide stimmen, also wird nichts ausgegeben." },
+    { "id": "e4", "type": "input", "prompt": "Was gibt dieses Programm aus?", "code": "a = 7\nb = 2\nif a % b == 1:\n    print(\"ungerade\")\nelse:\n    print(\"gerade\")", "format": "code", "answers": ["ungerade"], "explanation": "7 % 2 ergibt den Rest 1. Die Bedingung ist True, also läuft der if-Teil." },
+    { "id": "e5", "type": "order", "prompt": "Bringe die Zeilen in Reihenfolge: Das Programm fragt nach dem Alter und gibt ab 12 Jahren „Hallo Teen!“ aus, sonst „Hallo Kind!“.", "format": "code", "items": ["alter = int(input(\"Alter? \"))", "if alter >= 12:", "    print(\"Hallo Teen!\")", "else:", "    print(\"Hallo Kind!\")"], "explanation": "Erst wird das Alter eingelesen und in eine Zahl umgewandelt. Dann folgt if mit seinem Teil und danach else." },
+    { "id": "l3", "type": "learn", "title": "Fehler finden", "text": "Läuft ein Programm nicht wie gedacht, prüfe diese Stellen:\n\nStehen Texte in Anführungszeichen? Steht nach `if`, `elif` und `else` ein Doppelpunkt? Sind die Zeilen darunter eingerückt? Steht beim Vergleichen `==` statt `=`? Wird eine Eingabe mit `int()` umgewandelt, bevor gerechnet wird?", "tip": "Anführungszeichen, Doppelpunkt, Einrückung, `==`, `int()`." },
+    { "id": "e6", "type": "gap", "prompt": "Ergänze so, dass Acht! ausgegeben wird.", "text": "zahl = 8\nif zahl ___ 8:\n    print(\"Acht!\")", "answers": ["=="], "distractors": ["=", "!=", "<"], "format": "code", "explanation": "Zum Vergleichen braucht es ==. Ein einzelnes = speichert nur und ist nach if ein Fehler." },
+    { "id": "e7", "type": "choice", "prompt": "Du tippst 5 ein. Warum meldet das Programm einen Fehler?", "code": "alter = input(\"Alter? \")\nprint(alter + 1)", "options": ["input liefert Text, und Text + Zahl geht nicht.", "Die Variable darf nicht alter heißen.", "In print darf keine Rechnung stehen."], "answer": 0, "explanation": "alter enthält den Text \"5\". Text und Zahl lassen sich nicht mit + verbinden. Mit int(input(...)) klappt es." },
+    { "id": "e8", "type": "choice", "prompt": "Was fehlt in diesem Programm?", "code": "temp = 30\nif temp > 25:\nprint(\"Eis essen!\")", "options": ["Die Einrückung in Zeile 3", "Ein Doppelpunkt in Zeile 2", "Anführungszeichen um 30"], "answer": 0, "explanation": "Die Zeile unter dem if muss eingerückt sein, sonst weiß Python nicht, was zum if gehört. Der Doppelpunkt ist schon da, und 30 ist eine Zahl, die keine Anführungszeichen braucht." }
+  ]
+}

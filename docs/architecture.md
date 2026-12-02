@@ -57,7 +57,7 @@
 - Persisted to `localStorage` key `lernwelten.save` on every change. Export downloads JSON; import replaces the state after validation. Reset asks for confirmation.
 
 ### Content tooling
-- **Authoring:** Claude Code sessions write content via the project skills `/welt-gliedern` (world.json + outline.json) and `/lektionen-erstellen` (lesson files) in `.claude/skills/`; owner guide `docs/inhalte-erstellen.md`.
+- **Authoring:** Claude Code sessions write content via the project skills `/welt-gliedern` (world.json + outline.json) and `/lektionen-erstellen` (lesson files) in `.claude/skills/`; guide (German, for humans: workflow, ids, extending worlds) `docs/inhalte-erstellen.md`; analogies per world in `docs/content-guide.md`.
 - **Outline** (`outline.json`, schema `Outline`): `{ worldId, units: [{ id, title, lessons: [{ id, title, topic, goals[] }] }] }`. Not loaded by the app (only checker, generator, review page). Optional; worlds without one stay valid.
 - **Outline ↔ world rules** (`checkOutline` in `src/content/checks.js`): same unit ids in the same order; each world unit lists a subsequence of its outline unit's lesson ids; no lesson file without outline entry; outline lesson ids unique. Listed lessons must have a file (`check-content.mjs`).
 - `generate-lesson.mjs` (optional, needs API key): Claude (structured output against `Lesson`, `docs/content-guide.md` as instructions, outline + this lesson's entry as context when present) → validated JSON → optionally appended to a unit.
