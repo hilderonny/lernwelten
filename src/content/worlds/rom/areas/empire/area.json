@@ -14,5 +14,14 @@
       "rom/republic"
     ]
   },
-  "lessons": []
+  "lessons": [
+    "crisis",
+    "caesar",
+    "augustus",
+    "pax-romana",
+    "emperors",
+    "germania",
+    "romanization",
+    "review-empire"
+  ]
 }

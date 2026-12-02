@@ -1,0 +1,159 @@
+{
+  "id": "punic-wars",
+  "title": "Rom gegen Karthago",
+  "intro": "Du lernst, wie Rom in drei Kriegen gegen Karthago zur Vormacht im westlichen Mittelmeer wurde.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Karthago",
+      "text": "Karthago war eine reiche Handelsstadt in Nordafrika, nahe dem heutigen Tunis. Gegründet hatten sie Phönizier, ein Seefahrervolk. Karthago hatte eine starke Flotte.\n\nDie Römer nannten die Karthager „Punier“. Darum heißen die Kriege zwischen Rom und Karthago Punische Kriege.",
+      "tip": "Karthago lag in Nordafrika. „Punier“ war der römische Name für die Karthager."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wo lag Karthago?",
+      "options": [
+        "in Nordafrika, nahe dem heutigen Tunis",
+        "in Griechenland",
+        "in Ägypten am Nil",
+        "im Norden Italiens"
+      ],
+      "answer": 0,
+      "explanation": "Karthago lag Sizilien gegenüber. Beide Städte wollten das westliche Mittelmeer beherrschen."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "„Punier“ war der römische Name für die Karthager.",
+      "answer": true,
+      "explanation": "Das Wort kommt vom lateinischen Namen für die Phönizier, die Karthago gegründet hatten."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Der Erste Punische Krieg",
+      "text": "Von 264 bis 241 v. Chr. kämpften Rom und Karthago um die Insel Sizilien. Rom baute dafür zum ersten Mal eine große Kriegsflotte – und siegte.\n\nSizilien wurde die erste römische Provinz. Eine Provinz ist ein erobertes Gebiet außerhalb Italiens, das ein römischer Statthalter verwaltet.",
+      "tip": "264–241 v. Chr.: Rom gewinnt Sizilien, seine erste Provinz."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Um welche Insel ging es im Ersten Punischen Krieg?",
+      "answers": [
+        "Sizilien",
+        "Sicilia"
+      ],
+      "explanation": "Sizilien liegt zwischen Italien und Nordafrika. Wer die Insel hatte, kontrollierte wichtige Seewege."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Hannibal über die Alpen",
+      "text": "Im Zweiten Punischen Krieg (218–201 v. Chr.) wagte der karthagische Feldherr Hannibal einen kühnen Plan. 218 v. Chr. zog er mit seinem Heer und Kriegselefanten von Spanien aus über die Pyrenäen und die Alpen nach Italien.\n\nIn Kälte und Schnee starben viele Soldaten und fast alle Elefanten.",
+      "tip": "218 v. Chr.: Hannibal zieht von Spanien über die Alpen nach Italien."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Hannibal zog 218 v. Chr. mit Elefanten über die ___ nach Italien.",
+      "answers": [
+        "Alpen"
+      ],
+      "distractors": [
+        "Karpaten",
+        "Anden",
+        "Ural"
+      ],
+      "explanation": "Die Römer erwarteten einen Angriff über das Meer, nicht über das Hochgebirge. Darum war der Zug so überraschend."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Von wo aus brach Hannibal zu seinem Zug nach Italien auf?",
+      "options": [
+        "von Spanien",
+        "von Sizilien",
+        "von Griechenland",
+        "von Ägypten"
+      ],
+      "answer": 0,
+      "explanation": "Karthago besaß damals Gebiete in Spanien. Von dort war der Landweg nach Italien möglich."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Von Cannae nach Zama",
+      "text": "216 v. Chr. erlitt Rom bei Cannae eine seiner schwersten Niederlagen; Zehntausende römische Soldaten starben. Doch die meisten Bundesgenossen in Mittelitalien blieben Rom treu, und Rom stellte neue Heere auf.\n\n202 v. Chr. besiegte der römische Feldherr Scipio Hannibal bei Zama in Nordafrika. Karthago verlor seine Flotte und Spanien.",
+      "tip": "216 v. Chr. Niederlage bei Cannae, 202 v. Chr. Sieg Roms bei Zama."
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Bringe die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "264 v. Chr.: Beginn des Ersten Punischen Krieges",
+        "218 v. Chr.: Hannibal überquert die Alpen",
+        "216 v. Chr.: Niederlage Roms bei Cannae",
+        "202 v. Chr.: Sieg Scipios bei Zama",
+        "146 v. Chr.: Zerstörung Karthagos"
+      ],
+      "explanation": "Achte bei „v. Chr.“ darauf: Die größere Zahl liegt weiter in der Vergangenheit."
+    },
+    {
+      "id": "l5",
+      "type": "learn",
+      "title": "Das Ende Karthagos",
+      "text": "Karthago wurde wieder wohlhabend. Viele Senatoren in Rom sahen darin eine Gefahr. Im Dritten Punischen Krieg (149–146 v. Chr.) belagerten die Römer die Stadt.\n\n146 v. Chr. zerstörten sie Karthago vollständig. Die überlebenden Einwohner wurden versklavt. Rom war nun die Vormacht im westlichen Mittelmeer; Karthagos Land wurde die Provinz Africa.",
+      "tip": "146 v. Chr.: Rom zerstört Karthago und beherrscht das westliche Mittelmeer."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Ordne die Kriege und Personen zu.",
+      "pairs": [
+        {
+          "left": "264–241 v. Chr.",
+          "right": "Erster Punischer Krieg"
+        },
+        {
+          "left": "218–201 v. Chr.",
+          "right": "Zweiter Punischer Krieg"
+        },
+        {
+          "left": "149–146 v. Chr.",
+          "right": "Dritter Punischer Krieg"
+        },
+        {
+          "left": "Hannibal",
+          "right": "Feldherr Karthagos"
+        }
+      ],
+      "explanation": "Die drei Kriege umfassen zusammen über 100 Jahre. Der zweite mit Hannibal war der gefährlichste für Rom."
+    },
+    {
+      "id": "e8",
+      "type": "multi",
+      "prompt": "Welche Folgen hatten die Punischen Kriege? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Rom beherrschte das westliche Mittelmeer.",
+        "Rom bekam Provinzen wie Sizilien und Africa.",
+        "Die Überlebenden Karthagos wurden versklavt.",
+        "Karthago wurde die Hauptstadt Roms.",
+        "Hannibal wurde römischer Konsul."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Für Rom bedeuteten die Kriege Macht und Reichtum, für die Menschen in Karthago Tod und Versklavung."
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "pax-romana",
+  "title": "Pax Romana",
+  "intro": "Du lernst, was die Pax Romana war und wie Rom seine Provinzen verwaltete.",
+  "audience": {
+    "minAge": 13,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Römischer Frieden",
+      "text": "Nach den Bürgerkriegen herrschte im Inneren des Reiches rund 200 Jahre lang weitgehend Frieden: die Pax Romana, der „römische Frieden“. Sie reichte etwa von Augustus bis um 180 n. Chr.\n\nGanz friedlich war es aber nicht: An den Grenzen gab es Kriege, und Aufstände in Provinzen schlug Rom blutig nieder.",
+      "tip": "Pax Romana: rund 200 Jahre weitgehender Frieden im Inneren des Reiches."
+    },
+    {
+      "id": "e1",
+      "type": "input",
+      "prompt": "Wie heißt der lateinische Name für den römischen Frieden?",
+      "answers": [
+        "Pax Romana",
+        "Pax"
+      ],
+      "explanation": "Pax heißt Frieden. Die Pax Romana gilt als eine der friedlichsten Zeiten der Antike – zumindest im Inneren."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Während der Pax Romana gab es nirgends im Reich Krieg oder Gewalt.",
+      "answer": false,
+      "explanation": "An den Grenzen wurde weiter gekämpft, und Aufstände wurden niedergeschlagen. Frieden herrschte vor allem im Inneren."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Handel ohne Grenzen",
+      "text": "Die Römer nannten das Mittelmeer mare nostrum, „unser Meer“, denn alle Küsten gehörten zum Reich. Schiffe brachten Getreide aus Ägypten und Olivenöl aus Spanien nach Rom.\n\nIm ganzen Reich galt dieselbe Währung, zum Beispiel der Denar – ähnlich wie der Euro heute in vielen Ländern Europas.",
+      "tip": "Mare nostrum, eine Währung, sichere Wege: Der Handel blühte."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Was bedeutet mare nostrum?",
+      "options": [
+        "unser Meer",
+        "Meer des Friedens",
+        "großes Wasser",
+        "Meer der Feinde"
+      ],
+      "answer": 0,
+      "explanation": "Rund um das Mittelmeer lag nur römisches Gebiet. Darum konnten Schiffe sicher Waren transportieren."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "Ägypten",
+          "right": "Getreide für Rom"
+        },
+        {
+          "left": "Spanien",
+          "right": "Olivenöl"
+        },
+        {
+          "left": "Denar",
+          "right": "Münze im ganzen Reich"
+        },
+        {
+          "left": "mare nostrum",
+          "right": "das Mittelmeer"
+        }
+      ],
+      "explanation": "Das Reich war wie ein großer Markt. Waren aus allen Provinzen kamen nach Rom."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Straßen als Adern",
+      "text": "Ein dichtes Netz gepflasterter Straßen verband die Provinzen – wie Adern im Körper. Meilensteine zeigten Entfernungen an.\n\nAuf den Straßen zogen Legionen, Händler und Boten des Staates. Nachrichten konnten so in wenigen Tagen große Strecken zurücklegen.",
+      "tip": "Straßen hielten das Reich zusammen."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "An römischen Straßen zeigten Meilensteine die Entfernungen an.",
+      "answer": true,
+      "explanation": "Ein Meilenstein stand etwa alle 1,5 Kilometer. Eine römische Meile waren 1000 Doppelschritte."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Provinzen",
+      "text": "Gebiete außerhalb Italiens waren Provinzen. Jede verwaltete ein Statthalter. Er sorgte für Ordnung, sprach Recht und ließ Steuern eintreiben.\n\nDie Städte regelten vieles selbst. Mit der Zeit bekamen immer mehr Menschen in den Provinzen das römische Bürgerrecht; 212 n. Chr. fast alle freien Einwohner.",
+      "tip": "Eine Provinz verwaltete ein Statthalter."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Eine Provinz wurde von einem ___ verwaltet, der Ordnung hielt und Steuern eintreiben ließ.",
+      "answers": [
+        "Statthalter"
+      ],
+      "distractors": [
+        "Volkstribun",
+        "Zenturio",
+        "Ädil"
+      ],
+      "explanation": "Der Statthalter vertrat Rom in der Provinz. Oft befehligte er dort auch die Legionen."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Was gehörte zur Pax Romana? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Frieden im Inneren des Reiches",
+        "blühender Handel im Mittelmeer",
+        "gute Straßen zwischen den Provinzen",
+        "keinerlei Kriege an den Grenzen",
+        "eine eigene Währung in jeder Stadt"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "An den Grenzen wurde weiter gekämpft. Und gerade die gemeinsame Währung erleichterte den Handel."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Ein Händler möchte Waren von Spanien nach Rom bringen. Was hilft ihm in der Pax Romana am meisten?",
+      "options": [
+        "sichere Seewege und eine gemeinsame Währung",
+        "ein Brief des Königs von Rom",
+        "die Hilfe der Volkstribune",
+        "eine Erlaubnis von Hannibal"
+      ],
+      "answer": 0,
+      "explanation": "Frieden, sichere Wege und dasselbe Geld überall machten Handel über weite Strecken einfach."
+    }
+  ]
+}

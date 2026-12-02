@@ -1,0 +1,147 @@
+{
+  "id": "army",
+  "title": "Die Legion",
+  "intro": "Du lernst, wie eine römische Legion aufgebaut war und warum das Heer so erfolgreich war.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Bürger als Soldaten",
+      "text": "In der Republik waren die Soldaten römische Bürger mit Besitz, meist Bauern. Sie kauften ihre Ausrüstung selbst.\n\nNach einem Feldzug kehrten sie auf ihre Höfe zurück. Es gab also noch kein Heer aus Berufssoldaten.",
+      "tip": "In der Republik kämpften Bürger, die ihre Ausrüstung selbst bezahlten."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "In der Republik bezahlten die Soldaten ihre Ausrüstung selbst.",
+      "answer": true,
+      "explanation": "Darum konnten nur Bürger mit etwas Besitz dienen. Später änderte sich das – davon erfährst du im nächsten Gebiet."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Aufbau einer Legion",
+      "text": "Eine Legion hatte etwa 4000 bis 5000 Soldaten. Stell sie dir wie eine große Schule vor: Sie ist in viele Klassen eingeteilt.\n\nEine solche „Klasse“ hieß Zenturie, ihr Anführer Zenturio. Das Wort kommt von centum = hundert, auch wenn eine Zenturie meist weniger Männer hatte.",
+      "tip": "Eine Legion bestand aus Zenturien, die jeweils ein Zenturio führte."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Wer führte eine Zenturie an?",
+      "options": [
+        "der Zenturio",
+        "der Konsul",
+        "ein Senator",
+        "ein Volkstribun"
+      ],
+      "answer": 0,
+      "explanation": "Der Zenturio kannte seine Männer genau. Er sorgte für Ordnung und ging im Kampf voran."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Eine Legion war in kleinere Einheiten eingeteilt, die ___.",
+      "answers": [
+        "Zenturien"
+      ],
+      "distractors": [
+        "Provinzen",
+        "Kolonien",
+        "Konsuln"
+      ],
+      "explanation": "Kleine Einheiten mit festen Anführern machten das große Heer gut lenkbar."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Drei Reihen",
+      "text": "In der Schlacht stellten sich die Fußsoldaten in drei Reihen auf. Vorn standen die jüngeren Soldaten (Hastati), dahinter erfahrenere (Principes), ganz hinten die ältesten (Triarier).\n\nWurde die erste Reihe müde, rückte die nächste vor – wie beim Sport, wenn frische Spieler eingewechselt werden.",
+      "tip": "Vorn die Jüngeren, hinten die Erfahrensten: Hastati → Principes → Triarier"
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "prompt": "Bringe die drei Reihen in die richtige Reihenfolge – von vorn nach hinten.",
+      "items": [
+        "Hastati",
+        "Principes",
+        "Triarier"
+      ],
+      "explanation": "Die Erfahrensten standen hinten. Sie griffen erst ein, wenn es wirklich schwierig wurde."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Ausrüstung",
+      "text": "Ein Legionär trug einen Helm und oft ein Kettenhemd. Er hatte einen großen Schild (scutum) und ein Kurzschwert (gladius). Viele trugen außerdem Wurfspeere (pila; ein Speer hieß pilum).\n\nDie Ausrüstung war schwer: Auf Märschen trugen die Soldaten auch Werkzeug und Vorräte.",
+      "tip": "gladius = Kurzschwert, scutum = Schild, pilum = Wurfspeer"
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne die lateinischen Begriffe zu.",
+      "pairs": [
+        {
+          "left": "gladius",
+          "right": "Kurzschwert"
+        },
+        {
+          "left": "scutum",
+          "right": "großer Schild"
+        },
+        {
+          "left": "pilum",
+          "right": "Wurfspeer"
+        },
+        {
+          "left": "Zenturio",
+          "right": "Anführer einer Zenturie"
+        }
+      ],
+      "explanation": "Diese lateinischen Wörter tauchen in vielen Büchern und Museen über Rom auf."
+    },
+    {
+      "id": "l5",
+      "type": "learn",
+      "title": "Lager, Drill und Ordnung",
+      "text": "Nach jedem Marschtag bauten die Soldaten ein befestigtes Lager mit Graben und Wall – immer nach demselben Plan. So fand jeder sofort seinen Platz, wie bei einer Klassenfahrt mit festem Zimmerplan.\n\nHartes Training und strenge Disziplin gehörten dazu. Verluste konnte Rom ersetzen, weil Bürger und Bundesgenossen immer neue Soldaten stellten.",
+      "tip": "Ordnung, Training und viele Soldaten machten das römische Heer erfolgreich."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Warum war das römische Heer so erfolgreich? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "hartes Training und strenge Disziplin",
+        "eine feste Ordnung in Einheiten und Lagern",
+        "Ersatz durch Bürger und Bundesgenossen",
+        "Nur die Römer kannten Schwerter.",
+        "Die Soldaten kämpften ohne Anführer."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Auch andere Völker hatten Schwerter. Roms Stärke waren Organisation, Training und die vielen Soldaten."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Warum bauten die Soldaten jeden Abend ein Lager nach demselben Plan?",
+      "options": [
+        "Sie waren geschützt und jeder fand schnell seinen Platz.",
+        "Der Senat wollte die Soldaten beschäftigen.",
+        "Sie wollten an jedem Ort eine Stadt gründen.",
+        "Sie mussten für jedes Lager Steuern zahlen."
+      ],
+      "answer": 0,
+      "explanation": "Graben und Wall schützten vor Überfällen in der Nacht. Der feste Plan sparte Zeit und verhinderte Durcheinander."
+    }
+  ]
+}

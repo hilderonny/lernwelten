@@ -1,0 +1,141 @@
+{
+  "id": "third-century",
+  "title": "Die Reichskrise",
+  "intro": "Du lernst, warum das Reich im 3. Jahrhundert in eine schwere Krise geriet.",
+  "audience": {
+    "minAge": 14,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Kaiser im Schnelldurchlauf",
+      "text": "Von 235 bis 284 n. Chr. wechselten die Kaiser in schneller Folge: In rund 50 Jahren herrschten über 20 Kaiser, die meisten nur kurz. Viele wurden ermordet.\n\nOft riefen Truppen ihren eigenen Feldherrn zum Kaiser aus. Man nennt diese Herrscher deshalb Soldatenkaiser.",
+      "tip": "235–284 n. Chr.: Soldatenkaiser – viele Kaiser in kurzer Zeit, eingesetzt vom Heer."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wer machte im 3. Jahrhundert meist die Kaiser?",
+      "options": [
+        "das Heer",
+        "die Volkstribune",
+        "der König von Persien",
+        "die Bürger in freien Wahlen"
+      ],
+      "answer": 0,
+      "explanation": "Truppen riefen ihre Feldherren zu Kaisern aus. Wer die Soldaten nicht zufriedenstellte, wurde schnell gestürzt."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Zwischen 235 und 284 n. Chr. herrschten über 20 Kaiser.",
+      "answer": true,
+      "explanation": "Ein so schneller Wechsel verhinderte jede langfristige Politik."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Angriffe an allen Grenzen",
+      "text": "Gleichzeitig wurde das Reich von außen bedrängt: Alamannen und Franken überquerten den Rhein, Goten die Donau. Im Osten griff das neue Perserreich der Sasaniden an; 260 n. Chr. geriet Kaiser Valerian sogar in persische Gefangenschaft.\n\nUm 260 n. Chr. gab Rom den Limes auf. Zeitweise spalteten sich Gebiete im Westen und Osten vom Reich ab.",
+      "tip": "Im 3. Jahrhundert wurde das Reich an Rhein, Donau und im Osten zugleich angegriffen."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Wer bedrängte das Reich wo?",
+      "pairs": [
+        {
+          "left": "Alamannen und Franken",
+          "right": "am Rhein"
+        },
+        {
+          "left": "Goten",
+          "right": "an der Donau"
+        },
+        {
+          "left": "Sasaniden",
+          "right": "im Osten (Perserreich)"
+        },
+        {
+          "left": "Kaiser Valerian",
+          "right": "260 n. Chr. von den Persern gefangen"
+        }
+      ],
+      "explanation": "Weil die Angriffe an mehreren Fronten gleichzeitig kamen, konnte das Heer nicht überall sein."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Geld verliert seinen Wert",
+      "text": "Für die vielen Kriege brauchten die Kaiser Geld, um Soldaten zu bezahlen. Sie ließen Münzen mit immer weniger Silber prägen. Das ist wie Saft, der immer stärker mit Wasser verdünnt wird: Es sieht nach mehr aus, ist aber weniger wert.\n\nDie Händler merkten das und verlangten mehr Münzen für ihre Waren. Die Preise stiegen. Man nennt das Geldentwertung.",
+      "tip": "Weniger Silber in den Münzen → Geld verliert an Wert → Preise steigen."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Weil die Münzen immer weniger ___ enthielten, stiegen die Preise.",
+      "answers": [
+        "Silber"
+      ],
+      "distractors": [
+        "Wasser",
+        "Holz",
+        "Papier"
+      ],
+      "explanation": "Der Wert einer Münze hing am Edelmetall. Weniger Silber hieß: Man brauchte mehr Münzen für dieselbe Ware."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Wie nennt man es, wenn Geld an Wert verliert und die Preise steigen?",
+      "answers": [
+        "Geldentwertung",
+        "Inflation",
+        "die Geldentwertung",
+        "die Inflation"
+      ],
+      "explanation": "Das Fachwort dafür ist Inflation. Sie traf vor allem Menschen, die von festen Löhnen lebten."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Ursachen und Folgen",
+      "text": "Die Probleme verstärkten sich gegenseitig: Angriffe an den Grenzen → mehr Soldaten nötig → mehr Geld nötig → schlechtere Münzen → steigende Preise.\n\nUnzufriedene Truppen stürzten Kaiser und erhoben neue. Jeder Bürgerkrieg schwächte die Grenzen weiter – ein Teufelskreis.",
+      "tip": "Die Reichskrise war ein Teufelskreis aus Angriffen, Geldnot und Machtkämpfen."
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Bringe die Ursachenkette in die richtige Reihenfolge.",
+      "items": [
+        "Angriffe an den Grenzen",
+        "Es werden mehr Soldaten gebraucht.",
+        "Der Kaiser braucht mehr Geld.",
+        "Münzen enthalten weniger Silber.",
+        "Die Preise steigen."
+      ],
+      "explanation": "Jeder Schritt folgt aus dem vorherigen. So wurde aus einem militärischen Problem ein Problem für alle."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Merkmale hatte die Reichskrise des 3. Jahrhunderts? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "schneller Wechsel der Kaiser",
+        "Angriffe an mehreren Grenzen",
+        "Geldentwertung und steigende Preise",
+        "die größte Ausdehnung des Reiches",
+        "ein jahrhundertelanger Frieden"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Die größte Ausdehnung und die Pax Romana gehörten zur Zeit davor, ins 2. Jahrhundert."
+    }
+  ]
+}

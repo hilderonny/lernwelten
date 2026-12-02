@@ -1,0 +1,139 @@
+{
+  "id": "christianity",
+  "title": "Vom Verbot zur Staatsreligion",
+  "intro": "Du lernst, wie das Christentum von einer verfolgten Religion zur Staatsreligion wurde.",
+  "audience": {
+    "minAge": 14,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Warum Christen verdächtig waren",
+      "text": "Die Römer verehrten viele Götter und duldeten auch fremde Kulte. Erwartet wurde aber, dass alle den Göttern und für den Kaiser opfern. Das galt als Zeichen der Treue zum Staat.\n\nChristen glaubten an einen einzigen Gott und verweigerten diese Opfer. Viele Römer hielten sie deshalb für illoyal und gaben ihnen die Schuld, wenn die Götter scheinbar zürnten – etwa bei Seuchen oder Niederlagen.",
+      "tip": "Christen verweigerten das Opfer für Götter und Kaiser – das machte sie verdächtig."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Warum gerieten Christen in Verdacht?",
+      "options": [
+        "Sie weigerten sich, den Göttern und für den Kaiser zu opfern.",
+        "Sie wollten einen eigenen König in Rom.",
+        "Sie verbündeten sich mit Karthago.",
+        "Sie zahlten keine Steuern."
+      ],
+      "answer": 0,
+      "explanation": "Das Opfer war für Römer ein Zeichen der Treue. Wer es verweigerte, schien sich gegen die Gemeinschaft zu stellen."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Welche Gründe hatten die Verfolgungen? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Christen verweigerten das Opfer für den Kaiser.",
+        "Man hielt sie für illoyal gegenüber dem Staat.",
+        "Man gab ihnen die Schuld an Unglücken.",
+        "Sie hatten Konstantinopel erobert."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Die Vorwürfe hatten mit Religion und Treue zu tun, nicht mit Eroberungen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Verfolgungen",
+      "text": "Verfolgungen gab es nicht ständig, sondern in Wellen. 64 n. Chr. ließ Nero nach dem Brand Roms Christen in der Stadt hinrichten. 250 befahl Kaiser Decius allen Bewohnern zu opfern – wer sich weigerte, wurde bestraft.\n\nDie schwerste Verfolgung begann 303 unter Diokletian: Kirchen wurden zerstört, Schriften verbrannt, viele Christen getötet.",
+      "tip": "Verfolgungen kamen in Wellen: Nero 64, Decius 250, Diokletian ab 303."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Die Christen wurden im Römischen Reich ohne Unterbrechung verfolgt.",
+      "answer": false,
+      "explanation": "Zwischen den Verfolgungen gab es lange ruhigere Zeiten, in denen die Gemeinden wuchsen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Duldung",
+      "text": "311 erließ Kaiser Galerius ein Toleranzedikt: Die Verfolgung wurde beendet. 313 vereinbarten Konstantin und Licinius Religionsfreiheit für alle.\n\nDas Christentum war nun erlaubt. Konstantin förderte es, etwa durch den Bau großer Kirchen.",
+      "tip": "313: Religionsfreiheit – das Christentum ist erlaubt."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "In welchem Jahr vereinbarten Konstantin und Licinius Religionsfreiheit auch für Christen?",
+      "answers": [
+        "313",
+        "313 n. Chr.",
+        "313 n.Chr."
+      ],
+      "explanation": "Diese Vereinbarung wird oft „Mailänder Toleranzedikt“ genannt, weil sie in Mailand getroffen wurde."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Staatsreligion",
+      "text": "380 erklärte Kaiser Theodosius das Christentum zur Staatsreligion. Ab 391/392 verbot er die Opfer für die alten Götter.\n\nDamit kehrte sich die Lage um: Nun wurden Anhänger der alten Religionen benachteiligt, Tempel geschlossen und manche zerstört.",
+      "tip": "380: Das Christentum wird Staatsreligion."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "380 machte Kaiser ___ das Christentum zur Staatsreligion.",
+      "answers": [
+        "Theodosius"
+      ],
+      "distractors": [
+        "Nero",
+        "Diokletian",
+        "Augustus"
+      ],
+      "explanation": "Theodosius regierte gegen Ende des 4. Jahrhunderts. Unter ihm wurden die alten Kulte schließlich verboten."
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Bringe die Stationen in die richtige Reihenfolge.",
+      "items": [
+        "64: Verfolgung unter Nero in Rom",
+        "250: Opferbefehl des Decius",
+        "303: Verfolgung unter Diokletian",
+        "313: Religionsfreiheit",
+        "380: Staatsreligion"
+      ],
+      "explanation": "In gut 300 Jahren wurde aus einer verfolgten Minderheit die Religion des Staates."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Ordne die Jahre zu.",
+      "pairs": [
+        {
+          "left": "303",
+          "right": "Beginn der großen Verfolgung"
+        },
+        {
+          "left": "311",
+          "right": "Toleranzedikt des Galerius"
+        },
+        {
+          "left": "313",
+          "right": "Religionsfreiheit für alle"
+        },
+        {
+          "left": "380",
+          "right": "Christentum wird Staatsreligion"
+        }
+      ],
+      "explanation": "Innerhalb von nur 80 Jahren wandelte sich die Lage der Christen völlig."
+    }
+  ]
+}

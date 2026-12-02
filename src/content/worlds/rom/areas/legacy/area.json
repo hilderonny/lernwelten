@@ -14,5 +14,14 @@
       "rom/empire"
     ]
   },
-  "lessons": []
+  "lessons": [
+    "third-century",
+    "diocletian-constantine",
+    "christianity",
+    "fall-west",
+    "east-rome",
+    "legacy-language",
+    "legacy-law-cities",
+    "review-legacy"
+  ]
 }

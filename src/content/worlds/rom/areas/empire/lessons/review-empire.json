@@ -1,0 +1,132 @@
+{
+  "id": "review-empire",
+  "title": "Wiederholung: Caesar und die Kaiser",
+  "intro": "Du wiederholst die Zeit von der Krise der Republik bis zu Kaiser Hadrian.",
+  "audience": {
+    "minAge": 13,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Von der Republik zum Kaiser",
+      "text": "Armut und Streit um Land führten zur Krise (Gracchen ab 133 v. Chr.). Berufssoldaten folgten ihren Feldherren, Bürgerkriege begannen. Caesar überschritt 49 v. Chr. den Rubikon und wurde 44 v. Chr. ermordet. Octavian siegte 31 v. Chr. bei Actium und hieß ab 27 v. Chr. Augustus.",
+      "tip": "Krise → Caesar → Augustus: Aus der Republik wurde das Prinzipat."
+    },
+    {
+      "id": "e1",
+      "type": "order",
+      "prompt": "Bringe die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "Reformversuch des Tiberius Gracchus",
+        "Caesar überschreitet den Rubikon",
+        "Ermordung Caesars",
+        "Schlacht bei Actium",
+        "Octavian erhält den Namen Augustus"
+      ],
+      "explanation": "133, 49, 44, 31, 27 v. Chr. – bei Jahren vor Christus werden die Zahlen kleiner, je später es ist."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Warum wurden Feldherren in der späten Republik so mächtig?",
+      "options": [
+        "Ihre Soldaten waren ihnen treuer als dem Senat.",
+        "Der Senat hatte sie zu Königen gewählt.",
+        "Sie besaßen die einzigen Schiffe im Mittelmeer.",
+        "Die Volkstribune hatten das Heer abgeschafft."
+      ],
+      "answer": 0,
+      "explanation": "Seit Marius hofften Berufssoldaten auf Land von ihrem Feldherrn. Damit hatten Feldherren eine eigene Macht."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Republik und Prinzipat",
+      "text": "In der Republik teilten sich viele die Macht: Beamte für ein Jahr, mindestens zwei pro Amt, ein mächtiger Senat. Im Prinzipat gab es Senat und Konsuln weiter, aber der princeps befehligte das Heer und entschied allein – und die Herrschaft blieb in seiner Familie.",
+      "tip": "Prinzipat: republikanische Fassade, aber ein Herrscher auf Lebenszeit."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "Konsuln regieren gemeinsam für ein Jahr.",
+          "right": "Republik"
+        },
+        {
+          "left": "Ein princeps herrscht auf Lebenszeit.",
+          "right": "Prinzipat"
+        },
+        {
+          "left": "Der Herrscher heißt „der Erhabene“.",
+          "right": "Augustus"
+        },
+        {
+          "left": "Die Herrschaft bleibt in einer Familie.",
+          "right": "Erbfolge im Kaiserhaus"
+        }
+      ],
+      "explanation": "Im Prinzipat sah vieles aus wie früher, doch die Macht lag bei einem Mann und seiner Familie."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Im Prinzipat wurde der Senat abgeschafft.",
+      "answer": false,
+      "explanation": "Der Senat bestand weiter und tagte. Seine Macht war aber viel kleiner, weil der princeps Heer und Geld kontrollierte."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Wie heißt die Herrschaftsform, die Augustus 27 v. Chr. begründete?",
+      "answers": [
+        "Prinzipat",
+        "Principat",
+        "das Prinzipat"
+      ],
+      "explanation": "Der Name kommt von princeps, „der Erste“."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die Kaiserzeit bis Hadrian",
+      "text": "Pax Romana: rund 200 Jahre Frieden im Inneren. 9 n. Chr. Varusschlacht, danach blieben Rhein und Donau die Grenze, später gesichert durch den Limes. Nero (Brand 64 n. Chr.), Vespasian (Kolosseum), Trajan (größte Ausdehnung um 117 n. Chr.), Hadrian (Hadrianswall).",
+      "tip": "Varusschlacht 9 n. Chr., größte Ausdehnung um 117 n. Chr."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Nach der ___ 9 n. Chr. gab Rom den Plan einer Provinz bis zur Elbe auf.",
+      "answers": [
+        "Varusschlacht"
+      ],
+      "distractors": [
+        "Seeschlacht bei Actium",
+        "Iden des März",
+        "Pax Romana"
+      ],
+      "explanation": "Nach dem Verlust von drei Legionen sicherte Rom lieber die Grenze an Rhein und Donau."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Aussagen zur Kaiserzeit sind richtig? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Unter Trajan war das Reich am größten.",
+        "Der Limes kontrollierte die Grenze in Germanien.",
+        "Köln entstand als römische Kolonie.",
+        "Nero ließ das Kolosseum eröffnen."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Das Kolosseum begann Vespasian, eröffnet hat es sein Sohn Titus 80 n. Chr."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "crisis",
+  "title": "Die Republik in der Krise",
+  "intro": "Du lernst, warum die Republik nach ihren großen Siegen in eine tiefe Krise geriet.",
+  "audience": {
+    "minAge": 13,
+    "maxAge": 16
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Reich, aber unruhig",
+      "text": "Nach den Punischen Kriegen beherrschte Rom das Mittelmeer. Viele Senatorenfamilien wurden sehr reich.\n\nKleinbauern dagegen dienten oft jahrelang weit weg im Heer, und ihre Höfe verfielen. Reiche kauften das Land auf und ließen riesige Güter von Sklaven bewirtschaften. Viele Bauern verloren alles und zogen arm nach Rom.",
+      "tip": "Die Eroberungen machten wenige reich – viele Kleinbauern verarmten."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Von den Eroberungen profitierten alle Römer gleichermaßen.",
+      "answer": false,
+      "explanation": "Reiche Familien gewannen Land und Sklaven, während viele Kleinbauern ihre Höfe verloren. Die Kluft zwischen Arm und Reich wuchs."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Warum verloren viele Kleinbauern ihre Höfe?",
+      "options": [
+        "Sie dienten jahrelang im Heer, und ihre Höfe verfielen.",
+        "Der Senat verbot ihnen die Landwirtschaft.",
+        "Hannibal zerstörte alle Höfe in ganz Italien.",
+        "Sie wollten lieber Senatoren werden."
+      ],
+      "answer": 0,
+      "explanation": "Wer lange im Krieg war, konnte seinen Hof nicht bestellen. Gegen die großen Güter der Reichen hatten die Kleinbauern dann kaum eine Chance."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die Gracchen",
+      "text": "133 v. Chr. wollte der Volkstribun Tiberius Gracchus Staatsland an arme Bürger verteilen. Viele Senatoren waren dagegen, denn sie nutzten dieses Land selbst.\n\nNoch im selben Jahr wurden Tiberius und viele Anhänger von Gegnern aus dem Senat erschlagen. Sein Bruder Gaius versuchte ähnliche Reformen und kam 121 v. Chr. ebenfalls gewaltsam ums Leben.",
+      "tip": "Die Gracchen wollten Land an Arme verteilen und scheiterten am Widerstand vieler Senatoren."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Wie nennt man die beiden Brüder Tiberius und Gaius, die Land an arme Bürger verteilen wollten?",
+      "answers": [
+        "Gracchen",
+        "die Gracchen",
+        "Gracchus",
+        "Gracchus-Brüder"
+      ],
+      "explanation": "Die Gracchen sind ein frühes Beispiel dafür, dass politischer Streit in Rom mit Gewalt statt mit Abstimmungen entschieden wurde."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Was wollte Tiberius Gracchus erreichen?",
+      "options": [
+        "Staatsland an arme Bürger verteilen",
+        "sich zum König krönen lassen",
+        "Karthago wieder aufbauen",
+        "den Senat vergrößern"
+      ],
+      "answer": 0,
+      "explanation": "Mit eigenem Land sollten die Armen wieder Bauern werden – und damit auch wieder als Soldaten dienen können."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die Heeresreform des Marius",
+      "text": "Um 107 v. Chr. nahm der Konsul Marius auch besitzlose Freiwillige ins Heer auf. Der Staat stellte die Ausrüstung. So entstand ein Heer aus Berufssoldaten, die viele Jahre dienten.\n\nAm Ende hofften sie auf Land – und das erwarteten sie von ihrem Feldherrn, nicht vom Senat. Wie Spieler, die eher ihrem Trainer treu sind als ihrem Verein.",
+      "tip": "Die Soldaten hielten zu dem Feldherrn, der für sie sorgte."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Nach der Reform des ___ dienten auch besitzlose Bürger als Berufssoldaten.",
+      "answers": [
+        "Marius"
+      ],
+      "distractors": [
+        "Caesar",
+        "Hannibal",
+        "Gracchus"
+      ],
+      "explanation": "Vorher mussten Soldaten ihre Ausrüstung selbst bezahlen. Marius öffnete das Heer für Arme."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Warum folgten viele Soldaten eher ihrem Feldherrn als dem Senat?",
+      "options": [
+        "Sie erwarteten von ihm Beute und Land für die Zeit nach dem Dienst.",
+        "Der Senat hatte das Heer abgeschafft.",
+        "Die Feldherren waren alle Könige.",
+        "Der Senat bezahlte die Soldaten doppelt."
+      ],
+      "answer": 0,
+      "explanation": "Ein Feldherr mit treuen Soldaten hatte eine eigene Machtgrundlage – gefährlich für die Republik."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Bürgerkriege",
+      "text": "88 v. Chr. zog der Feldherr Sulla als erster mit seinem Heer gegen die Stadt Rom, um seine Gegner zu vertreiben.\n\nDanach kämpften immer wieder römische Feldherren mit ihren Heeren gegeneinander. Ein solcher Krieg zwischen Gruppen desselben Staates heißt Bürgerkrieg.",
+      "tip": "Ab 88 v. Chr.: Feldherren führten ihre Heere gegen Rom – Bürgerkriege."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Bringe die Ereignisse in die richtige Reihenfolge.",
+      "items": [
+        "133 v. Chr.: Reformversuch des Tiberius Gracchus",
+        "um 107 v. Chr.: Heeresreform des Marius",
+        "88 v. Chr.: Sulla zieht mit seinem Heer gegen Rom"
+      ],
+      "explanation": "Erst der Streit um Land, dann das neue Berufsheer, dann Feldherren, die ihre Soldaten gegen Rom führten."
+    },
+    {
+      "id": "e8",
+      "type": "multi",
+      "prompt": "Welche Ursachen hatte die Krise der Republik? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Viele Kleinbauern verarmten.",
+        "Es gab heftigen Streit um die Verteilung von Land.",
+        "Soldaten waren ihrem Feldherrn treuer als dem Staat.",
+        "Hannibal eroberte die Stadt Rom.",
+        "Rom hatte keine Provinzen mehr."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Hannibal hat Rom nie erobert. Die Krise kam von innen: Armut, Streit um Land und Heere mit eigenen Interessen."
+    },
+    {
+      "id": "e9",
+      "type": "truefalse",
+      "statement": "Ein Bürgerkrieg ist ein Krieg zwischen zwei fremden Staaten.",
+      "answer": false,
+      "explanation": "Im Bürgerkrieg kämpfen Menschen desselben Staates gegeneinander – in Rom Römer gegen Römer."
+    }
+  ]
+}

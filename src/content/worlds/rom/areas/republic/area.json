@@ -14,5 +14,14 @@
       "rom/origins"
     ]
   },
-  "lessons": []
+  "lessons": [
+    "res-publica",
+    "magistrates",
+    "senate",
+    "orders",
+    "italy",
+    "army",
+    "punic-wars",
+    "review-republic"
+  ]
 }
