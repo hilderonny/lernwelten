@@ -14,5 +14,14 @@
       "latein/salve"
     ]
   },
-  "lessons": []
+  "lessons": [
+    "accusative-a",
+    "accusative-o",
+    "neuter",
+    "persons-a",
+    "e-conjugation",
+    "esse-full",
+    "questions-commands",
+    "review-forum"
+  ]
 }

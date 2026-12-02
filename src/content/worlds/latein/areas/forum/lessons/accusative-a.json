@@ -1,0 +1,167 @@
+{
+  "id": "accusative-a",
+  "title": "Wen oder was? -am",
+  "intro": "Du lernst den Akkusativ auf -am: das Wort, mit dem etwas passiert.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Der Wen-Fall: Akkusativ",
+      "text": "Denk an das Fußballspiel: Der Spieler (Nominativ) schießt den Ball. Der Ball ist das, womit etwas passiert. Im Satz heißt er Objekt und antwortet auf „Wen oder was?“.\n\nDieser Fall heißt Akkusativ (4. Fall). Wörter auf -a bekommen im Akkusativ -am:\n\nSyrus aquam portat. – Syrus trägt das Wasser. (portat = trägt)",
+      "tip": "Akkusativ = Wen oder was? Wörter auf -a bekommen -am."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welches Wort ist in „Syrus aquam portat.“ das Objekt (Wen oder was?)?",
+      "options": [
+        "aquam",
+        "Syrus",
+        "portat"
+      ],
+      "answer": 0,
+      "explanation": "Was trägt Syrus? Das Wasser – aquam mit der Endung -am."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "puellam ist ein Akkusativ.",
+      "answer": true,
+      "explanation": "Die Endung -am zeigt den Akkusativ: puella → puellam."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Verben mit Objekt",
+      "text": "Diese Verben brauchen oft ein Objekt:\n\namat = liebt\nportat = trägt\nexspectat = erwartet, wartet auf\nintrat = betritt\nvocat = ruft\n\nLivia amicam exspectat. – Livia wartet auf die Freundin.",
+      "tip": "Verben wie amat, portat, exspectat haben oft ein Akkusativ-Objekt."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "amat",
+          "right": "liebt"
+        },
+        {
+          "left": "portat",
+          "right": "trägt"
+        },
+        {
+          "left": "exspectat",
+          "right": "erwartet"
+        },
+        {
+          "left": "intrat",
+          "right": "betritt"
+        }
+      ],
+      "explanation": "Alle vier enden auf -t: Einer tut etwas."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze: „Syrus trägt das Wasser.“",
+      "text": "Syrus ___ portat.",
+      "answers": [
+        "aquam"
+      ],
+      "distractors": [
+        "aqua",
+        "aquae"
+      ],
+      "explanation": "Was trägt Syrus? → Akkusativ: aquam."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die Endung entscheidet",
+      "text": "Im Lateinischen zeigt die Endung, wer etwas tut und wen es trifft – nicht die Stelle im Satz:\n\nAmicam Livia vocat. – Livia ruft die Freundin.\n\nAuch Namen bekommen -am: Livia → Liviam, Cornelia → Corneliam.",
+      "tip": "Die Endung zeigt die Rolle im Satz, nicht die Reihenfolge."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Was bedeutet „Dominam Syrus exspectat.“?",
+      "options": [
+        "Syrus wartet auf die Herrin.",
+        "Die Herrin wartet auf Syrus."
+      ],
+      "answer": 0,
+      "explanation": "dominam hat -am, ist also Objekt. Syrus ist das Subjekt, auch wenn er nicht vorne steht."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Übersetze: „Amicam Livia vocat.“",
+      "answers": [
+        "Livia ruft die Freundin.",
+        "Livia ruft die Freundin",
+        "Livia ruft ihre Freundin.",
+        "Livia ruft ihre Freundin",
+        "Livia ruft eine Freundin.",
+        "Livia ruft eine Freundin"
+      ],
+      "explanation": "amicam ist Akkusativ, Livia ist Nominativ – also ruft Livia."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Auf dem Forum",
+      "text": "Das Forum ist der große Marktplatz in Rom. Dort gibt es viele Läden.\n\ntaberna = Laden\npecunia = Geld\n\nCornelia tabernam intrat. – Cornelia betritt den Laden.",
+      "tip": "taberna = Laden, pecunia = Geld."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Wörter stehen im Akkusativ? Mehrere Antworten sind richtig.",
+      "options": [
+        "tabernam",
+        "via",
+        "pecuniam",
+        "villam",
+        "puella"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Der Akkusativ der a-Deklination endet auf -am."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Übersetze: „Cornelia tabernam intrat.“",
+      "answers": [
+        "Cornelia betritt den Laden.",
+        "Cornelia betritt den Laden",
+        "Cornelia betritt einen Laden.",
+        "Cornelia betritt einen Laden",
+        "Cornelia geht in den Laden.",
+        "Cornelia geht in den Laden"
+      ],
+      "explanation": "tabernam ist das Objekt: Was betritt Cornelia? Den Laden."
+    },
+    {
+      "id": "e9",
+      "type": "gap",
+      "prompt": "Ergänze: „Quintus ruft Livia.“",
+      "text": "Quintus ___ vocat.",
+      "answers": [
+        "Liviam"
+      ],
+      "distractors": [
+        "Livia",
+        "Liviae"
+      ],
+      "explanation": "Livia ist hier das Objekt (Wen ruft er?), also Liviam."
+    }
+  ]
+}
