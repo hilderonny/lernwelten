@@ -1,19 +1,23 @@
 // Single-profile save game, persisted in localStorage with JSON export/import.
 import { defineStore } from 'pinia'
 import { z } from 'zod'
-import { levelFromXp, lessonXp, isAreaUnlocked, visibleRewards } from '../lib/progression.js'
-import { items } from '../content/items.js'
+import { levelFromXp, lessonXp, lessonStars, isAreaUnlocked, visibleRewards } from '../lib/progression.js'
+import { items, SLOTS, skinTones, hairColors, itemById, defaultAvatar } from '../content/items.js'
 import { getArea } from '../content/index.js'
 
 const STORAGE_KEY = 'lernwelten.save'
-export const SAVE_VERSION = 3
+export const SAVE_VERSION = 4
 
 export const SaveGame = z.object({
   version: z.literal(SAVE_VERSION),
   profile: z.object({ name: z.string(), age: z.number().int().nullable() }),
   xp: z.number().int().nonnegative(),
   completed: z.record(z.string(), z.object({ stars: z.number().int().min(1).max(3) })),
-  avatar: z.object({ skin: z.string(), equipped: z.record(z.string(), z.string().nullable()) }),
+  avatar: z.object({
+    skin: z.enum(Object.keys(skinTones)),
+    hairColor: z.enum(Object.keys(hairColors)),
+    equipped: z.object(Object.fromEntries(SLOTS.map((s) => [s, z.string().nullable()]))),
+  }),
 })
 
 function freshSave() {
@@ -22,7 +26,7 @@ function freshSave() {
     profile: { name: 'Entdecker', age: null },
     xp: 0,
     completed: {}, // key: "<worldId>/<areaId>/<lessonId>"
-    avatar: { skin: '#f5d0b0', equipped: { shirt: 'shirt-blue', hat: null, accessory: null } },
+    avatar: defaultAvatar(),
   }
 }
 
@@ -31,6 +35,7 @@ function freshSave() {
  * v1 → v2: worlds were restructured into areas and all content was rebuilt,
  * so lesson progress (`completed`) is dropped; profile, XP and avatar stay.
  * v2 → v3: streaks were removed, so `streak` is dropped.
+ * v3 → v4: SVG avatar → pixel avatar (`migrateAvatar`).
  */
 export function migrateSave(data) {
   if (data?.version === 1) data = { ...data, version: 2, completed: {} }
@@ -38,7 +43,27 @@ export function migrateSave(data) {
     const { streak, ...rest } = data
     data = { ...rest, version: 3 }
   }
+  if (data?.version === 3) data = { ...data, version: 4, avatar: migrateAvatar(data.avatar) }
   return SaveGame.parse(data)
+}
+
+// Old SVG skin colours and item ids (≤ v3) → pixel avatar keys.
+const OLD_SKINS = { '#f5d0b0': 'light', '#e0a97f': 'medium', '#b97a50': 'tan', '#7a4a2a': 'dark' }
+const OLD_ITEMS = {
+  'shirt-blue': ['top', 'tee-blue'], 'shirt-green': ['top', 'tee-green'],
+  cap: ['hat', 'cap-red'], 'cap-red': ['hat', 'cap-red'], 'wizard-hat': ['hat', 'wizard-hat'], crown: ['hat', 'crown'],
+  glasses: ['accessory', 'glasses'],
+}
+
+/** `{ skin: '#hex', equipped: { shirt, hat, accessory } }` → `{ skin, hairColor, equipped }`. */
+export function migrateAvatar(old) {
+  const avatar = defaultAvatar()
+  if (OLD_SKINS[old?.skin]) avatar.skin = OLD_SKINS[old.skin]
+  for (const id of Object.values(old?.equipped ?? {})) {
+    const mapped = OLD_ITEMS[id]
+    if (mapped && itemById(mapped[1])) avatar.equipped[mapped[0]] = mapped[1]
+  }
+  return avatar
 }
 
 function load() {
@@ -90,7 +115,7 @@ export const useGameStore = defineStore('game', {
     finishLesson(worldId, areaId, lessonId, { exercises, mistakes }) {
       const key = `${worldId}/${areaId}/${lessonId}`
       const xp = lessonXp({ exercises, mistakes, firstClear: !this.completed[key] })
-      const stars = mistakes === 0 ? 3 : mistakes <= 2 ? 2 : 1
+      const stars = lessonStars(mistakes)
       const prev = this.completed[key]?.stars ?? 0
       this.completed[key] = { stars: Math.max(prev, stars) }
       this.xp += xp

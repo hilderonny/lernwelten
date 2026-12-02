@@ -1,21 +1,53 @@
-// Cosmetic avatar items. `svg` is drawn inside a 100x100 viewBox on top
-// of the base avatar. Unlocks are by level only (no purchases).
+// Cosmetic avatar items (pixel sprites in src/pixel/sprites/avatar.js).
+// Unlocks are by level only (no purchases). Skin tones and hair colours are
+// palette swaps, not items.
 
-export const SLOTS = ['hat', 'shirt', 'accessory']
+export const SLOTS = ['hair', 'top', 'bottom', 'hat', 'accessory']
+// Slots that can be left empty in the editor.
+export const OPTIONAL_SLOTS = ['hair', 'hat', 'accessory']
 
 export const items = [
-  { id: 'shirt-blue', slot: 'shirt', name: 'Blaues Shirt', minLevel: 1,
-    svg: '<path d="M28 72 Q50 62 72 72 L76 100 H24 Z" fill="#3b82f6"/>' },
-  { id: 'shirt-green', slot: 'shirt', name: 'Grünes Shirt', minLevel: 2,
-    svg: '<path d="M28 72 Q50 62 72 72 L76 100 H24 Z" fill="#22c55e"/>' },
-  { id: 'cap-red', slot: 'hat', name: 'Rote Kappe', minLevel: 2,
-    svg: '<path d="M30 30 Q50 8 70 30 Z" fill="#ef4444"/><rect x="50" y="27" width="28" height="5" rx="2" fill="#b91c1c"/>' },
-  { id: 'wizard-hat', slot: 'hat', name: 'Zauberhut', minLevel: 4,
-    svg: '<path d="M30 30 L50 -4 L70 30 Z" fill="#7c3aed"/><circle cx="50" cy="12" r="3" fill="#fde047"/>' },
-  { id: 'glasses', slot: 'accessory', name: 'Brille', minLevel: 3,
-    svg: '<g fill="none" stroke="#111" stroke-width="2"><circle cx="41" cy="44" r="6"/><circle cx="59" cy="44" r="6"/><path d="M47 44 H53"/></g>' },
-  { id: 'crown', slot: 'hat', name: 'Krone', minLevel: 8,
-    svg: '<path d="M32 30 L36 14 L44 24 L50 10 L56 24 L64 14 L68 30 Z" fill="#facc15"/>' },
+  { id: 'hair-short', slot: 'hair', name: 'Kurz', minLevel: 1, sprite: 'avatar-hair-short' },
+  { id: 'hair-long', slot: 'hair', name: 'Lang', minLevel: 1, sprite: 'avatar-hair-long' },
+  { id: 'hair-curly', slot: 'hair', name: 'Lockig', minLevel: 1, sprite: 'avatar-hair-curly' },
+  { id: 'tee-blue', slot: 'top', name: 'Blaues Shirt', minLevel: 1, sprite: 'avatar-top-tee-blue' },
+  { id: 'tee-yellow', slot: 'top', name: 'Gelbes Shirt', minLevel: 1, sprite: 'avatar-top-tee-yellow' },
+  { id: 'tee-green', slot: 'top', name: 'Grünes Shirt', minLevel: 2, sprite: 'avatar-top-tee-green' },
+  { id: 'hoodie', slot: 'top', name: 'Kapuzenpulli', minLevel: 5, sprite: 'avatar-top-hoodie' },
+  { id: 'toga', slot: 'top', name: 'Toga', minLevel: 7, sprite: 'avatar-top-toga' },
+  { id: 'pants-blue', slot: 'bottom', name: 'Blaue Hose', minLevel: 1, sprite: 'avatar-bottom-pants-blue' },
+  { id: 'skirt-red', slot: 'bottom', name: 'Roter Rock', minLevel: 1, sprite: 'avatar-bottom-skirt-red' },
+  { id: 'shorts-brown', slot: 'bottom', name: 'Kurze Hose', minLevel: 3, sprite: 'avatar-bottom-shorts-brown' },
+  { id: 'cap-red', slot: 'hat', name: 'Rote Kappe', minLevel: 2, sprite: 'avatar-hat-cap-red' },
+  { id: 'explorer-hat', slot: 'hat', name: 'Forscherhut', minLevel: 3, sprite: 'avatar-hat-explorer' },
+  { id: 'wizard-hat', slot: 'hat', name: 'Zauberhut', minLevel: 4, sprite: 'avatar-hat-wizard' },
+  { id: 'crown', slot: 'hat', name: 'Krone', minLevel: 8, sprite: 'avatar-hat-crown' },
+  { id: 'glasses', slot: 'accessory', name: 'Brille', minLevel: 3, sprite: 'avatar-acc-glasses' },
+  { id: 'scarf', slot: 'accessory', name: 'Schal', minLevel: 5, sprite: 'avatar-acc-scarf' },
+  { id: 'headphones', slot: 'accessory', name: 'Kopfhörer', minLevel: 6, sprite: 'avatar-acc-headphones' },
+  { id: 'medal', slot: 'accessory', name: 'Medaille', minLevel: 10, sprite: 'avatar-acc-medal' },
 ]
 
-export const skinTones = ['#f5d0b0', '#e0a97f', '#b97a50', '#7a4a2a']
+// Swaps for the body sprite (a = base, A = shade).
+export const skinTones = {
+  light: { name: 'Hell', swap: { a: 'a', A: 'A' } },
+  medium: { name: 'Mittel', swap: { a: 'A', A: 'e' } },
+  tan: { name: 'Gebräunt', swap: { a: 'e', A: 'E' } },
+  dark: { name: 'Dunkel', swap: { a: 'E', A: 'n' } },
+}
+
+// Swaps for hair sprites (N = base, n = shade).
+export const hairColors = {
+  brown: { name: 'Braun', swap: { N: 'N', n: 'n' } },
+  black: { name: 'Schwarz', swap: { N: '1', n: '0' } },
+  blond: { name: 'Blond', swap: { N: 'Y', n: 'y' } },
+  red: { name: 'Rot', swap: { N: 'O', n: 'o' } },
+}
+
+export const defaultAvatar = () => ({
+  skin: 'light',
+  hairColor: 'brown',
+  equipped: { hair: 'hair-short', top: 'tee-blue', bottom: 'pants-blue', hat: null, accessory: null },
+})
+
+export const itemById = (id) => items.find((i) => i.id === id)

@@ -67,8 +67,8 @@ Write for the **lower end** of the area's age range. What the learner can be exp
 - AI-literacy worlds teach responsible use (fact checking, privacy, no sharing of personal data).
 
 ## World and area design (for authors)
-- A **world** is one subject area (Python, Geschichte, …) with its own theme colours/icon.
-- An **area** is one learning path in a world (e.g. „Einsteiger“, „Fortgeschritten“) with a recommended age range (advisory only) and optional prerequisites (`unlock.after`, also areas of other worlds). An area may override single theme fields.
+- A **world** is one subject area (Python, Geschichte, …) with its own theme: `primary`/`accent` palette keys, an emoji `icon` and a `biome` – the map tileset of its areas (`jungle`, `roman`, `desert`, `tech`; list in `BIOMES`, `src/content/schema.js`). Pick the biome that fits the subject; if none fits, use the closest and ask the owner for a new one (`/pixel-art`).
+- An **area** is one learning path in a world (e.g. „Einsteiger“, „Fortgeschritten“) with a recommended age range (advisory only) and optional prerequisites (`unlock.after`, also areas of other worlds). An area may override single theme fields (e.g. a different `biome` for one path).
 - Order areas from basic to advanced; a follow-up area starts where its prerequisites end and does not repeat them.
 
 ## Outline

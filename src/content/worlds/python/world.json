@@ -4,9 +4,9 @@
   "category": "programming",
   "description": "Lies, verstehe und sage Python-Code voraus wie ein Profi – von den Grundlagen bis zu echten Algorithmen, die Probleme clever lösen.",
   "theme": {
-    "primary": "#15803d",
-    "accent": "#ca8a04",
-    "background": "#f0fdf4",
+    "primary": "g",
+    "accent": "Y",
+    "biome": "jungle",
     "icon": "🐍"
   },
   "areas": [

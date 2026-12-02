@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs'
 import { checkContent } from '../scripts/lib/check-content.mjs'
 import { EXERCISE_TYPES, Exercise } from '../src/content/schema.js'
 import { items, SLOTS } from '../src/content/items.js'
-import { worlds, areasOf } from '../src/content/index.js'
+import { worlds, areasOf, lessonTitle, loadLesson } from '../src/content/index.js'
 
 const src = (p) => readFileSync(new URL(`../${p}`, import.meta.url), 'utf8')
 
@@ -12,6 +12,13 @@ describe('content', () => {
   it('all worlds and lessons are valid', async () => {
     const { problems } = await checkContent()
     expect(problems).toEqual([])
+  })
+
+  it('lesson titles for the map are bundled without loading the lesson', async () => {
+    const w = worlds[0]
+    const a = areasOf(w)[0]
+    const id = a.lessons[0]
+    expect(lessonTitle(w.id, a.id, id)).toBe((await loadLesson(w.id, a.id, id)).title)
   })
 
   it('every world lists only loadable areas', () => {

@@ -25,7 +25,7 @@ Welten sind immer offen. Gesperrt sein können nur Gebiete (z. B. „Fortgeschri
 ```
 
 **Warum drei Skills?** Jeder Schritt legt etwas fest, das du prüfen solltest, bevor der nächste darauf aufbaut:
-- `/welt-gliedern` legt fest, *welche Lernpfade* es gibt (`world.json`: Name, Farben; `areas/<gebiet>/area.json`: Titel, Alter, Voraussetzungen).
+- `/welt-gliedern` legt fest, *welche Lernpfade* es gibt (`world.json`: Name, Farben, Biom der Karte; `areas/<gebiet>/area.json`: Titel, Alter, Voraussetzungen).
 - `/gebiet-gliedern` legt fest, *was* in einem Gebiet gelernt wird (`outline.json`: Lektionen mit Thema und Lernzielen).
 - `/lektionen-erstellen` schreibt die Inhalte (`lessons/<id>.json`: Lernkarten und Aufgaben) und trägt sie in `area.json` ein – erst dann erscheinen sie in der App.
 
@@ -112,3 +112,9 @@ Ohne weitere Angabe schreibt `/lektionen-erstellen <welt> <gebiet>` nur Lektione
 - **Altersgerecht:** Die Sitzungen schreiben für das untere Ende der Altersspanne des Gebiets. Unter 14 bekommt jeder abstrakte Begriff eine Alltags-Analogie (z. B. Variable = Kiste), die in der ganzen Welt gleich bleibt. Regeln: `docs/content-guide.md` → „Age-appropriate teaching“; die Analogien jeder Welt stehen dort unter „Subject rules“.
 - **Qualität:** Die KI prüft ihre Antworten selbst, trotzdem gilt: Lektionen vor dem Veröffentlichen ansehen, besonders Fakten (Geschichte) und Grammatik (Latein).
 - **Optional mit API-Key:** `npm run generate -- --world <welt> --area <gebiet> --id <lektion> --topic "…" --add` erzeugt einzelne Lektionen über die Anthropic-API (kostet nach Verbrauch). Für den normalen Ablauf nicht nötig.
+
+## Karten-Look (Biome) und Pixel-Art
+
+Jedes Gebiet erscheint als begehbare Pixel-Karte. Ihr Aussehen bestimmt das **Biom** der Welt (`theme.biome` in `world.json`: `jungle`, `roman`, `desert` oder `tech`); ein Gebiet kann es in seinem `theme` überschreiben. Die Karte selbst wird automatisch erzeugt – nichts zu zeichnen.
+
+Passt kein Biom zum Thema, meldet `/welt-gliedern` das. Neue Biome, Avatar-Gegenstände oder Icons entstehen mit dem Skill `/pixel-art` (z. B. `/pixel-art biome ocean`). Ansehen und prüfen im Entwicklungsserver unter `#/styleguide`.

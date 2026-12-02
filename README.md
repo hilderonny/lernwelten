@@ -4,7 +4,8 @@
 Jugendliche und alle, die gern Neues lernen. In thematischen **Welten** –
 Programmieren, Schulfächer, Sprachen, KI-Kompetenz und mehr – folgst du
 **Lernpfaden** aus kurzen Lektionen, sammelst Erfahrungspunkte, steigst Level
-auf und schaltest Kleidung für deinen Avatar frei.
+auf und schaltest Kleidung für deinen Pixel-Avatar frei. Jeder Lernpfad ist eine
+begehbare Pixel-Karte – vom Dschungel bis zur Wüstenpyramide.
 
 ▶️ **Jetzt spielen: <https://hilderonny.github.io/lernwelten/#/>**
 
@@ -42,6 +43,8 @@ Code-Beispielen.
 - **XP & Level:** 10 XP pro richtiger Antwort, +20 für eine fehlerfreie Lektion. Level schalten Lernpfade und Avatar-Gegenstände frei.
 - **Herzen:** 5 pro Lektion. Falsche Antwort −1, fünf richtige in Folge +1. Bei 0 beginnt die Lektion einfach neu.
 - **Fehler** werden am Ende der Lektion noch einmal gestellt.
+- **Sterne:** fehlerfrei 3, bis zu 2 Fehler 2, sonst 1 – Wiederholen verbessert die Sterne, bringt aber keine XP.
+- **Karte:** Lektionen liegen als Stationen auf einem Weg und werden nacheinander freigeschaltet; am Ende wartet ein Wahrzeichen.
 - **Spielstand übertragen:** per Export/Import einer JSON-Datei.
 
 ## Entwicklung
@@ -57,6 +60,7 @@ npm run validate   # alle Inhalte gegen die Schemas prüfen
 ```
 
 Technik: Vue 3 · Vite · Pinia · Vue Router · vite-plugin-pwa · Zod · Vitest.
+Schriften: Pixelify Sans und VT323 (SIL Open Font License, über `@fontsource`).
 Ein Push auf `main` veröffentlicht die App automatisch über GitHub Pages.
 
 ### Projektstruktur
@@ -64,7 +68,9 @@ Ein Push auf `main` veröffentlicht die App automatisch über GitHub Pages.
 ```
 src/content/schema.js        Zod-Schemas (gemeinsam für App und Skripte)
 src/content/worlds/<w>/      world.json + areas/<a>/{area.json, outline.json, lessons/*.json}
-src/content/items.js         Avatar-Gegenstände (SVG)
+src/content/items.js         Avatar-Gegenstände (verweisen auf Pixel-Sprites)
+src/pixel/                   Palette, Sprites als Text, Biome, Rasterisierer, Avatar
+src/map/                     Kartengenerator und -zeichnung
 src/lib/progression.js       Spielregeln: XP, Level, Herzen, Freischaltungen
 src/lib/grade.js             Antwortprüfung
 src/stores/game.js           Spielstand (localStorage, Export/Import)
@@ -84,7 +90,8 @@ als statisches JSON ausgeliefert – die App selbst ruft keine KI auf:
 Alle Inhalte werden vor der Veröffentlichung geprüft, im Entwicklungsserver
 unter `#/review?world=<id>&area=<id>`. Optional erzeugt
 `npm run generate` Lektionen direkt über die Anthropic-API
-(benötigt `ANTHROPIC_API_KEY`). Anleitung: [`docs/inhalte-erstellen.md`](docs/inhalte-erstellen.md).
+(benötigt `ANTHROPIC_API_KEY`). Pixel-Art (Biome, Gegenstände, Icons) entsteht
+mit `/pixel-art`, Vorschau unter `#/styleguide`. Anleitung: [`docs/inhalte-erstellen.md`](docs/inhalte-erstellen.md).
 
 ## Dokumentation
 

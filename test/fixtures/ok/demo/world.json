@@ -3,6 +3,14 @@
   "title": "Demo",
   "description": "Testwelt",
   "category": "other",
-  "theme": { "primary": "#4f46e5", "accent": "#f59e0b", "background": "#eef2ff", "icon": "🧪" },
-  "areas": ["basics", "advanced"]
+  "theme": {
+    "primary": "b",
+    "accent": "Y",
+    "icon": "🧪",
+    "biome": "jungle"
+  },
+  "areas": [
+    "basics",
+    "advanced"
+  ]
 }

@@ -1,0 +1,83 @@
+<!-- Dev-only style guide: palette, fonts, every sprite, random avatars,
+     a sample map per biome and the UI components. #/styleguide -->
+<script setup>
+import { ref } from 'vue'
+import { palette, ui } from '../pixel/palette.js'
+import { allSprites } from '../pixel/sprites/index.js'
+import { biomes } from '../pixel/biomes/index.js'
+import { generateMap } from '../map/generate.js'
+import { items, SLOTS, OPTIONAL_SLOTS, skinTones, hairColors } from '../content/items.js'
+import PixelSprite from '../components/pixel/PixelSprite.vue'
+import PixelAvatar from '../components/pixel/PixelAvatar.vue'
+import MapCanvas from '../components/pixel/MapCanvas.vue'
+
+const pick = (arr) => arr[Math.floor(Math.random() * arr.length)]
+function randomAvatar() {
+  const equipped = {}
+  for (const slot of SLOTS) {
+    const options = items.filter((i) => i.slot === slot).map((i) => i.id)
+    equipped[slot] = OPTIONAL_SLOTS.includes(slot) && Math.random() < 0.3 ? null : pick(options)
+  }
+  return { skin: pick(Object.keys(skinTones)), hairColor: pick(Object.keys(hairColors)), equipped }
+}
+const avatars = ref([])
+const reroll = () => { avatars.value = Array.from({ length: 8 }, randomAvatar) }
+reroll()
+const maps = Object.values(biomes).map((b) => ({ biome: b, map: generateMap({ lessonCount: 4, biome: b, seed: `styleguide/${b.id}` }) }))
+</script>
+
+<template>
+  <main class="page styleguide">
+    <h1>Styleguide</h1>
+
+    <h2>Palette</h2>
+    <div class="sg-palette">
+      <div v-for="(c, k) in palette" :key="k" class="sg-swatch">
+        <span :style="{ background: c }" />
+        <code>{{ k }}</code> <small>{{ c }}</small>
+      </div>
+    </div>
+    <p class="hint sg-tokens">UI-Token: <code v-for="(k, name) in ui" :key="name">{{ name }}={{ k }} </code></p>
+
+    <h2>Schriften</h2>
+    <p class="card">Pixelify Sans: Größe Übermut – äöü ÄÖÜ ß 0123456789 „Zitat“ – <strong>fett</strong></p>
+    <pre class="code-block"><code>VT323: for i in range(3): print("Grüße", i)</code></pre>
+
+    <h2>Sprites (×4)</h2>
+    <div class="sg-sprites">
+      <figure v-for="s in allSprites" :key="s.id">
+        <div class="row wrap"><PixelSprite v-for="(_, f) in s.frames" :key="f" :sprite="s" :frame="f" :scale="4" /></div>
+        <figcaption><code>{{ s.id }}</code> {{ s.w }}×{{ s.h }}<template v-if="s.frames.length > 1"> · {{ s.frames.length }} Frames</template></figcaption>
+      </figure>
+    </div>
+
+    <h2>Avatare</h2>
+    <div class="row wrap"><PixelAvatar v-for="(a, i) in avatars" :key="i" :avatar="a" :scale="3" /></div>
+    <button @click="reroll">Neu würfeln</button>
+
+    <h2>Biome</h2>
+    <div class="sg-maps">
+      <figure v-for="m in maps" :key="m.biome.id">
+        <MapCanvas :map="m.map" :biome="m.biome" :scale="2" />
+        <figcaption><code>{{ m.biome.id }}</code> – {{ m.biome.name }}</figcaption>
+      </figure>
+    </div>
+
+    <h2>UI</h2>
+    <div class="card">
+      <h3>Karte mit Überschrift</h3>
+      <p>Fließtext auf Papier. <span class="hint">Hinweistext.</span></p>
+      <div class="row wrap"><button>Normal</button><button class="danger">Gefahr</button><button disabled>Aus</button></div>
+      <button class="primary">Primär</button>
+      <p class="row"><span class="bar"><span style="width: 60%" /></span> XP-Balken</p>
+      <div class="progress"><div style="width: 40%" /></div>
+      <p class="row"><PixelSprite v-for="i in 3" :key="i" sprite="heart" /><PixelSprite sprite="heart-empty" /></p>
+      <button class="option">Antwort</button><button class="option sel">Gewählte Antwort</button>
+      <p><button class="chip">Chip</button><button class="chip slot">&nbsp;</button></p>
+      <div class="feedback ok"><strong>Richtig!</strong></div>
+      <div class="feedback bad"><strong>Leider falsch.</strong></div>
+      <p class="note">Notiz</p>
+      <div class="tags"><span class="tag">Tag</span><span class="tag warn">Warnung</span></div>
+    </div>
+  </main>
+</template>

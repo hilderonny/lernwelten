@@ -4,9 +4,9 @@
   "category": "school",
   "description": "Wie wurde aus ein paar Hütten am Tiber ein Reich von Schottland bis Ägypten? Entdecke Könige, Senatoren, Kaiser – und das Leben ganz normaler Menschen.",
   "theme": {
-    "primary": "#6b21a8",
-    "accent": "#ca8a04",
-    "background": "#faf5ff",
+    "primary": "v",
+    "accent": "Y",
+    "biome": "desert",
     "icon": "🏛️"
   },
   "areas": [

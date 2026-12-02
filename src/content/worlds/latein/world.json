@@ -4,9 +4,9 @@
   "category": "language",
   "description": "Begleite die Geschwister Quintus und Livia durch das alte Rom und lerne dabei Wörter, Grammatik und deine ersten lateinischen Sätze.",
   "theme": {
-    "primary": "#9f1239",
-    "accent": "#b45309",
-    "background": "#fff1f2",
+    "primary": "r",
+    "accent": "O",
+    "biome": "roman",
     "icon": "📜"
   },
   "areas": [

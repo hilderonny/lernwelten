@@ -1,6 +1,8 @@
 <script setup>
 import { worlds, areasOf } from '../content/index.js'
+import { themeStyle } from '../pixel/theme.js'
 import { useGameStore } from '../stores/game.js'
+import MapPreview from '../components/pixel/MapPreview.vue'
 
 const game = useGameStore()
 const categories = { programming: 'Programmieren', school: 'Schule', language: 'Sprachen', ai: 'KI', other: 'Sonstiges' }
@@ -22,18 +24,17 @@ function summary(w) {
     <h1>Welten</h1>
     <p v-if="!worlds.length" class="note">Noch keine Welten – sie entstehen gerade.</p>
     <div class="world-grid">
-      <RouterLink
-        v-for="w in worlds" :key="w.id" :to="`/world/${w.id}`"
-        class="world-card" :style="{ background: w.theme.background, '--primary': w.theme.primary }"
-      >
-        <span class="world-icon" v-html="w.theme.icon" />
-        <h2>{{ w.title }}</h2>
-        <p>{{ w.description }}</p>
-        <div class="tags">
-          <span class="tag">{{ categories[w.category] }}</span>
-          <span class="tag">{{ summary(w).areas }} {{ summary(w).areas === 1 ? 'Gebiet' : 'Gebiete' }}</span>
-          <span v-if="summary(w).ages" class="tag">{{ summary(w).ages }}</span>
-          <span class="tag">{{ summary(w).done }}/{{ summary(w).total }} Lektionen</span>
+      <RouterLink v-for="w in worlds" :key="w.id" :to="`/world/${w.id}`" class="world-card" :style="themeStyle(w.theme)">
+        <MapPreview v-if="areasOf(w).length" :world-id="w.id" :area="areasOf(w)[0]" :biome="w.theme.biome" />
+        <div class="world-card-body">
+          <h2>{{ w.theme.icon }} {{ w.title }}</h2>
+          <p>{{ w.description }}</p>
+          <div class="tags">
+            <span class="tag">{{ categories[w.category] }}</span>
+            <span class="tag">{{ summary(w).areas }} {{ summary(w).areas === 1 ? 'Gebiet' : 'Gebiete' }}</span>
+            <span v-if="summary(w).ages" class="tag">{{ summary(w).ages }}</span>
+            <span class="tag">{{ summary(w).done }}/{{ summary(w).total }} Lektionen</span>
+          </div>
         </div>
       </RouterLink>
     </div>

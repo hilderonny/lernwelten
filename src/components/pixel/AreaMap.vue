@@ -1,0 +1,140 @@
+<!-- Walkable area map: canvas + real <button> nodes on top + the avatar.
+     Tapping an available node walks the avatar along the path (~250 ms per
+     tile, instant with reduced motion), then opens the lesson. -->
+<script setup>
+import { ref, computed, onMounted, onBeforeUnmount, nextTick } from 'vue'
+import { useRouter } from 'vue-router'
+import { generateMap, TILE, WIDTH } from '../../map/generate.js'
+import { biomes } from '../../pixel/biomes/index.js'
+import { reducedMotion } from '../../pixel/raster.js'
+import { useGameStore } from '../../stores/game.js'
+import MapCanvas from './MapCanvas.vue'
+import PixelSprite from './PixelSprite.vue'
+import PixelAvatar from './PixelAvatar.vue'
+
+const props = defineProps({
+  worldId: String,
+  areaId: String,
+  biome: String,
+  // [{ id, title, done, stars, available }] in path order
+  nodes: Array,
+  unlocked: Boolean,
+  doneId: { type: String, default: null }, // lesson just finished (unlock animation)
+})
+const router = useRouter()
+const game = useGameStore()
+const tileset = computed(() => biomes[props.biome])
+const map = computed(() => generateMap({ lessonCount: props.nodes.length, biome: tileset.value, seed: `${props.worldId}/${props.areaId}` }))
+
+// Integer scale that fits the container (2 at 360 px, more on wider screens).
+const wrap = ref(null)
+const scale = ref(2)
+let observer
+function measure() {
+  const w = wrap.value?.clientWidth ?? 0
+  scale.value = Math.min(4, Math.max(2, Math.floor(w / (WIDTH * TILE))))
+}
+const px = (tiles) => tiles * TILE * scale.value
+const nodeSize = computed(() => Math.max(44, TILE * scale.value + 8))
+
+// The avatar stands on the first open lesson (or the last one when all are done).
+const currentIndex = computed(() => {
+  const i = props.nodes.findIndex((n) => n.available && !n.done)
+  return i >= 0 ? i : props.nodes.length - 1
+})
+const revealIndex = computed(() => {
+  if (!props.doneId) return -1
+  const i = props.nodes.findIndex((n) => n.id === props.doneId)
+  const next = props.nodes[i + 1]
+  return i >= 0 && props.nodes[i].done && next?.available && !next.done ? i + 1 : -1
+})
+const avatarCell = ref(null)
+const stepMs = ref(250)
+const walking = ref(false)
+const hint = ref('')
+const nodeEls = ref([])
+
+function cellOf(i) {
+  const n = map.value.nodes[i]
+  return { x: n.x, y: n.y }
+}
+
+/** Walks along the path from node `from` to node `to`, then calls `done`. */
+function walk(from, to, done) {
+  if (reducedMotion() || from === to) { avatarCell.value = cellOf(to); done(); return }
+  const a = map.value.nodes[from].pathIndex
+  const b = map.value.nodes[to].pathIndex
+  const cells = a < b ? map.value.path.slice(a + 1, b + 1) : map.value.path.slice(b, a).reverse()
+  stepMs.value = Math.min(250, Math.round(3000 / cells.length)) // long walks speed up
+  walking.value = true
+  let i = 0
+  const next = () => {
+    if (i >= cells.length) { walking.value = false; done(); return }
+    avatarCell.value = cells[i++]
+    setTimeout(next, stepMs.value)
+  }
+  next()
+}
+
+function onNode(i) {
+  const n = props.nodes[i]
+  if (walking.value) return
+  if (!n.available) {
+    hint.value = props.unlocked
+      ? `„${n.title}“ ist noch gesperrt – schließe zuerst die Lektionen davor ab.`
+      : 'Dieses Gebiet ist noch gesperrt.'
+    return
+  }
+  hint.value = ''
+  const from = props.nodes.findIndex((_, j) => map.value.nodes[j].x === avatarCell.value?.x && map.value.nodes[j].y === avatarCell.value?.y)
+  walk(from >= 0 ? from : currentIndex.value, i, () => router.push(`/world/${props.worldId}/${props.areaId}/lesson/${n.id}`))
+}
+
+function label(n, i) {
+  const state = n.done ? `abgeschlossen, ${n.stars} ${n.stars === 1 ? 'Stern' : 'Sterne'}` : n.available ? 'offen' : 'gesperrt'
+  return `Lektion ${i + 1}: ${n.title} – ${state}`
+}
+const nodeSprite = (n) => tileset.value.tiles.node[n.done ? 'done' : n.available ? 'open' : 'locked']
+
+onMounted(async () => {
+  measure()
+  observer = new ResizeObserver(measure)
+  observer.observe(wrap.value)
+  if (!props.nodes.length) return
+  const start = revealIndex.value > 0 && !reducedMotion() ? revealIndex.value - 1 : currentIndex.value
+  avatarCell.value = cellOf(start)
+  await nextTick()
+  nodeEls.value[currentIndex.value]?.scrollIntoView({ block: 'center' })
+  if (start !== currentIndex.value) setTimeout(() => walk(start, currentIndex.value, () => {}), 900)
+})
+onBeforeUnmount(() => observer?.disconnect())
+</script>
+
+<template>
+  <div ref="wrap" class="area-map" :style="{ '--step': stepMs + 'ms' }">
+    <div class="map-stage" :style="{ width: px(WIDTH) + 'px', height: px(map.height) + 'px' }">
+      <MapCanvas :map="map" :biome="tileset" :scale="scale" />
+      <button
+        v-for="(n, i) in nodes" :key="n.id" :ref="(el) => (nodeEls[i] = el)"
+        class="map-node" :class="{ done: n.done, locked: !n.available, current: i === currentIndex, reveal: i === revealIndex }"
+        :style="{ left: px(map.nodes[i].x + 0.5) - nodeSize / 2 + 'px', top: px(map.nodes[i].y + 0.5) - nodeSize / 2 + 'px', width: nodeSize + 'px', height: nodeSize + 'px' }"
+        :aria-label="label(n, i)" :aria-disabled="!n.available || undefined" @click="onNode(i)"
+      >
+        <PixelSprite :sprite="nodeSprite(n)" :scale="scale" />
+        <span class="node-num" aria-hidden="true">{{ i + 1 }}</span>
+        <span v-if="n.done" class="node-stars" aria-hidden="true">
+          <PixelSprite v-for="k in 3" :key="k" :sprite="k <= n.stars ? 'star' : 'star-empty'" :scale="1" />
+        </span>
+        <PixelSprite v-else-if="!n.available" class="node-lock" sprite="lock" :scale="2" />
+        <span v-if="i === revealIndex" class="node-fog" aria-hidden="true">
+          <PixelSprite sprite="sparkle" :scale="3" />
+        </span>
+      </button>
+      <div v-if="avatarCell && unlocked" class="map-avatar" aria-hidden="true"
+        :style="{ left: (avatarCell.x * TILE - 8) * scale + 'px', top: (avatarCell.y * TILE + 7 - 31) * scale + 'px' }">
+        <PixelAvatar :avatar="game.avatar" :scale="scale" alt="" />
+      </div>
+    </div>
+    <p class="map-hint" aria-live="polite">{{ hint }}</p>
+  </div>
+</template>

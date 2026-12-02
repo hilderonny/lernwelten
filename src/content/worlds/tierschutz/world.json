@@ -4,9 +4,9 @@
   "category": "other",
   "description": "Was brauchen Tiere, damit es ihnen gut geht? Entdecke, wie du Tiere im Alltag schützen kannst – und wer sonst noch Verantwortung für sie trägt.",
   "theme": {
-    "primary": "#15803d",
-    "accent": "#c2410c",
-    "background": "#f0fdf4",
+    "primary": "g",
+    "accent": "O",
+    "biome": "jungle",
     "icon": "🐾"
   },
   "areas": [

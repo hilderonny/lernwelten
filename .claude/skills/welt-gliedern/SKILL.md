@@ -20,13 +20,14 @@ Ask the owner in **one** message, offering sensible defaults they can just confi
 - Focus of the world and which areas it should have (default for a new world: 1–3 areas, e.g. „Einsteiger“ → „Fortgeschritten“)
 - Recommended age per area (default from `docs/assumptions.md`, currently 12 → range 11–14; follow-up areas may be older)
 - Prerequisites: which area builds on which (also across worlds)
-- Name/theme idea (otherwise propose one)
+- Name/theme idea and map look (biome) (otherwise propose one)
 If the owner already gave this information, skip the question.
 
 ## 3. Write
-- `src/content/worlds/<world>/world.json`: id = folder name; German `title` and `description`; `category`; `theme` (`primary`, `accent`, `background`, `icon` as emoji; colours with enough contrast for dark text); `areas` = area ids in display order (simple → advanced).
+- `src/content/worlds/<world>/world.json`: id = folder name; German `title` and `description`; `category`; `theme` (`primary` and `accent` as palette keys from `PRIMARY_KEYS` / `ACCENT_KEYS` in `src/pixel/palette.js`, `biome` from `BIOMES` in `src/content/schema.js`, `icon` as emoji); `areas` = area ids in display order (simple → advanced).
 - Per area `src/content/worlds/<world>/areas/<area>/area.json`: id = folder name (short kebab-case English, e.g. `basics`, `advanced`); German `title` and `description` (one or two sentences: what you can do afterwards); `audience`; optional `theme` with only the fields that differ from the world; `unlock` (default `{}`; follow-up area: `{ "after": ["<world>/<area>"] }`, optional `minLevel`); `"lessons": []` for a new area.
 - Never write `outline.json` or lessons here.
+- **Biome:** pick the fitting map tileset (`jungle`, `roman`, `desert`, `tech`, … see `BIOMES`). An area may override `biome` in its partial `theme`. If no existing biome fits the subject, use the closest one for now and tell the owner in step 5 that a new biome is needed (`/pixel-art biome <id>`).
 
 ## 4. Check
 `npm run validate` and `npm test` must be green (the validator checks area folders ↔ `areas`, unlock refs and cycles). Fix and repeat.
