@@ -125,5 +125,5 @@ Passt kein Biom zum Thema, meldet `/welt-gliedern` das. Neue Biome, Avatar-Gegen
 
 **Einheitlicher Look:** Neue Biome, Abzeichen-Symbole und Erfolgs-Icons müssen zum Bestand passen. Die verbindlichen Vorgaben stehen im Skill `/pixel-art` („Consistency rules“), ein Teil wird von `npm test` geprüft. Kurz:
 - **Biom:** eigene Hintergrundfarbe (keine zwei Biome gleich); 3 Bodenvarianten, nahtloser Weg und „Wasser“; mindestens 4 Deko-Objekte mit dunkler Kontur; Wahrzeichen 32×32. Die Weg-Knoten sind überall gleich geformt (offen gelb, gesperrt grau), erledigt mit roter Fahne auf einem Stein in der Farbe des Bioms.
-- **Abzeichen-Symbol:** ein einzelnes, kräftiges Objekt, das das 16×16-Feld füllt, mit dunkler Kontur und 2–5 Farben. Es hebt sich vom Biom-Hintergrund und vom Ring des Abzeichens ab, passt zum Emoji des Gebiets und kommt in keinem anderen Gebiet vor.
+- **Abzeichen-Symbol:** ein einzelnes, kräftiges Objekt, das das 16×16-Feld füllt, mit dunkler Kontur und 2–5 Farben. Seine Hauptfarbe (die häufigste Farbe) hebt sich vom Biom-Hintergrund und vom Ring des Abzeichens ab, kommt in keinem anderen Abzeichen derselben Welt vor, passt zum Emoji des Gebiets und kommt in keinem anderen Gebiet vor.
 - **Erfolgs-Icon:** wie ein Abzeichen-Symbol, aber nur in Rot und Gelb (plus Grautöne), damit die graue „noch nicht verdient“-Version funktioniert.

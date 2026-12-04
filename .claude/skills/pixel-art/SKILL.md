@@ -56,9 +56,9 @@ New art must look like it belongs to the existing set. Before drawing, render th
 **Area badge symbol** (compare with all of `src/pixel/sprites/area-icons.js` and look at the composed badges in the style guide)
 - One object, centred, filling the 16×16 field (≥ 12 px in its larger dimension, test), chunky shapes, no thin 1 px details except an outline-like line (string, rope).
 - 1 px `0` outline around the whole silhouette (only effects like steam or sparkles may skip it); 2–5 colours besides the outline (max 7, test); highlight top left, shade bottom right.
-- Main colour must stand out against the biome `background` (the inner field) and should not be the world's `accent` (the ring around it), so the symbol does not melt into the badge.
+- Main colour must stand out against the biome `background` (the inner field) and must not be the world's `accent` (the ring around it), so the symbol does not melt into the badge (test).
 - The motif matches the area's emoji (change the emoji if you change the motif) and is **not used by any other area** in any world (e.g. bricks are taken by `html/first-page`).
-- Symbols of one world are clearly different in shape **and** main colour.
+- Symbols of one world are clearly different in shape **and** main colour. Main colour = the most frequent colour besides the outline; it must be unique within the world, must not be the world's `accent` and must not be the biome `background` (test).
 - At 16×16 many round objects with a handle look alike (hand mirror, magnifier, light bulb, lollipop). Compare the silhouette with all existing symbols, not only the motif name; if it can be mistaken for another symbol, pick another motif.
 
 **Achievement icon** (`ach-*` in `src/pixel/sprites/icons.js`)

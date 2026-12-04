@@ -206,6 +206,26 @@ describe('area badges', () => {
     }
     expect(icons.size).toBe(worlds.reduce((n, w) => n + areasOf(w).length, 0))
   })
+  it('badge symbols: main colour unique per world, not the accent ring, not the inner field', () => {
+    // main colour = most frequent colour of the symbol besides the outline
+    const main = (rows) => {
+      const n = {}
+      for (const r of rows) for (const c of r) if (c !== '.' && c !== '0') n[c] = (n[c] ?? 0) + 1
+      return Object.entries(n).sort((x, y) => y[1] - x[1])[0][0]
+    }
+    for (const w of worlds) {
+      const seen = new Map()
+      for (const a of areasOf(w)) {
+        const theme = areaTheme(w, a)
+        const m = main(getSprite(a.badgeIcon).frames[0])
+        const id = `${w.id}/${a.id} (${m})`
+        expect(m, `${id} equals the accent`).not.toBe(theme.accent)
+        expect(m, `${id} equals the biome background`).not.toBe(biomes[theme.biome].background)
+        expect(seen.get(m), `${id} same main colour as ${seen.get(m)}`).toBeUndefined()
+        seen.set(m, a.id)
+      }
+    }
+  })
   it('badges of one world differ (symbol and pips)', () => {
     for (const w of worlds) {
       const ids = areasOf(w).map((a) => JSON.stringify(badgeSprite(badgeOf(w, a).theme, badgeOf(w, a)).frames))
