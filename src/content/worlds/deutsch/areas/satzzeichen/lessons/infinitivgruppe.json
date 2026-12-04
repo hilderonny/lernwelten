@@ -1,0 +1,103 @@
+{
+  "id": "infinitivgruppe",
+  "title": "Infinitivgruppen",
+  "intro": "Du lernst, wann eine Infinitivgruppe ein Komma braucht.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Infinitivgruppen mit um, ohne, statt",
+      "text": "Eine Infinitivgruppe besteht aus „zu“ mit Infinitiv und weiteren Wörtern. Beginnt sie mit um, ohne oder statt, trennst du sie immer mit Komma ab:\n\n„Kasimir fliegt los, um den Hut zu suchen.“\n\n„Er geht, ohne sich zu verabschieden.“",
+      "tip": "um … zu, ohne … zu, statt … zu: immer Komma."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welcher Satz ist richtig?",
+      "options": [
+        "Grammatikus liest, um zu lernen.",
+        "Grammatikus liest um zu lernen.",
+        "Grammatikus liest um, zu lernen."
+      ],
+      "answer": 0,
+      "explanation": "Das Komma steht vor „um“."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Setze das fehlende Zeichen ein.",
+      "text": "Kasimir schläft___ statt zu lesen.",
+      "answers": [
+        ","
+      ],
+      "distractors": [
+        ".",
+        "!"
+      ],
+      "explanation": "Infinitivgruppen mit „statt“ werden mit Komma abgetrennt."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Wo steht das Komma?",
+      "text": "Das Komma steht vor um, ohne oder statt, nicht vor zu.\n\nSteht die Gruppe vorne, kommt das Komma danach: „Um den Hut zu finden, sucht er überall.“",
+      "tip": "Das Komma umschließt die ganze Gruppe."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "„Um den Hut zu finden sucht er überall.“ ist richtig geschrieben.",
+      "answer": false,
+      "explanation": "Nach der Infinitivgruppe fehlt das Komma: „Um den Hut zu finden, sucht er überall.“"
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Setze das fehlende Wort ein: „Er spart, ___ ein Buch zu kaufen.“",
+      "answers": [
+        "um"
+      ],
+      "explanation": "„um … zu“ nennt einen Zweck: Er spart, um ein Buch zu kaufen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Pflicht oder freiwillig?",
+      "text": "Bei einfachen Infinitivgruppen ohne um, ohne oder statt ist das Komma meist freiwillig: „Ich versuche zu schlafen.“\n\nPflicht ist es nach um, ohne, statt, anstatt, außer und als.",
+      "tip": "Pflicht bei um, ohne, statt, anstatt, außer, als."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "In welchen Sätzen ist das Komma Pflicht? Mehrere Antworten sind richtig.",
+      "options": [
+        "Er kam, ohne zu klopfen.",
+        "Ich versuche zu schlafen.",
+        "Sie lernt, um zu verstehen.",
+        "Statt zu helfen, lacht er."
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Bei ohne, um und statt ist das Komma Pflicht. „Ich versuche zu schlafen.“ braucht keines."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Was drückt „um … zu“ aus?",
+      "options": [
+        "einen Zweck",
+        "eine Zeit",
+        "einen Ort"
+      ],
+      "answer": 0,
+      "explanation": "„um … zu“ sagt, wozu etwas geschieht."
+    }
+  ]
+}

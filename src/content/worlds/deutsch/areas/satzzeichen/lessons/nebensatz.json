@@ -1,0 +1,135 @@
+{
+  "id": "nebensatz",
+  "title": "Nebensätze",
+  "intro": "Du lernst Nebensätze zu erkennen und richtig mit Komma abzutrennen.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Der Nebensatz",
+      "text": "Ein Nebensatz ist wie ein Fahrradanhänger: Er kann nicht allein fahren, sondern hängt an einem Hauptsatz.\n\nEr beginnt oft mit einer Subjunktion (weil, dass, ob, wenn …), und das finite Verb steht am Ende: „…, weil er müde ist.“",
+      "tip": "Nebensatz: Subjunktion am Anfang, finites Verb am Ende.",
+      "image": {
+        "sprite": "ill-deutsch-anhaenger",
+        "alt": "Ein rotes Fahrrad zieht einen gelben Anhänger"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welcher Satzteil ist ein Nebensatz?",
+      "options": [
+        "weil Kasimir müde ist",
+        "Kasimir ist müde",
+        "ist Kasimir müde"
+      ],
+      "answer": 0,
+      "explanation": "Er beginnt mit „weil“, und das Verb steht am Ende. Allein kann er nicht stehen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Immer mit Komma",
+      "text": "Haupt- und Nebensatz trennst du immer mit Komma:\n\n„Kasimir schläft, weil er müde ist.“\n\nSteht der Nebensatz vorne, folgt nach dem Komma direkt das Verb des Hauptsatzes: „Weil er müde ist, schläft Kasimir.“",
+      "tip": "Zwischen Haupt- und Nebensatz steht immer ein Komma."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Setze das fehlende Zeichen ein.",
+      "text": "Ich weiß___ dass du den Hut hast.",
+      "answers": [
+        ","
+      ],
+      "distractors": [
+        ".",
+        "!"
+      ],
+      "explanation": "„dass du den Hut hast“ ist ein Nebensatz. Davor steht ein Komma."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "„Wenn es regnet bleibt Kasimir zu Hause.“ ist richtig geschrieben.",
+      "answer": false,
+      "explanation": "Nach dem Nebensatz fehlt das Komma: „Wenn es regnet, bleibt Kasimir zu Hause.“"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Subjunktionen",
+      "text": "Jede Subjunktion hat eine Bedeutung:\n\nweil: Grund\n\nobwohl: Gegengrund\n\ndamit: Zweck\n\nwenn: Bedingung oder Zeit\n\nals, während, nachdem, bevor: Zeit\n\ndass, ob: Inhalt"
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Was drückt die Subjunktion aus?",
+      "pairs": [
+        {
+          "left": "weil",
+          "right": "Grund"
+        },
+        {
+          "left": "obwohl",
+          "right": "Gegengrund"
+        },
+        {
+          "left": "damit",
+          "right": "Zweck"
+        },
+        {
+          "left": "bevor",
+          "right": "Zeit"
+        }
+      ],
+      "explanation": "Die Subjunktion verrät, wie Haupt- und Nebensatz zusammenhängen."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Setze die passende Subjunktion ein.",
+      "text": "Grammatikus lacht, ___ er eigentlich traurig ist.",
+      "answers": [
+        "obwohl"
+      ],
+      "distractors": [
+        "damit",
+        "dass"
+      ],
+      "explanation": "Lachen und traurig sein passen nicht zusammen. Das zeigt „obwohl“."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Indirekte Fragen",
+      "text": "Auch Fragewörter und „ob“ können einen Nebensatz einleiten:\n\n„Ich weiß nicht, wo mein Hut ist.“\n\n„Er fragt, ob du kommst.“\n\nIst der ganze Satz keine Frage, steht am Ende kein Fragezeichen.",
+      "tip": "Indirekte Frage: Nebensatz mit Fragewort oder ob, Verb am Ende."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Welcher Satz ist richtig?",
+      "options": [
+        "Ich weiß nicht, wo mein Hut ist.",
+        "Ich weiß nicht, wo ist mein Hut.",
+        "Ich weiß nicht wo mein Hut ist?"
+      ],
+      "answer": 0,
+      "explanation": "Im Nebensatz steht das Verb am Ende, davor ein Komma. Der Satz ist eine Aussage."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Verbinde mit „weil“: „Kasimir schläft. Er ist müde.“ → „Kasimir schläft, weil er müde …“",
+      "answers": [
+        "ist",
+        "ist."
+      ],
+      "explanation": "Im Nebensatz rutscht das Verb ans Ende: weil er müde ist."
+    }
+  ]
+}

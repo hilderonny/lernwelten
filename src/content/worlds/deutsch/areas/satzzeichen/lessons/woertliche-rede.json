@@ -1,0 +1,123 @@
+{
+  "id": "woertliche-rede",
+  "title": "Wörtliche Rede",
+  "intro": "Du lernst, wie du wörtliche Rede richtig kennzeichnest.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Wörtliche Rede",
+      "text": "Was jemand genau so sagt, steht in Anführungszeichen. Im Deutschen beginnt die Rede mit Zeichen unten („) und endet mit Zeichen oben (“).\n\nDer Teil, der sagt, wer spricht, heißt Redebegleitsatz: „Ich habe Hunger!“, ruft Kasimir.",
+      "tip": "Anführungszeichen: unten „ und oben “.",
+      "image": {
+        "sprite": "ill-deutsch-sprechblase",
+        "alt": "Ein Zauberer hört einer Eule zu, über der Eule schwebt eine Sprechblase"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Im Deutschen beginnt die wörtliche Rede mit Anführungszeichen unten.",
+      "answer": true,
+      "explanation": "Die Rede beginnt mit „ unten und endet mit “ oben."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Begleitsatz vorne",
+      "text": "Steht der Redebegleitsatz vorne, folgt ein Doppelpunkt. Das Satzzeichen der Rede bleibt innerhalb der Anführungszeichen:\n\nKasimir ruft: „Ich habe Hunger!“",
+      "tip": "Begleitsatz vorne: Doppelpunkt."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welche Schreibweise ist richtig?",
+      "options": [
+        "Kasimir ruft: „Ich habe Hunger!“",
+        "Kasimir ruft „Ich habe Hunger!“",
+        "Kasimir ruft: „Ich habe Hunger“!"
+      ],
+      "answer": 0,
+      "explanation": "Nach dem Begleitsatz kommt ein Doppelpunkt. Das Ausrufezeichen gehört zur Rede."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Begleitsatz hinten",
+      "text": "Steht der Begleitsatz hinten, folgt nach dem Anführungszeichen ein Komma. Der Punkt der Rede fällt weg:\n\n„Ich habe Hunger“, sagt Kasimir.\n\nFrage- und Ausrufezeichen bleiben: „Wo ist mein Hut?“, fragt Grammatikus.",
+      "tip": "Begleitsatz hinten: Komma nach dem Anführungszeichen; der Punkt der Rede fällt weg."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Setze das fehlende Zeichen ein.",
+      "text": "„Ich komme gleich“___ sagt Grammatikus.",
+      "answers": [
+        ","
+      ],
+      "distractors": [
+        ".",
+        ":"
+      ],
+      "explanation": "Nach der Rede folgt ein Komma, wenn der Begleitsatz hinten steht."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Welche Sätze sind richtig? Mehrere Antworten sind richtig.",
+      "options": [
+        "„Komm her!“, ruft er.",
+        "„Ich bin müde.“, sagt sie.",
+        "„Wo bist du?“, fragt Kasimir.",
+        "„Ich bin müde“, sagt sie."
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Frage- und Ausrufezeichen bleiben, der Punkt der Rede fällt weg."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Begleitsatz in der Mitte",
+      "text": "Der Begleitsatz kann die Rede auch unterbrechen. Dann trennst du ihn mit zwei Kommas ab. Die Rede geht danach klein weiter:\n\n„Ich glaube“, sagt Grammatikus, „mein Zauber wirkt wieder.“",
+      "tip": "Begleitsatz in der Mitte: Komma davor und danach."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Steht der Begleitsatz in der Mitte, wird er mit zwei Kommas abgetrennt.",
+      "answer": true,
+      "explanation": "„Ich glaube“, sagt Grammatikus, „mein Zauber wirkt wieder.“"
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Bringe die Teile in die richtige Reihenfolge.",
+      "items": [
+        "„Ich glaube“,",
+        "sagt Grammatikus,",
+        "„mein Zauber wirkt wieder.“"
+      ],
+      "explanation": "Die Rede beginnt, der Begleitsatz unterbricht sie, dann geht die Rede klein weiter."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Welches Zeichen steht nach einem Begleitsatz, der vor der Rede steht?",
+      "options": [
+        "ein Doppelpunkt",
+        "ein Komma",
+        "ein Punkt"
+      ],
+      "answer": 0,
+      "explanation": "Begleitsatz vorne: Doppelpunkt. Begleitsatz hinten: Komma."
+    }
+  ]
+}

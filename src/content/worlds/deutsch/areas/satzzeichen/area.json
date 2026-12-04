@@ -10,6 +10,21 @@
     "icon": "✒️"
   },
   "badgeIcon": "area-deutsch-satzzeichen",
-  "unlock": { "after": ["deutsch/satzbau"] },
-  "lessons": []
+  "unlock": {
+    "after": [
+      "deutsch/satzbau"
+    ]
+  },
+  "lessons": [
+    "satzende",
+    "punkte",
+    "komma-aufzaehlung",
+    "satzreihe",
+    "nebensatz",
+    "relativsatz",
+    "infinitivgruppe",
+    "woertliche-rede",
+    "indirekte-rede",
+    "review-satzzeichen"
+  ]
 }

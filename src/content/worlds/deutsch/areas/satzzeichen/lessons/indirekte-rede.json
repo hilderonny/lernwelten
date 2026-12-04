@@ -1,0 +1,142 @@
+{
+  "id": "indirekte-rede",
+  "title": "Indirekte Rede und Konjunktiv",
+  "intro": "Du lernst, wie du wiedergibst, was andere gesagt haben.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Indirekte Rede",
+      "text": "Willst du wiedergeben, was jemand gesagt hat, kannst du die indirekte Rede benutzen. Sie steht ohne Anführungszeichen:\n\nKasimir sagt: „Ich habe Hunger.“\n\n→ Kasimir sagt, er habe Hunger.\n\nDas Verb steht dann im Konjunktiv. Er zeigt: So hat es jemand gesagt.",
+      "tip": "Indirekte Rede: ohne Anführungszeichen, Verb im Konjunktiv."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welcher Satz steht in indirekter Rede?",
+      "options": [
+        "Er sagt, er habe Hunger.",
+        "Er sagt: „Ich habe Hunger.“",
+        "Er hat Hunger."
+      ],
+      "answer": 0,
+      "explanation": "Keine Anführungszeichen, das Verb im Konjunktiv: „habe“."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Konjunktiv I",
+      "text": "Den Konjunktiv I bildest du aus dem Infinitivstamm mit e-Endungen. Meist brauchst du die er-Form:\n\ner komme, er habe, er gebe, er könne\n\nBesonders ist sein: er sei, sie seien.",
+      "tip": "Konjunktiv I: er komme, er habe, er sei."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Wie heißt der Konjunktiv I (er-Form)?",
+      "pairs": [
+        {
+          "left": "kommen",
+          "right": "er komme"
+        },
+        {
+          "left": "haben",
+          "right": "er habe"
+        },
+        {
+          "left": "sein",
+          "right": "er sei"
+        },
+        {
+          "left": "können",
+          "right": "er könne"
+        }
+      ],
+      "explanation": "Stamm + e ergibt den Konjunktiv I. „sein“ ist besonders: er sei."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Setze den Konjunktiv I ein.",
+      "text": "Grammatikus sagt, er ___ seinen Hut verloren.",
+      "answers": [
+        "habe"
+      ],
+      "distractors": [
+        "hat",
+        "haben"
+      ],
+      "explanation": "In der indirekten Rede steht der Konjunktiv I: er habe."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Pronomen anpassen",
+      "text": "In der indirekten Rede änderst du auch die Pronomen. Aus „ich“ wird „er“ oder „sie“:\n\nKasimir sagt: „Ich fliege los.“\n\n→ Kasimir sagt, er fliege los.\n\n→ Kasimir sagt, dass er losfliege.",
+      "tip": "ich → er/sie; mit „dass“ steht das Verb am Ende."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Forme um: Kasimir sagt: „Ich bin müde.“ → Kasimir sagt, er …",
+      "answers": [
+        "sei müde",
+        "sei müde."
+      ],
+      "explanation": "„sein“ im Konjunktiv I: er sei. Also: Kasimir sagt, er sei müde."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Konjunktiv II",
+      "text": "Sieht der Konjunktiv I aus wie der Indikativ (sie haben – sie haben), nimmst du den Konjunktiv II: sie hätten. Oder du nimmst würde + Infinitiv.\n\nDen Konjunktiv II bildest du oft aus dem Präteritum mit Umlaut: hatte → hätte, war → wäre, kam → käme. Er drückt auch Wünsche aus: „Wenn ich doch zaubern könnte!“",
+      "tip": "Konjunktiv II: hätte, wäre, käme, könnte – oder würde + Infinitiv."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Wie heißt der Konjunktiv II?",
+      "pairs": [
+        {
+          "left": "hatte",
+          "right": "hätte"
+        },
+        {
+          "left": "war",
+          "right": "wäre"
+        },
+        {
+          "left": "kam",
+          "right": "käme"
+        },
+        {
+          "left": "konnte",
+          "right": "könnte"
+        }
+      ],
+      "explanation": "Aus dem Präteritum mit Umlaut entsteht der Konjunktiv II."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "„Die Kinder sagen, sie haben Hunger.“ – Hier nimmt man besser „hätten“, weil „haben“ wie der Indikativ aussieht.",
+      "answer": true,
+      "explanation": "„sie haben“ ist im Konjunktiv I und im Indikativ gleich. Darum nimmt man den Konjunktiv II: sie hätten."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Welche Form passt? „Wenn ich doch zaubern ___!“",
+      "options": [
+        "könnte",
+        "kann",
+        "könne"
+      ],
+      "answer": 0,
+      "explanation": "Für einen Wunsch steht der Konjunktiv II: könnte."
+    }
+  ]
+}

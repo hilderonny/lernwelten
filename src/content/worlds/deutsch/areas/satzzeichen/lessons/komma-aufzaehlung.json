@@ -1,0 +1,104 @@
+{
+  "id": "komma-aufzaehlung",
+  "title": "Komma bei Aufzählung und Anrede",
+  "intro": "Du lernst die ersten Kommaregeln: Aufzählung, Anrede und Ausruf.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Aufzählungen",
+      "text": "Zählst du gleichrangige Wörter oder Wortgruppen auf, trennst du sie mit Kommas:\n\n„Kasimir mag Mäuse, Nüsse, Käfer und Würmer.“\n\nVor „und“ und „oder“ steht in einer Aufzählung kein Komma.",
+      "tip": "Aufzählung: Kommas dazwischen, aber nicht vor und/oder."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welche Schreibweise ist richtig?",
+      "options": [
+        "Ich brauche Feder, Tinte und Papier.",
+        "Ich brauche Feder, Tinte, und Papier.",
+        "Ich brauche Feder Tinte und Papier."
+      ],
+      "answer": 0,
+      "explanation": "Kommas trennen die Glieder, vor „und“ steht keines."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Wie viele Kommas braucht der Satz „Grammatikus kauft Kerzen Bücher Tinte und Federn.“?",
+      "answers": [
+        "2",
+        "zwei"
+      ],
+      "explanation": "Kerzen, Bücher, Tinte und Federn: zwei Kommas, keines vor „und“."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Anrede",
+      "text": "Sprichst du jemanden an, trennst du die Anrede mit Komma ab:\n\n„Kasimir, komm her!“\n\n„Komm her, Kasimir!“\n\n„Komm, Kasimir, wir gehen!“",
+      "tip": "Anreden werden mit Komma abgetrennt."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Setze das fehlende Zeichen ein.",
+      "text": "Kasimir___ hol mir bitte den Hut!",
+      "answers": [
+        ","
+      ],
+      "distractors": [
+        ".",
+        "!"
+      ],
+      "explanation": "„Kasimir“ ist eine Anrede. Sie wird mit Komma abgetrennt."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "In „Hallo Grammatikus, wie geht es dir?“ steht nach „Grammatikus“ ein Komma, weil die Anrede abgetrennt wird.",
+      "answer": true,
+      "explanation": "Die Anrede „Hallo Grammatikus“ wird vom Rest des Satzes abgetrennt."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Ausrufe",
+      "text": "Interjektionen und Wörter wie ja oder nein am Satzanfang trennst du mit Komma ab:\n\n„Ach, wie schön!“\n\n„Oh, mein Hut!“\n\n„Ja, ich komme.“",
+      "tip": "Ausrufe wie ach, oh, ja, nein: Komma danach."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Welche Schreibweise ist richtig?",
+      "options": [
+        "Au, das tut weh!",
+        "Au das, tut weh!",
+        "Au das tut, weh!"
+      ],
+      "answer": 0,
+      "explanation": "Die Interjektion „Au“ wird mit Komma abgetrennt."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "In welchen Sätzen stehen die Kommas richtig? Mehrere Antworten sind richtig.",
+      "options": [
+        "Nein, das stimmt nicht.",
+        "Kasimir, flieg los!",
+        "Ich mag Äpfel, und Birnen.",
+        "Grammatikus, Kasimir und ich lesen."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Vor „und“ in einer Aufzählung steht kein Komma: „Ich mag Äpfel und Birnen.“"
+    }
+  ]
+}
