@@ -1,0 +1,120 @@
+{
+  "id": "verbstellung",
+  "title": "Wo steht das Verb?",
+  "intro": "Du lernst, wo das finite Verb steht und was das über den Satz verrät.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Drei Plätze für das Verb",
+      "text": "Das finite Verb steht an einem von drei Plätzen:\n\n1. Stelle: Entscheidungsfrage und Aufforderung. „Kommst du?“ „Komm her!“\n\n2. Stelle: Aussagesatz und Ergänzungsfrage. „Er kommt morgen.“ „Wann kommt er?“\n\nam Ende: Nebensatz. „…, weil er morgen kommt.“",
+      "tip": "Verb an 1. Stelle, an 2. Stelle oder am Ende."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Wo steht das finite Verb?",
+      "pairs": [
+        {
+          "left": "Kommst du mit?",
+          "right": "an 1. Stelle"
+        },
+        {
+          "left": "Wann kommst du?",
+          "right": "an 2. Stelle"
+        },
+        {
+          "left": "…, weil du mitkommst.",
+          "right": "am Ende"
+        }
+      ],
+      "explanation": "Die Verbstellung passt zur Satzart."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Zweite Stelle heißt zweites Satzglied",
+      "text": "„Zweite Stelle“ meint das zweite Satzglied, nicht das zweite Wort:\n\nDer alte Zauberer | sucht | seinen Hut.\n\n„sucht“ ist das vierte Wort, aber das zweite Satzglied.",
+      "tip": "2. Stelle = zweites Satzglied."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "In „Die kluge Eule fliegt.“ steht das Verb an zweiter Stelle.",
+      "answer": true,
+      "explanation": "„Die kluge Eule“ ist ein Satzglied. Danach kommt „fliegt“: zweite Stelle."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "In welchem Satz steht das finite Verb an zweiter Stelle?",
+      "options": [
+        "Heute zaubert Grammatikus.",
+        "Zaubert Grammatikus heute?",
+        "…, weil Grammatikus heute zaubert."
+      ],
+      "answer": 0,
+      "explanation": "„Heute“ ist das erste Satzglied, „zaubert“ das zweite."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Grammatikus verdreht",
+      "text": "Grammatikus sagt: „Morgen ich gehe in die Bibliothek.“ Das ist falsch!\n\nIm Aussagesatz steht das Verb immer an zweiter Stelle, egal was vorne steht: „Morgen gehe ich in die Bibliothek.“",
+      "tip": "Im Aussagesatz steht das Verb immer an 2. Stelle."
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "prompt": "Bilde einen Aussagesatz, der mit „Heute“ beginnt. Das Subjekt steht direkt nach dem Verb.",
+      "items": [
+        "Heute",
+        "sucht",
+        "Grammatikus",
+        "seinen Hut"
+      ],
+      "explanation": "Nach dem ersten Satzglied „Heute“ folgt das Verb, dann das Subjekt."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Verbessere: „Morgen ich gehe.“ → „Morgen …“",
+      "answers": [
+        "gehe ich",
+        "gehe ich."
+      ],
+      "explanation": "Das Verb muss an zweiter Stelle stehen: Morgen gehe ich."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Setze die Verbteile im Nebensatz richtig ein.",
+      "text": "Kasimir ist müde, weil er lange ___ ___.",
+      "answers": [
+        "gelesen",
+        "hat"
+      ],
+      "distractors": [
+        "liest",
+        "haben"
+      ],
+      "explanation": "Im Nebensatz steht das finite Verb „hat“ ganz am Ende."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "„Komm sofort her!“ – Wo steht das Verb, und welche Satzart ist das?",
+      "options": [
+        "1. Stelle, Aufforderungssatz",
+        "2. Stelle, Aussagesatz",
+        "1. Stelle, Entscheidungsfrage"
+      ],
+      "answer": 0,
+      "explanation": "Das Verb im Imperativ steht vorne. Das Ausrufezeichen zeigt die Aufforderung."
+    }
+  ]
+}

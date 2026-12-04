@@ -1,0 +1,122 @@
+{
+  "id": "satzglieder",
+  "title": "Satzglieder und Umstellprobe",
+  "intro": "Du lernst, wie du Satzglieder findest, und bestimmst Subjekt und Prädikat.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Waggons im Satz",
+      "text": "Ein Satz ist wie ein Zug aus Waggons. Jeder Waggon ist ein Satzglied. Er kann aus einem Wort oder aus mehreren Wörtern bestehen:\n\nDer alte Zauberer | sucht | heute | seinen Hut.",
+      "tip": "Ein Satz besteht aus Satzgliedern – wie ein Zug aus Waggons.",
+      "image": {
+        "sprite": "ill-deutsch-zug",
+        "alt": "Ein Zug mit roter Lok und drei bunten Waggons fährt auf Schienen"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Ein Satzglied kann aus mehreren Wörtern bestehen.",
+      "answer": true,
+      "explanation": "„der alte Zauberer“ ist ein Satzglied aus drei Wörtern."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die Umstellprobe",
+      "text": "Waggons kann man umkoppeln, aber nur als Ganzes. So findest du Satzglieder: Stell den Satz um. Wörter, die immer zusammenbleiben, bilden ein Satzglied.\n\nHeute sucht der alte Zauberer seinen Hut.\n\nSeinen Hut sucht der alte Zauberer heute.",
+      "tip": "Umstellprobe: Was zusammen wandert, ist ein Satzglied."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Wie viele Satzglieder hat der Satz „Die kluge Eule liest am Abend ein Buch.“?",
+      "answers": [
+        "4",
+        "vier"
+      ],
+      "explanation": "Die kluge Eule | liest | am Abend | ein Buch: vier Satzglieder."
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "prompt": "Stelle den Satz „Die kluge Eule liest am Abend ein Buch.“ so um, dass er mit „Am Abend“ beginnt. Das Subjekt steht direkt nach dem Verb.",
+      "items": [
+        "Am Abend",
+        "liest",
+        "die kluge Eule",
+        "ein Buch"
+      ],
+      "explanation": "Die Satzglieder wandern als Ganzes. Das Verb bleibt an zweiter Stelle."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Das Prädikat",
+      "text": "Das Verb mit all seinen Teilen heißt Prädikat. Es sagt, was geschieht.\n\nOft hat es mehrere Teile: „hat … gesucht“, „ruft … an“, „kann … fliegen“.",
+      "tip": "Prädikat = alle Verbteile im Satz."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "„Grammatikus hat seinen Hut lange gesucht.“ Welche Wörter gehören zum Prädikat? Mehrere Antworten sind richtig.",
+      "options": [
+        "hat",
+        "gesucht",
+        "seinen Hut",
+        "lange",
+        "Grammatikus"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "„hat gesucht“ ist das Prädikat im Perfekt. Es besteht aus zwei Teilen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Das Subjekt",
+      "text": "Das Subjekt ist das Satzglied, das du mit „Wer oder was?“ findest. Es steht im Nominativ.\n\nSubjekt und Prädikat bilden den Kern des Satzes: „Kasimir schläft.“",
+      "tip": "Subjekt: Wer oder was? Es steht im Nominativ."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Was ist das Subjekt in „Gestern hat die Eule den Zauberer geweckt.“?",
+      "options": [
+        "die Eule",
+        "den Zauberer",
+        "Gestern"
+      ],
+      "answer": 0,
+      "explanation": "Wer hat geweckt? Die Eule. Sie steht im Nominativ."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "„Der Besen fegt den Boden.“ Setze ein.",
+      "text": "Subjekt: ___ · Prädikat: ___",
+      "answers": [
+        "der Besen",
+        "fegt"
+      ],
+      "distractors": [
+        "den Boden"
+      ],
+      "explanation": "Wer fegt? Der Besen. Was geschieht? Er fegt."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "In „Morgen kommt der Zauberer.“ ist „Morgen“ das Subjekt.",
+      "answer": false,
+      "explanation": "Wer kommt? Der Zauberer. „Morgen“ sagt nur, wann."
+    }
+  ]
+}

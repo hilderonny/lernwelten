@@ -184,6 +184,8 @@ The curriculum of an area lives in `areas/<area>/outline.json` (schema `Outline`
   | Adjective endings (weak / strong) | the flag (Fahne) of the case: whoever goes first carries it; after der/dem/den the adjective only needs -e/-en, without article (or after ein without ending) the adjective carries it |
   | Preposition + case | sign on the door that decides the case; Wechselpräposition: arrow (Pfeil, wohin? → Akkusativ) / point (Punkt, wo? → Dativ) |
   | Valency | a spell's recipe: the verb says which ingredients (Ergänzungen) it needs |
+  | Adverbials vs. complements | spices (Gewürze): optional extras, the ingredients are required |
+  | Choosing a reading | a detective checking all suspects: keep the reading all rules fit |
   | Tenses (Präsens / Präteritum / Futur) | candles: one burning now, one already burnt down, one still new |
   | Imperativ | Grammatikus commanding his magic broom (Zauberbesen) |
   | Sentence bracket (Satzklammer), separable verbs | bookends (Buchstützen) holding the books of the Mittelfeld: „ruft … an“ |

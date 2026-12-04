@@ -10,6 +10,22 @@
     "icon": "🚂"
   },
   "badgeIcon": "area-deutsch-satzbau",
-  "unlock": { "after": ["deutsch/verben", "deutsch/faelle"] },
-  "lessons": []
+  "unlock": {
+    "after": [
+      "deutsch/verben",
+      "deutsch/faelle"
+    ]
+  },
+  "lessons": [
+    "satzarten",
+    "satzglieder",
+    "objekte",
+    "verbstellung",
+    "satzklammer",
+    "kongruenz",
+    "rektion",
+    "valenz",
+    "lesarten",
+    "review-satzbau"
+  ]
 }

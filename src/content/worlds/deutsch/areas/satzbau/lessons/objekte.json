@@ -1,0 +1,143 @@
+{
+  "id": "objekte",
+  "title": "Objekte und Adverbiale",
+  "intro": "Du lernst Objekte und adverbiale Bestimmungen kennen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Objekte",
+      "text": "Viele Verben brauchen außer dem Subjekt noch weitere Satzglieder: Objekte.\n\nAkkusativobjekt (Wen oder was?): „Kasimir liest ein Buch.“\n\nDativobjekt (Wem?): „Kasimir hilft dem Zauberer.“",
+      "tip": "Akkusativobjekt: Wen oder was? Dativobjekt: Wem?"
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "„Der Zauberer gibt der Eule einen Keks.“ Bestimme die Satzglieder.",
+      "pairs": [
+        {
+          "left": "der Zauberer",
+          "right": "Subjekt"
+        },
+        {
+          "left": "gibt",
+          "right": "Prädikat"
+        },
+        {
+          "left": "der Eule",
+          "right": "Dativobjekt"
+        },
+        {
+          "left": "einen Keks",
+          "right": "Akkusativobjekt"
+        }
+      ],
+      "explanation": "Wer gibt? Wem gibt er? Was gibt er? So findest du alle Satzglieder."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "„Kasimir dankt dem Zauberer.“ Was ist „dem Zauberer“?",
+      "options": [
+        "Dativobjekt",
+        "Akkusativobjekt",
+        "Subjekt"
+      ],
+      "answer": 0,
+      "explanation": "Wem dankt Kasimir? Dem Zauberer: ein Dativobjekt."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Präpositionalobjekt",
+      "text": "Manche Verben verlangen eine bestimmte Präposition: warten auf, denken an, sich freuen über.\n\n„Kasimir wartet auf den Zauberer.“\n\nFrage: Auf wen wartet er?\n\nDieses Satzglied heißt Präpositionalobjekt.",
+      "tip": "Präpositionalobjekt: Das Verb verlangt eine feste Präposition."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Welche Präposition gehört zu „warten“? „Ich warte ___ dich.“",
+      "answers": [
+        "auf"
+      ],
+      "explanation": "Man wartet auf jemanden. „auf“ ist fest mit „warten“ verbunden."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Adverbiale: die Umstände",
+      "text": "Adverbiale Bestimmungen sagen, unter welchen Umständen etwas passiert:\n\nZeit (Wann?): am Abend\n\nOrt (Wo?): in der Bibliothek\n\nArt und Weise (Wie?): sehr leise\n\nGrund (Warum?): wegen des Regens\n\nMan kann sie oft weglassen.",
+      "tip": "Adverbiale: Wann? Wo? Wie? Warum?"
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Welche Angabe ist das?",
+      "pairs": [
+        {
+          "left": "am Abend",
+          "right": "Zeit"
+        },
+        {
+          "left": "in der Bibliothek",
+          "right": "Ort"
+        },
+        {
+          "left": "sehr leise",
+          "right": "Art und Weise"
+        },
+        {
+          "left": "wegen des Regens",
+          "right": "Grund"
+        }
+      ],
+      "explanation": "Adverbiale beantworten die Fragen Wann, Wo, Wie und Warum."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Adverbiale kann man oft weglassen, ohne dass der Satz falsch wird.",
+      "answer": true,
+      "explanation": "„Kasimir schläft am Abend.“ – auch „Kasimir schläft.“ ist ein ganzer Satz."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Objekt oder Adverbiale?",
+      "text": "Das Objekt verlangt das Verb. Die Adverbiale fügt Umstände hinzu.\n\n„Er wartet auf den Bus.“ – Worauf? Präpositionalobjekt.\n\n„Er wartet an der Haltestelle.“ – Wo? Adverbiale des Ortes.",
+      "tip": "Objekt: verlangt das Verb. Adverbiale: Umstand."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "„Kasimir schläft auf dem Regal.“ Was ist „auf dem Regal“?",
+      "options": [
+        "Adverbiale des Ortes",
+        "Präpositionalobjekt",
+        "Akkusativobjekt"
+      ],
+      "answer": 0,
+      "explanation": "Wo schläft Kasimir? Auf dem Regal. Das ist ein Umstand des Ortes."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "„Am Morgen bringt Kasimir dem Zauberer schnell den Hut.“ Welche Satzglieder sind Adverbiale? Mehrere Antworten sind richtig.",
+      "options": [
+        "Am Morgen",
+        "dem Zauberer",
+        "schnell",
+        "den Hut"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "„Am Morgen“ sagt wann, „schnell“ sagt wie. „dem Zauberer“ und „den Hut“ sind Objekte."
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "review-satzbau",
+  "title": "Die Satzwerkstatt läuft",
+  "intro": "Du wiederholst alles zum Satzbau und verbesserst die Sätze des Zauberers.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Einen Satz untersuchen",
+      "text": "Die Werkstatt läuft wieder! So untersuchst du einen Satz:\n\n1. Satzart bestimmen\n\n2. Satzglieder finden (Umstellprobe)\n\n3. Prädikat und Subjekt bestimmen\n\n4. Objekte und Adverbiale bestimmen",
+      "image": {
+        "sprite": "ill-deutsch-werkbank",
+        "alt": "Eine Werkbank mit bunten Holzklötzen und einem Hammer"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welche Satzart ist „Hast du den Besen gesehen?“",
+      "options": [
+        "Entscheidungsfrage",
+        "Ergänzungsfrage",
+        "Aussagesatz"
+      ],
+      "answer": 0,
+      "explanation": "Kein Fragewort, das Verb vorne, Antwort ja oder nein."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "„Morgen bringt Kasimir dem Zauberer den Hut.“ Bestimme die Satzglieder.",
+      "pairs": [
+        {
+          "left": "Morgen",
+          "right": "Adverbiale der Zeit"
+        },
+        {
+          "left": "Kasimir",
+          "right": "Subjekt"
+        },
+        {
+          "left": "dem Zauberer",
+          "right": "Dativobjekt"
+        },
+        {
+          "left": "den Hut",
+          "right": "Akkusativobjekt"
+        }
+      ],
+      "explanation": "Wann? Wer? Wem? Was? So findest du alle Satzglieder."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Klammern und Felder",
+      "text": "Das finite Verb steht im Aussagesatz an zweiter Stelle. Weitere Verbteile stehen in der rechten Klammer. Dazwischen liegt das Mittelfeld."
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "prompt": "Bringe die Teile des Feldermodells in die richtige Reihenfolge.",
+      "items": [
+        "Vorfeld",
+        "linke Klammer",
+        "Mittelfeld",
+        "rechte Klammer",
+        "Nachfeld"
+      ],
+      "explanation": "Die Klammern umschließen das Mittelfeld. Davor liegt das Vorfeld, dahinter das Nachfeld."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Setze die Wörter richtig ein.",
+      "text": "Heute ___ ___ den Hut gefunden.",
+      "answers": [
+        "hat",
+        "Grammatikus"
+      ],
+      "distractors": [
+        "haben",
+        "gefunden"
+      ],
+      "explanation": "Das finite Verb „hat“ steht an zweiter Stelle, danach das Subjekt."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "„Ich warte für dich.“ ist richtig.",
+      "answer": false,
+      "explanation": "„warten“ verlangt „auf“: Ich warte auf dich."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die letzten Verdreher",
+      "text": "Prüfe zum Schluss Kongruenz und Rektion:\n\nPasst das Verb zum Subjekt?\n\nPasst der Fall zur Präposition oder zum Verb?"
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Sätze sind richtig? Mehrere Antworten sind richtig.",
+      "options": [
+        "Wir legen das Buch auf den Tisch.",
+        "Die Eulen schläft.",
+        "Kasimir hilft dem Zauberer.",
+        "Morgen ich komme.",
+        "Ich sehe den Bären."
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Richtig wären auch „Die Eulen schlafen.“ und „Morgen komme ich.“"
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "„Das Buch liegt auf den Tisch.“ Welches Wort muss statt „den“ stehen?",
+      "answers": [
+        "dem"
+      ],
+      "explanation": "Wo liegt das Buch? Auf dem Tisch: Dativ."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "„Kasimir gibt.“ Was fehlt?",
+      "options": [
+        "ein Dativ- und ein Akkusativobjekt",
+        "nur das Subjekt",
+        "eine Adverbiale"
+      ],
+      "answer": 0,
+      "explanation": "„geben“ verlangt: Wem? und Was? Die Satzwerkstatt läuft wieder!"
+    }
+  ]
+}

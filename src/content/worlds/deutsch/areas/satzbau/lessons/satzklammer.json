@@ -1,0 +1,137 @@
+{
+  "id": "satzklammer",
+  "title": "Die Satzklammer",
+  "intro": "Du lernst die Satzklammer und die Felder eines Satzes kennen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Satzklammer",
+      "text": "Du kennst die Buchstützen schon von den trennbaren Verben. Mehrteilige Prädikate bilden eine Satzklammer:\n\nlinke Klammer: das finite Verb\n\nrechte Klammer: weitere Verbteile (Vorsilbe, Partizip, Infinitiv)\n\n„Gestern hat er den Eimer geholt.“",
+      "tip": "Linke Klammer = finites Verb. Rechte Klammer = weitere Verbteile.",
+      "image": {
+        "sprite": "ill-deutsch-buchstuetzen",
+        "alt": "Zwei blaue Buchstützen halten eine Reihe bunter Bücher"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "„Kasimir hat heute ein Buch gelesen.“ Welche Wörter bilden die Satzklammer? Mehrere Antworten sind richtig.",
+      "options": [
+        "hat",
+        "gelesen",
+        "Kasimir",
+        "ein Buch",
+        "heute"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "„hat“ ist die linke, „gelesen“ die rechte Klammer."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die Felder",
+      "text": "Die Klammer teilt den Satz in Felder:\n\nVorfeld: vor der linken Klammer\n\nMittelfeld: zwischen den Klammern – wie die Bücher zwischen den Stützen\n\nNachfeld: nach der rechten Klammer, oft leer\n\nEr | ruft | mich morgen | an.",
+      "tip": "Vorfeld – linke Klammer – Mittelfeld – rechte Klammer – Nachfeld."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "„Gestern hat Grammatikus den Hut gefunden.“ Ordne zu.",
+      "pairs": [
+        {
+          "left": "Gestern",
+          "right": "Vorfeld"
+        },
+        {
+          "left": "hat",
+          "right": "linke Klammer"
+        },
+        {
+          "left": "Grammatikus den Hut",
+          "right": "Mittelfeld"
+        },
+        {
+          "left": "gefunden",
+          "right": "rechte Klammer"
+        }
+      ],
+      "explanation": "Vor der linken Klammer liegt das Vorfeld, zwischen den Klammern das Mittelfeld."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Im Vorfeld eines Aussagesatzes steht genau ein Satzglied.",
+      "answer": true,
+      "explanation": "Darum steht das Verb im Aussagesatz an zweiter Stelle."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Klammern überall",
+      "text": "Auch Modalverben bauen Klammern: „Kasimir will heute fliegen.“\n\nIn Entscheidungsfragen und Aufforderungen bleibt das Vorfeld leer: „Hast du den Hut gesehen?“",
+      "tip": "Modalverb + Infinitiv bilden eine Klammer. Bei Verb an 1. Stelle ist das Vorfeld leer."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze die rechte Klammer.",
+      "text": "Kasimir kann sehr hoch ___.",
+      "answers": [
+        "fliegen"
+      ],
+      "distractors": [
+        "fliegt",
+        "geflogen"
+      ],
+      "explanation": "Nach einem Modalverb steht der Infinitiv in der rechten Klammer."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "„Ruf mich morgen an!“ Was steht im Vorfeld?",
+      "options": [
+        "nichts",
+        "Ruf",
+        "mich"
+      ],
+      "answer": 0,
+      "explanation": "„Ruf“ ist die linke Klammer. Davor steht nichts: Das Vorfeld ist leer."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Das Nachfeld",
+      "text": "Manchmal steht noch etwas hinter der rechten Klammer, im Nachfeld:\n\n„Er hat mehr gelesen als ich.“ – „als ich“ steht im Nachfeld.\n\nAuch Nebensätze stehen oft dort: „Ich habe gesehen, dass du kommst.“"
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Was steht im Nachfeld? „Grammatikus hat länger geschlafen als Kasimir.“",
+      "answers": [
+        "als Kasimir"
+      ],
+      "explanation": "„geschlafen“ ist die rechte Klammer. Danach folgt „als Kasimir“ im Nachfeld."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Welcher Satz ist falsch, weil im Vorfeld zwei Satzglieder stehen?",
+      "options": [
+        "Heute Grammatikus hat gelesen.",
+        "Heute hat Grammatikus gelesen.",
+        "Grammatikus hat heute gelesen."
+      ],
+      "answer": 0,
+      "explanation": "Vor „hat“ stehen „Heute“ und „Grammatikus“. Im Vorfeld ist aber nur Platz für ein Satzglied."
+    }
+  ]
+}

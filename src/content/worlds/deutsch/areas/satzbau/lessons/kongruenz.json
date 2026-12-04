@@ -1,0 +1,132 @@
+{
+  "id": "kongruenz",
+  "title": "Was zusammengehört, passt zusammen",
+  "intro": "Du lernst, wie Wörter im Satz übereinstimmen müssen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Kongruenz",
+      "text": "Was zusammengehört, trägt den gleichen Look wie beim Partnerlook. Diese Übereinstimmung heißt Kongruenz.\n\nSubjekt und finites Verb stimmen in Person und Numerus überein: ich gehe, die Kinder gehen.",
+      "tip": "Subjekt und Verb stimmen in Person und Numerus überein."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welcher Satz ist richtig?",
+      "options": [
+        "Die Eulen fliegen.",
+        "Die Eulen fliegt.",
+        "Die Eule fliegen."
+      ],
+      "answer": 0,
+      "explanation": "„Die Eulen“ ist Plural. Dazu passt „fliegen“."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Zwei Subjekte",
+      "text": "Werden zwei Subjekte mit „und“ verbunden, steht das Verb im Plural:\n\n„Kasimir und Grammatikus lesen.“\n\n„Ich und du sind Freunde.“",
+      "tip": "Zwei Subjekte mit „und“: Verb im Plural."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "„Kasimir und Grammatikus liest.“ ist richtig.",
+      "answer": false,
+      "explanation": "Zwei Subjekte mit „und“ ergeben Plural: Kasimir und Grammatikus lesen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Partnerlook in der Gruppe",
+      "text": "Auch Artikel, Adjektiv und Nomen einer Gruppe passen zusammen. Sie stimmen in Kasus, Genus und Numerus überein:\n\ndem alten Hut: Dativ, maskulin, Singular",
+      "tip": "Artikel, Adjektiv und Nomen stimmen in Kasus, Genus und Numerus überein."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Welche Merkmale hat die Gruppe?",
+      "pairs": [
+        {
+          "left": "dem alten Hut",
+          "right": "Dativ, maskulin, Singular"
+        },
+        {
+          "left": "die alten Hüte",
+          "right": "Nominativ oder Akkusativ, Plural"
+        },
+        {
+          "left": "der alten Eule",
+          "right": "Genitiv oder Dativ, feminin, Singular"
+        }
+      ],
+      "explanation": "Artikel und Endungen verraten die Merkmale. Manchmal passen zwei Fälle."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Welche Gruppen sind richtig? Mehrere Antworten sind richtig.",
+      "options": [
+        "ein kluges Kind",
+        "die kluge Kinder",
+        "mit dem alten Besen",
+        "des großen Regals",
+        "eine großer Kerze"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Richtig wären auch „die klugen Kinder“ und „eine große Kerze“."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Fehler finden",
+      "text": "Grammatikus sagt: „Die Bücher liegt auf dem Tisch.“\n\nPrüfe: Subjekt „die Bücher“ ist Plural. Dann muss das Verb auch Plural sein: „Die Bücher liegen auf dem Tisch.“"
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Setze die richtigen Formen von „liegen“ ein.",
+      "text": "Die Bücher ___ auf dem Tisch. Das Buch ___ auf dem Regal.",
+      "answers": [
+        "liegen",
+        "liegt"
+      ],
+      "distractors": [
+        "liegst"
+      ],
+      "explanation": "Plural-Subjekt: liegen. Singular-Subjekt: liegt."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Verbessere das Verb: „Ihr spielen gut.“ → „Ihr …“",
+      "answers": [
+        "spielt",
+        "spielt gut",
+        "spielt gut."
+      ],
+      "explanation": "Zu „ihr“ gehört die Endung -t: Ihr spielt gut."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Welche Form passt? „Ich und du ___ Freunde.“",
+      "options": [
+        "sind",
+        "bin",
+        "ist"
+      ],
+      "answer": 0,
+      "explanation": "Zwei Subjekte mit „und“: Das Verb steht im Plural."
+    }
+  ]
+}

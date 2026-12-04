@@ -1,0 +1,134 @@
+{
+  "id": "lesarten",
+  "title": "Ein Wort, viele Verkleidungen",
+  "intro": "Du lernst, wie Grammatikregeln zeigen, welche Bedeutung eines Wortes gemeint ist.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ein Wort, viele Kostüme",
+      "text": "Du kennst schon „Weg“ und „weg“. Viele Wörter tragen verschiedene Kostüme. Jede Möglichkeit heißt Lesart:\n\n„die“: Artikel (die Eule), Relativpronomen (die Eule, die schläft) oder Demonstrativpronomen (Die ist klug!)\n\n„sein“: Verb (müde sein) oder Possessivpronomen (sein Hut)\n\n„laufen“: Infinitiv (Ich will laufen.) oder Präsens Plural (Wir laufen.)",
+      "tip": "Eine Lesart ist eine mögliche Bedeutung einer Wortform.",
+      "image": {
+        "sprite": "ill-deutsch-kostueme",
+        "alt": "Eine Kleiderstange mit Zauberhut und Umhang, Krone und rotem Umhang, Maske und grünem Kostüm"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Welche Lesart ist gemeint?",
+      "pairs": [
+        {
+          "left": "„Die Eule schläft.“ – die",
+          "right": "Artikel"
+        },
+        {
+          "left": "„Das ist sein Hut.“ – sein",
+          "right": "Possessivpronomen"
+        },
+        {
+          "left": "„Er will müde sein.“ – sein",
+          "right": "Verb"
+        }
+      ],
+      "explanation": "Erst der Satz zeigt, welches Kostüm das Wort trägt."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Das Wort „sein“ kann ein Verb oder ein Possessivpronomen sein.",
+      "answer": true,
+      "explanation": "„Ich will da sein.“ (Verb) – „sein Hut“ (Possessivpronomen)."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Kongruenz hilft",
+      "text": "Die Regeln der Kongruenz verraten die Lesart:\n\n„Die Kinder laufen.“ – Das Subjekt ist Plural. Also ist „laufen“ hier die 3. Person Plural, kein Infinitiv.",
+      "tip": "Kongruenz zeigt, welche Form gemeint ist."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "„Wir laufen.“ Was ist „laufen“ hier?",
+      "options": [
+        "1. Person Plural Präsens",
+        "Infinitiv",
+        "3. Person Singular"
+      ],
+      "answer": 0,
+      "explanation": "„laufen“ stimmt mit „wir“ überein: 1. Person Plural."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Stellung hilft",
+      "text": "Auch die Stellung im Satz gibt Hinweise:\n\n„die“ direkt vor einem Nomen oder Adjektiv ist meist ein Artikel.\n\nEin großgeschriebenes Wort mitten im Satz ist ein Nomen.\n\n„die“ nach einem Komma mit dem Verb am Ende ist ein Relativpronomen: „die Eule, die alles weiß“.",
+      "tip": "Nachbarwörter und Stellung verraten die Lesart."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "„Das ist die Eule, die alles weiß.“ Was ist das zweite „die“?",
+      "options": [
+        "Relativpronomen",
+        "Artikel",
+        "Nomen"
+      ],
+      "answer": 0,
+      "explanation": "Es steht nach dem Komma, und das Verb „weiß“ steht am Ende: ein Relativpronomen."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Woran erkennst du, dass „Weg“ in „Der Weg ist weit.“ ein Nomen ist? Mehrere Antworten sind richtig.",
+      "options": [
+        "Es ist großgeschrieben.",
+        "Der Artikel „der“ steht davor.",
+        "Es endet auf -g.",
+        "Es hat drei Buchstaben."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Großschreibung und Artikel zeigen das Nomen. Endung und Länge sagen darüber nichts."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Wie ein Detektiv",
+      "text": "Ein Detektiv prüft alle Verdächtigen. Bei mehrdeutigen Wörtern prüfst du alle Lesarten und behältst nur die, zu der alle Regeln passen: Kongruenz, Rektion und Stellung.\n\nSo arbeiten übrigens auch Computerprogramme, die Sätze untersuchen.",
+      "tip": "Alle Lesarten prüfen, die passende behalten."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Setze die Form ein, die zum Subjekt passt.",
+      "text": "Die Kinder ___ schnell.",
+      "answers": [
+        "laufen"
+      ],
+      "distractors": [
+        "läuft",
+        "laufe"
+      ],
+      "explanation": "Das Subjekt ist Plural. Nur „laufen“ passt dazu."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "„Er will laufen.“ Welche Form ist „laufen“ hier?",
+      "answers": [
+        "Infinitiv",
+        "Grundform"
+      ],
+      "explanation": "Nach dem Modalverb „will“ steht der Infinitiv."
+    }
+  ]
+}
