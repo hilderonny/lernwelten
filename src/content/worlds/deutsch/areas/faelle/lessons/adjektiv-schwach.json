@@ -1,0 +1,118 @@
+{
+  "id": "adjektiv-schwach",
+  "title": "Adjektivendungen nach der, die, das",
+  "intro": "Du lernst, welche Endung ein Adjektiv nach dem bestimmten Artikel bekommt.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Wer trägt die Fahne?",
+      "text": "Gehen zwei Kinder zusammen, reicht eine Fahne. So ist es auch mit Artikel und Adjektiv:\n\nDer bestimmte Artikel trägt die Fall-Fahne (der, dem, den …). Das Adjektiv muss dann nicht mehr viel zeigen. Es endet nur auf -e oder -en.",
+      "tip": "Nach der, die, das endet das Adjektiv auf -e oder -en.",
+      "image": {
+        "sprite": "ill-deutsch-fahne",
+        "alt": "Zwei Kinder gehen nebeneinander, nur eines trägt eine gelbe Fahne"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Nach „der, die, das“ endet ein Adjektiv immer auf -e oder -en.",
+      "answer": true,
+      "explanation": "Der Artikel zeigt schon den Fall. Das Adjektiv braucht nur -e oder -en."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Wann -e, wann -en?",
+      "text": "-e steht nur in diesen Fällen:\n\nNominativ Singular: der alte Hut, die alte Eule, das alte Buch\n\nAkkusativ Singular feminin und neutrum: die alte Eule, das alte Buch\n\nÜberall sonst steht -en: den alten Hut, dem alten Buch, die alten Bücher.",
+      "tip": "-e im Nominativ Singular und bei die/das im Akkusativ. Sonst -en."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Setze „alt“ mit der richtigen Endung ein.",
+      "text": "Der ___ Zauberer sucht den ___ Hut.",
+      "answers": [
+        "alte",
+        "alten"
+      ],
+      "distractors": [
+        "alter",
+        "altes"
+      ],
+      "explanation": "Nominativ Singular: alte. Akkusativ maskulin: alten."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Welche Form passt? „mit dem ___ Besen“",
+      "options": [
+        "neuen",
+        "neue",
+        "neuer"
+      ],
+      "answer": 0,
+      "explanation": "Im Dativ steht nach „dem“ immer -en."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Welche Wortgruppen sind richtig? Mehrere Antworten sind richtig.",
+      "options": [
+        "der rote Hut",
+        "die roten Hüte",
+        "dem rote Hut",
+        "das rote Buch",
+        "den rote Hut"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Richtig wären auch „dem roten Hut“ und „den roten Hut“."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Auch nach dieser und jeder",
+      "text": "dieser, jener, jeder und welcher tragen die Fahne genauso wie der:\n\ndieser alte Hut\n\nmit jedem neuen Buch",
+      "tip": "Nach dieser und jeder wie nach der: -e oder -en."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Ergänze das Adjektiv „alt“: „dieses ___ Buch“ (Nominativ)",
+      "answers": [
+        "alte"
+      ],
+      "explanation": "Nominativ Singular nach dieses: -e."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Setze „groß“ mit der richtigen Endung ein.",
+      "text": "Kasimir wohnt in diesem ___ Regal.",
+      "answers": [
+        "großen"
+      ],
+      "distractors": [
+        "große",
+        "großes"
+      ],
+      "explanation": "Dativ nach diesem: -en."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "In „die kleinen Eulen“ ist die Endung -en richtig, weil es Plural ist.",
+      "answer": true,
+      "explanation": "Im Plural steht nach dem bestimmten Artikel immer -en."
+    }
+  ]
+}

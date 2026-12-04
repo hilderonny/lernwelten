@@ -1,0 +1,150 @@
+{
+  "id": "artikeltabelle",
+  "title": "Die große Artikeltabelle",
+  "intro": "Du lernst alle Artikel in allen Fällen.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Tabelle der bestimmten Artikel",
+      "text": "Jetzt siehst du alle Fälle auf einmal (maskulin – feminin – neutrum – Plural):\n\nNominativ: der – die – das – die\n\nGenitiv: des – der – des – der\n\nDativ: dem – der – dem – den\n\nAkkusativ: den – die – das – die",
+      "tip": "Maskulin: der, des, dem, den."
+    },
+    {
+      "id": "e1",
+      "type": "order",
+      "prompt": "Bringe die maskulinen Artikel in die Reihenfolge der Fälle (1. bis 4. Fall).",
+      "items": [
+        "der",
+        "des",
+        "dem",
+        "den"
+      ],
+      "explanation": "Nominativ der, Genitiv des, Dativ dem, Akkusativ den."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Welcher Artikel passt (maskulin)?",
+      "pairs": [
+        {
+          "left": "Nominativ",
+          "right": "der"
+        },
+        {
+          "left": "Genitiv",
+          "right": "des"
+        },
+        {
+          "left": "Dativ",
+          "right": "dem"
+        },
+        {
+          "left": "Akkusativ",
+          "right": "den"
+        }
+      ],
+      "explanation": "Die maskuline Spalte hat in jedem Fall eine andere Form."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Der unbestimmte Artikel",
+      "text": "So sieht ein in allen Fällen aus (maskulin – feminin – neutrum):\n\nNominativ: ein – eine – ein\n\nGenitiv: eines – einer – eines\n\nDativ: einem – einer – einem\n\nAkkusativ: einen – eine – ein\n\nIm Plural gibt es keinen unbestimmten Artikel.",
+      "tip": "Die Endungen von ein passen zu der, die, das: dem → einem, den → einen."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Setze die Artikel ein. Es heißt „der Freund“ und „das Buch“.",
+      "text": "Grammatikus schenkt ___ Freund ___ Buch.",
+      "answers": [
+        "einem",
+        "ein"
+      ],
+      "distractors": [
+        "einen",
+        "eines"
+      ],
+      "explanation": "Wem schenkt er etwas? Einem Freund (Dativ). Was schenkt er? Ein Buch (Akkusativ neutrum)."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Der unbestimmte Artikel heißt im Akkusativ neutrum „ein“.",
+      "answer": true,
+      "explanation": "Bei neutrum sind Nominativ und Akkusativ gleich: ein Buch."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "kein und mein",
+      "text": "kein und die Possessivpronomen (mein, dein, sein, ihr …) haben dieselben Endungen wie ein: keinen Hut, meinem Buch.\n\nAnders als ein haben sie auch einen Plural: keine Bücher, mit meinen Freunden.",
+      "tip": "kein und mein: Endungen wie ein, dazu ein Plural (keine, meine)."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Setze „kein“ im Akkusativ ein: „Ich sehe ___ Hut.“",
+      "answers": [
+        "keinen"
+      ],
+      "explanation": "Maskulin im Akkusativ: einen → keinen."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Welches Wort passt? „Mit ___ Freunden spielt Kasimir.“",
+      "options": [
+        "meinen",
+        "meine",
+        "meiner"
+      ],
+      "answer": 0,
+      "explanation": "Dativ Plural: den → meinen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Nachsehen statt raten",
+      "text": "So findest du den richtigen Artikel:\n\n1. Frage nach dem Fall.\n\n2. Bestimme das Genus.\n\n3. Sieh in der Tabelle nach.\n\n„Ich gebe ___ Eule einen Keks.“ Wem? → Dativ. die Eule → feminin. Also: der Eule.",
+      "tip": "Fall erfragen, Genus bestimmen, in der Tabelle nachsehen."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Setze den Artikel ein. Es heißt „die Eule“.",
+      "text": "Ich gebe ___ Eule einen Keks.",
+      "answers": [
+        "der"
+      ],
+      "distractors": [
+        "die",
+        "dem"
+      ],
+      "explanation": "Wem gebe ich den Keks? Dativ feminin: der Eule."
+    },
+    {
+      "id": "e8",
+      "type": "multi",
+      "prompt": "Welche Sätze sind richtig? Mehrere Antworten sind richtig.",
+      "options": [
+        "Ich danke dem Zauberer.",
+        "Ich sehe der Hund.",
+        "Das ist das Buch des Kindes.",
+        "Ich helfe den Kindern.",
+        "Wir suchen einem Hut."
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Richtig wären auch „Ich sehe den Hund.“ (Akkusativ) und „Wir suchen einen Hut.“ (Akkusativ)."
+    }
+  ]
+}

@@ -10,6 +10,20 @@
     "icon": "🧪"
   },
   "badgeIcon": "area-deutsch-faelle",
-  "unlock": { "after": ["deutsch/wortarten"] },
-  "lessons": []
+  "unlock": {
+    "after": [
+      "deutsch/wortarten"
+    ]
+  },
+  "lessons": [
+    "vier-faelle",
+    "nominativ-akkusativ",
+    "dativ",
+    "genitiv",
+    "artikeltabelle",
+    "n-deklination",
+    "adjektiv-schwach",
+    "adjektiv-stark-gemischt",
+    "review-faelle"
+  ]
 }

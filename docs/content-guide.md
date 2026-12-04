@@ -181,6 +181,7 @@ The curriculum of an area lives in `areas/<area>/outline.json` (schema `Outline`
   | Cases as roles | football match: Nominativ = player at the ball (Wer?), Akkusativ = the ball (Wen/was?), Dativ = teammate who receives the pass (Wem?) |
   | Genitiv | name tag on your gym bag (Turnbeutel): whose is it? |
   | Agreement (Kongruenz) | partner look (Partnerlook) |
+  | Adjective endings (weak / strong) | the flag (Fahne) of the case: whoever goes first carries it; after der/dem/den the adjective only needs -e/-en, without article (or after ein without ending) the adjective carries it |
   | Preposition + case | sign on the door that decides the case; Wechselpräposition: arrow (Pfeil, wohin? → Akkusativ) / point (Punkt, wo? → Dativ) |
   | Valency | a spell's recipe: the verb says which ingredients (Ergänzungen) it needs |
   | Tenses (Präsens / Präteritum / Futur) | candles: one burning now, one already burnt down, one still new |

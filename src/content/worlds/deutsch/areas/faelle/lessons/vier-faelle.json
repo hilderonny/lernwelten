@@ -1,0 +1,148 @@
+{
+  "id": "vier-faelle",
+  "title": "Die vier Fälle",
+  "intro": "Du lernst die vier Fälle kennen und wie du sie mit Fragen findest.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Fälle-Küche",
+      "text": "In seiner Küche braut Grammatikus Zaubertränke. Im Regal stehen vier Flaschen: die vier Fälle.\n\nSeit dem Zauber verwechselt er sie und sagt: „Ich gebe den Eule das Futter.“ Richtig wäre „der Eule“. Artikel und Nomen verändern sich im Satz, je nach Fall.",
+      "tip": "Es gibt vier Fälle. Ein anderes Wort für Fall ist Kasus.",
+      "image": {
+        "sprite": "ill-deutsch-kueche",
+        "alt": "Ein brodelnder Kessel mit lila Trank, daneben ein Brett mit vier bunten Flaschen"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Im Deutschen gibt es vier Fälle.",
+      "answer": true,
+      "explanation": "Nominativ, Genitiv, Dativ und Akkusativ: Das sind die vier Fälle."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Drei Merkmale",
+      "text": "Jedes Nomen hat drei Merkmale:\n\nKasus (Fall): einer der vier Fälle\n\nGenus: der, die oder das\n\nNumerus: Singular oder Plural\n\nDas Genus gehört fest zum Nomen. Kasus und Numerus ergeben sich aus dem Satz.",
+      "tip": "Das Genus bleibt fest. Kasus und Numerus ergeben sich aus dem Satz."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Was bedeutet der Begriff?",
+      "pairs": [
+        {
+          "left": "Kasus",
+          "right": "Fall"
+        },
+        {
+          "left": "Genus",
+          "right": "grammatisches Geschlecht"
+        },
+        {
+          "left": "Numerus",
+          "right": "Singular oder Plural"
+        }
+      ],
+      "explanation": "Kasus, Genus und Numerus beschreiben jedes Nomen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Rollen wie beim Fußball",
+      "text": "Im Satz hat jedes Nomen eine Rolle, wie beim Fußball:\n\n1. Fall, Nominativ: der Spieler am Ball – Wer oder was?\n\n2. Fall, Genitiv: Wessen?\n\n3. Fall, Dativ: der Mitspieler, der den Pass bekommt – Wem?\n\n4. Fall, Akkusativ: der Ball – Wen oder was?",
+      "tip": "Nominativ: Wer oder was? Genitiv: Wessen? Dativ: Wem? Akkusativ: Wen oder was?",
+      "image": {
+        "sprite": "ill-deutsch-fussball",
+        "alt": "Ein Kind schießt einen Fußball zu einem Mitspieler im gleichen Trikot"
+      }
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Welche Frage gehört zu welchem Fall?",
+      "pairs": [
+        {
+          "left": "Nominativ",
+          "right": "Wer oder was?"
+        },
+        {
+          "left": "Genitiv",
+          "right": "Wessen?"
+        },
+        {
+          "left": "Dativ",
+          "right": "Wem?"
+        },
+        {
+          "left": "Akkusativ",
+          "right": "Wen oder was?"
+        }
+      ],
+      "explanation": "Mit diesen Fragen findest du jeden Fall."
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "prompt": "Bringe die Fälle in die übliche Reihenfolge, vom 1. bis zum 4. Fall.",
+      "items": [
+        "Nominativ",
+        "Genitiv",
+        "Dativ",
+        "Akkusativ"
+      ],
+      "explanation": "1. Nominativ, 2. Genitiv, 3. Dativ, 4. Akkusativ."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Mit der Frage zum Fall",
+      "text": "Frag immer zusammen mit dem Verb:\n\n„Der Junge gibt dem Mädchen den Ball.“\n\nWer gibt? – der Junge: Nominativ\n\nWem gibt er den Ball? – dem Mädchen: Dativ\n\nWen oder was gibt er? – den Ball: Akkusativ",
+      "tip": "Frage mit dem Verb: Wer gibt? Wem gibt er? Was gibt er?"
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "„Kasimir gibt dem Zauberer den Hut.“ In welchem Fall steht „dem Zauberer“?",
+      "options": [
+        "Dativ",
+        "Nominativ",
+        "Akkusativ",
+        "Genitiv"
+      ],
+      "answer": 0,
+      "explanation": "Wem gibt Kasimir den Hut? Dem Zauberer. Die Frage „Wem?“ zeigt den Dativ."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Ergänze die Frage nach dem Akkusativ: „Wen oder …?“",
+      "answers": [
+        "was",
+        "was?"
+      ],
+      "explanation": "Die Frage nach dem Akkusativ heißt „Wen oder was?“."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "„Der Zauberer sucht den Hut.“ Setze die passenden Wortgruppen ein.",
+      "text": "Nominativ: ___ · Akkusativ: ___",
+      "answers": [
+        "der Zauberer",
+        "den Hut"
+      ],
+      "distractors": [
+        "dem Hut",
+        "des Zauberers"
+      ],
+      "explanation": "Wer sucht? Der Zauberer. Wen oder was sucht er? Den Hut."
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "review-faelle",
+  "title": "Die Fälle-Küche ist aufgeräumt",
+  "intro": "Du wiederholst die vier Fälle und alle Endungen.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Flaschen stehen wieder richtig",
+      "text": "Grammatikus braut wieder richtig! So geht er vor:\n\n1. Frage nach dem Fall.\n\n2. Bestimme das Genus.\n\n3. Wähle Artikel und Endungen.",
+      "tip": "Fall – Genus – Endung.",
+      "image": {
+        "sprite": "ill-deutsch-kueche",
+        "alt": "Ein brodelnder Kessel mit lila Trank, daneben ein Brett mit vier bunten Flaschen"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "„Die Eule bringt dem Zauberer den Hut des Kindes.“ In welchem Fall steht die Wortgruppe?",
+      "pairs": [
+        {
+          "left": "die Eule",
+          "right": "Nominativ"
+        },
+        {
+          "left": "dem Zauberer",
+          "right": "Dativ"
+        },
+        {
+          "left": "den Hut",
+          "right": "Akkusativ"
+        },
+        {
+          "left": "des Kindes",
+          "right": "Genitiv"
+        }
+      ],
+      "explanation": "Wer bringt? Wem? Wen oder was? Wessen? So findest du jeden Fall."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "„Kasimir hilft den Kindern.“ In welchem Fall steht „den Kindern“?",
+      "options": [
+        "Dativ",
+        "Akkusativ",
+        "Nominativ"
+      ],
+      "answer": 0,
+      "explanation": "Wem hilft Kasimir? Den Kindern. Das -n am Nomen zeigt den Dativ Plural."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die ganze Gruppe passt zusammen",
+      "text": "Artikel, Adjektiv und Nomen einer Gruppe stehen im selben Fall:\n\nmit dem alten Hund\n\ndem zeigt den Dativ, alten hat -en, Hund steht im Dativ Singular."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Setze die Adjektive ein.",
+      "text": "Grammatikus gibt der ___ Eule einen ___ Keks.",
+      "answers": [
+        "kleinen",
+        "großen"
+      ],
+      "distractors": [
+        "kleine",
+        "großer"
+      ],
+      "explanation": "Dativ feminin nach der: -en. Akkusativ nach einen: -en."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Setze in den Dativ: „der Junge“ → „mit dem …“",
+      "answers": [
+        "Jungen"
+      ],
+      "explanation": "„Junge“ gehört zur n-Deklination: dem Jungen."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "„Ich sehe der Hund.“ ist richtig.",
+      "answer": false,
+      "explanation": "Wen oder was sehe ich? Akkusativ: Ich sehe den Hund."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Ohne Artikel und mit ein",
+      "text": "Fehlt der Artikel, trägt das Adjektiv die Fahne: frisches Brot, mit frischem Brot.\n\nNach ein ohne Endung auch: ein frisches Brot."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Welche Wortgruppe ist richtig?",
+      "options": [
+        "mit frischem Brot",
+        "mit frischen Brot",
+        "mit frisches Brot"
+      ],
+      "answer": 0,
+      "explanation": "Dativ ohne Artikel: dem → frischem."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Wortgruppen sind richtig? Mehrere Antworten sind richtig.",
+      "options": [
+        "des alten Zauberers",
+        "einen kluge Eule",
+        "den neuen Büchern",
+        "dem kleiner Mädchen",
+        "ein großer Besen"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Richtig wären auch „eine kluge Eule“ und „dem kleinen Mädchen“."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Setze in den Genitiv: „das Buch“ → „die Seiten des …“",
+      "answers": [
+        "Buches",
+        "Buchs"
+      ],
+      "explanation": "Neutrum im Genitiv: des Buches (oder des Buchs). Die Fälle-Küche ist aufgeräumt!"
+    }
+  ]
+}

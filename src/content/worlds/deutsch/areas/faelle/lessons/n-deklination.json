@@ -1,0 +1,120 @@
+{
+  "id": "n-deklination",
+  "title": "Besondere Nomen: n-Deklination",
+  "intro": "Du lernst Nomen kennen, die in fast allen Fällen ein -n bekommen.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Auch Nomen verändern sich",
+      "text": "Meist zeigt der Artikel den Fall. Das Nomen selbst ändert sich nur an wenigen Stellen: im Genitiv Singular (des Hundes) und im Dativ Plural (den Hunden).\n\nFeminine Nomen bleiben im Singular immer gleich: die Frau, der Frau, der Frau, die Frau.",
+      "tip": "Feminine Nomen ändern sich im Singular nicht."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Feminine Nomen ändern im Singular ihre Form nicht.",
+      "answer": true,
+      "explanation": "die Frau, der Frau, der Frau, die Frau: Nur der Artikel ändert sich."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die n-Deklination",
+      "text": "Einige maskuline Nomen bekommen in allen Fällen ein -n oder -en, nur nicht im Nominativ Singular:\n\nder Junge, des Jungen, dem Jungen, den Jungen\n\nDas sind oft Lebewesen auf -e (der Affe, der Löwe) und ein paar andere: der Mensch, der Bär, der Held, der Student.",
+      "tip": "n-Deklination: -n oder -en in allen Fällen außer Nominativ Singular."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Wie heißt die Form?",
+      "pairs": [
+        {
+          "left": "der Junge (Akkusativ)",
+          "right": "den Jungen"
+        },
+        {
+          "left": "der Bär (Dativ)",
+          "right": "dem Bären"
+        },
+        {
+          "left": "der Mensch (Genitiv)",
+          "right": "des Menschen"
+        }
+      ],
+      "explanation": "Diese Nomen bekommen außer im Nominativ Singular immer -n oder -en."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Setze die passenden Wörter ein. Es heißt „der Bär“.",
+      "text": "Kasimir sieht ___ ___.",
+      "answers": [
+        "den",
+        "Bären"
+      ],
+      "distractors": [
+        "Bär",
+        "dem"
+      ],
+      "explanation": "Wen sieht Kasimir? Den Bären. „Bär“ gehört zur n-Deklination."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Welcher Satz ist richtig?",
+      "options": [
+        "Ich helfe dem Jungen.",
+        "Ich helfe dem Junge.",
+        "Ich helfe den Junge."
+      ],
+      "answer": 0,
+      "explanation": "Dativ: dem Jungen. „Junge“ bekommt außer im Nominativ immer -n."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Kurzform im Wörterbuch",
+      "text": "Das Wörterbuch zeigt drei Angaben: Genus, Genitiv Singular und Plural.\n\nder Hund, -(e)s, -e → des Hundes, die Hunde\n\nder Junge, -n, -n → des Jungen, die Jungen\n\nSteht zweimal -n oder -en, gehört das Nomen zur n-Deklination. Eine Ausnahme ist der Name: des Namens.",
+      "tip": "„-n, -n“ im Wörterbuch: n-Deklination."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Im Wörterbuch steht „der Bär, -en, -en“. Wie heißt der Genitiv Singular mit Artikel?",
+      "answers": [
+        "des Bären"
+      ],
+      "explanation": "Die erste Angabe ist die Genitivendung: des Bären."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Nomen gehören zur n-Deklination? Mehrere Antworten sind richtig.",
+      "options": [
+        "der Affe",
+        "der Tisch",
+        "der Held",
+        "der Student",
+        "der Hut"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Affe, Held und Student bekommen -n oder -en. Tisch und Hut nicht: des Tisches, des Hutes."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "Es heißt „Das ist der Hut des Studenten.“",
+      "answer": true,
+      "explanation": "„Student“ gehört zur n-Deklination: des Studenten."
+    }
+  ]
+}

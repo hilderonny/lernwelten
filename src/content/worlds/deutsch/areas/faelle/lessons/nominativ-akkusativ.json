@@ -1,0 +1,132 @@
+{
+  "id": "nominativ-akkusativ",
+  "title": "Nominativ und Akkusativ",
+  "intro": "Du lernst, Nominativ und Akkusativ zu unterscheiden.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Nominativ: Wer handelt?",
+      "text": "Wer oder was etwas tut, steht im Nominativ: „Der Zauberer lacht.“ Diese Wortgruppe heißt Subjekt.\n\nIm Wörterbuch stehen Nomen immer im Nominativ.",
+      "tip": "Das Subjekt steht im Nominativ. Frage: Wer oder was?"
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "„Im Regal steht das Buch.“ Was steht im Nominativ?",
+      "options": [
+        "das Buch",
+        "im Regal",
+        "steht"
+      ],
+      "answer": 0,
+      "explanation": "Wer oder was steht im Regal? Das Buch. Es ist das Subjekt."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Akkusativ: Wen oder was?",
+      "text": "Der Akkusativ ist wie der Ball beim Fußball: Mit ihm passiert etwas.\n\n„Der Zauberer sucht den Hut.“\n\nWen oder was sucht er? Den Hut.",
+      "tip": "Akkusativ: Wen oder was?"
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "In „Kasimir sieht den Mond.“ steht „den Mond“ im Akkusativ.",
+      "answer": true,
+      "explanation": "Wen oder was sieht Kasimir? Den Mond. Das ist der Akkusativ."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Nur maskulin ändert sich",
+      "text": "Im Akkusativ ändert sich nur der maskuline Artikel:\n\nder → den, ein → einen\n\nBei feminin und neutrum bleibt alles gleich: die Eule – die Eule, das Buch – das Buch. Im Plural auch: die Bücher – die Bücher.",
+      "tip": "Akkusativ: nur maskulin ändert sich (der → den, ein → einen)."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Wie heißt die Wortgruppe im Akkusativ?",
+      "pairs": [
+        {
+          "left": "der Hut",
+          "right": "den Hut"
+        },
+        {
+          "left": "die Kerze",
+          "right": "die Kerze"
+        },
+        {
+          "left": "das Buch",
+          "right": "das Buch"
+        },
+        {
+          "left": "ein Besen",
+          "right": "einen Besen"
+        }
+      ],
+      "explanation": "Nur bei maskulin ändert sich der Artikel: der → den, ein → einen."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Setze den Artikel ein. Es heißt „der Zauberstab“.",
+      "text": "Grammatikus sucht ___ Zauberstab.",
+      "answers": [
+        "den"
+      ],
+      "distractors": [
+        "der",
+        "dem"
+      ],
+      "explanation": "Wen oder was sucht er? Den Zauberstab. Maskulin im Akkusativ: den."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Setze in den Akkusativ: „ein Hut“ → „Ich sehe …“",
+      "answers": [
+        "einen Hut"
+      ],
+      "explanation": "Maskulin im Akkusativ: ein → einen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Der Platz täuscht",
+      "text": "Wortgruppen können die Plätze tauschen:\n\n„Den Hut sucht der Zauberer.“\n\nTrotzdem sucht der Zauberer – nicht der Hut! Der Artikel verrät den Fall, nicht der Platz im Satz.",
+      "tip": "Der Artikel zeigt den Fall, nicht die Stelle im Satz."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "„Den Besen sucht der Zauberer.“ Wer sucht?",
+      "options": [
+        "der Zauberer",
+        "der Besen"
+      ],
+      "answer": 0,
+      "explanation": "„der Zauberer“ steht im Nominativ, „den Besen“ im Akkusativ. Also sucht der Zauberer."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "„Der Zauberer liest einen Brief. Die Eule frisst den Keks.“ Welche Wortgruppen stehen im Akkusativ? Mehrere Antworten sind richtig.",
+      "options": [
+        "einen Brief",
+        "der Zauberer",
+        "den Keks",
+        "die Eule"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "Wen oder was liest er? Einen Brief. Wen oder was frisst sie? Den Keks."
+    }
+  ]
+}

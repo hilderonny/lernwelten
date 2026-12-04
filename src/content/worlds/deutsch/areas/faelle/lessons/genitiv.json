@@ -1,0 +1,131 @@
+{
+  "id": "genitiv",
+  "title": "Der Genitiv",
+  "intro": "Du lernst, wie der Genitiv zeigt, wem etwas gehört.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Wessen?",
+      "text": "Am Turnbeutel zeigt ein Namensschild, wem er gehört. Diese Aufgabe hat im Satz der Genitiv.\n\n„Das ist der Hut des Zauberers.“\n\nWessen Hut? Des Zauberers.",
+      "tip": "Genitiv: Wessen?",
+      "image": {
+        "sprite": "ill-deutsch-turnbeutel",
+        "alt": "Ein blauer Turnbeutel mit einem weißen Namensschild"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "„Das Buch des Zauberers ist alt.“ Welche Frage passt zu „des Zauberers“?",
+      "options": [
+        "Wessen?",
+        "Wem?",
+        "Wen oder was?"
+      ],
+      "answer": 0,
+      "explanation": "Wessen Buch? Des Zauberers. Die Frage „Wessen?“ zeigt den Genitiv."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "des … -s",
+      "text": "Bei maskulin und neutrum heißt der Artikel des oder eines. Das Nomen bekommt -s oder -es:\n\nder Zauberer → des Zauberers\n\nder Hund → des Hundes\n\ndas Haus → des Hauses\n\nKurze Nomen bekommen oft -es.",
+      "tip": "Genitiv maskulin und neutrum: des + Nomen mit -s oder -es."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Setze den Genitiv von „der Hund“ ein.",
+      "text": "Das ist der Napf ___ ___.",
+      "answers": [
+        "des",
+        "Hundes"
+      ],
+      "distractors": [
+        "dem",
+        "Hund"
+      ],
+      "explanation": "Maskulin im Genitiv: des + -es am Nomen."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Setze in den Genitiv: „das Haus“ → „die Tür des …“",
+      "answers": [
+        "Hauses"
+      ],
+      "explanation": "Nomen auf -s bekommen im Genitiv -es: des Hauses."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "der bei feminin und Plural",
+      "text": "Bei feminin und im Plural heißt der Genitiv-Artikel der. Das Nomen bekommt keine Endung:\n\ndie Federn der Eule\n\ndie Seiten der Bücher",
+      "tip": "Genitiv feminin und Plural: der, ohne Endung am Nomen."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Wie heißt die Wortgruppe im Genitiv?",
+      "pairs": [
+        {
+          "left": "die Eule",
+          "right": "der Eule"
+        },
+        {
+          "left": "das Buch",
+          "right": "des Buches"
+        },
+        {
+          "left": "der Hut",
+          "right": "des Hutes"
+        },
+        {
+          "left": "die Bücher",
+          "right": "der Bücher"
+        }
+      ],
+      "explanation": "Maskulin und neutrum: des … -(e)s. Feminin und Plural: der, ohne Endung."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Es heißt „die Federn der Eules“.",
+      "answer": false,
+      "explanation": "Feminine Nomen bekommen im Genitiv keine Endung: der Eule."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Genitiv im Alltag",
+      "text": "Bei Namen hängst du einfach -s an: Kasimirs Feder.\n\nAuch manche Präpositionen verlangen den Genitiv, zum Beispiel wegen: „wegen des Regens“.\n\nIm Gespräch sagen viele „von“: „die Feder von Kasimir“. Das ist auch richtig.",
+      "tip": "Namen: Kasimirs Feder. wegen + Genitiv."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Welches Wort passt? „wegen ___ Regens“",
+      "options": [
+        "des",
+        "dem",
+        "der"
+      ],
+      "answer": 0,
+      "explanation": "„wegen“ verlangt den Genitiv. Maskulin: des Regens."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Sag es mit dem Genitiv: „die Feder von Kasimir“ → …",
+      "answers": [
+        "Kasimirs Feder"
+      ],
+      "explanation": "Bei Namen hängst du -s an und stellst den Namen vor: Kasimirs Feder."
+    }
+  ]
+}
