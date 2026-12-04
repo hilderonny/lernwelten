@@ -1,0 +1,117 @@
+{
+  "id": "punkte",
+  "title": "Punkte, die keinen Satz beenden",
+  "intro": "Du lernst Punkte kennen, die mitten im Satz stehen.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Punkte bei Abkürzungen",
+      "text": "Nach vielen Abkürzungen steht ein Punkt. Er beendet den Satz nicht:\n\nz. B. (zum Beispiel), usw. (und so weiter), bzw. (beziehungsweise), d. h. (das heißt), Dr. (Doktor), Nr. (Nummer)\n\nSteht die Abkürzung am Satzende, setzt du nur einen Punkt: „Er kauft Brot, Milch usw.“",
+      "tip": "Abkürzungspunkt am Satzende: nur ein Punkt."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Was bedeutet die Abkürzung?",
+      "pairs": [
+        {
+          "left": "z. B.",
+          "right": "zum Beispiel"
+        },
+        {
+          "left": "usw.",
+          "right": "und so weiter"
+        },
+        {
+          "left": "d. h.",
+          "right": "das heißt"
+        },
+        {
+          "left": "bzw.",
+          "right": "beziehungsweise"
+        }
+      ],
+      "explanation": "Bei mehrteiligen Abkürzungen steht ein Leerzeichen: z. B., d. h."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Steht „usw.“ am Satzende, setzt man nur einen Punkt.",
+      "answer": true,
+      "explanation": "Der Abkürzungspunkt beendet dann zugleich den Satz."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Ordnungszahlen",
+      "text": "Eine Zahl mit Punkt kann eine Ordnungszahl sein: „am 3. Mai“ (am dritten Mai), „der 2. Versuch“. Dann geht der Satz weiter.\n\nIn „Ich bin 12. Er ist 13.“ endet der Satz dagegen nach der Zahl.",
+      "tip": "Zahl + Punkt + Monat oder kleines Wort: Ordnungszahl, kein Satzende."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "In welchem Satz beendet der Punkt nach der Zahl den Satz?",
+      "options": [
+        "Kasimir ist 7. Er ist schon alt.",
+        "Am 3. Mai kommt Kasimir.",
+        "Das ist der 2. Versuch."
+      ],
+      "answer": 0,
+      "explanation": "Nach „7.“ beginnt ein neuer Satz mit großem Anfang. In den anderen Sätzen ist die Zahl eine Ordnungszahl."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Wie liest du „am 3. Mai“ vor? „am … Mai“",
+      "answers": [
+        "dritten"
+      ],
+      "explanation": "Der Punkt macht aus der 3 eine Ordnungszahl: am dritten Mai."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Auslassungspunkte",
+      "text": "Drei Punkte (…) zeigen, dass etwas fehlt oder ein Satz abbricht: „Ich weiß nicht …“\n\nAm Satzende setzt du danach keinen weiteren Punkt.",
+      "tip": "Auslassungspunkte: drei Punkte, kein vierter."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Nach Auslassungspunkten am Satzende setzt man noch einen Punkt.",
+      "answer": false,
+      "explanation": "Die drei Punkte reichen. Ein vierter Punkt kommt nicht dazu."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Schreibe die Abkürzung für „zum Beispiel“.",
+      "answers": [
+        "z. B.",
+        "z.B."
+      ],
+      "explanation": "Richtig ist „z. B.“ mit Punkt nach jedem Teil und einem Leerzeichen dazwischen."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "„Dr. Grammatikus kam am 1. Mai. Er brachte Bücher, Kerzen usw.“ Welche Punkte beenden keinen Satz? Mehrere Antworten sind richtig.",
+      "options": [
+        "der Punkt nach „Dr“",
+        "der Punkt nach „1“",
+        "der Punkt nach „Mai“",
+        "der Punkt nach „usw“"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "„Dr.“ ist eine Abkürzung, „1.“ eine Ordnungszahl. Nach „Mai“ endet der Satz, und „usw.“ steht am Satzende."
+    }
+  ]
+}

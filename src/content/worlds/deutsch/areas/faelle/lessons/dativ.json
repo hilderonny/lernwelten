@@ -1,0 +1,139 @@
+{
+  "id": "dativ",
+  "title": "Der Dativ",
+  "intro": "Du lernst den Dativ und seine Artikel kennen.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Dativ: Wem?",
+      "text": "Der Dativ ist wie der Mitspieler, der den Pass bekommt.\n\n„Der Zauberer gibt der Eule einen Keks.“\n\nWem gibt er den Keks? Der Eule.",
+      "tip": "Dativ: Wem?",
+      "image": {
+        "sprite": "ill-deutsch-fussball",
+        "alt": "Ein Kind schießt einen Fußball zu einem Mitspieler im gleichen Trikot"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "„Kasimir bringt dem Zauberer den Hut.“ Wem bringt er den Hut?",
+      "options": [
+        "dem Zauberer",
+        "den Hut",
+        "Kasimir"
+      ],
+      "answer": 0,
+      "explanation": "„dem Zauberer“ beantwortet die Frage „Wem?“. Es steht im Dativ."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die Artikel im Dativ",
+      "text": "So heißen die Artikel im Dativ:\n\nmaskulin: dem / einem\n\nfeminin: der / einer\n\nneutrum: dem / einem\n\nPlural: den",
+      "tip": "Dativ: dem – der – dem – den."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Wie heißt die Wortgruppe im Dativ?",
+      "pairs": [
+        {
+          "left": "der Hut",
+          "right": "dem Hut"
+        },
+        {
+          "left": "die Eule",
+          "right": "der Eule"
+        },
+        {
+          "left": "das Kind",
+          "right": "dem Kind"
+        },
+        {
+          "left": "die Kinder",
+          "right": "den Kindern"
+        }
+      ],
+      "explanation": "Dativ: dem (maskulin, neutrum), der (feminin), den (Plural)."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Setze den Artikel ein. Es heißt „die Eule“.",
+      "text": "Grammatikus hilft ___ Eule.",
+      "answers": [
+        "der"
+      ],
+      "distractors": [
+        "die",
+        "dem"
+      ],
+      "explanation": "Wem hilft er? Der Eule. Feminin im Dativ: der."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Dativ Plural mit -n",
+      "text": "Im Dativ Plural bekommt das Nomen ein -n: den Kindern, den Büchern.\n\nEndet der Plural schon auf -n oder -s, kommt nichts dazu: den Frauen, den Autos.",
+      "tip": "Dativ Plural: -n am Nomen (den Kindern), außer bei -n oder -s."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Setze in den Dativ Plural: „die Bücher“ → „mit den …“",
+      "answers": [
+        "Büchern"
+      ],
+      "explanation": "Im Dativ Plural kommt ein -n dazu: den Büchern."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Im Dativ Plural heißt es „den Autos“, ohne zusätzliches -n.",
+      "answer": true,
+      "explanation": "Der Plural „Autos“ endet auf -s. Dann kommt kein -n dazu."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Verben mit Dativ",
+      "text": "Einige Verben verlangen immer den Dativ: helfen, danken, gehören.\n\n„Kasimir hilft dem Zauberer.“\n\n„Das Buch gehört der Eule.“",
+      "tip": "helfen, danken, gehören: immer mit Dativ."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Welcher Satz ist richtig?",
+      "options": [
+        "Kasimir hilft dem Zauberer.",
+        "Kasimir hilft den Zauberer.",
+        "Kasimir hilft der Zauberer."
+      ],
+      "answer": 0,
+      "explanation": "„helfen“ verlangt den Dativ: Wem hilft Kasimir? Dem Zauberer."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Wortgruppen stehen im Dativ? Mehrere Antworten sind richtig.",
+      "options": [
+        "dem Kind",
+        "den Kindern",
+        "das Kind",
+        "einer Kerze",
+        "ein Buch"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "dem, den + -n und einer zeigen den Dativ. „das Kind“ und „ein Buch“ sind Nominativ oder Akkusativ."
+    }
+  ]
+}

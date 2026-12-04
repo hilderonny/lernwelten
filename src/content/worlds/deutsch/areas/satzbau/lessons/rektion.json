@@ -1,0 +1,131 @@
+{
+  "id": "rektion",
+  "title": "Wörter bestimmen den Fall",
+  "intro": "Du lernst, wie Präpositionen und Verben den Fall bestimmen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Präpositionen bestimmen den Fall",
+      "text": "Eine Präposition ist wie ein Schild an einer Tür: Es bestimmt den Fall des Nomens dahinter. Das heißt Rektion.\n\nmit Dativ: mit, aus, bei, nach, seit, von, zu\n\nmit Akkusativ: für, durch, gegen, ohne, um\n\nmit Genitiv: wegen, trotz, während",
+      "tip": "mit + Dativ, für + Akkusativ, wegen + Genitiv."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Welchen Fall verlangt die Präposition?",
+      "pairs": [
+        {
+          "left": "mit",
+          "right": "Dativ"
+        },
+        {
+          "left": "für",
+          "right": "Akkusativ"
+        },
+        {
+          "left": "wegen",
+          "right": "Genitiv"
+        }
+      ],
+      "explanation": "Jede Präposition bestimmt den Fall des Nomens dahinter."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Setze die Artikel ein. Es heißt „der Zauberer“.",
+      "text": "Kasimir fliegt mit ___ Zauberer. Das Geschenk ist für ___ Zauberer.",
+      "answers": [
+        "dem",
+        "den"
+      ],
+      "distractors": [
+        "des",
+        "der"
+      ],
+      "explanation": "„mit“ verlangt den Dativ (dem), „für“ den Akkusativ (den)."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Wechselpräpositionen: Pfeil oder Punkt",
+      "text": "in, an, auf, über, unter, vor, hinter, neben, zwischen nehmen zwei Fälle:\n\nWohin? Ein Pfeil, Bewegung zum Ziel → Akkusativ: „Kasimir fliegt in die Kiste.“\n\nWo? Ein Punkt, kein Ortswechsel → Dativ: „Kasimir sitzt in der Kiste.“",
+      "tip": "Wohin? → Akkusativ. Wo? → Dativ.",
+      "image": {
+        "sprite": "ill-deutsch-pfeil-punkt",
+        "alt": "Links fliegt eine Eule mit einem Pfeil in eine Kiste, rechts sitzt sie in der Kiste, daneben ein Punkt"
+      }
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Welcher Artikel passt? „Grammatikus legt das Buch auf ___ Tisch.“",
+      "options": [
+        "den",
+        "dem"
+      ],
+      "answer": 0,
+      "explanation": "Wohin legt er das Buch? Auf den Tisch: Akkusativ."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "„Die Eule sitzt auf dem Regal.“ – Hier steht der Dativ, weil man fragt: Wo?",
+      "answer": true,
+      "explanation": "Sitzen ist keine Bewegung zum Ziel. Die Frage ist „Wo?“, also Dativ."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Setze die Artikel ein. Es heißt „die Bibliothek“.",
+      "text": "Kasimir fliegt in ___ Bibliothek. Jetzt ist er in ___ Bibliothek.",
+      "answers": [
+        "die",
+        "der"
+      ],
+      "distractors": [
+        "den",
+        "dem"
+      ],
+      "explanation": "Wohin fliegt er? In die Bibliothek (Akkusativ). Wo ist er? In der Bibliothek (Dativ)."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Verben bestimmen den Fall",
+      "text": "Auch Verben bestimmen den Fall ihrer Objekte:\n\nmit Dativ: helfen, danken, gehören\n\nmit Akkusativ: sehen, suchen, finden\n\n„Ich helfe dem Zauberer.“ – „Ich sehe den Zauberer.“",
+      "tip": "helfen, danken, gehören: Dativ. sehen, suchen, finden: Akkusativ."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Verben verlangen den Dativ? Mehrere Antworten sind richtig.",
+      "options": [
+        "helfen",
+        "sehen",
+        "danken",
+        "suchen",
+        "gehören"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Wem hilfst, dankst, gehört …? Diese Verben verlangen den Dativ."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Setze den Artikel ein: „Ich helfe ___ Zauberer.“",
+      "answers": [
+        "dem"
+      ],
+      "explanation": "„helfen“ verlangt den Dativ: dem Zauberer."
+    }
+  ]
+}

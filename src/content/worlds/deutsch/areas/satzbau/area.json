@@ -1,0 +1,31 @@
+{
+  "id": "satzbau",
+  "title": "Die Satzwerkstatt",
+  "description": "Die Sätze des Zauberers stehen kopf. Du baust Sätze richtig zusammen: Satzarten, Stellung des Verbs, Satzglieder und welche Wörter welchen Fall verlangen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "theme": {
+    "icon": "🚂"
+  },
+  "badgeIcon": "area-deutsch-satzbau",
+  "unlock": {
+    "after": [
+      "deutsch/verben",
+      "deutsch/faelle"
+    ]
+  },
+  "lessons": [
+    "satzarten",
+    "satzglieder",
+    "objekte",
+    "verbstellung",
+    "satzklammer",
+    "kongruenz",
+    "rektion",
+    "valenz",
+    "lesarten",
+    "review-satzbau"
+  ]
+}

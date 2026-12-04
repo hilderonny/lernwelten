@@ -1,0 +1,144 @@
+{
+  "id": "verbindungswoerter",
+  "title": "Präpositionen und Konjunktionen",
+  "intro": "Du lernst Wörter kennen, die andere Wörter und Sätze verbinden.",
+  "audience": {
+    "minAge": 9,
+    "maxAge": 11
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Wo ist was?",
+      "text": "Präpositionen zeigen, wo etwas ist oder wohin es geht: auf, unter, in, neben, hinter, vor.\n\nKasimir sitzt auf dem Tisch. Der Ball liegt unter dem Tisch. Die Katze sitzt in der Kiste.\n\nAuch mit, für, nach und seit sind Präpositionen.",
+      "tip": "Präpositionen zeigen, wie Dinge zueinander stehen.",
+      "image": {
+        "sprite": "ill-deutsch-lage",
+        "alt": "Eine Eule sitzt auf einem Tisch, ein Ball liegt darunter, eine Katze schaut aus einer Kiste"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Welche Präposition passt?",
+      "pairs": [
+        {
+          "left": "Kasimir sitzt … dem Tisch.",
+          "right": "auf"
+        },
+        {
+          "left": "Der Ball liegt … dem Tisch.",
+          "right": "unter"
+        },
+        {
+          "left": "Die Katze sitzt … der Kiste.",
+          "right": "in"
+        }
+      ],
+      "explanation": "Die Präposition zeigt, wo etwas ist: auf, unter oder in."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Welche Wörter sind Präpositionen? Mehrere Antworten sind richtig.",
+      "options": [
+        "mit",
+        "Tisch",
+        "hinter",
+        "vor",
+        "liegt"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "mit, hinter und vor sind Präpositionen. „Tisch“ ist ein Nomen, „liegt“ ein Verb."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Verschmolzen",
+      "text": "Manchmal verschmelzen Präposition und Artikel zu einem Wort:\n\nin dem → im\n\nzu dem → zum\n\nzu der → zur\n\nin das → ins\n\nvon dem → vom",
+      "tip": "im, zum, zur, ins, vom: Präposition und Artikel in einem Wort."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Setze das passende Wort ein. Es heißt „die Bibliothek“.",
+      "text": "Kasimir fliegt ___ Bibliothek.",
+      "answers": [
+        "zur"
+      ],
+      "distractors": [
+        "zum",
+        "ins"
+      ],
+      "explanation": "„zur“ steht für „zu der“. Das passt zu „die Bibliothek“."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Konjunktionen verbinden",
+      "text": "Konjunktionen verbinden Wörter oder ganze Sätze: und, oder, aber, denn.\n\n„Kasimir und Grammatikus“\n\n„Er sucht, aber er findet nichts.“",
+      "tip": "und, oder, aber, denn verbinden Wörter und Sätze."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Welches Wort ist in „Tee oder Saft?“ eine Konjunktion?",
+      "options": [
+        "oder",
+        "Tee",
+        "Saft"
+      ],
+      "answer": 0,
+      "explanation": "„oder“ verbindet die beiden Nomen Tee und Saft."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Subjunktionen",
+      "text": "Wörter wie weil, dass, ob, wenn und obwohl heißen Subjunktionen. Sie hängen einen Nebensatz an.\n\n„Grammatikus ist traurig, weil er seinen Hut nicht findet.“\n\nIm Nebensatz rutscht das Verb ans Ende. Ein Nebensatz ist wie ein Fahrradanhänger: Er kann nicht allein fahren.",
+      "tip": "weil, dass, ob, wenn: Danach steht das Verb am Ende."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "In „…, weil er seinen Hut sucht.“ steht das Verb am Ende.",
+      "answer": true,
+      "explanation": "Nach weil, dass oder ob rutscht das Verb ans Ende. Hier steht „sucht“ ganz hinten."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Zu welcher Wortart gehört das Wort?",
+      "pairs": [
+        {
+          "left": "auf",
+          "right": "Präposition"
+        },
+        {
+          "left": "und",
+          "right": "Konjunktion"
+        },
+        {
+          "left": "weil",
+          "right": "Subjunktion"
+        }
+      ],
+      "explanation": "„auf“ zeigt eine Lage, „und“ verbindet, „weil“ hängt einen Nebensatz an."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Welche Subjunktion nennt einen Grund? „Kasimir fliegt los, ___ er Hunger hat.“",
+      "answers": [
+        "weil",
+        "da"
+      ],
+      "explanation": "„weil“ nennt einen Grund. Danach steht das Verb am Ende: „… weil er Hunger hat.“"
+    }
+  ]
+}

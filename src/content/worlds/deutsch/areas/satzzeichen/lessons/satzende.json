@@ -1,0 +1,118 @@
+{
+  "id": "satzende",
+  "title": "Wo endet ein Satz?",
+  "intro": "Du lernst, wie du Satzgrenzen erkennst und das passende Satzschlusszeichen setzt.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Schreibstube",
+      "text": "Der letzte Raum der Bibliothek ist die Schreibstube. Hier schreibt Grammatikus seine Zaubersprüche auf. Doch seine Texte haben keine Satzzeichen mehr:\n\n„heute regnet es Kasimir liest ein Buch“\n\nNiemand weiß, wo ein Satz endet. Hilf ihm, die Zeichen zu setzen!",
+      "image": {
+        "sprite": "ill-deutsch-schreibstube",
+        "alt": "Ein Schreibpult mit Pergament, Tintenfass, Schreibfeder und brennender Kerze vor einem Fenster"
+      }
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Satzschlusszeichen",
+      "text": "Jeder Satz endet mit einem Satzschlusszeichen:\n\nPunkt (.) nach einer Aussage\n\nFragezeichen (?) nach einer Frage\n\nAusrufezeichen (!) nach einem Ausruf oder einer Aufforderung\n\nBei einer erstaunten Frage darfst du beide kombinieren: „Du hast meinen Hut versteckt?!“",
+      "tip": "Aussage: Punkt. Frage: Fragezeichen. Ausruf und Aufforderung: Ausrufezeichen."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Welches Zeichen fehlt am Satzende?",
+      "pairs": [
+        {
+          "left": "Kasimir schläft",
+          "right": "."
+        },
+        {
+          "left": "Wo ist der Hut",
+          "right": "?"
+        },
+        {
+          "left": "Gib mir den Hut",
+          "right": "!"
+        }
+      ],
+      "explanation": "Aussage mit Punkt, Frage mit Fragezeichen, Aufforderung mit Ausrufezeichen."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "„Was hast du da gemacht?!“ – Hier ist die Kombination „?!“ erlaubt.",
+      "answer": true,
+      "explanation": "Bei einer erstaunten oder empörten Frage darfst du ?! setzen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Groß am Anfang",
+      "text": "Nach einem Satzschlusszeichen beginnt der nächste Satz mit einem großen Buchstaben.\n\nBeginnt ein Satz klein, steht oft ein Punkt an der falschen Stelle.",
+      "tip": "Nach dem Satzende: großer Anfangsbuchstabe."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Welche Schreibweise ist richtig?",
+      "options": [
+        "Es regnet. Die Eule liest.",
+        "Es regnet. die Eule liest.",
+        "Es regnet die Eule liest."
+      ],
+      "answer": 0,
+      "explanation": "Nach dem Punkt beginnt der neue Satz groß."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Satzgrenzen finden",
+      "text": "Jeder Satz braucht ein eigenes Prädikat. Findest du ein neues Prädikat mit eigenem Subjekt, beginnt oft ein neuer Satz:\n\n„heute regnet es Kasimir liest ein Buch“\n\n→ „Heute regnet es. Kasimir liest ein Buch.“",
+      "tip": "Neues Subjekt mit neuem Prädikat: oft ein neuer Satz."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Wie viele Sätze stecken in „heute regnet es Kasimir liest ein Buch der Zauberer schläft“?",
+      "answers": [
+        "3",
+        "drei"
+      ],
+      "explanation": "Heute regnet es. Kasimir liest ein Buch. Der Zauberer schläft."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Setze die Satzschlusszeichen ein.",
+      "text": "Heute regnet es___ Schläft der Zauberer noch___",
+      "answers": [
+        ".",
+        "?"
+      ],
+      "distractors": [
+        "!",
+        ","
+      ],
+      "explanation": "Der erste Satz ist eine Aussage, der zweite eine Entscheidungsfrage."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Wo endet der erste Satz? „Kasimir fliegt hoch oben sieht er den Hut“",
+      "options": [
+        "nach „hoch“",
+        "nach „oben“",
+        "nach „fliegt“"
+      ],
+      "answer": 0,
+      "explanation": "Kasimir fliegt hoch. Oben sieht er den Hut."
+    }
+  ]
+}

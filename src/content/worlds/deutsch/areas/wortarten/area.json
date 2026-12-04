@@ -1,0 +1,24 @@
+{
+  "id": "wortarten",
+  "title": "Das Wörterregal",
+  "description": "Im Wörterregal ist alles durcheinander. Du sortierst die Wörter nach Wortarten – vom Nomen bis zur Interjektion.",
+  "audience": {
+    "minAge": 9,
+    "maxAge": 11
+  },
+  "theme": {
+    "icon": "🏷️"
+  },
+  "badgeIcon": "area-deutsch-wortarten",
+  "unlock": {},
+  "lessons": [
+    "nomen",
+    "artikel",
+    "verb",
+    "adjektiv",
+    "pronomen",
+    "verbindungswoerter",
+    "kleine-woerter",
+    "review-wortarten"
+  ]
+}

@@ -68,6 +68,19 @@ describe('biomes', () => {
       expect([t.landmark.w, t.landmark.h]).toEqual([32, 32])
     }
   })
+  it('biomes follow the shared pattern: own background, same node shapes, red flag on done', () => {
+    const list = Object.values(biomes)
+    expect(new Set(list.map((b) => b.background)).size, 'background unique per biome').toBe(list.length)
+    const mask = (s) => s.frames[0].map((r) => r.replace(/[^.0]/g, 'x'))
+    const ref = biomes.roman.tiles.node
+    for (const b of list) {
+      const n = b.tiles.node
+      expect(n.open.frames, b.id).toEqual(ref.open.frames)
+      expect(n.locked.frames, b.id).toEqual(ref.locked.frames)
+      expect(mask(n.done), b.id).toEqual(mask(ref.done))
+      expect(n.done.frames[0].slice(0, 5), `${b.id} flag`).toEqual(ref.done.frames[0].slice(0, 5))
+    }
+  })
   it('every world and area override uses a valid biome', () => {
     for (const w of worlds) {
       expect(BIOMES).toContain(w.theme.biome)
@@ -181,6 +194,13 @@ describe('area badges', () => {
         const icon = getSprite(a.badgeIcon)
         expect(icon, a.badgeIcon).toBeTruthy()
         expect([icon.w, icon.h]).toEqual([16, 16])
+        // shared look: one symbol filling the field, few colours, dark outline
+        const rows = icon.frames[0]
+        const opaque = rows.flatMap((r, y) => [...r].map((c, x) => [c, x, y]).filter(([c]) => c !== '.'))
+        const span = (i) => Math.max(...opaque.map((p) => p[i])) - Math.min(...opaque.map((p) => p[i])) + 1
+        expect(Math.max(span(1), span(2)), `${a.badgeIcon} size`).toBeGreaterThanOrEqual(12)
+        expect(new Set(opaque.map(([c]) => c).filter((c) => c !== '0')).size, `${a.badgeIcon} colours`).toBeLessThanOrEqual(7)
+        expect(opaque.filter(([c]) => c === '0').length, `${a.badgeIcon} outline`).toBeGreaterThan(20)
         icons.add(a.badgeIcon)
       }
     }

@@ -1,0 +1,132 @@
+{
+  "id": "verb",
+  "title": "Verben – was passiert?",
+  "intro": "Du lernst, woran du Verben erkennst und was ihre Grundform ist.",
+  "audience": {
+    "minAge": 9,
+    "maxAge": 11
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Verben sagen, was passiert",
+      "text": "Verben sagen, was jemand tut oder was geschieht: lesen, fliegen, zaubern. Man nennt sie auch Tunwörter.\n\nFast jeder Satz braucht ein Verb: „Kasimir fliegt.“",
+      "tip": "Verben sagen, was passiert.",
+      "image": {
+        "sprite": "ill-deutsch-eule",
+        "alt": "Eine braune Eule sitzt auf einem Stapel Bücher, daneben brennt eine Kerze"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Welche Wörter sind Verben? Mehrere Antworten sind richtig.",
+      "options": [
+        "fliegt",
+        "Eule",
+        "liest",
+        "zaubert",
+        "Hut"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "fliegt, liest und zaubert sagen, was jemand tut. Eule und Hut sind Nomen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Tun, geschehen, sein",
+      "text": "Verben zeigen verschiedene Dinge:\n\nHandlung: Jemand tut etwas. „Kasimir fliegt.“\n\nVorgang: Etwas geschieht von selbst. „Die Pflanze wächst.“\n\nZustand: Etwas ist oder bleibt so. „Das Buch liegt im Regal.“",
+      "tip": "Handlung = jemand tut etwas. Vorgang = etwas geschieht. Zustand = etwas bleibt so."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Was zeigt das Verb?",
+      "pairs": [
+        {
+          "left": "Kasimir fliegt.",
+          "right": "Handlung"
+        },
+        {
+          "left": "Die Pflanze wächst.",
+          "right": "Vorgang"
+        },
+        {
+          "left": "Das Buch liegt im Regal.",
+          "right": "Zustand"
+        }
+      ],
+      "explanation": "Fliegen tut Kasimir selbst. Das Wachsen geschieht von allein. Das Liegen ist ein Zustand."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Grundform und gebeugte Form",
+      "text": "Im Wörterbuch steht ein Verb in der Grundform. Sie heißt Infinitiv und endet auf -en oder -n: lesen, zaubern.\n\nIm Satz verändert sich das Verb: ich lese, du liest, Kasimir liest. Das nennt man beugen.",
+      "tip": "Infinitiv = Grundform (lesen). Im Satz wird das Verb gebeugt (er liest)."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "„zaubern“ ist ein Infinitiv.",
+      "answer": true,
+      "explanation": "„zaubern“ ist die Grundform. Sie endet auf -n."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Wie heißt der Infinitiv von „fliegt“?",
+      "answers": [
+        "fliegen"
+      ],
+      "explanation": "Die Grundform endet auf -en: fliegen."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Setze die passende Form ein.",
+      "text": "Kasimir ___ ein Buch.",
+      "answers": [
+        "liest"
+      ],
+      "distractors": [
+        "lesen",
+        "lest"
+      ],
+      "explanation": "Im Satz wird das Verb gebeugt. Zu Kasimir passt „liest“."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Grammatikus beugt nicht",
+      "text": "Grammatikus sagt: „Ich lesen ein Buch.“ Das klingt falsch. Das Verb steht in der Grundform, aber es muss gebeugt sein.\n\nRichtig ist: „Ich lese ein Buch.“ Das Verb passt sich an, wer etwas tut.",
+      "tip": "Im Satz passt sich das Verb an, wer etwas tut."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Welcher Satz ist richtig?",
+      "options": [
+        "Ich zaubere gern.",
+        "Ich zaubern gern.",
+        "Ich zauberst gern."
+      ],
+      "answer": 0,
+      "explanation": "Zu „ich“ passt „zaubere“. „zaubern“ ist die Grundform, „zauberst“ passt zu „du“."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Finde das Verb: „Die Eule sitzt auf dem Regal.“",
+      "answers": [
+        "sitzt"
+      ],
+      "explanation": "„sitzt“ sagt, was die Eule tut. Es ist das Verb im Satz."
+    }
+  ]
+}

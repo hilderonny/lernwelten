@@ -1,0 +1,148 @@
+{
+  "id": "starke-verben",
+  "title": "Starke Verben verwandeln sich",
+  "intro": "Du lernst Verben kennen, die ihren Vokal verändern.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 12
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Verben mit Verwandlung",
+      "text": "Manche Verben folgen nicht dem -te-Rezept. Im Präteritum ändern sie ihren Stammvokal wie durch einen Zauber:\n\nsingen → sang\n\nfliegen → flog\n\ngehen → ging\n\nSie heißen starke Verben. Der Vokalwechsel heißt Ablaut.",
+      "tip": "Starke Verben ändern im Präteritum den Stammvokal: singen – sang."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Welche Paare zeigen ein starkes Verb? Mehrere Antworten sind richtig.",
+      "options": [
+        "singen – sang",
+        "spielen – spielte",
+        "fliegen – flog",
+        "lachen – lachte",
+        "finden – fand"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Bei singen, fliegen und finden ändert sich der Vokal. spielen und lachen bekommen nur -te."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Präteritum ohne -te",
+      "text": "Starke Verben bekommen im Präteritum kein -te:\n\nich sang · wir sangen\n\ndu sangst · ihr sangt\n\ner sang · sie sangen\n\nBei ich und er gibt es gar keine Endung.",
+      "tip": "Starke Verben: neuer Vokal, kein -te (ich sang, er sang)."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Setze die Präteritumform von „fliegen“ ein.",
+      "text": "Gestern ___ Kasimir über das Regal.",
+      "answers": [
+        "flog"
+      ],
+      "distractors": [
+        "fliegte",
+        "fliegt"
+      ],
+      "explanation": "„fliegen“ ist stark: Der Vokal wechselt zu o, ein -te gibt es nicht."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Wie heißt das Präteritum?",
+      "pairs": [
+        {
+          "left": "schreiben",
+          "right": "schrieb"
+        },
+        {
+          "left": "lesen",
+          "right": "las"
+        },
+        {
+          "left": "kommen",
+          "right": "kam"
+        },
+        {
+          "left": "sehen",
+          "right": "sah"
+        }
+      ],
+      "explanation": "Alle vier Verben sind stark. Ihr Vokal ändert sich im Präteritum."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Wechsel schon im Präsens",
+      "text": "Viele starke Verben ändern den Vokal schon im Präsens, aber nur bei du und er, sie, es:\n\ne → i: geben → du gibst, er gibt\n\ne → ie: lesen → du liest, er liest\n\na → ä: fahren → du fährst, er fährt\n\nBei ich, wir, ihr und sie bleibt der Vokal: ich gebe, wir fahren.",
+      "tip": "e → i(e) und a → ä im Präsens nur bei du und er, sie, es."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Es heißt „er gebt“.",
+      "answer": false,
+      "explanation": "Bei er wechselt e zu i: er gibt."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Bilde die Präsensform: du + fahren",
+      "answers": [
+        "fährst",
+        "du fährst"
+      ],
+      "explanation": "Bei du wird a zu ä: du fährst."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Setze die Präsensform von „sehen“ ein.",
+      "text": "Grammatikus ___ ein Buch.",
+      "answers": [
+        "sieht"
+      ],
+      "distractors": [
+        "seht",
+        "sah"
+      ],
+      "explanation": "Bei er wechselt e zu ie: er sieht. „sah“ wäre Präteritum."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Gemischte Verben",
+      "text": "Ein paar Verben mischen beides. Sie ändern den Vokal und bekommen trotzdem -te:\n\nbringen → brachte\n\ndenken → dachte\n\nkennen → kannte\n\nSie heißen gemischte Verben.",
+      "tip": "Gemischte Verben: neuer Vokal und -te (brachte)."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Wie heißt das Präteritum von „denken“?",
+      "options": [
+        "er dachte",
+        "er denkte",
+        "er dachtete"
+      ],
+      "answer": 0,
+      "explanation": "„denken“ ist gemischt: neuer Vokal und -te. Das ergibt dachte."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Bilde das Präteritum: ich + bringen",
+      "answers": [
+        "brachte",
+        "ich brachte"
+      ],
+      "explanation": "„bringen“ ist gemischt: ich brachte."
+    }
+  ]
+}

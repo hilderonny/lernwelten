@@ -1,0 +1,119 @@
+{
+  "id": "satzreihe",
+  "title": "Hauptsätze verbinden",
+  "intro": "Du lernst, wie du Hauptsätze verbindest und wann ein Komma nötig ist.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Zwei Hauptsätze",
+      "text": "Ein Hauptsatz kann allein stehen: „Kasimir liest.“\n\nVerbindest du mehrere Hauptsätze zu einem Satz, entsteht eine Satzreihe. Ohne Konjunktion trennst du sie mit Komma: „Kasimir liest, Grammatikus schläft.“",
+      "tip": "Satzreihe: Hauptsätze in einem Satz, getrennt durch Komma."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "„Kasimir liest, Grammatikus schläft.“ besteht aus zwei Hauptsätzen.",
+      "answer": true,
+      "explanation": "Jeder Teil hat Subjekt und Prädikat und könnte allein stehen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "aber, denn, sondern, doch",
+      "text": "Vor aber, denn, sondern und doch steht zwischen Hauptsätzen immer ein Komma:\n\n„Ich suche, aber ich finde nichts.“\n\n„Er bleibt, denn es regnet.“",
+      "tip": "Vor aber, denn, sondern, doch: immer Komma."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Setze das fehlende Zeichen ein.",
+      "text": "Grammatikus sucht den Hut___ aber er findet ihn nicht.",
+      "answers": [
+        ","
+      ],
+      "distractors": [
+        "?",
+        "!"
+      ],
+      "explanation": "Vor „aber“ steht zwischen zwei Hauptsätzen ein Komma."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Welcher Satz ist richtig?",
+      "options": [
+        "Kasimir fliegt nicht, denn er ist müde.",
+        "Kasimir fliegt nicht denn, er ist müde.",
+        "Kasimir fliegt nicht denn er ist müde."
+      ],
+      "answer": 0,
+      "explanation": "Das Komma steht vor „denn“."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "und, oder: Komma freiwillig",
+      "text": "Bei und und oder zwischen ganzen Hauptsätzen darfst du ein Komma setzen, musst aber nicht:\n\n„Kasimir liest und Grammatikus schläft.“\n\n„Kasimir liest, und Grammatikus schläft.“\n\nBeides ist richtig. Das Komma kann einen langen Satz übersichtlicher machen.",
+      "tip": "und, oder zwischen Hauptsätzen: Komma freiwillig."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Zwischen zwei Hauptsätzen mit „und“ muss immer ein Komma stehen.",
+      "answer": false,
+      "explanation": "Das Komma ist hier freiwillig."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Vor welchen Konjunktionen muss zwischen Hauptsätzen ein Komma stehen? Mehrere Antworten sind richtig.",
+      "options": [
+        "aber",
+        "und",
+        "denn",
+        "oder",
+        "sondern"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Vor aber, denn und sondern ist das Komma Pflicht. Vor und und oder ist es freiwillig."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Das Semikolon",
+      "text": "Das Semikolon (;) trennt stärker als ein Komma, aber schwächer als ein Punkt:\n\n„Grammatikus bleibt; Kasimir fliegt los.“",
+      "tip": "Semikolon: stärker als Komma, schwächer als Punkt."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Welches Zeichen trennt stärker als ein Komma, aber schwächer als ein Punkt?",
+      "options": [
+        "das Semikolon",
+        "der Doppelpunkt",
+        "das Fragezeichen"
+      ],
+      "answer": 0,
+      "explanation": "Das Semikolon (;) liegt zwischen Komma und Punkt."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Wie viele Hauptsätze hat der Satz „Ich rufe, aber niemand hört mich, denn alle schlafen.“?",
+      "answers": [
+        "3",
+        "drei"
+      ],
+      "explanation": "Ich rufe | aber niemand hört mich | denn alle schlafen: drei Hauptsätze."
+    }
+  ]
+}

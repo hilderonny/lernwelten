@@ -1,0 +1,85 @@
+{
+  "worldId": "deutsch",
+  "areaId": "wortarten",
+  "lessons": [
+    {
+      "id": "nomen",
+      "title": "Der misslungene Zauber: Nomen",
+      "topic": "Meister Grammatikus und sein Unglück; Wörter gehören zu Wortarten; Nomen bezeichnen Lebewesen, Dinge und Begriffe und werden großgeschrieben.",
+      "goals": [
+        "Du kannst erklären, was eine Wortart ist.",
+        "Du kannst Nomen für Lebewesen, Dinge und Begriffe (z. B. Freude) erkennen.",
+        "Du kannst begründen, warum ein Wort großgeschrieben wird."
+      ]
+    },
+    {
+      "id": "artikel",
+      "title": "Artikel – die Begleiter",
+      "topic": "Bestimmte und unbestimmte Artikel; das Genus eines Nomens (maskulin, feminin, neutrum).",
+      "goals": [
+        "Du kannst bestimmte und unbestimmte Artikel unterscheiden.",
+        "Du kannst zu einem Nomen den passenden Artikel der, die oder das finden.",
+        "Du kannst die Begriffe maskulin, feminin und neutrum zuordnen."
+      ]
+    },
+    {
+      "id": "verb",
+      "title": "Verben – was passiert?",
+      "topic": "Verben bezeichnen Handlungen, Vorgänge und Zustände; Grundform (Infinitiv) und gebeugte Form.",
+      "goals": [
+        "Du kannst Verben in einem Satz finden.",
+        "Du kannst Handlung, Vorgang und Zustand an Beispielen unterscheiden.",
+        "Du kannst zu einer gebeugten Form den Infinitiv bilden."
+      ]
+    },
+    {
+      "id": "adjektiv",
+      "title": "Adjektive – wie ist etwas?",
+      "topic": "Adjektive beschreiben Eigenschaften, bekommen vor einem Nomen eine Endung und lassen sich steigern.",
+      "goals": [
+        "Du kannst Adjektive in einem Satz finden.",
+        "Du kannst Positiv, Komparativ und Superlativ bilden, auch gut – besser – am besten.",
+        "Du kannst erkennen, dass ein Adjektiv vor einem Nomen eine Endung bekommt."
+      ]
+    },
+    {
+      "id": "pronomen",
+      "title": "Pronomen – die Stellvertreter",
+      "topic": "Personalpronomen und Possessivpronomen ersetzen oder begleiten Nomen; weitere Pronomen im Überblick.",
+      "goals": [
+        "Du kannst Personalpronomen für ein Nomen einsetzen.",
+        "Du kannst Possessivpronomen (mein, dein, sein …) erkennen.",
+        "Du kannst Fragewörter wie wer und was als Pronomen erkennen."
+      ]
+    },
+    {
+      "id": "verbindungswoerter",
+      "title": "Präpositionen und Konjunktionen",
+      "topic": "Präpositionen zeigen Lage und Richtung (auch verschmolzen: im, zum); Konjunktionen verbinden Wörter und Sätze; Subjunktionen leiten Nebensätze ein.",
+      "goals": [
+        "Du kannst Präpositionen erkennen, auch verschmolzene wie im und zum.",
+        "Du kannst Konjunktionen (und, oder, aber) von Subjunktionen (weil, dass) unterscheiden."
+      ]
+    },
+    {
+      "id": "kleine-woerter",
+      "title": "Adverbien, Zahlwörter, Interjektionen",
+      "topic": "Unveränderliche Wörter: Adverbien für Zeit, Ort, Art und Grund; Zahlwörter; Interjektionen; Partikeln wie doch und mal.",
+      "goals": [
+        "Du kannst Adverbien nach Zeit, Ort, Art und Grund sortieren.",
+        "Du kannst Zahlwörter und Interjektionen erkennen.",
+        "Du kannst erkennen, dass Adverbien nicht gebeugt werden."
+      ]
+    },
+    {
+      "id": "review-wortarten",
+      "title": "Das Wörterregal ist sortiert",
+      "topic": "Wiederholung: alle Wortarten; offene und geschlossene Wortarten; Wörter mit zwei Wortarten (Weg / weg).",
+      "goals": [
+        "Du kannst in einem Satz jedes Wort einer Wortart zuordnen.",
+        "Du kannst offene und geschlossene Wortarten unterscheiden.",
+        "Du kannst erklären, warum dasselbe Wort zu zwei Wortarten gehören kann."
+      ]
+    }
+  ]
+}

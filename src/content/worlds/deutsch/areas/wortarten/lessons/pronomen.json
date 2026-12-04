@@ -1,0 +1,132 @@
+{
+  "id": "pronomen",
+  "title": "Pronomen – die Stellvertreter",
+  "intro": "Du lernst, wie Pronomen für Nomen einspringen.",
+  "audience": {
+    "minAge": 9,
+    "maxAge": 11
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Stellvertreter",
+      "text": "Grammatikus sagt: „Grammatikus sucht Grammatikus’ Hut. Grammatikus findet den Hut nicht.“ Das klingt seltsam!\n\nBesser: „Grammatikus sucht seinen Hut. Er findet ihn nicht.“ Die Wörter er, ihn und seinen sind Pronomen. Sie stehen für ein Nomen oder begleiten es.",
+      "tip": "Pronomen stehen für ein Nomen."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Für wen steht „Er“? „Kasimir ist müde. Er schläft.“",
+      "options": [
+        "für Kasimir",
+        "für den Zauberer",
+        "für das Buch"
+      ],
+      "answer": 0,
+      "explanation": "„Er“ steht für Kasimir. So musst du den Namen nicht wiederholen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Personalpronomen",
+      "text": "Diese Pronomen stehen für Personen und Dinge:\n\nSingular: ich, du, er, sie, es\n\nPlural: wir, ihr, sie\n\nFür ein Nomen mit „der“ sagst du er, mit „die“ sie, mit „das“ es: der Besen → er, die Kerze → sie, das Buch → es.",
+      "tip": "der → er, die → sie, das → es."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Welches Pronomen passt?",
+      "pairs": [
+        {
+          "left": "der Besen",
+          "right": "er"
+        },
+        {
+          "left": "die Kerze",
+          "right": "sie"
+        },
+        {
+          "left": "das Buch",
+          "right": "es"
+        }
+      ],
+      "explanation": "Das Pronomen richtet sich nach dem Genus: der → er, die → sie, das → es."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Setze das passende Pronomen ein.",
+      "text": "Das Regal ist voll. ___ ist schwer.",
+      "answers": [
+        "Es"
+      ],
+      "distractors": [
+        "Er",
+        "Sie"
+      ],
+      "explanation": "Es heißt „das Regal“. Darum steht „es“ dafür."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Wem gehört es?",
+      "text": "Die Pronomen mein, dein, sein, ihr, unser und euer zeigen, wem etwas gehört. Sie heißen Possessivpronomen.\n\n„Das ist mein Hut“, sagt Grammatikus. „Das ist sein Hut“, sagt Kasimir.",
+      "tip": "mein, dein, sein, ihr, unser, euer zeigen, wem etwas gehört."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Welche Wörter zeigen, wem etwas gehört? Mehrere Antworten sind richtig.",
+      "options": [
+        "mein",
+        "wir",
+        "unser",
+        "du",
+        "dein"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "mein, unser und dein sind Possessivpronomen. wir und du sind Personalpronomen."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Kasimir spricht über das Buch von Grammatikus: „Das ist ___ Buch.“ Welches Wort fehlt?",
+      "answers": [
+        "sein"
+      ],
+      "explanation": "Das Buch gehört Grammatikus, also einem „er“. Dazu passt „sein“."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Noch mehr Pronomen",
+      "text": "Auch Fragewörter wie wer und was sind Pronomen: „Wer hat meinen Hut?“\n\nDazu kommen Wörter wie man, jemand, nichts und alle: „Jemand hat meinen Hut versteckt!“",
+      "tip": "Auch wer, was, jemand und nichts sind Pronomen."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "„Wer“ in „Wer hat meinen Hut?“ ist ein Pronomen.",
+      "answer": true,
+      "explanation": "Fragewörter wie wer und was stehen für ein Nomen, das man noch nicht kennt. Darum sind sie Pronomen."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Welches Wort ist kein Pronomen?",
+      "options": [
+        "Hut",
+        "jemand",
+        "ihr",
+        "wir"
+      ],
+      "answer": 0,
+      "explanation": "„Hut“ ist ein Nomen. jemand, ihr und wir sind Pronomen."
+    }
+  ]
+}

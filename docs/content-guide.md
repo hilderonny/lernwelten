@@ -37,7 +37,7 @@ Write for the **lower end** of the area's age range. What the learner can be exp
 - Mix at least 4 different exercise types per lesson. Don't use the same type more than twice in a row.
 
 ### Learn cards (`type: "learn"`)
-- `title`: short heading. `text`: 2–5 short sentences (max. 600 characters) explaining **one** idea with an everyday example; a blank line (`\n\n`) starts a new paragraph, `` `backticks` `` mark inline code. Backticks also work in a lesson's `intro`, every `prompt`, `truefalse.statement`, `choice`/`multi` options and `explanation` (not when the exercise has `format: "code"`: then options and statement are shown literally in monospace).
+- `title`: short heading. `text`: 2–5 short sentences (max. 600 characters) explaining **one** idea with an everyday example; a blank line (`\n\n`) starts a new paragraph, `` `backticks` `` mark inline code. There is no other markup: no bold (`**` shows literally), a single `\n` renders as a space; write short lists as one paragraph per line (separated by `\n\n`). Backticks also work in a lesson's `intro`, every `prompt`, `truefalse.statement`, `choice`/`multi` options and `explanation` (not when the exercise has `format: "code"`: then options and statement are shown literally in monospace).
 - `code` (optional): an example snippet shown below the text — show what you explain.
 - `tip` (optional): the one key fact as a „Merke"-sentence; this is what the following exercises check.
 - `image` (optional): `{ "sprite": "ill-<world>-<name>", "alt": "…" }`, a 64×48 pixel illustration above the title. Only where a picture clearly helps understanding (a building, an animal, a scene, a structure), never as decoration; at most 1 per card, as a guideline ≤ 2 per lesson. Only reference illustrations that exist in `src/pixel/sprites/illustrations/<world>.js` (new ones are drawn with `/pixel-art illustration <world> <name>`; the API generator must not set `image`). `alt` (German, 3–120 characters) says what the picture shows, not what it means („Eine römische Domus mit Atrium und Garten“).
@@ -68,7 +68,7 @@ Write for the **lower end** of the area's age range. What the learner can be exp
 - AI-literacy worlds teach responsible use (fact checking, privacy, no sharing of personal data).
 
 ## World and area design (for authors)
-- A **world** is one subject area (Python, Geschichte, …) with its own theme: `primary`/`accent` palette keys, an emoji `icon` and a `biome` – the map tileset of its areas (`jungle`, `roman`, `desert`, `tech`; list in `BIOMES`, `src/content/schema.js`). Pick the biome that fits the subject; if none fits, use the closest and ask the owner for a new one (`/pixel-art`).
+- A **world** is one subject area (Python, Geschichte, …) with its own theme: `primary`/`accent` palette keys, an emoji `icon` and a `biome` – the map tileset of its areas (`jungle`, `roman`, `desert`, `tech`, `library` (building interiors); list in `BIOMES`, `src/content/schema.js`). Pick the biome that fits the subject; if none fits, use the closest and ask the owner for a new one (`/pixel-art`).
 - An **area** is one learning path in a world (e.g. „Einsteiger“, „Fortgeschritten“) with a recommended age range (advisory only) and optional prerequisites (`unlock.after`, also areas of other worlds). An area may override single theme fields (e.g. a different `biome` for one path).
 - Order areas from basic to advanced; a follow-up area starts where its prerequisites end and does not repeat them.
 
@@ -163,6 +163,35 @@ The curriculum of an area lives in `areas/<area>/outline.json` (schema `Outline`
   | Imperativ | coach shouting commands (Trainer) |
   | Preposition + case | sign on the door that decides the case; `in` + Akk = arrow (Pfeil, wohin?), `in` + Abl = point (Punkt, wo?) |
   | Perfekt / Imperfekt | photo (one event) / film running in the background |
+
+### German grammar (world `deutsch`)
+- Ages 9–14, German school grammar for native speakers (grades 4–8). Areas: `wortarten` (9–11) → `verben` and `faelle` (10–12/13, both after `wortarten`) → `satzbau` (11–14) → `satzzeichen` (12–14). Content is based on the help pages of the project `computerlinguistik` (`app/hilfe/*.md`), simplified for the age.
+- Story: the absent-minded wizard **Meister Grammatikus** botched a spell and lost his grammar; he mixes up word classes, endings and word order in his library. The learner helps him get it back (each lesson restores a piece). His owl **Kasimir** comments now and then. Example sentences may use them, but most examples are everyday sentences from the learner's life. Grammatikus' wrong sentences are clearly marked as wrong.
+- Terms: German school terms first, the Latin term next to it on the first use: „Nomen (Namenwort)“, „Nominativ (1. Fall, Wer oder was?)“. Use the terms of the help pages (Nomen, Verb, Adjektiv, Artikel, Pronomen, Präposition, Konjunktion, Subjunktion, Adverb …). Field model terms (Vorfeld, Mittelfeld, Satzklammer) only in `satzbau`, explained with the analogy.
+- Correct standard German (current official spelling, new comma rules). Where two variants are correct (e.g. „spiel!“ / „spiele!“, optional comma), accept both or avoid the case.
+- `input` answers: single words or short forms, all correct variants in `answers`; never require whole sentences to be typed exactly.
+- **Analogies in use** (world `deutsch`, all areas; reuse them, add new ones here):
+  | Concept | Analogy |
+  |---|---|
+  | Word classes | shelves (Regalfächer) of the word shelf: every word has its compartment |
+  | Open / closed word classes | a shelf that keeps growing / a box with a fixed set (like the pieces of a chess set) |
+  | Article | companion (Begleiter) walking in front of the noun |
+  | Personal endings | signature (Unterschrift): the ending tells who acts |
+  | Strong verbs (Ablaut) | a spell that changes the vowel (Verwandlung); weak verbs follow a recipe (Rezept) |
+  | Cases as roles | football match: Nominativ = player at the ball (Wer?), Akkusativ = the ball (Wen/was?), Dativ = teammate who receives the pass (Wem?) |
+  | Genitiv | name tag on your gym bag (Turnbeutel): whose is it? |
+  | Agreement (Kongruenz) | partner look (Partnerlook) |
+  | Adjective endings (weak / strong) | the flag (Fahne) of the case: whoever goes first carries it; after der/dem/den the adjective only needs -e/-en, without article (or after ein without ending) the adjective carries it |
+  | Preposition + case | sign on the door that decides the case; Wechselpräposition: arrow (Pfeil, wohin? → Akkusativ) / point (Punkt, wo? → Dativ) |
+  | Valency | a spell's recipe: the verb says which ingredients (Ergänzungen) it needs |
+  | Adverbials vs. complements | spices (Gewürze): optional extras, the ingredients are required |
+  | Choosing a reading | a detective checking all suspects: keep the reading all rules fit |
+  | Tenses (Präsens / Präteritum / Futur) | candles: one burning now, one already burnt down, one still new |
+  | Imperativ | Grammatikus commanding his magic broom (Zauberbesen) |
+  | Sentence bracket (Satzklammer), separable verbs | bookends (Buchstützen) holding the books of the Mittelfeld: „ruft … an“ |
+  | Sentence parts (Satzglieder) | train carriages: they move as a whole (Umstellprobe) |
+  | Subordinate clause | a bike trailer (Fahrradanhänger): cannot drive alone |
+  | Readings (Lesarten) | one word, several costumes (Verkleidungen) |
 
 ### History
 - World `rom` (ancient Rome, ages 12–16): areas are chronological (`origins` → `republic` → `empire` → `legacy`) plus the parallel `daily-life`. Clearly separate **legend** (Romulus and Remus, Aeneas) from **archaeological evidence**. Slavery, violence and war are treated factually and without glorification (see Safety). Area `inscriptions` uses only Latin taught in area `latein/salve` plus abbreviations taught on its learn cards; quote real inscriptions only with exact, verified wording (e.g. SPQR, D M = Dis Manibus).

@@ -1,0 +1,19 @@
+{
+  "id": "deutsch",
+  "title": "Grammatikus und die verhexte Bibliothek",
+  "category": "school",
+  "description": "Dem zerstreuten Zauberer Meister Grammatikus ist ein Zauberspruch misslungen – jetzt bringt er alle Wörter durcheinander. Hilf ihm, die deutsche Grammatik zurückzugewinnen: Wortarten, Verben, die vier Fälle, Satzbau und Satzzeichen.",
+  "theme": {
+    "primary": "v",
+    "accent": "Y",
+    "biome": "library",
+    "icon": "🧙"
+  },
+  "areas": [
+    "wortarten",
+    "verben",
+    "faelle",
+    "satzbau",
+    "satzzeichen"
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "artikel",
+  "title": "Artikel – die Begleiter",
+  "intro": "Du lernst die Artikel kennen und erfährst, was das Genus eines Nomens ist.",
+  "audience": {
+    "minAge": 9,
+    "maxAge": 11
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Der Begleiter",
+      "text": "Vor einem Nomen läuft oft ein kleiner Begleiter: der Artikel.\n\nBeispiele: der Hut, die Eule, das Buch, ein Besen, eine Kerze.",
+      "tip": "Artikel begleiten Nomen: der, die, das, ein, eine."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Welche Wörter sind Artikel? Mehrere Antworten sind richtig.",
+      "options": [
+        "die",
+        "Eule",
+        "ein",
+        "das",
+        "groß"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "„die“, „ein“ und „das“ begleiten Nomen. „Eule“ ist ein Nomen, „groß“ beschreibt etwas."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Bestimmt oder unbestimmt?",
+      "text": "Bestimmte Artikel sind der, die, das. Du meinst ein ganz bestimmtes Ding.\n\nUnbestimmte Artikel sind ein und eine. Du meinst irgendeins.\n\n„Ein Buch fällt herunter. Das Buch gehört Grammatikus.“",
+      "tip": "der, die, das = bestimmt. ein, eine = unbestimmt."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Was ist „Eine“ im Satz „Eine Kerze brennt.“?",
+      "options": [
+        "ein unbestimmter Artikel",
+        "ein bestimmter Artikel",
+        "ein Nomen"
+      ],
+      "answer": 0,
+      "explanation": "„eine“ meint irgendeine Kerze. Darum ist es ein unbestimmter Artikel."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "der",
+          "right": "bestimmter Artikel"
+        },
+        {
+          "left": "eine",
+          "right": "unbestimmter Artikel"
+        },
+        {
+          "left": "Kerze",
+          "right": "Nomen"
+        }
+      ],
+      "explanation": "der, die, das sind bestimmt, ein und eine unbestimmt. Das Nomen ist das Wort, das sie begleiten."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Das Genus",
+      "text": "Jedes Nomen hat ein festes grammatisches Geschlecht: das Genus.\n\nder → maskulin (männlich)\n\ndie → feminin (weiblich)\n\ndas → neutrum (sächlich)\n\nDas Genus hat oft nichts mit echten Geschlechtern zu tun: der Tisch, das Mädchen.",
+      "tip": "der = maskulin, die = feminin, das = neutrum."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Welches Genus hat das Nomen?",
+      "pairs": [
+        {
+          "left": "der Hut",
+          "right": "maskulin"
+        },
+        {
+          "left": "die Eule",
+          "right": "feminin"
+        },
+        {
+          "left": "das Buch",
+          "right": "neutrum"
+        }
+      ],
+      "explanation": "Der Artikel verrät das Genus: der = maskulin, die = feminin, das = neutrum."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Setze den bestimmten Artikel ein.",
+      "text": "___ Zauberstab, ___ Kerze, ___ Regal",
+      "answers": [
+        "der",
+        "die",
+        "das"
+      ],
+      "distractors": [
+        "den",
+        "dem"
+      ],
+      "explanation": "Es heißt der Zauberstab (maskulin), die Kerze (feminin) und das Regal (neutrum)."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Welcher bestimmte Artikel gehört zu „Mädchen“?",
+      "answers": [
+        "das"
+      ],
+      "explanation": "Es heißt „das Mädchen“. Das Genus ist neutrum, obwohl ein Mädchen weiblich ist."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Viele auf einmal",
+      "text": "Ist von einem Ding die Rede, steht das Nomen im Singular (Einzahl). Bei mehreren steht es im Plural (Mehrzahl).\n\nIm Plural heißt der bestimmte Artikel immer „die“: die Hüte, die Bücher. Einen unbestimmten Artikel gibt es im Plural nicht: „Bücher liegen herum.“",
+      "tip": "Im Plural heißt der bestimmte Artikel immer „die“."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "Im Plural heißt der bestimmte Artikel bei allen Nomen „die“.",
+      "answer": true,
+      "explanation": "der Hut → die Hüte, das Buch → die Bücher: Im Plural steht immer „die“."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Wie heißt der Plural von „das Buch“ mit Artikel?",
+      "options": [
+        "die Bücher",
+        "das Bücher",
+        "der Bücher"
+      ],
+      "answer": 0,
+      "explanation": "Im Plural heißt der bestimmte Artikel immer „die“."
+    }
+  ]
+}

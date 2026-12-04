@@ -1,0 +1,140 @@
+{
+  "id": "valenz",
+  "title": "Was braucht ein Verb?",
+  "intro": "Du lernst, welche Ergänzungen ein Verb verlangt.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Das Rezept des Verbs",
+      "text": "Jeder Zauberspruch braucht bestimmte Zutaten. Fehlt eine, klappt er nicht.\n\nSo ist es auch beim Verb: Es verlangt bestimmte Satzglieder, die Ergänzungen. Wie viele und welche, heißt Valenz (Wertigkeit).",
+      "tip": "Valenz: Das Verb bestimmt, welche Ergänzungen es braucht.",
+      "image": {
+        "sprite": "ill-deutsch-zutaten",
+        "alt": "Ein aufgeschlagenes Rezeptbuch, darüber ein Pilz, eine Feder und ein lila Kristall"
+      }
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Wie viele Zutaten?",
+      "text": "schlafen: Subjekt – „Er schläft.“\n\nsehen: Subjekt + Akkusativobjekt – „Er sieht den Hund.“\n\nhelfen: Subjekt + Dativobjekt – „Er hilft mir.“\n\ngeben: Subjekt + Dativobjekt + Akkusativobjekt – „Er gibt mir den Eimer.“\n\nwarten: Subjekt + Präpositionalobjekt – „Er wartet auf mich.“"
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Was braucht das Verb?",
+      "pairs": [
+        {
+          "left": "schlafen",
+          "right": "nur ein Subjekt"
+        },
+        {
+          "left": "sehen",
+          "right": "Subjekt und Akkusativobjekt"
+        },
+        {
+          "left": "helfen",
+          "right": "Subjekt und Dativobjekt"
+        },
+        {
+          "left": "geben",
+          "right": "Subjekt, Dativ- und Akkusativobjekt"
+        }
+      ],
+      "explanation": "Jedes Verb hat sein eigenes Rezept."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "„Grammatikus gibt.“ ist ein vollständiger Satz.",
+      "answer": false,
+      "explanation": "„geben“ braucht noch: Wem? und Was? – „Grammatikus gibt der Eule einen Keks.“"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Fehlende Zutaten",
+      "text": "Fehlt eine Ergänzung, wirkt der Satz unvollständig:\n\n„Der Zauberer besucht.“ – Wen denn?\n\nMit der passenden Frage findest du heraus, was fehlt.",
+      "tip": "Fehlt eine Ergänzung, ist der Satz unvollständig."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Welcher Satz ist unvollständig?",
+      "options": [
+        "Der Zauberer besucht.",
+        "Der Zauberer schläft.",
+        "Der Zauberer lacht."
+      ],
+      "answer": 0,
+      "explanation": "„besuchen“ braucht ein Akkusativobjekt: Wen besucht er?"
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze die fehlenden Zutaten.",
+      "text": "Grammatikus gibt ___ ___.",
+      "answers": [
+        "der Eule",
+        "einen Keks"
+      ],
+      "distractors": [
+        "die Eule",
+        "ein Keks"
+      ],
+      "explanation": "Wem gibt er? Der Eule (Dativ). Was gibt er? Einen Keks (Akkusativ)."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Wie viele Ergänzungen braucht „geben“, das Subjekt mitgezählt?",
+      "answers": [
+        "3",
+        "drei"
+      ],
+      "explanation": "Subjekt, Dativobjekt und Akkusativobjekt: drei Ergänzungen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Extras sind erlaubt",
+      "text": "Adverbiale sind wie Gewürze: Man darf sie hinzufügen, muss es aber nicht.\n\n„Kasimir schläft heute auf dem Regal.“ – „schlafen“ braucht nur das Subjekt. „heute“ und „auf dem Regal“ sind Extras.",
+      "tip": "Ergänzungen sind Pflicht, Adverbiale sind Extras."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "„Am Abend gibt Kasimir dem Zauberer im Garten einen Brief.“ Welche Satzglieder verlangt „geben“? Mehrere Antworten sind richtig.",
+      "options": [
+        "Kasimir",
+        "dem Zauberer",
+        "einen Brief",
+        "Am Abend",
+        "im Garten"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "„geben“ braucht Subjekt, Dativ- und Akkusativobjekt. Zeit und Ort sind Extras."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "„Kasimir hilft.“ Welche Ergänzung fehlt?",
+      "options": [
+        "ein Dativobjekt",
+        "ein Akkusativobjekt",
+        "eine Zeitangabe"
+      ],
+      "answer": 0,
+      "explanation": "„helfen“ verlangt den Dativ: Wem hilft Kasimir?"
+    }
+  ]
+}

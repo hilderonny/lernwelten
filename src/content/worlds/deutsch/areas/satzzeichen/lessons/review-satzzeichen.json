@@ -1,0 +1,133 @@
+{
+  "id": "review-satzzeichen",
+  "title": "Grammatikus ist wieder ganz der Alte",
+  "intro": "Du wiederholst alle Satzzeichen und hilfst Grammatikus beim letzten Zauberspruch.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Der letzte Zauberspruch",
+      "text": "Grammatikus will den misslungenen Zauber endlich rückgängig machen. Dafür braucht er einen Zauberspruch ohne einen einzigen Fehler.\n\nHilf ihm ein letztes Mal: Prüfe Satzzeichen, Kommas und wörtliche Rede.",
+      "image": {
+        "sprite": "ill-deutsch-schreibstube",
+        "alt": "Ein Schreibpult mit Pergament, Tintenfass, Schreibfeder und brennender Kerze vor einem Fenster"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "In welchen Sätzen stehen die Kommas richtig? Mehrere Antworten sind richtig.",
+      "options": [
+        "Ich glaube, dass es klappt.",
+        "Kasimir, komm her!",
+        "Ich mag Äpfel, und Birnen.",
+        "Der Hut, den ich suche, ist weg."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Nebensatz, Anrede und Relativsatz werden abgetrennt. Vor „und“ in einer Aufzählung steht kein Komma."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Setze die Zeichen ein.",
+      "text": "Grammatikus ruft___ „Endlich___“",
+      "answers": [
+        ":",
+        "!"
+      ],
+      "distractors": [
+        ",",
+        ";"
+      ],
+      "explanation": "Begleitsatz vorne: Doppelpunkt. Der Ausruf endet mit Ausrufezeichen."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Warum steht in „Kasimir fliegt los, um den Hut zu holen.“ ein Komma?",
+      "options": [
+        "Vor „um … zu“ steht immer ein Komma.",
+        "Zwei Hauptsätze werden verbunden.",
+        "Es folgt eine Aufzählung."
+      ],
+      "answer": 0,
+      "explanation": "„um den Hut zu holen“ ist eine Infinitivgruppe mit „um“."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Kommaregeln im Überblick",
+      "text": "Ein Komma steht:\n\nzwischen Gliedern einer Aufzählung (nicht vor und/oder)\n\nnach einer Anrede oder einem Ausruf\n\nzwischen Hauptsätzen vor aber, denn, sondern, doch\n\nzwischen Haupt- und Nebensatz\n\num Relativsätze und Beisätze\n\nbei Infinitivgruppen mit um, ohne, statt"
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Welche Regel passt zum Beispiel?",
+      "pairs": [
+        {
+          "left": "Aufzählung",
+          "right": "Feder, Tinte und Papier"
+        },
+        {
+          "left": "Anrede",
+          "right": "Kasimir, komm!"
+        },
+        {
+          "left": "Nebensatz",
+          "right": "…, weil es regnet."
+        },
+        {
+          "left": "Relativsatz",
+          "right": "der Hut, den ich suche"
+        }
+      ],
+      "explanation": "Jede Kommaregel hat ihr typisches Muster."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Wie viele Kommas braucht der Satz „Als Grammatikus aufwachte sah er dass Kasimir den Hut brachte.“?",
+      "answers": [
+        "2",
+        "zwei"
+      ],
+      "explanation": "Als Grammatikus aufwachte, sah er, dass Kasimir den Hut brachte."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "„Er sagt, er sei wieder gesund.“ steht in indirekter Rede.",
+      "answer": true,
+      "explanation": "Keine Anführungszeichen, Konjunktiv I „sei“: indirekte Rede."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Der Zauber wirkt!",
+      "text": "Grammatikus spricht den Zauberspruch – fehlerfrei. Es blitzt und funkelt. Die Bücher ordnen sich, die Zeitenuhr tickt, die Tränke brodeln richtig.\n\nGrammatikus hat seine Grammatik zurück! Kasimir ruft zufrieden: „Schuhu!“ Danke für deine Hilfe!",
+      "image": {
+        "sprite": "ill-deutsch-geschafft",
+        "alt": "Ein fröhlicher Zauberer schwingt den Zauberstab vor einem ordentlichen Bücherregal, überall funkeln Sterne"
+      }
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Bringe den Dank des Zauberers in die richtige Reihenfolge.",
+      "items": [
+        "„Danke“,",
+        "sagt Grammatikus,",
+        "„du hast mir sehr geholfen!“"
+      ],
+      "explanation": "Der Begleitsatz in der Mitte wird mit zwei Kommas abgetrennt, die Rede geht klein weiter."
+    }
+  ]
+}

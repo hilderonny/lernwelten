@@ -1,0 +1,132 @@
+{
+  "id": "relativsatz",
+  "title": "Relativsätze",
+  "intro": "Du lernst Relativsätze kennen und trennst sie mit Kommas ab.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Relativsätze",
+      "text": "Ein Relativsatz ist ein Nebensatz, der ein Nomen näher beschreibt. Er beginnt mit einem Relativpronomen (der, die, das, welcher), und das Verb steht am Ende:\n\n„Das ist die Eule, die alles weiß.“",
+      "tip": "Relativsatz: beschreibt ein Nomen, beginnt mit der, die, das."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welcher Satzteil ist ein Relativsatz?",
+      "options": [
+        "die alles weiß",
+        "weil sie alles weiß",
+        "Die Eule weiß alles."
+      ],
+      "answer": 0,
+      "explanation": "„die alles weiß“ beschreibt die Eule näher und beginnt mit einem Relativpronomen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Das passende Relativpronomen",
+      "text": "Das Genus und den Numerus bekommt das Relativpronomen vom Nomen, den Fall vom Relativsatz:\n\n„der Hut, den ich suche“ – Wen suche ich? Akkusativ.\n\n„der Zauberer, dem ich helfe“ – Wem helfe ich? Dativ.\n\nIm Dativ Plural heißt es denen: „die Kinder, denen ich helfe“.",
+      "tip": "Genus vom Nomen, Fall vom Relativsatz."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Setze das Relativpronomen ein.",
+      "text": "Das ist der Hut, ___ Grammatikus sucht.",
+      "answers": [
+        "den"
+      ],
+      "distractors": [
+        "der",
+        "dem"
+      ],
+      "explanation": "Wen sucht Grammatikus? Den Hut: Akkusativ maskulin."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Welches Relativpronomen passt?",
+      "pairs": [
+        {
+          "left": "die Eule, … schläft",
+          "right": "die"
+        },
+        {
+          "left": "das Buch, … ich lese",
+          "right": "das"
+        },
+        {
+          "left": "der Zauberer, … ich helfe",
+          "right": "dem"
+        },
+        {
+          "left": "die Kinder, … ich helfe",
+          "right": "denen"
+        }
+      ],
+      "explanation": "„helfen“ verlangt den Dativ: dem (Singular) und denen (Plural)."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Kommas davor und danach",
+      "text": "Ein Relativsatz wird mit Kommas abgetrennt. Steht er mitten im Satz, kommt vorne und hinten ein Komma:\n\n„Der Hut, den ich suche, ist blau.“\n\nAuch nach einer Präposition: „das Regal, auf dem Kasimir sitzt“.",
+      "tip": "Relativsatz in der Mitte: Komma davor und danach."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "„Die Eule die alles weiß heißt Kasimir.“ ist richtig geschrieben.",
+      "answer": false,
+      "explanation": "Der Relativsatz braucht Kommas: „Die Eule, die alles weiß, heißt Kasimir.“"
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Wie viele Kommas braucht der Satz „Das Buch das auf dem Tisch liegt gehört mir.“?",
+      "answers": [
+        "2",
+        "zwei"
+      ],
+      "explanation": "Das Buch, das auf dem Tisch liegt, gehört mir."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Setze das Relativpronomen ein.",
+      "text": "Das ist das Regal, auf ___ Kasimir sitzt.",
+      "answers": [
+        "dem"
+      ],
+      "distractors": [
+        "das",
+        "den"
+      ],
+      "explanation": "Wo sitzt Kasimir? Auf dem Regal: Dativ."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Relativsatz oder Beisatz?",
+      "text": "„Kasimir, die kluge Eule, schläft.“\n\n„die kluge Eule“ sieht ähnlich aus, hat aber kein Verb. Es ist ein Beisatz (Apposition): ein Nomen, das ein anderes erklärt. Auch er steht zwischen Kommas.",
+      "tip": "Beisatz: ohne Verb. Relativsatz: mit Verb am Ende."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "„Kasimir, die kluge Eule, schläft.“ Was ist „die kluge Eule“?",
+      "options": [
+        "ein Beisatz ohne Verb",
+        "ein Relativsatz",
+        "ein Hauptsatz"
+      ],
+      "answer": 0,
+      "explanation": "Es fehlt ein Verb. Darum ist es kein Relativsatz, sondern ein Beisatz."
+    }
+  ]
+}

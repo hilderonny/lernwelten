@@ -1,0 +1,124 @@
+{
+  "id": "adjektiv-stark-gemischt",
+  "title": "Adjektivendungen ohne Artikel und nach ein",
+  "intro": "Du lernst, wie Adjektive enden, wenn der Artikel fehlt oder keine Endung hat.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ohne Artikel trägt das Adjektiv die Fahne",
+      "text": "Fehlt der Artikel, muss das Adjektiv die Fall-Fahne tragen. Es bekommt die Endung, die der Artikel hätte:\n\nheißer Tee (der Tee)\n\nfrische Milch (die Milch)\n\nkaltes Wasser (das Wasser)\n\nmit heißem Tee (dem Tee)",
+      "tip": "Ohne Artikel bekommt das Adjektiv die Endung des Artikels: heißer Tee, kaltes Wasser.",
+      "image": {
+        "sprite": "ill-deutsch-fahne",
+        "alt": "Zwei Kinder gehen nebeneinander, nur eines trägt eine gelbe Fahne"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Wie heißt die Wortgruppe ohne Artikel?",
+      "pairs": [
+        {
+          "left": "der Tee",
+          "right": "heißer Tee"
+        },
+        {
+          "left": "die Milch",
+          "right": "frische Milch"
+        },
+        {
+          "left": "das Wasser",
+          "right": "kaltes Wasser"
+        }
+      ],
+      "explanation": "der → -er, die → -e, das → -es: Das Adjektiv übernimmt die Endung."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Setze „warm“ mit der richtigen Endung ein. Es heißt „der Kakao“.",
+      "text": "Kasimir trinkt gern ___ Kakao.",
+      "answers": [
+        "warmen"
+      ],
+      "distractors": [
+        "warmer",
+        "warmes"
+      ],
+      "explanation": "Wen oder was trinkt er? Akkusativ maskulin: den → warmen."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Welche Form passt? „mit ___ Wasser“",
+      "options": [
+        "kaltem",
+        "kalten",
+        "kaltes"
+      ],
+      "answer": 0,
+      "explanation": "„mit“ verlangt den Dativ: dem → kaltem."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Nach ein, kein und mein",
+      "text": "ein hat in drei Fällen keine Endung: Nominativ maskulin, Nominativ neutrum und Akkusativ neutrum. Dort trägt das Adjektiv die Fahne:\n\nein alter Hut, ein altes Buch\n\nIn allen anderen Fällen hat ein eine Endung. Dann endet das Adjektiv wie nach der auf -e oder -en: einen alten Hut, eine alte Eule.",
+      "tip": "ein alter Hut, ein altes Buch – sonst wie nach der."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Es heißt „ein altes Buch“.",
+      "answer": true,
+      "explanation": "„ein“ hat hier keine Endung. Darum zeigt das Adjektiv das Neutrum: -es."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Setze die Adjektive mit der richtigen Endung ein.",
+      "text": "Das ist ein ___ Zauberer. Er hat einen ___ Bart.",
+      "answers": [
+        "alter",
+        "langen"
+      ],
+      "distractors": [
+        "alte",
+        "langer"
+      ],
+      "explanation": "„ein“ ohne Endung: alter. „einen“ zeigt den Akkusativ schon: langen."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Setze „klein“ mit der richtigen Endung ein: „Mein ___ Bruder spielt Fußball.“",
+      "answers": [
+        "kleiner"
+      ],
+      "explanation": "„mein“ hat hier keine Endung. Darum trägt das Adjektiv die Fahne: kleiner."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Wortgruppen sind richtig? Mehrere Antworten sind richtig.",
+      "options": [
+        "ein großes Regal",
+        "eine große Kerze",
+        "ein große Hut",
+        "keine neuen Bücher",
+        "mit einem neue Besen"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Richtig wären auch „ein großer Hut“ und „mit einem neuen Besen“."
+    }
+  ]
+}

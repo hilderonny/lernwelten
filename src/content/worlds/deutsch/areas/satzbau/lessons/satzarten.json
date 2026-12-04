@@ -1,0 +1,138 @@
+{
+  "id": "satzarten",
+  "title": "Satzarten",
+  "intro": "Du lernst die Satzarten kennen und woran du sie erkennst.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Satzwerkstatt",
+      "text": "In seiner Werkstatt baut Grammatikus Sätze aus Bausteinen. Seit dem Zauber stehen sie kopf: „Morgen ich gehe in die Bibliothek.“\n\nHier baust du Sätze richtig zusammen. Zuerst fragst du: Was will ein Satz eigentlich?",
+      "image": {
+        "sprite": "ill-deutsch-werkbank",
+        "alt": "Eine Werkbank mit bunten Holzklötzen und einem Hammer"
+      }
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Satzarten",
+      "text": "Jeder Satz hat eine Aufgabe. Danach unterscheidest du die Satzarten:\n\nAussagesatz: teilt etwas mit. „Kasimir schläft.“\n\nFragesatz: fragt etwas. „Schläft Kasimir?“\n\nAusrufesatz: zeigt Staunen oder Gefühl. „Wie groß das Regal ist!“\n\nAufforderungssatz: fordert zu etwas auf. „Gib mir den Hut!“",
+      "tip": "Aussage, Frage, Ausruf, Aufforderung."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Welche Satzart ist das?",
+      "pairs": [
+        {
+          "left": "Kasimir schläft.",
+          "right": "Aussagesatz"
+        },
+        {
+          "left": "Schläft Kasimir?",
+          "right": "Fragesatz"
+        },
+        {
+          "left": "Wie groß das Regal ist!",
+          "right": "Ausrufesatz"
+        },
+        {
+          "left": "Gib mir den Hut!",
+          "right": "Aufforderungssatz"
+        }
+      ],
+      "explanation": "Satzzeichen und Satzbau verraten die Satzart."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Zwei Arten von Fragen",
+      "text": "Die Ergänzungsfrage (W-Frage) beginnt mit einem Fragewort: wer, was, wo, wann, wie, warum, welcher. Auch „Mit wem?“ gehört dazu. Die Antwort ergänzt eine Information.\n\nDie Entscheidungsfrage hat kein Fragewort. Das Verb steht vorne. Die Antwort heißt ja oder nein.",
+      "tip": "Ergänzungsfrage: mit Fragewort. Entscheidungsfrage: Verb vorne, Antwort ja oder nein."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "„Wo ist mein Hut?“ ist eine …",
+      "options": [
+        "Ergänzungsfrage",
+        "Entscheidungsfrage"
+      ],
+      "answer": 0,
+      "explanation": "Die Frage beginnt mit dem Fragewort „wo“. Die Antwort ist ein Ort, nicht ja oder nein."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "„Hast du meinen Hut gesehen?“ ist eine Entscheidungsfrage.",
+      "answer": true,
+      "explanation": "Kein Fragewort, das Verb steht vorne, die Antwort ist ja oder nein."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Mach aus der Aussage eine Entscheidungsfrage: „Du kommst mit.“ → „Kommst du …?“",
+      "answers": [
+        "mit",
+        "mit?"
+      ],
+      "explanation": "Das Verb rückt nach vorne: Kommst du mit?"
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Ausruf oder Aufforderung?",
+      "text": "Beide enden meist mit einem Ausrufezeichen.\n\nEin Ausrufesatz beginnt oft mit Wie, Was für oder Welch: „Was für ein großes Buch!“\n\nEine Aufforderung hat das Verb im Imperativ vorne: „Komm her!“\n\nKurze Äußerungen wie „Hallo!“, „Ja.“ oder „Danke!“ haben kein gebeugtes Verb. Sie heißen Kurzäußerungen.",
+      "tip": "Ausruf: oft mit Wie oder Was für. Aufforderung: Imperativ vorne."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "„Was für ein schöner Hut!“ ist ein …",
+      "options": [
+        "Ausrufesatz",
+        "Aufforderungssatz",
+        "Fragesatz"
+      ],
+      "answer": 0,
+      "explanation": "„Was für …!“ zeigt Staunen. Es ist ein Ausrufesatz."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Äußerungen sind Kurzäußerungen? Mehrere Antworten sind richtig.",
+      "options": [
+        "Danke!",
+        "Hallo!",
+        "Komm her!",
+        "Ja.",
+        "Ich komme."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Danke, Hallo und Ja haben kein gebeugtes Verb. „Komm her!“ und „Ich komme.“ haben eins."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Setze die passenden Satzzeichen ein.",
+      "text": "Wann kommst du___ Komm sofort___",
+      "answers": [
+        "?",
+        "!"
+      ],
+      "distractors": [
+        "."
+      ],
+      "explanation": "Die Ergänzungsfrage endet mit einem Fragezeichen, die Aufforderung mit einem Ausrufezeichen."
+    }
+  ]
+}

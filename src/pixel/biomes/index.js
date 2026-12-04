@@ -3,8 +3,9 @@ import jungle from './jungle.js'
 import roman from './roman.js'
 import desert from './desert.js'
 import tech from './tech.js'
+import library from './library.js'
 
-export const biomes = { jungle, roman, desert, tech }
+export const biomes = { jungle, roman, desert, tech, library }
 
 /** All sprites of a biome (for the registry and the tests). */
 export function biomeSprites(b) {

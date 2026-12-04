@@ -1,0 +1,136 @@
+{
+  "id": "nomen",
+  "title": "Der misslungene Zauber: Nomen",
+  "intro": "Du lernst, was Wortarten sind und woran du Nomen erkennst.",
+  "audience": {
+    "minAge": 9,
+    "maxAge": 11
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ein Zauber geht schief",
+      "text": "Meister Grammatikus ist ein Zauberer. Er wollte seine Bücher ordnen. Doch der Zauberspruch ging schief: Puff!\n\nJetzt hat er die deutsche Grammatik vergessen. Er bringt alle Wörter durcheinander. Hilfst du ihm, sie wieder zu ordnen? Seine Eule Kasimir hilft auch mit.",
+      "image": {
+        "sprite": "ill-deutsch-zauberer",
+        "alt": "Ein Zauberer im lila Umhang, aus seinem Zauberstab steigt grauer Rauch, Bücher fliegen durch die Luft"
+      }
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Jedes Wort hat sein Fach",
+      "text": "In der Bibliothek steht ein großes Wörterregal. Jedes Wort gehört in ein bestimmtes Fach.\n\nDiese Fächer heißen Wortarten. Wörter aus demselben Fach verhalten sich ähnlich.",
+      "tip": "Wortarten sind wie Fächer im Regal: Jedes Wort gehört in ein Fach.",
+      "image": {
+        "sprite": "ill-deutsch-regal",
+        "alt": "Ein Regal mit neun Fächern, in jedem Fach stehen Bücher derselben Farbe"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Wortarten sind wie Fächer, in die man Wörter einsortiert.",
+      "answer": true,
+      "explanation": "Genau: Jede Wortart ist ein Fach. Wörter im selben Fach verhalten sich ähnlich."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Nomen: Namen für alles",
+      "text": "Das erste Fach gehört den Nomen. Man nennt sie auch Namenwörter.\n\nNomen benennen Lebewesen (Eule, Kind), Dinge (Buch, Hut) und Begriffe, die man nicht anfassen kann (Freude, Mut).",
+      "tip": "Nomen benennen Lebewesen, Dinge und Begriffe."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Welche Wörter sind Nomen? Mehrere Antworten sind richtig.",
+      "options": [
+        "Eule",
+        "lesen",
+        "Buch",
+        "schnell",
+        "Freude"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Eule ist ein Lebewesen, Buch ein Ding und Freude ein Begriff. „lesen“ und „schnell“ benennen nichts."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jedes Nomen zu.",
+      "pairs": [
+        {
+          "left": "Eule",
+          "right": "Lebewesen"
+        },
+        {
+          "left": "Kerze",
+          "right": "Ding"
+        },
+        {
+          "left": "Mut",
+          "right": "Begriff"
+        }
+      ],
+      "explanation": "Mut kann man nicht anfassen. Trotzdem ist es ein Nomen: ein Begriff."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Nomen schreibt man groß",
+      "text": "Nomen schreibst du immer mit einem großen Anfangsbuchstaben. Das gilt auch mitten im Satz: „Die Eule sitzt auf dem Buch.“\n\nGrammatikus schreibt gerade alles klein. Hier hilft eine Probe: Passt „der“, „die“ oder „das“ davor, ist das Wort meist ein Nomen.",
+      "tip": "Nomen schreibt man groß. Probe: der, die oder das davorsetzen."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Grammatikus hat alles kleingeschrieben. Setze die Nomen richtig ein.",
+      "text": "Die ___ sitzt auf dem ___.",
+      "answers": [
+        "Eule",
+        "Buch"
+      ],
+      "distractors": [
+        "eule",
+        "buch"
+      ],
+      "explanation": "Nomen schreibst du immer groß, auch mitten im Satz."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Welches Nomen in „Kasimir hat heute große Freude.“ kann man nicht anfassen?",
+      "options": [
+        "Freude",
+        "heute",
+        "große",
+        "hat"
+      ],
+      "answer": 0,
+      "explanation": "„Freude“ ist ein Begriff. Probe: „die Freude“ – es passt ein Begleiter davor."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Wie viele Nomen stehen in diesem Satz? „Der Zauberer sucht seinen Hut im Regal.“",
+      "answers": [
+        "3",
+        "drei"
+      ],
+      "explanation": "Zauberer, Hut und Regal sind Nomen. Alle drei schreibst du groß."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "„Angst“ ist kein Nomen, weil man Angst nicht anfassen kann.",
+      "answer": false,
+      "explanation": "Auch Begriffe wie Angst, Mut und Freude sind Nomen: „die Angst“."
+    }
+  ]
+}

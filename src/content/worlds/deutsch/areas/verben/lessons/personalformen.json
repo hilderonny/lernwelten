@@ -1,0 +1,150 @@
+{
+  "id": "personalformen",
+  "title": "Wer tut es? Die Personalendungen",
+  "intro": "Du lernst, wie die Endung eines Verbs verrät, wer etwas tut.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 12
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Zeitenuhr steht still",
+      "text": "In der Bibliothek steht die Zeitenuhr des Zauberers. Sie ist stehen geblieben!\n\nSeitdem bringt Grammatikus alle Verbformen durcheinander: „Du zaubern. Wir zaubert.“ Hilf ihm, die Uhr wieder in Gang zu bringen.",
+      "image": {
+        "sprite": "ill-deutsch-zeitenuhr",
+        "alt": "Ein Zauberer steht ratlos neben einer alten Standuhr mit Spinnweben"
+      }
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die Endung unterschreibt",
+      "text": "Unter einem Brief zeigt die Unterschrift, wer ihn geschrieben hat. Beim Verb verrät die Endung, wer etwas tut: ich spiele, du spielst.\n\nDer Wortstamm (spiel-) bleibt gleich. Nur die Endung wechselt.",
+      "tip": "Die Endung des Verbs zeigt, wer etwas tut.",
+      "image": {
+        "sprite": "ill-deutsch-unterschrift",
+        "alt": "Ein beschriebenes Blatt Papier mit einer Unterschrift, daneben eine Schreibfeder"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welcher Teil von „spielst“ zeigt, dass „du“ spielst?",
+      "options": [
+        "die Endung -st",
+        "der Wortstamm spiel-",
+        "das s am Anfang"
+      ],
+      "answer": 0,
+      "explanation": "Der Stamm spiel- bleibt immer gleich. Die Endung -st gehört zu „du“."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Person und Numerus",
+      "text": "Die Endung richtet sich nach Person und Numerus:\n\nich spiel-e · wir spiel-en\n\ndu spiel-st · ihr spiel-t\n\ner, sie, es spiel-t · sie spiel-en\n\nich und wir sind die 1. Person, du und ihr die 2. Person, er, sie, es und sie die 3. Person. Die höfliche Anrede „Sie“ hat die Form der 3. Person Plural: Sie spielen.",
+      "tip": "Endungen im Präsens: -e, -st, -t, -en, -t, -en."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Welche Form passt?",
+      "pairs": [
+        {
+          "left": "ich",
+          "right": "spiele"
+        },
+        {
+          "left": "du",
+          "right": "spielst"
+        },
+        {
+          "left": "wir",
+          "right": "spielen"
+        },
+        {
+          "left": "ihr",
+          "right": "spielt"
+        }
+      ],
+      "explanation": "Die Endungen heißen -e, -st, -en und -t. Sie zeigen, wer spielt."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Setze die richtige Form von „holen“ ein.",
+      "text": "Kasimir ___ ein Buch. Wir ___ zwei Bücher.",
+      "answers": [
+        "holt",
+        "holen"
+      ],
+      "distractors": [
+        "holst",
+        "hole"
+      ],
+      "explanation": "Zu Kasimir (er) gehört -t, zu wir gehört -en."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Bilde die Präsensform: du + lachen",
+      "answers": [
+        "lachst",
+        "du lachst"
+      ],
+      "explanation": "Zu „du“ gehört die Endung -st: du lachst."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Ein e zum Sprechen",
+      "text": "Endet der Wortstamm auf -d oder -t, schiebst du vor manchen Endungen ein e ein. Sonst kann man das Wort kaum aussprechen.\n\ndu arbeit-e-st, er red-e-t, ihr find-e-t",
+      "tip": "Stamm auf -d oder -t: e einschieben (du arbeitest, er redet)."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Richtig ist: „Er arbeitt.“",
+      "answer": false,
+      "explanation": "Der Stamm arbeit- endet auf -t. Darum schiebst du ein e ein: er arbeitet."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Setze die richtige Form von „reden“ ein.",
+      "text": "Du ___ zu schnell, Grammatikus!",
+      "answers": [
+        "redest"
+      ],
+      "distractors": [
+        "redst",
+        "rede"
+      ],
+      "explanation": "Der Stamm red- endet auf -d. Darum kommt ein e dazu: du redest."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Was ist „wir lesen“?",
+      "options": [
+        "1. Person Plural",
+        "1. Person Singular",
+        "3. Person Plural"
+      ],
+      "answer": 0,
+      "explanation": "„wir“ ist die 1. Person und meint mehrere: Plural."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Bilde die Präsensform: ihr + finden",
+      "answers": [
+        "findet",
+        "ihr findet"
+      ],
+      "explanation": "Der Stamm find- endet auf -d. Darum heißt es ihr findet."
+    }
+  ]
+}

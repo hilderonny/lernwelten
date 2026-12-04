@@ -1,0 +1,96 @@
+{
+  "worldId": "deutsch",
+  "areaId": "satzzeichen",
+  "lessons": [
+    {
+      "id": "satzende",
+      "title": "Wo endet ein Satz?",
+      "topic": "Satzschlusszeichen . ? ! (auch ?!), Großschreibung am Satzanfang, fehlende Satzzeichen.",
+      "goals": [
+        "Du kannst das passende Satzschlusszeichen setzen.",
+        "Du kannst Satzgrenzen in einem Text ohne Zeichen finden."
+      ]
+    },
+    {
+      "id": "punkte",
+      "title": "Punkte, die keinen Satz beenden",
+      "topic": "Abkürzungen (z. B., usw., Dr.), Ordnungszahlen (am 3. Mai) und Auslassungspunkte.",
+      "goals": [
+        "Du kannst Punkte bei Abkürzungen und Ordnungszahlen vom Satzende unterscheiden.",
+        "Du kannst häufige Abkürzungen richtig schreiben."
+      ]
+    },
+    {
+      "id": "komma-aufzaehlung",
+      "title": "Komma bei Aufzählung und Anrede",
+      "topic": "Kommas in Aufzählungen (nicht vor und/oder), bei Anreden und Ausrufen.",
+      "goals": [
+        "Du kannst Kommas in Aufzählungen richtig setzen.",
+        "Du kannst Anreden und Ausrufe mit Komma abtrennen."
+      ]
+    },
+    {
+      "id": "satzreihe",
+      "title": "Hauptsätze verbinden",
+      "topic": "Satzreihe: zwei Hauptsätze mit Komma vor aber, denn, sondern, doch; Komma vor und/oder freiwillig; Semikolon.",
+      "goals": [
+        "Du kannst Hauptsätze mit Konjunktionen verbinden und das Komma richtig setzen.",
+        "Du kannst erkennen, wo ein Hauptsatz endet und der nächste beginnt."
+      ]
+    },
+    {
+      "id": "nebensatz",
+      "title": "Nebensätze",
+      "topic": "Nebensätze mit Subjunktion (weil, dass, ob, wenn, obwohl …), Verb am Ende, Komma zwischen Haupt- und Nebensatz; indirekte Fragen.",
+      "goals": [
+        "Du kannst Nebensätze an Subjunktion und Verbletztstellung erkennen.",
+        "Du kannst Kommas zwischen Haupt- und Nebensatz setzen, auch wenn der Nebensatz vorne steht."
+      ]
+    },
+    {
+      "id": "relativsatz",
+      "title": "Relativsätze",
+      "topic": "Relativsätze mit der, die, das, welcher (auch nach Präposition); Kommas davor und danach; Unterschied zur Apposition.",
+      "goals": [
+        "Du kannst Relativsätze erkennen und mit Kommas abtrennen.",
+        "Du kannst das passende Relativpronomen einsetzen."
+      ]
+    },
+    {
+      "id": "infinitivgruppe",
+      "title": "Infinitivgruppen",
+      "topic": "Infinitivgruppen mit um, ohne, statt … zu werden mit Komma abgetrennt.",
+      "goals": [
+        "Du kannst Infinitivgruppen mit um, ohne und statt erkennen.",
+        "Du kannst bei diesen Infinitivgruppen das Komma setzen."
+      ]
+    },
+    {
+      "id": "woertliche-rede",
+      "title": "Wörtliche Rede",
+      "topic": "Anführungszeichen, Doppelpunkt beim vorangestellten Redebegleitsatz, Komma beim nachgestellten Redebegleitsatz.",
+      "goals": [
+        "Du kannst wörtliche Rede mit Anführungszeichen kennzeichnen.",
+        "Du kannst die Zeichen beim Redebegleitsatz vorne, hinten und in der Mitte setzen."
+      ]
+    },
+    {
+      "id": "indirekte-rede",
+      "title": "Indirekte Rede und Konjunktiv",
+      "topic": "Indikativ, Konjunktiv I für die indirekte Rede (er sei, er habe), Konjunktiv II und würde-Form.",
+      "goals": [
+        "Du kannst wörtliche Rede in indirekte Rede umwandeln.",
+        "Du kannst Konjunktiv I und Konjunktiv II erkennen und bilden."
+      ]
+    },
+    {
+      "id": "review-satzzeichen",
+      "title": "Grammatikus ist wieder ganz der Alte",
+      "topic": "Abschluss: Satzgrenzen, Kommas, wörtliche und indirekte Rede; der Zauberer hat seine Grammatik zurück.",
+      "goals": [
+        "Du kannst in einem kurzen Text alle Satzzeichen richtig setzen.",
+        "Du kannst begründen, warum an einer Stelle ein Komma steht."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "praeteritum",
+  "title": "Was war? Präsens und Präteritum",
+  "intro": "Du lernst, wie du erzählst, was früher passiert ist.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 12
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Jetzt und früher",
+      "text": "Das Präsens (Gegenwart) sagt, was jetzt passiert: „Kasimir lacht.“\n\nDas Präteritum (Vergangenheit) erzählt, was früher war: „Kasimir lachte.“\n\nDie Zeiten sind wie Kerzen: Die eine brennt gerade, die andere hat schon gebrannt.",
+      "tip": "Präsens = jetzt. Präteritum = früher.",
+      "image": {
+        "sprite": "ill-deutsch-zeitstrahl",
+        "alt": "Drei Kerzen auf einem Brett: eine heruntergebrannte, eine brennende und eine neue; darunter ein Pfeil"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welcher Satz steht im Präteritum?",
+      "options": [
+        "Kasimir lachte.",
+        "Kasimir lacht.",
+        "Kasimir lacht laut."
+      ],
+      "answer": 0,
+      "explanation": "„lachte“ erzählt, was früher war. „lacht“ ist Präsens."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Das Präteritum mit -te",
+      "text": "Bei vielen Verben hängst du im Präteritum -te an den Stamm:\n\nich spiel-te · wir spiel-ten\n\ndu spiel-test · ihr spiel-tet\n\ner spiel-te · sie spiel-ten\n\nDiese Verben heißen schwache Verben. Sie folgen immer demselben Rezept.",
+      "tip": "Schwache Verben: Stamm + te (spielte)."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Welche Präteritumform passt?",
+      "pairs": [
+        {
+          "left": "ich",
+          "right": "spielte"
+        },
+        {
+          "left": "du",
+          "right": "spieltest"
+        },
+        {
+          "left": "wir",
+          "right": "spielten"
+        },
+        {
+          "left": "ihr",
+          "right": "spieltet"
+        }
+      ],
+      "explanation": "Nach dem -te folgen die Endungen: ich spielte, du spieltest, wir spielten, ihr spieltet."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Setze ins Präteritum: er lacht",
+      "answers": [
+        "lachte",
+        "er lachte"
+      ],
+      "explanation": "„lachen“ ist schwach: Stamm lach- + te = lachte."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Setze die Präteritumform von „suchen“ ein.",
+      "text": "Gestern ___ Grammatikus seinen Hut.",
+      "answers": [
+        "suchte"
+      ],
+      "distractors": [
+        "sucht",
+        "suchten"
+      ],
+      "explanation": "„gestern“ zeigt Vergangenheit. Zu Grammatikus (er) passt „suchte“."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Erzählen im Präteritum",
+      "text": "Geschichten stehen oft im Präteritum: „Es war einmal ein Zauberer. Er wohnte in einer Bibliothek.“\n\nWie im Präsens schiebst du nach -d oder -t ein e ein: er arbeit-e-te, sie red-e-te.",
+      "tip": "Stamm auf -d oder -t: arbeitete, redete."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "„Er redte.“ ist richtig.",
+      "answer": false,
+      "explanation": "Der Stamm red- endet auf -d. Darum heißt es „er redete“."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Formen stehen im Präteritum? Mehrere Antworten sind richtig.",
+      "options": [
+        "wohnte",
+        "wohnt",
+        "kaufte",
+        "holen",
+        "holten"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Das -te zeigt das Präteritum: wohnte, kaufte, holten."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Was ist „ihr arbeitetet“?",
+      "options": [
+        "Präteritum",
+        "Präsens",
+        "Infinitiv"
+      ],
+      "answer": 0,
+      "explanation": "Stamm arbeit- + e + te + t: Das ist das Präteritum."
+    }
+  ]
+}

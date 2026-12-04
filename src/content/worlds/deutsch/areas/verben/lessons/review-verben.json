@@ -1,0 +1,139 @@
+{
+  "id": "review-verben",
+  "title": "Die Zeitenuhr läuft wieder",
+  "intro": "Du wiederholst alles über Verben und bringst die Zeitenuhr wieder zum Laufen.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 12
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Eine Verbform bestimmen",
+      "text": "Die Zeitenuhr tickt fast wieder! Zum Schluss bestimmst du Verbformen ganz genau: Person, Numerus und Zeitform.\n\n„er hatte gelesen“ ist 3. Person Singular, Plusquamperfekt.",
+      "tip": "Bestimmen: Person, Numerus, Zeitform.",
+      "image": {
+        "sprite": "ill-deutsch-zeitenuhr",
+        "alt": "Ein Zauberer steht ratlos neben einer alten Standuhr mit Spinnweben"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Bestimme „wir fuhren“.",
+      "options": [
+        "1. Person Plural Präteritum",
+        "3. Person Plural Präsens",
+        "1. Person Singular Präteritum"
+      ],
+      "answer": 0,
+      "explanation": "„wir“ ist 1. Person Plural. „fuhren“ ist das Präteritum von fahren."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Welche Zeitform ist das?",
+      "pairs": [
+        {
+          "left": "ich spiele",
+          "right": "Präsens"
+        },
+        {
+          "left": "ich spielte",
+          "right": "Präteritum"
+        },
+        {
+          "left": "ich habe gespielt",
+          "right": "Perfekt"
+        },
+        {
+          "left": "ich werde spielen",
+          "right": "Futur I"
+        }
+      ],
+      "explanation": "Endung, Hilfsverb und Partizip verraten die Zeitform."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die Zeit wechseln",
+      "text": "Starke Verben wechseln den Vokal, schwache bekommen -te:\n\nKasimir fliegt → flog → ist geflogen\n\nGrammatikus sucht → suchte → hat gesucht\n\nDenk an haben oder sein im Perfekt."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Setze das Präteritum von „finden“ ein.",
+      "text": "Endlich ___ Grammatikus seinen Hut.",
+      "answers": [
+        "fand"
+      ],
+      "distractors": [
+        "findete",
+        "gefunden"
+      ],
+      "explanation": "„finden“ ist stark: fand, ohne -te."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Setze ins Perfekt: „Kasimir fliegt.“ → „Kasimir ist …“",
+      "answers": [
+        "geflogen"
+      ],
+      "explanation": "fliegen ist stark und eine Bewegung: ist geflogen."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "„anrufen“ ist ein trennbares Verb.",
+      "answer": true,
+      "explanation": "Die Vorsilbe an- trennt sich: „Ich rufe dich an.“"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die letzten Rädchen",
+      "text": "Die Hilfs- und Modalverben sind unregelmäßig: ihr seid, du wirst, er kann.\n\nIm Imperativ bleibt e → i: Gib! Lies! Der Wechsel a → ä fällt weg: Fahr!"
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Formen sind richtig? Mehrere Antworten sind richtig.",
+      "options": [
+        "du gibst",
+        "er fahrt",
+        "Lies!",
+        "ihr seid",
+        "er kannt"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Richtig wären auch „er fährt“ und „er kann“."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Wie heißt der ihr-Imperativ von „aufräumen“?",
+      "options": [
+        "Räumt auf!",
+        "Aufräumt!",
+        "Räumt!"
+      ],
+      "answer": 0,
+      "explanation": "Die Vorsilbe auf- wandert ans Ende: Räumt auf!"
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Wie heißt das Partizip II von „verstehen“?",
+      "answers": [
+        "verstanden"
+      ],
+      "explanation": "ver- bekommt kein ge-. „stehen“ ist stark: verstanden. Die Zeitenuhr läuft wieder!"
+    }
+  ]
+}
