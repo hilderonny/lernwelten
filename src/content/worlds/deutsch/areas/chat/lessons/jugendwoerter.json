@@ -1,0 +1,145 @@
+{
+  "id": "jugendwoerter",
+  "title": "Aura, tuff und cringe",
+  "intro": "Du lernst Jugendwörter der letzten Jahre und ihre Bedeutung.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Alte Wörter, neue Bedeutung",
+      "text": "Jugendsprache gibt bekannten Wörtern oft eine neue Bedeutung.\n\nIm Spiegel erscheint: „Schere!“ Grammatikus holt sofort seine größte Schere. Doch „Schere“ heißt hier „Mein Fehler!“. Das Wort kommt aus der Gaming-Szene.",
+      "tip": "Schere = Mein Fehler!",
+      "image": {
+        "sprite": "ill-deutsch-schere",
+        "alt": "Ein Zauberer hält verwirrt eine riesige Schere in die Luft"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "„Schere!“ heißt im Chat „Mein Fehler!“.",
+      "answer": true,
+      "explanation": "Mit „Schere“ entschuldigt man sich kurz für einen Fehler."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Lob und Staunen",
+      "text": "tuff: krass, cool\n\ndas crazy: sagt man, wenn man sprachlos ist, ähnlich wie „Aha, cool“ (Jugendwort 2025)\n\nslay: Bewunderung für einen starken Auftritt\n\nAura: Ausstrahlung (Jugendwort 2024)\n\nRede!: starke Zustimmung – „Genau! Sag es laut!“"
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Was bedeutet das Wort?",
+      "pairs": [
+        {
+          "left": "tuff",
+          "right": "krass, cool"
+        },
+        {
+          "left": "Aura",
+          "right": "Ausstrahlung"
+        },
+        {
+          "left": "Rede!",
+          "right": "starke Zustimmung"
+        },
+        {
+          "left": "slay",
+          "right": "Bewunderung für einen starken Auftritt"
+        }
+      ],
+      "explanation": "Alle diese Wörter sind Lob oder Zustimmung."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Kasimir fängt drei Mäuse auf einmal. Mila schreibt: „slay!“ Was meint sie?",
+      "options": [
+        "Sie bewundert Kasimir.",
+        "Sie findet es peinlich.",
+        "Sie hat Angst."
+      ],
+      "answer": 0,
+      "explanation": "„slay“ drückt Bewunderung für eine starke Leistung aus."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Peinlich und verdächtig",
+      "text": "cringe: peinlich, zum Fremdschämen (Jugendwort 2021)\n\ntot: lahm, langweilig, daneben\n\ngoofy: albern, tollpatschig (Jugendwort 2023)\n\nsus: verdächtig – aus dem Spiel „Among Us“\n\nGrammatikus: „sus? Das ist Latein für Schwein!“ Stimmt sogar – aber im Chat heißt es „verdächtig“."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Was bedeutet das Wort?",
+      "pairs": [
+        {
+          "left": "cringe",
+          "right": "peinlich"
+        },
+        {
+          "left": "sus",
+          "right": "verdächtig"
+        },
+        {
+          "left": "goofy",
+          "right": "albern"
+        },
+        {
+          "left": "tot",
+          "right": "lahm, langweilig"
+        }
+      ],
+      "explanation": "Mit diesen Wörtern kommentiert man, was schiefgeht oder komisch wirkt."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Setze das passende Wort ein.",
+      "text": "Grammatikus tanzt vor dem Spiegel. Mila: „Onkel, das ist so ___!“",
+      "answers": [
+        "cringe"
+      ],
+      "distractors": [
+        "tuff",
+        "Aura"
+      ],
+      "explanation": "Ein tanzender Großonkel – da schämt man sich mit: cringe."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Klein, aber fein",
+      "text": "lowkey: ein bisschen, heimlich – „Ich mag lowkey Grammatik.“\n\ncheckst du?: verstehst du?\n\nDigga: Kumpel, Bro – eine Anrede\n\nGrammatikus merkt: Auch „Digga“ ist eine Anrede. Also steht ein Komma: „Digga, komm her!“",
+      "tip": "Auch Anreden aus der Jugendsprache trennt man mit Komma ab."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Mila schreibt: „Digga komm her!“ Welches Zeichen fehlt nach „Digga“?",
+      "answers": [
+        ",",
+        "komma",
+        "ein komma"
+      ],
+      "explanation": "„Digga“ ist eine Anrede. Anreden trennst du mit Komma ab: „Digga, komm her!“"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "„Ich mag lowkey Grammatik.“ Was bedeutet „lowkey“ hier?",
+      "options": [
+        "ein bisschen, heimlich",
+        "überhaupt nicht",
+        "sehr laut"
+      ],
+      "answer": 0,
+      "explanation": "„lowkey“ heißt „ein bisschen“ oder „heimlich“."
+    }
+  ]
+}

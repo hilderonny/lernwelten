@@ -1,0 +1,132 @@
+{
+  "id": "kuerzel-englisch",
+  "title": "lol, omg, btw: Kürzel aus dem Englischen",
+  "intro": "Du lernst englische Chat-Kürzel und ihre deutsche Bedeutung.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Englisch im Chat",
+      "text": "Viele Kürzel kommen aus dem Englischen:\n\nlol: laughing out loud – lautes Lachen\n\nomg: oh my god – Oh mein Gott!\n\nbtw: by the way – übrigens\n\nGrammatikus dachte, „lol“ sei ein Lachzauber. Dabei ist es nur eine Reaktion auf etwas Lustiges.",
+      "tip": "lol = lautes Lachen, omg = Oh mein Gott, btw = übrigens."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Was bedeutet das Kürzel?",
+      "pairs": [
+        {
+          "left": "lol",
+          "right": "lautes Lachen"
+        },
+        {
+          "left": "omg",
+          "right": "Oh mein Gott!"
+        },
+        {
+          "left": "btw",
+          "right": "übrigens"
+        }
+      ],
+      "explanation": "Alle drei kommen aus dem Englischen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Meinung und Spaß",
+      "text": "idk: I don’t know – ich weiß nicht\n\nimo: in my opinion – meiner Meinung nach\n\ntbh: to be honest – um ehrlich zu sein\n\njk: just kidding – nur Spaß!",
+      "tip": "jk = nur Spaß, tbh = um ehrlich zu sein."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Mila schreibt: „Dein Hut ist schief, jk!“ Was meint sie mit „jk“?",
+      "options": [
+        "Das war nur Spaß.",
+        "Das ist mein Ernst.",
+        "Ich weiß es nicht."
+      ],
+      "answer": 0,
+      "explanation": "„jk“ steht für „just kidding“: nur Spaß."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Was bedeutet „idk“ auf Deutsch?",
+      "answers": [
+        "ich weiß nicht",
+        "ich weiß es nicht",
+        "weiß ich nicht",
+        "keine Ahnung"
+      ],
+      "explanation": "„idk“ heißt „I don’t know“: ich weiß (es) nicht."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "„tbh“ bedeutet „um ehrlich zu sein“.",
+      "answer": true,
+      "explanation": "„tbh“ steht für „to be honest“."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Kommen und gehen",
+      "text": "brb: be right back – bin gleich zurück\n\nafk: away from keyboard – gerade nicht am Gerät\n\ngn: good night – gute Nacht\n\nthx: thanks – danke\n\nnp: no problem – kein Problem\n\nirl: in real life – im echten Leben"
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Was bedeutet das Kürzel?",
+      "pairs": [
+        {
+          "left": "brb",
+          "right": "bin gleich zurück"
+        },
+        {
+          "left": "gn",
+          "right": "gute Nacht"
+        },
+        {
+          "left": "thx",
+          "right": "danke"
+        },
+        {
+          "left": "np",
+          "right": "kein Problem"
+        }
+      ],
+      "explanation": "Mit diesen Kürzeln geht Chatten schnell."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Setze das passende Kürzel ein.",
+      "text": "Kasimir: „Ich hole schnell Nüsse, ___!“",
+      "answers": [
+        "brb"
+      ],
+      "distractors": [
+        "gn",
+        "lol"
+      ],
+      "explanation": "„brb“ heißt „bin gleich zurück“. Kasimir kommt gleich wieder."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Was bedeutet „irl“?",
+      "options": [
+        "im echten Leben",
+        "im Regal liegen",
+        "ich rufe laut"
+      ],
+      "answer": 0,
+      "explanation": "„irl“ steht für „in real life“: im echten Leben, nicht online."
+    }
+  ]
+}

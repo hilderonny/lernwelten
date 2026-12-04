@@ -1,0 +1,144 @@
+{
+  "id": "gen-z-kuerzel",
+  "title": "fr, ngl und no cap",
+  "intro": "Du lernst Kürzel, mit denen man etwas betont, und erschließt Bedeutungen aus dem Zusammenhang.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Wirklich jetzt?",
+      "text": "fr: for real – wirklich, im Ernst\n\nngl: not gonna lie – ganz ehrlich\n\nsmh: shaking my head – Kopfschütteln\n\n„Der Test war leicht, fr.“ – „ngl, ich fand ihn schwer.“",
+      "tip": "fr = im Ernst, ngl = ganz ehrlich."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Was bedeutet das Kürzel?",
+      "pairs": [
+        {
+          "left": "fr",
+          "right": "im Ernst"
+        },
+        {
+          "left": "ngl",
+          "right": "ganz ehrlich"
+        },
+        {
+          "left": "smh",
+          "right": "Kopfschütteln"
+        }
+      ],
+      "explanation": "Mit fr und ngl betont man, dass man es ernst meint."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "No cap!",
+      "text": "Mila schreibt: „Du bist der beste Großonkel, no cap!“\n\nGrammatikus nimmt sofort seinen Hut ab. Kasimir prustet los: Im Slang heißt „cap“ Lüge. „No cap“ bedeutet also: keine Lüge, ganz ehrlich!",
+      "tip": "no cap = keine Lüge, ganz ehrlich.",
+      "image": {
+        "sprite": "ill-deutsch-no-cap",
+        "alt": "Ein Zauberer mit Glatze hebt seinen spitzen Hut in die Luft"
+      }
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "„no cap“ bedeutet, dass man seine Mütze abnehmen soll.",
+      "answer": false,
+      "explanation": "„cap“ heißt im Slang „Lüge“. „no cap“ bedeutet: ganz ehrlich."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "„Das Essen war gut, no cap.“ Was bedeutet das?",
+      "options": [
+        "Das Essen war wirklich gut.",
+        "Das Essen war nicht gut.",
+        "Ich bin noch hungrig."
+      ],
+      "answer": 0,
+      "explanation": "„no cap“ betont, dass die Aussage ehrlich gemeint ist."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "ig – zwei Bedeutungen",
+      "text": "„ig“ steht meist für Instagram: „Folgst du mir auf ig?“\n\nManchmal heißt es aber „I guess“ – ich schätze, wohl: „Dann komme ich halt mit, ig.“\n\nWie bei den Lesarten in der Satzwerkstatt entscheidet der Zusammenhang.",
+      "tip": "Bei ig entscheidet der Zusammenhang – wie bei den Lesarten."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "„Na gut, dann helfe ich dir, ig.“ Was bedeutet „ig“ hier?",
+      "options": [
+        "ich schätze",
+        "Instagram",
+        "ich ging"
+      ],
+      "answer": 0,
+      "explanation": "Am Satzende nach „dann helfe ich dir“ passt nur „I guess“: ich schätze."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "„Hast du das Foto auf ig gesehen?“ Wofür steht „ig“ hier?",
+      "answers": [
+        "Instagram"
+      ],
+      "explanation": "Fotos „auf ig“: Hier ist die App Instagram gemeint."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Noch mehr Kürzel",
+      "text": "wyd: what (are) you doing? – Was machst du gerade?\n\npov: point of view – Blickwinkel; in Videos heißt es: „Stell dir vor, du bist …“\n\nbff: best friends forever – beste Freunde für immer\n\ngg: good game – gutes Spiel"
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Was bedeutet das Kürzel?",
+      "pairs": [
+        {
+          "left": "wyd",
+          "right": "Was machst du gerade?"
+        },
+        {
+          "left": "pov",
+          "right": "aus diesem Blickwinkel"
+        },
+        {
+          "left": "bff",
+          "right": "beste Freunde für immer"
+        },
+        {
+          "left": "gg",
+          "right": "gutes Spiel"
+        }
+      ],
+      "explanation": "Alle vier kommen aus dem Englischen."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Mit welchen Ausdrücken betont man, dass man etwas ernst meint? Mehrere Antworten sind richtig.",
+      "options": [
+        "fr",
+        "no cap",
+        "ngl",
+        "jk",
+        "lol"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "fr, no cap und ngl betonen Ehrlichkeit. jk heißt dagegen „nur Spaß“."
+    }
+  ]
+}

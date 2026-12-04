@@ -1,0 +1,148 @@
+{
+  "id": "jugendwort-2026",
+  "title": "Ragebait und gute Käse",
+  "intro": "Du lernst die Jugendwörter 2026 und wie du mit Ragebait umgehst.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Peak oder Crashout?",
+      "text": "Im Spiegel steht: „Das Konzert war peak!“ Grammatikus sucht auf der Landkarte einen Berg.\n\npeak: das Beste vom Besten, der Höhepunkt\n\nCrashout: Jemand verliert völlig die Fassung und rastet aus – ernst oder als Witz",
+      "tip": "peak = das Beste vom Besten. Crashout = ausrasten."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "„Dein Zaubertrick war peak!“ Was bedeutet das?",
+      "options": [
+        "Er war der beste überhaupt.",
+        "Er fand auf einem Berg statt.",
+        "Er war schlecht."
+      ],
+      "answer": 0,
+      "explanation": "„peak“ heißt Höhepunkt: das Beste vom Besten."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Ein „Crashout“ ist, wenn jemand komplett ausrastet.",
+      "answer": true,
+      "explanation": "Bei einem Crashout verliert jemand die Fassung."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Gute Käse",
+      "text": "Mila schreibt: „Deine Zaubertränke sind gute Käse!“ Grammatikus rennt in die Küche und holt Käse.\n\nDabei heißt „gute Käse“ einfach: richtig gut. Weitere Wörter von 2026:\n\nMacker: Freund, Crush oder Kumpel, oft ironisch\n\nSüper: super – aus dem Türkischen\n\n67 („six seven“): ein Insider-Witz ohne feste Bedeutung",
+      "image": {
+        "sprite": "ill-deutsch-kaese",
+        "alt": "Ein großes Stück Käse mit Löchern, daneben eine fröhliche Eule"
+      }
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Was bedeutet das Wort?",
+      "pairs": [
+        {
+          "left": "gute Käse",
+          "right": "richtig gut"
+        },
+        {
+          "left": "Macker",
+          "right": "Freund oder Kumpel"
+        },
+        {
+          "left": "Süper",
+          "right": "super"
+        },
+        {
+          "left": "67",
+          "right": "Insider-Witz ohne feste Bedeutung"
+        }
+      ],
+      "explanation": "Viele Jugendwörter haben mit ihrer wörtlichen Bedeutung nichts mehr zu tun."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Aus welcher Sprache kommt „Süper“?",
+      "answers": [
+        "Türkisch",
+        "aus dem Türkischen",
+        "türkisch"
+      ],
+      "explanation": "„Süper“ ist das türkische Wort für „super“."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Ragebait: ein Köder für Wut",
+      "text": "Das Jugendwort 2026 ist Ragebait. „rage“ heißt Wut, „bait“ heißt Köder – wie beim Angeln.\n\nRagebait sind Beiträge, die absichtlich wütend machen sollen, zum Beispiel mit frechen Behauptungen oder Falschmeldungen. Wer sich aufregt und kommentiert, beißt an. Dann wird der Beitrag noch öfter gezeigt.",
+      "tip": "Ragebait = Wut-Köder. Wer anbeißt, hilft dem Beitrag.",
+      "image": {
+        "sprite": "ill-deutsch-ragebait",
+        "alt": "Eine Angelrute, an der Schnur hängt eine wütende rote Wolke, im Wasser schwimmt ein Fisch"
+      }
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Ragebait-Beiträge sollen absichtlich wütend machen.",
+      "answer": true,
+      "explanation": "Wut bringt Kommentare. Kommentare sorgen dafür, dass der Beitrag öfter gezeigt wird."
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Bringe in die richtige Reihenfolge: So funktioniert Ragebait.",
+      "items": [
+        "Jemand postet eine freche Behauptung.",
+        "Viele regen sich auf und kommentieren.",
+        "Der Beitrag wird noch öfter angezeigt."
+      ],
+      "explanation": "Jeder wütende Kommentar macht den Beitrag bekannter. Genau das will der Köder."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Nicht anbeißen",
+      "text": "So schützt du dich vor dem Wut-Köder:\n\nErst durchatmen.\n\nPrüfen, ob die Behauptung stimmt.\n\nNicht wütend kommentieren oder teilen.\n\nBeleidigende Beiträge melden und mit einer Person sprechen, der du vertraust.",
+      "tip": "Bei Ragebait: durchatmen, prüfen, nicht anbeißen."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Was hilft gegen Ragebait? Mehrere Antworten sind richtig.",
+      "options": [
+        "nicht wütend kommentieren",
+        "prüfen, ob die Behauptung stimmt",
+        "den Beitrag schnell teilen",
+        "beleidigende Beiträge melden",
+        "sofort zurückschimpfen"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Teilen und Zurückschimpfen sind genau das, was der Köder will."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Ein Video behauptet: „Alle Eulen sind dumm!“ Kasimir will wütend kommentieren. Was rätst du ihm?",
+      "options": [
+        "Nicht anbeißen und weiterscrollen.",
+        "Einen wütenden Kommentar schreiben.",
+        "Das Video allen Freunden schicken."
+      ],
+      "answer": 0,
+      "explanation": "Das Video ist Ragebait. Ohne Kommentare verpufft der Köder."
+    }
+  ]
+}

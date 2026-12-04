@@ -1,0 +1,135 @@
+{
+  "id": "kuerzel-deutsch",
+  "title": "hdl und lg: deutsche Kürzel",
+  "intro": "Du lernst deutsche Chat-Kürzel kennen.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Kurz und knapp",
+      "text": "Im Chat tippt man schnell. Darum kürzt man Wörter ab, oft auf die Anfangsbuchstaben.\n\nGrammatikus liest „hdl“ und murmelt es feierlich: „Ha-De-El!“ Nichts passiert. Kasimir kichert: „Das ist kein Zauberspruch.“",
+      "tip": "Viele Chat-Kürzel bestehen aus den Anfangsbuchstaben."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Herzliche Kürzel",
+      "text": "Diese Kürzel sind lieb gemeint:\n\nhdl: Hab dich lieb\n\nhdgdl: Hab dich ganz doll lieb\n\nlg: Liebe Grüße\n\nglg: Ganz liebe Grüße\n\nbb: Bis bald"
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Was bedeutet das Kürzel?",
+      "pairs": [
+        {
+          "left": "hdl",
+          "right": "Hab dich lieb"
+        },
+        {
+          "left": "lg",
+          "right": "Liebe Grüße"
+        },
+        {
+          "left": "glg",
+          "right": "Ganz liebe Grüße"
+        },
+        {
+          "left": "bb",
+          "right": "Bis bald"
+        }
+      ],
+      "explanation": "Jeder Buchstabe steht für den Anfang eines Wortes."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Mila schreibt „hdgdl“. Was bedeutet das?",
+      "answers": [
+        "hab dich ganz doll lieb",
+        "hab dich ganz doll lieb!"
+      ],
+      "explanation": "h-d-g-d-l: Hab dich ganz doll lieb."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Wenn man nichts weiß",
+      "text": "ka: keine Ahnung\n\nkp: kein Plan – manchmal auch: kein Problem\n\nvllt: vielleicht\n\nkb: keinen Bock\n\nBei kp verrät erst der Zusammenhang, was gemeint ist.",
+      "tip": "ka = keine Ahnung, vllt = vielleicht."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Grammatikus fragt: „Wo ist mein Hut?“ Mila antwortet: „ka“. Was meint sie?",
+      "options": [
+        "keine Ahnung",
+        "kein Abendessen",
+        "komm an"
+      ],
+      "answer": 0,
+      "explanation": "„ka“ steht für „keine Ahnung“."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "„kp“ kann je nach Chat „kein Plan“ oder „kein Problem“ bedeuten.",
+      "answer": true,
+      "explanation": "Bei „kp“ hilft nur der Zusammenhang."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Setze das passende Kürzel ein.",
+      "text": "„Kommst du morgen?“ – „___, ich muss noch Hausaufgaben machen.“",
+      "answers": [
+        "vllt"
+      ],
+      "distractors": [
+        "hdl",
+        "lg"
+      ],
+      "explanation": "„vllt“ heißt „vielleicht“. Das passt zu einer unsicheren Antwort."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Kürzel ohne Punkt",
+      "text": "Grammatikus wundert sich: „z. B.“ hat Punkte, „lg“ nicht!\n\nStimmt: Abkürzungen aus dem Wörterbuch schreibt man mit Punkt. Chat-Kürzel schreibt man meist klein und ohne Punkt.\n\nÜbrigens: „mfg“ (Mit freundlichen Grüßen) wirkt im Chat oft steif und unfreundlich.",
+      "tip": "Chat-Kürzel: meist klein, ohne Punkt. „mfg“ wirkt im Chat steif."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Grammatikus schreibt seiner Freundin, der Hexe Hilde: „Bis morgen! mfg Grammatikus“. Wie wirkt das?",
+      "options": [
+        "eher steif und unfreundlich",
+        "besonders herzlich",
+        "wie ein Zauberspruch"
+      ],
+      "answer": 0,
+      "explanation": "„Mit freundlichen Grüßen“ passt in Briefe an Fremde. Unter Freunden wirkt es kühl."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Kürzel drücken Zuneigung aus? Mehrere Antworten sind richtig.",
+      "options": [
+        "hdl",
+        "glg",
+        "kb",
+        "ka",
+        "hdgdl"
+      ],
+      "answers": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "hdl, glg und hdgdl sind lieb gemeint. kb heißt „keinen Bock“, ka „keine Ahnung“."
+    }
+  ]
+}
