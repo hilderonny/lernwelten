@@ -166,6 +166,7 @@ The curriculum of an area lives in `areas/<area>/outline.json` (schema `Outline`
 
 ### German grammar (world `deutsch`)
 - Ages 9–14, German school grammar for native speakers (grades 4–8). Areas: `wortarten` (9–11) → `verben` and `faelle` (10–12/13, both after `wortarten`) → `satzbau` (11–14) → `satzzeichen` (12–14). Content is based on the help pages of the project `computerlinguistik` (`app/hilfe/*.md`), simplified for the age.
+- Side area `chat` („Der Plapperspiegel“, 10–14, open from the start): Grammatikus' great-niece **Mila** (13) gives him a magic mirror showing chats; he takes slang literally (hat off at „no cap“, scissors at „Schere“, cheese at „gute Käse“). Teaches German and English chat abbreviations and youth words with their meaning, the register idea (slang fits chats with friends, not essays) and handling Ragebait. Only meanings confirmed by current sources (Langenscheidt Jugendwort lists, press articles, Wikipedia netjargon list; state 2026); vulgar or sexual terms are excluded (e.g. goonen, sybau, wtf). Update when words go out of use or a new Jugendwort is chosen.
 - Story: the absent-minded wizard **Meister Grammatikus** botched a spell and lost his grammar; he mixes up word classes, endings and word order in his library. The learner helps him get it back (each lesson restores a piece). His owl **Kasimir** comments now and then. Example sentences may use them, but most examples are everyday sentences from the learner's life. Grammatikus' wrong sentences are clearly marked as wrong.
 - Terms: German school terms first, the Latin term next to it on the first use: „Nomen (Namenwort)“, „Nominativ (1. Fall, Wer oder was?)“. Use the terms of the help pages (Nomen, Verb, Adjektiv, Artikel, Pronomen, Präposition, Konjunktion, Subjunktion, Adverb …). Field model terms (Vorfeld, Mittelfeld, Satzklammer) only in `satzbau`, explained with the analogy.
 - Correct standard German (current official spelling, new comma rules). Where two variants are correct (e.g. „spiel!“ / „spiele!“, optional comma), accept both or avoid the case.
@@ -192,6 +193,8 @@ The curriculum of an area lives in `areas/<area>/outline.json` (schema `Outline`
   | Sentence parts (Satzglieder) | train carriages: they move as a whole (Umstellprobe) |
   | Subordinate clause | a bike trailer (Fahrradanhänger): cannot drive alone |
   | Readings (Lesarten) | one word, several costumes (Verkleidungen) |
+  | Youth language / register | a secret code among friends; sportswear: fine on the football pitch, not at a wedding |
+  | Ragebait | a bait (Köder) for anger: whoever bites helps the post |
 
 ### History
 - World `rom` (ancient Rome, ages 12–16): areas are chronological (`origins` → `republic` → `empire` → `legacy`) plus the parallel `daily-life`. Clearly separate **legend** (Romulus and Remus, Aeneas) from **archaeological evidence**. Slavery, violence and war are treated factually and without glorification (see Safety). Area `inscriptions` uses only Latin taught in area `latein/salve` plus abbreviations taught on its learn cards; quote real inscriptions only with exact, verified wording (e.g. SPQR, D M = Dis Manibus).

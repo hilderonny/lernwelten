@@ -55,9 +55,9 @@ Lernwelten verzichtet bewusst auf die üblichen Tricks von Spiele-Apps:
 | 📜 **Salve! Latein mit Quintus und Livia** | Salve, Forum, Thermen, Fabulae |
 | 🤖 **KI verstehen** | Wie KI lernt, Sprachmodelle, Arbeiten mit KI, KI und Gesellschaft |
 | 🐾 **Tierschutz** | Grundlagen, Alltag, Gesellschaft |
-| 🧙 **Grammatikus und die verhexte Bibliothek** (Deutsch) | Wortarten, Verben, Fälle, Satzbau, Satzzeichen |
+| 🧙 **Grammatikus und die verhexte Bibliothek** (Deutsch) | Wortarten, Verben, Fälle, Satzbau, Satzzeichen, Nebengeschichte „Der Plapperspiegel“ (Jugendsprache) |
 
-Insgesamt fast 250 Lektionen. Jede Lektion wechselt zwischen **Lernkarten**
+Insgesamt über 250 Lektionen. Jede Lektion wechselt zwischen **Lernkarten**
 (erst erklären) und **Übungen** (dann üben): Auswahl, Mehrfachauswahl,
 Wahr/Falsch, Lückentext, Reihenfolge, Zuordnen und Freitext – auf Wunsch mit
 Code-Beispielen. Lernkarten können eine Pixel-Illustration zeigen. Ton gibt es

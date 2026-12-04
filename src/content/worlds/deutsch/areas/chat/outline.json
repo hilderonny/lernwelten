@@ -1,0 +1,73 @@
+{
+  "worldId": "deutsch",
+  "areaId": "chat",
+  "lessons": [
+    {
+      "id": "plapperspiegel",
+      "title": "Der Plapperspiegel",
+      "topic": "Mila schenkt Grammatikus einen Zauberspiegel mit Chats; was Jugendsprache ist, das Jugendwort des Jahres und wo Jugendsprache passt.",
+      "goals": [
+        "Du kannst erklären, was Jugendsprache ist und warum sie sich schnell ändert.",
+        "Du kannst die Jugendwörter der Jahre 2024 bis 2026 nennen.",
+        "Du kannst entscheiden, wo Jugendsprache passt und wo nicht."
+      ]
+    },
+    {
+      "id": "kuerzel-deutsch",
+      "title": "hdl und lg: deutsche Kürzel",
+      "topic": "Deutsche Chat-Kürzel wie hdl, hdgdl, lg, glg, bb, ka, kp, vllt, kb und mfg.",
+      "goals": [
+        "Du kannst häufige deutsche Chat-Kürzel übersetzen.",
+        "Du kannst erkennen, dass ein Kürzel wie kp zwei Bedeutungen haben kann.",
+        "Du kannst einschätzen, wie mfg in einem Chat wirkt."
+      ]
+    },
+    {
+      "id": "kuerzel-englisch",
+      "title": "lol, omg, btw: Kürzel aus dem Englischen",
+      "topic": "Englische Chat-Kürzel wie lol, omg, btw, idk, imo, tbh, jk, brb, afk, gn, thx, np und irl.",
+      "goals": [
+        "Du kannst häufige englische Chat-Kürzel ins Deutsche übersetzen.",
+        "Du kannst Kürzel passend in eine Nachricht einsetzen."
+      ]
+    },
+    {
+      "id": "gen-z-kuerzel",
+      "title": "fr, ngl und no cap",
+      "topic": "Kürzel und Ausdrücke wie fr, ngl, smh, no cap, ig, wyd, pov, bff und gg; ig mit zwei Bedeutungen.",
+      "goals": [
+        "Du kannst fr, ngl und no cap übersetzen.",
+        "Du kannst die Bedeutung von ig aus dem Zusammenhang erschließen.",
+        "Du kannst weitere Kürzel wie wyd, pov und gg zuordnen."
+      ]
+    },
+    {
+      "id": "jugendwoerter",
+      "title": "Aura, tuff und cringe",
+      "topic": "Jugendwörter der letzten Jahre: Schere, tuff, das crazy, slay, Aura, Rede, cringe, tot, goofy, sus, lowkey, checkst du, Digga.",
+      "goals": [
+        "Du kannst Jugendwörter der letzten Jahre übersetzen.",
+        "Du kannst erklären, dass Jugendsprache bekannten Wörtern neue Bedeutungen gibt."
+      ]
+    },
+    {
+      "id": "jugendwort-2026",
+      "title": "Ragebait und gute Käse",
+      "topic": "Die Top-Wörter 2026: Peak, Crashout, Gute Käse, Macker, Süper, 67 und das Jugendwort Ragebait – und wie man mit Ragebait umgeht.",
+      "goals": [
+        "Du kannst die wichtigsten Jugendwörter 2026 übersetzen.",
+        "Du kannst erklären, was Ragebait ist und wie er funktioniert.",
+        "Du kannst sagen, wie du auf Ragebait reagieren kannst."
+      ]
+    },
+    {
+      "id": "review-chat",
+      "title": "Grammatikus chattet",
+      "topic": "Wiederholung: Kürzel und Jugendwörter übersetzen, Chat-Nachrichten in Standarddeutsch umschreiben, die passende Sprache für jede Situation wählen.",
+      "goals": [
+        "Du kannst eine Chat-Nachricht in Standarddeutsch übertragen.",
+        "Du kannst für eine Nachricht die passende Sprache wählen."
+      ]
+    }
+  ]
+}

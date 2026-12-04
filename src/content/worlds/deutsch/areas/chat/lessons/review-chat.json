@@ -1,0 +1,141 @@
+{
+  "id": "review-chat",
+  "title": "Grammatikus chattet",
+  "intro": "Du wiederholst Kürzel und Jugendwörter und wählst die passende Sprache für jede Nachricht.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Grammatikus’ erste Nachricht",
+      "text": "Grammatikus will Mila beeindrucken und schreibt:\n\n„hdl Digga, dein Besuch war peak, no cap! lol mfg Grammatikus“\n\nMila antwortet: „Onkel … das ist cringe.“ Zu viele Wörter auf einmal – und „mfg“ passt gar nicht dazu.",
+      "image": {
+        "sprite": "ill-deutsch-peak",
+        "alt": "Ein hoher Berg mit Schneespitze, oben weht eine rote Fahne"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Übersetze die Wörter aus Grammatikus’ Nachricht.",
+      "pairs": [
+        {
+          "left": "hdl",
+          "right": "Hab dich lieb"
+        },
+        {
+          "left": "peak",
+          "right": "das Beste vom Besten"
+        },
+        {
+          "left": "no cap",
+          "right": "ganz ehrlich"
+        },
+        {
+          "left": "lol",
+          "right": "lautes Lachen"
+        }
+      ],
+      "explanation": "Einzeln sind alle Wörter richtig benutzt – zusammen ist es einfach zu viel."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "„mfg“ passt gut in eine liebe Nachricht an die Familie.",
+      "answer": false,
+      "explanation": "„Mit freundlichen Grüßen“ ist für förmliche Briefe. In der Familie wirkt es kühl."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die richtige Sprache am richtigen Ort",
+      "text": "Wie bei der Kleidung wählst du die Sprache passend:\n\nChat mit Freunden: Kürzel und Jugendwörter sind okay.\n\nNachricht an eine Lehrkraft: ganze Sätze, Anrede und Gruß ohne Kürzel.\n\nAufsatz: Standarddeutsch.",
+      "tip": "Kleidung und Sprache passen zum Anlass."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Grammatikus schreibt der Direktorin der Zauberschule. Welche Nachricht passt?",
+      "options": [
+        "„Sehr geehrte Frau Direktorin, ich komme morgen gern. Mit freundlichen Grüßen“",
+        "„yo Digga, komm morgen, lol“",
+        "„hdl, bb“"
+      ],
+      "answer": 0,
+      "explanation": "Bei einer Direktorin passt eine höfliche Anrede, ein ganzer Satz und ein förmlicher Gruß."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Übertrage Milas Nachricht „kp, wo mein Handy ist, brb“ in Standarddeutsch.",
+      "text": "Ich habe ___ Ahnung, wo mein Handy ist. Ich bin gleich ___.",
+      "answers": [
+        "keine",
+        "zurück"
+      ],
+      "distractors": [
+        "kein",
+        "weg"
+      ],
+      "explanation": "„kp“ heißt „kein Plan“, also „keine Ahnung“. „brb“ heißt „bin gleich zurück“."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Mila ist stolz",
+      "text": "Am Ende versteht Grammatikus den Plapperspiegel. Er schreibt nur: „Danke, Mila! Dein Spiegel ist peak. hdl“\n\nMila antwortet: „Rede! Du hast Aura, Onkel.“ Grammatikus strahlt – und Kasimir verdreht die Augen.",
+      "image": {
+        "sprite": "ill-deutsch-spiegel",
+        "alt": "Ein Zauberer, ein goldener Handspiegel mit bunten Nachrichtenblasen und ein Mädchen im türkisen Pulli"
+      }
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Was meint Mila mit „Rede!“?",
+      "options": [
+        "starke Zustimmung",
+        "Sie will eine Rede hören.",
+        "Sie ist verärgert."
+      ],
+      "answer": 0,
+      "explanation": "„Rede!“ heißt: Genau! Sag es laut!"
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Was bedeutet das Wort?",
+      "pairs": [
+        {
+          "left": "sus",
+          "right": "verdächtig"
+        },
+        {
+          "left": "Ragebait",
+          "right": "Wut-Köder"
+        },
+        {
+          "left": "tbh",
+          "right": "um ehrlich zu sein"
+        },
+        {
+          "left": "Schere",
+          "right": "Mein Fehler!"
+        }
+      ],
+      "explanation": "Jetzt verstehst du den Plapperspiegel genauso gut wie Mila."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Wofür steht „btw“ auf Deutsch?",
+      "answers": [
+        "übrigens"
+      ],
+      "explanation": "„btw“ heißt „by the way“: übrigens."
+    }
+  ]
+}

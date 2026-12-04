@@ -1,0 +1,23 @@
+{
+  "id": "chat",
+  "title": "Der Plapperspiegel",
+  "description": "Nebengeschichte: Grammatikus' Großnichte Mila schenkt ihm einen Zauberspiegel, in dem Chats erscheinen – doch er versteht kein Wort. Du übersetzt Kürzel und Jugendwörter wie lol, fr, Peak oder Ragebait.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 14
+  },
+  "theme": {
+    "icon": "🪞"
+  },
+  "badgeIcon": "area-deutsch-chat",
+  "unlock": {},
+  "lessons": [
+    "plapperspiegel",
+    "kuerzel-deutsch",
+    "kuerzel-englisch",
+    "gen-z-kuerzel",
+    "jugendwoerter",
+    "jugendwort-2026",
+    "review-chat"
+  ]
+}

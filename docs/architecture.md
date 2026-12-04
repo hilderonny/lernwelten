@@ -7,13 +7,13 @@
 | M2 Content tooling: outline, code exercises, review page, authoring skills, deployment | ✔ | `plans/M2-content-tooling.md` |
 | M2b Teaching: learn cards between exercises | ✔ | `plans/M2b-teaching.md` |
 | M2c Worlds and areas: world = subject, area = learning path; old content removed | ✔ | `plans/M2c-areas.md` |
-| — Start worlds via skills: `python` (39 lessons), `latein` (32), `rom` (48), `html` (33), `ki` (AI literacy, ages 16–19, 28), `tierschutz` (animal welfare, ages 10–16, 22), `deutsch` (German grammar with the wizard Grammatikus, ages 9–14, 47; new biome `library`) | ✔ | `docs/inhalte-erstellen.md` |
+| — Start worlds via skills: `python` (39 lessons), `latein` (32), `rom` (48), `html` (33), `ki` (AI literacy, ages 16–19, 28), `tierschutz` (animal welfare, ages 10–16, 22), `deutsch` (German grammar with the wizard Grammatikus, ages 9–14, 54 incl. side area `chat` on youth language and chat abbreviations; new biome `library`) | ✔ | `docs/inhalte-erstellen.md` |
 | M3 Pixel-art look + area maps (whole UI, avatar and items as pixel art, four biomes) | ✔ | `plans/M3-pixel-map.md` |
 | M3b Area badges: badge + celebration for a completed area | ✔ | `plans/M3b-area-badges.md` |
 | M4 Practice & review | dropped (owner decision, assumption 47): wrong answers are only re-queued within the lesson | |
 | M5 Achievements + level-up celebration (no currency, no shop) | ✔ | `plans/M5-achievements.md` |
 | M6 Pixel illustrations on learn cards (no audio, owner decision) | ✔ | `plans/M6-illustrations.md` |
-| — Illustrations (only where a picture helps): `rom` 22 pictures on 23 learn cards, `latein` 13 (scenes, myths, „Pfeil/Punkt“ and „Foto/Film“ memory aids), `tierschutz` 10, `deutsch` 23 | ✔ | `/pixel-art`, `docs/content-guide.md` |
+| — Illustrations (only where a picture helps): `rom` 22 pictures on 23 learn cards, `latein` 13 (scenes, myths, „Pfeil/Punkt“ and „Foto/Film“ memory aids), `tierschutz` 10, `deutsch` 29 | ✔ | `/pixel-art`, `docs/content-guide.md` |
 
 ## Modules
 

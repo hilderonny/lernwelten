@@ -1,0 +1,117 @@
+{
+  "id": "plapperspiegel",
+  "title": "Der Plapperspiegel",
+  "intro": "Du lernst, was Jugendsprache ist und wo sie passt.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ein Geschenk von Mila",
+      "text": "Grammatikus bekommt Besuch von seiner Großnichte Mila. Sie ist 13 und schenkt ihm einen Plapperspiegel: Darin erscheinen Nachrichten aus Chats.\n\nDoch Grammatikus versteht kein Wort. „lol“? „fr“? „Digga“? Er hält alles für fremde Zaubersprüche. Hilf ihm, die Chats zu verstehen!",
+      "image": {
+        "sprite": "ill-deutsch-spiegel",
+        "alt": "Ein Zauberer, ein goldener Handspiegel mit bunten Nachrichtenblasen und ein Mädchen im türkisen Pulli"
+      }
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Was ist Jugendsprache?",
+      "text": "Jugendliche erfinden eigene Wörter und Kürzel. Damit zeigen sie, dass sie zusammengehören – wie ein Geheimcode unter Freunden.\n\nViele Wörter kommen aus dem Englischen, aus Computerspielen oder von Social Media. Jugendsprache ändert sich schnell: Was heute neu ist, klingt in ein paar Jahren alt.",
+      "tip": "Jugendsprache ist wie ein Geheimcode unter Freunden. Sie ändert sich schnell."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Woher kommen viele Wörter der Jugendsprache? Mehrere Antworten sind richtig.",
+      "options": [
+        "aus dem Englischen",
+        "aus Computerspielen",
+        "von Social Media",
+        "aus alten Zauberbüchern"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Englisch, Spiele und Social Media sind die wichtigsten Quellen."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Jugendsprache bleibt über viele Jahre gleich.",
+      "answer": false,
+      "explanation": "Jugendsprache ändert sich schnell. Viele Wörter sind nach wenigen Jahren wieder verschwunden."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Das Jugendwort des Jahres",
+      "text": "Jedes Jahr sucht der Verlag Langenscheidt das Jugendwort des Jahres. Jugendliche schlagen Wörter vor und stimmen online ab. Einige Gewinner:\n\n2021: cringe\n\n2023: goofy\n\n2024: Aura\n\n2025: das crazy\n\n2026: Ragebait",
+      "tip": "Jugendwort 2024: Aura, 2025: das crazy, 2026: Ragebait."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Welches Wort gewann in welchem Jahr?",
+      "pairs": [
+        {
+          "left": "2024",
+          "right": "Aura"
+        },
+        {
+          "left": "2025",
+          "right": "das crazy"
+        },
+        {
+          "left": "2026",
+          "right": "Ragebait"
+        }
+      ],
+      "explanation": "Die Bedeutungen lernst du in den nächsten Lektionen."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Wer wählt das Jugendwort des Jahres?",
+      "options": [
+        "vor allem Jugendliche in einer Online-Abstimmung",
+        "die Deutschlehrer",
+        "die Zauberer der Bibliothek"
+      ],
+      "answer": 0,
+      "explanation": "Jugendliche schlagen die Wörter vor und stimmen online ab."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Kein falsches Deutsch",
+      "text": "Grammatikus ist empört: „Das ist doch falsches Deutsch!“\n\nMila lacht: Jugendsprache ist kein Fehler. Sie ist wie Sportkleidung: Auf dem Bolzplatz passt sie prima, zu einer Hochzeit nicht. Im Chat mit Freunden passt Jugendsprache, im Aufsatz oder in einer Bewerbung nicht.",
+      "tip": "Jugendsprache passt in den Chat mit Freunden, nicht in den Aufsatz."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Wo passt Jugendsprache am besten?",
+      "options": [
+        "im Chat mit Freunden",
+        "in einer Bewerbung",
+        "im Deutschaufsatz"
+      ],
+      "answer": 0,
+      "explanation": "Unter Freunden ist Jugendsprache wie Sportkleidung auf dem Bolzplatz: Sie passt."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "Wer Jugendsprache benutzt, kann kein richtiges Deutsch.",
+      "answer": false,
+      "explanation": "Die meisten Jugendlichen wechseln ganz selbstverständlich: Jugendsprache im Chat, Standarddeutsch in der Schule."
+    }
+  ]
+}
