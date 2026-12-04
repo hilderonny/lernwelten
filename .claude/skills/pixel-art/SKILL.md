@@ -42,17 +42,40 @@ export const flag = sprite('flag-red', `
 - Avatar: skin uses `a` (base) / `A` (shade), hair uses `N` (base) / `n` (shade) — they are swapped per skin tone / hair colour. Do not use these keys for other parts of hair/body layers.
 - Effects (sparkle) may skip the outline.
 
-## 5. Register
+## 5. Consistency rules (binding)
+New art must look like it belongs to the existing set. Before drawing, render the existing sprites of the same kind (style guide or a contact sheet) and compare side by side; after drawing, compare again. `test/pixel.test.js` checks the measurable parts.
+
+**Biome** (compare with all files in `src/pixel/biomes/`)
+- `background`: a light palette key with AA contrast to ink that **no other biome uses** (test). It is also the page background and the inner field of every badge of the world.
+- 3 ground variants of one base colour (variant 0 is plain, ~60 % of the map; 1–2 add small details), no outline, seamless, no features on the outer rows.
+- `path` and `water` (or a stand-in such as a rug) seamless, no outline; `pathEdge` a darker key that frames the path.
+- ≥ 4 decorations (16×16, 1 px `0` outline, standing on the bottom rows, 3–5 colours, light top left), each a different object typical of the place.
+- Landmark 32×32: one building/object, bottom aligned, door in the middle, outline.
+- Nodes: never draw new ones. `open` and `locked` are the `roman` sprites unchanged (via `recolor(..., {})`); `done` is the same shape with the **red flag unchanged** and only the stone recoloured to the biome colour (base, shade, highlight), e.g. `recolor(desert.tiles.node.done, { O: 'V', o: 'v', Y: '4' })` (test).
+
+**Area badge symbol** (compare with all of `src/pixel/sprites/area-icons.js` and look at the composed badges in the style guide)
+- One object, centred, filling the 16×16 field (≥ 12 px in its larger dimension, test), chunky shapes, no thin 1 px details except an outline-like line (string, rope).
+- 1 px `0` outline around the whole silhouette (only effects like steam or sparkles may skip it); 2–5 colours besides the outline (max 7, test); highlight top left, shade bottom right.
+- Main colour must stand out against the biome `background` (the inner field) and should not be the world's `accent` (the ring around it), so the symbol does not melt into the badge.
+- The motif matches the area's emoji (change the emoji if you change the motif) and is **not used by any other area** in any world (e.g. bricks are taken by `html/first-page`).
+- Symbols of one world are clearly different in shape **and** main colour.
+
+**Achievement icon** (`ach-*` in `src/pixel/sprites/icons.js`)
+- One icon per category, 16×16, same rules as badge symbols.
+- Colours only `R`/`r`/`Y`/`y` plus neutrals and outline, because the unearned version is the `GREY` recolour (`R→3, r→2, Y→4, y→3`); a colour outside this map would stay coloured when unearned.
+- New achievements reuse an existing category (and its icon) unless the owner decides on a new category; achievements stay derived from the save only (see `CLAUDE.md`).
+
+## 6. Register
 - **Avatar item:** sprite in `src/pixel/sprites/avatar.js` (+ `avatarSprites` list), item in `src/content/items.js` (`{ id, slot, name, minLevel | achievement, sprite }`, German name; exactly one unlock). Item ids are stored in saves: never rename one.
 - **Icon:** `src/pixel/sprites/icons.js` (+ `icons` list).
 - **Area badge symbol:** 16×16, id `area-<world>-<area>`, in `src/pixel/sprites/area-icons.js` (+ `areaIcons` list), modelled on the area's emoji; set `"badgeIcon"` in that `area.json`. It sits on the biome background inside the badge, so keep the dark outline. Check it in the style guide section „Abzeichen“.
-- **Biome:** new file `src/pixel/biomes/<id>.js` exporting `{ id, name, background, pathEdge, tiles: { ground: [≥3], path, water, decorations: [≥4], landmark, node: { open, done, locked } } }`; add it to `src/pixel/biomes/index.js` and its id to `BIOMES` in `src/content/schema.js`. `background` must give AA contrast with dark text (test). Node sprites: copy the shape of an existing biome via `recolor` with your colours (open = yellow, locked = grey stay the same everywhere).
+- **Biome:** (rules in section 5) new file `src/pixel/biomes/<id>.js` exporting `{ id, name, background, pathEdge, tiles: { ground: [≥3], path, water, decorations: [≥4], landmark, node: { open, done, locked } } }`; add it to `src/pixel/biomes/index.js` and its id to `BIOMES` in `src/content/schema.js`. `background` must give AA contrast with dark text (test). Node sprites via `recolor` as described in section 5.
 - **Learn card illustration:** id `ill-<world>-<name>`, in `src/pixel/sprites/illustrations/<world>.js` (create the file if missing: `import { sprite } from '../../schema.js'` and `export const illustrations = [ … ]`; the loader finds it automatically). Never add illustrations to `sprites/index.js` (they are lazy-loaded per world). Reference it from a learn card as `"image": { "sprite": "<id>", "alt": "<German description>" }`. `demo.js` is for the style guide and tests only.
   - Composition: one clear motif, filling most of the canvas, recognisable at ×2; a simple background (sky/ground band or one flat colour, no outline) so the motif stands out; motif with 1 px `0` outline and light from the top left. Up to ~8 colours. No text or letters in the picture (it must not carry information the alt text lacks).
   - Draw it with a small script (rectangles, circles into a 64×48 grid) when that is easier than typing rows; commit only the resulting text sprite.
 - Map layout is generated (`src/map/generate.js`); never hand-place tiles.
 
-## 6. Check
+## 7. Check
 1. `npm test` — sprite schema, sizes, biome completeness, item ↔ sprite wiring.
 2. `npm run dev` → `#/styleguide`: look at the sprite at ×4 (illustrations ×3 in „Illustrationen“), the avatar combinations and the biome sample map. Adjust until it reads clearly at small size.
 3. Commit (`art: …`) and tell the owner what to look at in the style guide.

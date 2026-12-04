@@ -3,6 +3,7 @@
 // landmark. Ground, path and rug tiles have no outline.
 import { sprite, recolor } from '../schema.js'
 import roman from './roman.js'
+import desert from './desert.js'
 
 const ground0 = sprite('library-ground-0', `
     kkkkkkkkkkkkkkkk
@@ -229,16 +230,17 @@ const landmark = sprite('library-landmark', `
     0NNNNNNNNNNNNNNNNNNNNNNNNNNNNNN0
   `)
 
-// Node shapes as in every biome; done = violet (magic) instead of red.
-const swapDone = { R: 'V', r: 'v', p: 'c' }
+// Node shapes as in every biome (open yellow, locked grey, done = red flag on a
+// stone in the biome colour); the library's done stone is violet.
+const swapDone = { O: 'V', o: 'v', Y: '4' }
 const nodeOpen = recolor(roman.tiles.node.open, {}, 'library-node-open')
-const nodeDone = recolor(roman.tiles.node.done, swapDone, 'library-node-done')
+const nodeDone = recolor(desert.tiles.node.done, swapDone, 'library-node-done')
 const nodeLocked = recolor(roman.tiles.node.locked, {}, 'library-node-locked')
 
 export default {
   id: 'library',
   name: 'Bibliothek',
-  background: 's', // page background (palette key)
+  background: '4', // page background (palette key; unique per biome)
   pathEdge: 'y', // 1 px border drawn around the path (gold carpet edge)
   tiles: {
     ground: [ground0, ground1, ground2],

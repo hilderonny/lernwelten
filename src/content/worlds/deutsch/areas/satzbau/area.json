@@ -7,7 +7,7 @@
     "maxAge": 14
   },
   "theme": {
-    "icon": "🧱"
+    "icon": "🚂"
   },
   "badgeIcon": "area-deutsch-satzbau",
   "unlock": { "after": ["deutsch/verben", "deutsch/faelle"] },

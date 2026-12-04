@@ -115,10 +115,15 @@ Ohne weitere Angabe schreibt `/lektionen-erstellen <welt> <gebiet>` nur Lektione
 
 ## Karten-Look (Biome) und Pixel-Art
 
-Jedes Gebiet erscheint als begehbare Pixel-Karte. Ihr Aussehen bestimmt das **Biom** der Welt (`theme.biome` in `world.json`: `jungle`, `roman`, `desert` oder `tech`); ein Gebiet kann es in seinem `theme` überschreiben. Die Karte selbst wird automatisch erzeugt – nichts zu zeichnen.
+Jedes Gebiet erscheint als begehbare Pixel-Karte. Ihr Aussehen bestimmt das **Biom** der Welt (`theme.biome` in `world.json`: `jungle`, `roman`, `desert`, `tech` oder `library` für Innenräume); ein Gebiet kann es in seinem `theme` überschreiben. Die Karte selbst wird automatisch erzeugt – nichts zu zeichnen.
 
 Das **Abzeichen** eines Gebiets zeigt ein eigenes 16×16-Pixel-Symbol (`badgeIcon` in `area.json`, gezeichnet mit `/pixel-art`, angelehnt an das Emoji des Gebiets) und Punkte für die Stufe (Position des Gebiets in der Welt). `/welt-gliedern` zeichnet das Symbol für jedes neue Gebiet gleich mit; du prüfst es im Style-Guide (`#/styleguide`, Abschnitt „Abzeichen“). Fehlt ein Symbol, schlägt `npm test` fehl.
 
 **Bilder auf Lernkarten:** Eine Lernkarte kann über dem Titel eine 64×48-Pixel-Illustration zeigen (`image` mit `sprite` und Alt-Text). Bilder gehören immer zu einer Welt und liegen in `src/pixel/sprites/illustrations/<welt>.js`. `/lektionen-erstellen` setzt sie nur ein, wo ein Bild beim Verstehen hilft, und zeichnet sie gleich mit; einzeln geht es mit `/pixel-art illustration <welt> <name>` (z. B. `/pixel-art illustration rom domus`). Bestehende Lektionen bekommst du bebildert z. B. mit: „Ergänze in `rom/alltag` Bilder auf den Lernkarten, wo sie helfen.“ Prüfen im Style-Guide (Abschnitt „Illustrationen“) und auf der Review-Seite. Audio gibt es bewusst nicht (die App wird oft unterwegs in lauter Umgebung genutzt).
 
 Passt kein Biom zum Thema, meldet `/welt-gliedern` das. Neue Biome, Avatar-Gegenstände oder Icons entstehen mit dem Skill `/pixel-art` (z. B. `/pixel-art biome ocean`). Ansehen und prüfen im Entwicklungsserver unter `#/styleguide`.
+
+**Einheitlicher Look:** Neue Biome, Abzeichen-Symbole und Erfolgs-Icons müssen zum Bestand passen. Die verbindlichen Vorgaben stehen im Skill `/pixel-art` („Consistency rules“), ein Teil wird von `npm test` geprüft. Kurz:
+- **Biom:** eigene Hintergrundfarbe (keine zwei Biome gleich); 3 Bodenvarianten, nahtloser Weg und „Wasser“; mindestens 4 Deko-Objekte mit dunkler Kontur; Wahrzeichen 32×32. Die Weg-Knoten sind überall gleich geformt (offen gelb, gesperrt grau), erledigt mit roter Fahne auf einem Stein in der Farbe des Bioms.
+- **Abzeichen-Symbol:** ein einzelnes, kräftiges Objekt, das das 16×16-Feld füllt, mit dunkler Kontur und 2–5 Farben. Es hebt sich vom Biom-Hintergrund und vom Ring des Abzeichens ab, passt zum Emoji des Gebiets und kommt in keinem anderen Gebiet vor.
+- **Erfolgs-Icon:** wie ein Abzeichen-Symbol, aber nur in Rot und Gelb (plus Grautöne), damit die graue „noch nicht verdient“-Version funktioniert.
