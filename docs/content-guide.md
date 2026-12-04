@@ -68,7 +68,7 @@ Write for the **lower end** of the area's age range. What the learner can be exp
 - AI-literacy worlds teach responsible use (fact checking, privacy, no sharing of personal data).
 
 ## World and area design (for authors)
-- A **world** is one subject area (Python, Geschichte, …) with its own theme: `primary`/`accent` palette keys, an emoji `icon` and a `biome` – the map tileset of its areas (`jungle`, `roman`, `desert`, `tech`; list in `BIOMES`, `src/content/schema.js`). Pick the biome that fits the subject; if none fits, use the closest and ask the owner for a new one (`/pixel-art`).
+- A **world** is one subject area (Python, Geschichte, …) with its own theme: `primary`/`accent` palette keys, an emoji `icon` and a `biome` – the map tileset of its areas (`jungle`, `roman`, `desert`, `tech`, `library` (building interiors); list in `BIOMES`, `src/content/schema.js`). Pick the biome that fits the subject; if none fits, use the closest and ask the owner for a new one (`/pixel-art`).
 - An **area** is one learning path in a world (e.g. „Einsteiger“, „Fortgeschritten“) with a recommended age range (advisory only) and optional prerequisites (`unlock.after`, also areas of other worlds). An area may override single theme fields (e.g. a different `biome` for one path).
 - Order areas from basic to advanced; a follow-up area starts where its prerequisites end and does not repeat them.
 
@@ -163,6 +163,30 @@ The curriculum of an area lives in `areas/<area>/outline.json` (schema `Outline`
   | Imperativ | coach shouting commands (Trainer) |
   | Preposition + case | sign on the door that decides the case; `in` + Akk = arrow (Pfeil, wohin?), `in` + Abl = point (Punkt, wo?) |
   | Perfekt / Imperfekt | photo (one event) / film running in the background |
+
+### German grammar (world `deutsch`)
+- Ages 9–14, German school grammar for native speakers (grades 4–8). Areas: `wortarten` (9–11) → `verben` and `faelle` (10–12/13, both after `wortarten`) → `satzbau` (11–14) → `satzzeichen` (12–14). Content is based on the help pages of the project `computerlinguistik` (`app/hilfe/*.md`), simplified for the age.
+- Story: the absent-minded wizard **Meister Grammatikus** botched a spell and lost his grammar; he mixes up word classes, endings and word order in his library. The learner helps him get it back (each lesson restores a piece). His owl **Kasimir** comments now and then. Example sentences may use them, but most examples are everyday sentences from the learner's life. Grammatikus' wrong sentences are clearly marked as wrong.
+- Terms: German school terms first, the Latin term next to it on the first use: „Nomen (Namenwort)“, „Nominativ (1. Fall, Wer oder was?)“. Use the terms of the help pages (Nomen, Verb, Adjektiv, Artikel, Pronomen, Präposition, Konjunktion, Subjunktion, Adverb …). Field model terms (Vorfeld, Mittelfeld, Satzklammer) only in `satzbau`, explained with the analogy.
+- Correct standard German (current official spelling, new comma rules). Where two variants are correct (e.g. „spiel!“ / „spiele!“, optional comma), accept both or avoid the case.
+- `input` answers: single words or short forms, all correct variants in `answers`; never require whole sentences to be typed exactly.
+- **Analogies in use** (world `deutsch`, all areas; reuse them, add new ones here):
+  | Concept | Analogy |
+  |---|---|
+  | Word classes | shelves (Regalfächer) of the word shelf: every word has its compartment |
+  | Open / closed word classes | a shelf that keeps growing / a box with a fixed set (like the pieces of a chess set) |
+  | Article | companion (Begleiter) walking in front of the noun |
+  | Personal endings | signature (Unterschrift): the ending tells who acts |
+  | Strong verbs (Ablaut) | a spell that changes the vowel (Verwandlung); weak verbs follow a recipe (Rezept) |
+  | Cases as roles | football match: Nominativ = player at the ball (Wer?), Akkusativ = the ball (Wen/was?), Dativ = teammate who receives the pass (Wem?) |
+  | Genitiv | name tag on your gym bag (Turnbeutel): whose is it? |
+  | Agreement (Kongruenz) | partner look (Partnerlook) |
+  | Preposition + case | sign on the door that decides the case; Wechselpräposition: arrow (Pfeil, wohin? → Akkusativ) / point (Punkt, wo? → Dativ) |
+  | Valency | a spell's recipe: the verb says which ingredients (Ergänzungen) it needs |
+  | Sentence bracket (Satzklammer) | bookends (Buchstützen) holding the books of the Mittelfeld |
+  | Sentence parts (Satzglieder) | train carriages: they move as a whole (Umstellprobe) |
+  | Subordinate clause | a bike trailer (Fahrradanhänger): cannot drive alone |
+  | Readings (Lesarten) | one word, several costumes (Verkleidungen) |
 
 ### History
 - World `rom` (ancient Rome, ages 12–16): areas are chronological (`origins` → `republic` → `empire` → `legacy`) plus the parallel `daily-life`. Clearly separate **legend** (Romulus and Remus, Aeneas) from **archaeological evidence**. Slavery, violence and war are treated factually and without glorification (see Safety). Area `inscriptions` uses only Latin taught in area `latein/salve` plus abbreviations taught on its learn cards; quote real inscriptions only with exact, verified wording (e.g. SPQR, D M = Dis Manibus).

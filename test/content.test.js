@@ -17,8 +17,8 @@ describe('content', () => {
   })
 
   it('lesson titles for the map are bundled without loading the lesson', async () => {
-    const w = worlds[0]
-    const a = areasOf(w)[0]
+    // first area that already has lessons (a new world may still be empty)
+    const [w, a] = worlds.flatMap((x) => areasOf(x).map((y) => [x, y])).find(([, y]) => y.lessons.length)
     const id = a.lessons[0]
     expect(lessonTitle(w.id, a.id, id)).toBe((await loadLesson(w.id, a.id, id)).title)
   })

@@ -1,0 +1,15 @@
+{
+  "id": "satzzeichen",
+  "title": "Die Schreibstube",
+  "description": "Zum Schluss setzt du die Zeichen: wo ein Satz endet, wann ein Komma steht und wie man wiedergibt, was andere gesagt haben.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 14
+  },
+  "theme": {
+    "icon": "✒️"
+  },
+  "badgeIcon": "area-deutsch-satzzeichen",
+  "unlock": { "after": ["deutsch/satzbau"] },
+  "lessons": []
+}

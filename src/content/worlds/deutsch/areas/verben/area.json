@@ -1,0 +1,15 @@
+{
+  "id": "verben",
+  "title": "Die Zeitenuhr",
+  "description": "Die Zeitenuhr des Zauberers ist stehen geblieben. Du beugst Verben nach Person und Zeit und kennst starke, schwache und trennbare Verben.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 12
+  },
+  "theme": {
+    "icon": "⏳"
+  },
+  "badgeIcon": "area-deutsch-verben",
+  "unlock": { "after": ["deutsch/wortarten"] },
+  "lessons": []
+}

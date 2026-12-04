@@ -1,0 +1,15 @@
+{
+  "id": "faelle",
+  "title": "Die Fälle-Küche",
+  "description": "In der Trankküche brodeln die vier Fälle. Du erkennst Nominativ, Genitiv, Dativ und Akkusativ und findest die richtigen Endungen für Artikel, Nomen und Adjektive.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 13
+  },
+  "theme": {
+    "icon": "🧪"
+  },
+  "badgeIcon": "area-deutsch-faelle",
+  "unlock": { "after": ["deutsch/wortarten"] },
+  "lessons": []
+}

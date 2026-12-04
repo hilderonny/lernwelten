@@ -55,6 +55,7 @@ Lernwelten verzichtet bewusst auf die üblichen Tricks von Spiele-Apps:
 | 📜 **Salve! Latein mit Quintus und Livia** | Salve, Forum, Thermen, Fabulae |
 | 🤖 **KI verstehen** | Wie KI lernt, Sprachmodelle, Arbeiten mit KI, KI und Gesellschaft |
 | 🐾 **Tierschutz** | Grundlagen, Alltag, Gesellschaft |
+| 🧙 **Grammatikus und die verhexte Bibliothek** (Deutsch) | Wortarten, Verben, Fälle, Satzbau, Satzzeichen (in Arbeit) |
 
 Insgesamt über 200 Lektionen. Jede Lektion wechselt zwischen **Lernkarten**
 (erst erklären) und **Übungen** (dann üben): Auswahl, Mehrfachauswahl,

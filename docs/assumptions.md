@@ -58,3 +58,5 @@ Numbered, append-only. Each row states what was assumed and why. Reference by nu
 | 52 | No audio (no speech synthesis, listening exercises or read-aloud); M6 media = pixel illustrations on learn cards only. | Owner decision (M6): the app is used on the go in noisy places. |
 | 53 | Unused illustrations are validator warnings, not errors; the demo module is never warned about outside the fixture world `demo`. | Art may be drawn before the lesson that uses it; warnings keep it visible without blocking. |
 | 54 | `ILLUSTRATION_W/H` live in `src/pixel/schema.js` (not in `illustrations.js`), because the loader uses `import.meta.glob` and cannot be imported by Node scripts. | Plan M6 step 3 left the place open. |
+| 55 | Biome `library` (building interiors) reuses the node shapes of `roman` via `recolor` (done = violet); its "water" is a blue rug. | Nodes look the same in every biome; an interior has no ponds. |
+| 56 | `test/content.test.js` picks the first area with lessons for the map-title check, because a new world (`deutsch`) starts without lessons. | The test used `worlds[0]`, which is now the empty world. |

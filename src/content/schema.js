@@ -104,7 +104,7 @@ export const Lesson = z.object({
 })
 
 // Map tilesets (src/pixel/biomes/<id>.js). New biome → tileset first, then add it here.
-export const BIOMES = ['jungle', 'roman', 'desert', 'tech']
+export const BIOMES = ['jungle', 'roman', 'desert', 'tech', 'library']
 
 const Theme = z.object({
   primary: z.enum(PRIMARY_KEYS).describe('Palette key; buttons with white text'),
