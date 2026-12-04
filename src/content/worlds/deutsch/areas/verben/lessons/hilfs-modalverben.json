@@ -1,0 +1,146 @@
+{
+  "id": "hilfs-modalverben",
+  "title": "Hilfsverben und Modalverben",
+  "intro": "Du lernst die Hilfsverben sein, haben, werden und die Modalverben.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 12
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Helfer sein und haben",
+      "text": "sein, haben und werden heißen Hilfsverben. Sie helfen, Zeiten wie das Perfekt zu bilden. Sie sind unregelmäßig:\n\nsein: ich bin, du bist, er ist, wir sind, ihr seid, sie sind\n\nhaben: ich habe, du hast, er hat, wir haben, ihr habt, sie haben",
+      "tip": "ihr seid (von sein), aber seit (Zeit): „seit gestern“."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Welche Form von „sein“ passt?",
+      "pairs": [
+        {
+          "left": "ich",
+          "right": "bin"
+        },
+        {
+          "left": "du",
+          "right": "bist"
+        },
+        {
+          "left": "ihr",
+          "right": "seid"
+        },
+        {
+          "left": "wir",
+          "right": "sind"
+        }
+      ],
+      "explanation": "„sein“ ist ganz unregelmäßig. Diese Formen musst du dir merken."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Setze die passenden Formen ein.",
+      "text": "Ihr ___ heute müde. Kasimir ___ Hunger.",
+      "answers": [
+        "seid",
+        "hat"
+      ],
+      "distractors": [
+        "seit",
+        "habt"
+      ],
+      "explanation": "„ihr seid“ kommt von sein. „seit“ ist eine Präposition. Zu Kasimir passt „hat“."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Der Helfer werden",
+      "text": "werden: ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden\n\nMit werden bildest du das Futur I: „Ich werde helfen.“ Allein bedeutet es „sich verändern“: „Kasimir wird müde.“",
+      "tip": "du wirst, er wird."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Bilde die Präsensform: du + werden",
+      "answers": [
+        "wirst",
+        "du wirst"
+      ],
+      "explanation": "Es heißt „du wirst“. werden ist unregelmäßig."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Modalverben",
+      "text": "können, dürfen, müssen, sollen, wollen und mögen heißen Modalverben. Sie verbinden sich mit einem Infinitiv am Satzende:\n\n„Kasimir kann fliegen.“\n\nSie sagen, ob jemand etwas kann, darf, muss, soll, will oder mag.",
+      "tip": "Modalverb + Infinitiv am Satzende: „Ich kann fliegen.“"
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Was drückt das Modalverb aus?",
+      "pairs": [
+        {
+          "left": "Ich kann lesen.",
+          "right": "Fähigkeit"
+        },
+        {
+          "left": "Ich darf lesen.",
+          "right": "Erlaubnis"
+        },
+        {
+          "left": "Ich muss lesen.",
+          "right": "Pflicht"
+        },
+        {
+          "left": "Ich will lesen.",
+          "right": "Wunsch"
+        }
+      ],
+      "explanation": "Jedes Modalverb gibt dem Satz eine eigene Bedeutung."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "ich und er sind gleich",
+      "text": "Bei Modalverben haben ich und er, sie, es dieselbe Form, ganz ohne Endung:\n\nich kann, er kann\n\nich will, er will\n\nich muss, er muss\n\nIm Singular ändert sich oft der Vokal: können → ich kann, aber wir können.",
+      "tip": "Modalverben: ich kann, er kann – ohne Endung."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Es heißt „Grammatikus kannt zaubern.“",
+      "answer": false,
+      "explanation": "Bei Modalverben hat die er-Form keine Endung: er kann."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Setze die passenden Formen von „können“ ein.",
+      "text": "„Ich ___ fliegen“, sagt Kasimir. „Du ___ das gut.“",
+      "answers": [
+        "kann",
+        "kannst"
+      ],
+      "distractors": [
+        "kannt",
+        "können"
+      ],
+      "explanation": "ich kann (ohne Endung), du kannst (mit -st)."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Wo steht der Infinitiv in einem Satz mit Modalverb?",
+      "options": [
+        "am Satzende",
+        "direkt nach dem Modalverb",
+        "am Satzanfang"
+      ],
+      "answer": 0,
+      "explanation": "„Kasimir kann heute über das Regal fliegen.“ Der Infinitiv steht am Ende."
+    }
+  ]
+}

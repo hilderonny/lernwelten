@@ -10,6 +10,21 @@
     "icon": "⏳"
   },
   "badgeIcon": "area-deutsch-verben",
-  "unlock": { "after": ["deutsch/wortarten"] },
-  "lessons": []
+  "unlock": {
+    "after": [
+      "deutsch/wortarten"
+    ]
+  },
+  "lessons": [
+    "personalformen",
+    "finit-infinit",
+    "praeteritum",
+    "starke-verben",
+    "stammformen",
+    "zusammengesetzte-zeiten",
+    "trennbare-verben",
+    "hilfs-modalverben",
+    "imperativ",
+    "review-verben"
+  ]
 }

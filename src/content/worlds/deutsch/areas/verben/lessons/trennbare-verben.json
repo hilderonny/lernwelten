@@ -1,0 +1,133 @@
+{
+  "id": "trennbare-verben",
+  "title": "Trennbare Verben",
+  "intro": "Du lernst Verben kennen, deren Vorsilbe ans Satzende wandert.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 12
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Vorsilbe wandert",
+      "text": "Verben wie anrufen, aufräumen und einschlafen haben eine betonte Vorsilbe: ANrufen, AUFräumen.\n\nIm Satz trennt sich die Vorsilbe ab und wandert ans Ende: „Grammatikus räumt die Bibliothek auf.“",
+      "tip": "Trennbare Verben: Die Vorsilbe steht im Satz am Ende."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welcher Satz mit „aufräumen“ ist richtig?",
+      "options": [
+        "Kasimir räumt das Regal auf.",
+        "Kasimir aufräumt das Regal.",
+        "Kasimir räumt auf das Regal."
+      ],
+      "answer": 0,
+      "explanation": "Die Vorsilbe auf- wandert ans Satzende."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Wie Buchstützen",
+      "text": "Das Verb und seine Vorsilbe sind wie zwei Buchstützen. Dazwischen stehen die anderen Wörter wie Bücher:\n\n„Er ruft mich morgen an.“\n\nruft … an\n\nJe mehr Wörter, desto weiter rücken die Stützen auseinander.",
+      "tip": "Verb und Vorsilbe umschließen die anderen Wörter wie Buchstützen.",
+      "image": {
+        "sprite": "ill-deutsch-buchstuetzen",
+        "alt": "Zwei blaue Buchstützen halten eine Reihe bunter Bücher"
+      }
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "„Kasimir schläft auf dem Regal ein.“ Wie heißt der Infinitiv des Verbs?",
+      "answers": [
+        "einschlafen"
+      ],
+      "explanation": "„schläft … ein“ gehört zusammen: einschlafen."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Setze „anzünden“ richtig ein.",
+      "text": "Grammatikus ___ die Kerze ___.",
+      "answers": [
+        "zündet",
+        "an"
+      ],
+      "distractors": [
+        "anzündet",
+        "zünden"
+      ],
+      "explanation": "Die Vorsilbe an- steht am Ende: zündet … an."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Untrennbare Vorsilben",
+      "text": "Die Vorsilben be-, ver-, er-, ent- und zer- sind unbetont. Sie bleiben immer am Verb:\n\n„Ich verstehe dich.“ – nicht: „Ich stehe dich ver.“",
+      "tip": "be-, ver-, er-, ent-, zer- trennen sich nie."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Welche Verben sind trennbar? Mehrere Antworten sind richtig.",
+      "options": [
+        "aufstehen",
+        "verstehen",
+        "mitkommen",
+        "bezahlen",
+        "einkaufen"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "auf-, mit- und ein- trennen sich ab. ver- und be- bleiben am Verb."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "ge und zu in der Mitte",
+      "text": "Beim Partizip II und beim zu-Infinitiv schiebt sich ge oder zu zwischen Vorsilbe und Stamm:\n\nanrufen → angerufen, anzurufen\n\naufräumen → aufgeräumt, aufzuräumen",
+      "tip": "angerufen, anzurufen: ge und zu stehen in der Mitte."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Wie heißt das Partizip II?",
+      "pairs": [
+        {
+          "left": "aufräumen",
+          "right": "aufgeräumt"
+        },
+        {
+          "left": "einschlafen",
+          "right": "eingeschlafen"
+        },
+        {
+          "left": "mitkommen",
+          "right": "mitgekommen"
+        }
+      ],
+      "explanation": "Das ge steht zwischen Vorsilbe und Stamm."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "Der zu-Infinitiv von „anrufen“ heißt „zu anrufen“.",
+      "answer": false,
+      "explanation": "Das zu steht in der Mitte: anzurufen."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Wie heißt das Partizip II von „einkaufen“?",
+      "answers": [
+        "eingekauft"
+      ],
+      "explanation": "ein + ge + kauf + t = eingekauft."
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "stammformen",
+  "title": "Stammformen und Partizip II",
+  "intro": "Du lernst die Stammformen eines Verbs und bildest das Partizip II.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 12
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Vier Stammformen",
+      "text": "Aus vier Formen kannst du alle Formen eines Verbs bilden. Sie heißen Stammformen:\n\nInfinitiv – 3. Person Präsens – Präteritum – Partizip II\n\ngeben – gibt – gab – gegeben\n\nspielen – spielt – spielte – gespielt\n\nWer diese vier kennt, kann das Verb in jeder Zeit benutzen.",
+      "tip": "Stammformen: Infinitiv, er-Form Präsens, Präteritum, Partizip II."
+    },
+    {
+      "id": "e1",
+      "type": "order",
+      "prompt": "Bringe die Stammformen von „fahren“ in die richtige Reihenfolge.",
+      "items": [
+        "fahren",
+        "fährt",
+        "fuhr",
+        "gefahren"
+      ],
+      "explanation": "Erst der Infinitiv, dann die er-Form im Präsens, dann das Präteritum, zuletzt das Partizip II."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Das Partizip II",
+      "text": "Das Partizip II beginnt meist mit ge-:\n\nschwach: ge + Stamm + t → gespielt, gelacht\n\nstark: ge + Stamm + en → gesungen, gegeben\n\ngemischt: ge + neuer Stamm + t → gebracht\n\nBei starken Verben ändert sich oft der Vokal.",
+      "tip": "schwach: ge…t, stark: ge…en."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Wie heißt das Partizip II?",
+      "pairs": [
+        {
+          "left": "spielen",
+          "right": "gespielt"
+        },
+        {
+          "left": "singen",
+          "right": "gesungen"
+        },
+        {
+          "left": "lesen",
+          "right": "gelesen"
+        },
+        {
+          "left": "bringen",
+          "right": "gebracht"
+        }
+      ],
+      "explanation": "Schwache Verben enden auf -t, starke auf -en. „bringen“ ist gemischt."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Wie heißt das Partizip II von „lachen“?",
+      "answers": [
+        "gelacht"
+      ],
+      "explanation": "„lachen“ ist schwach: ge + lach + t."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Ohne ge-",
+      "text": "Manche Verben bekommen kein ge-:\n\nVerben mit den Vorsilben be-, ver-, er-, ent-, zer-: verkaufen → verkauft, bemerken → bemerkt\n\nVerben auf -ieren: reparieren → repariert",
+      "tip": "be-, ver-, er-, ent-, zer- und -ieren: kein ge-."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Wie heißt das Partizip II von „verkaufen“?",
+      "options": [
+        "verkauft",
+        "geverkauft",
+        "verkaufen"
+      ],
+      "answer": 0,
+      "explanation": "Wegen der Vorsilbe ver- gibt es kein ge-: verkauft."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Das Partizip II von „reparieren“ ist „repariert“.",
+      "answer": true,
+      "explanation": "Verben auf -ieren bekommen kein ge-."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Setze das Partizip II von „vergessen“ ein.",
+      "text": "Grammatikus hat seinen Hut ___.",
+      "answers": [
+        "vergessen"
+      ],
+      "distractors": [
+        "gevergessen",
+        "vergaß"
+      ],
+      "explanation": "Mit ver- gibt es kein ge-. „vergessen“ ist stark und endet auf -en."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Partizipien sind richtig? Mehrere Antworten sind richtig.",
+      "options": [
+        "erzählt",
+        "gebesucht",
+        "telefoniert",
+        "gesungen",
+        "gebringt"
+      ],
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "erzählt (er-) und telefoniert (-ieren) haben kein ge-. „gesungen“ ist stark. Richtig wären „besucht“ und „gebracht“."
+    }
+  ]
+}

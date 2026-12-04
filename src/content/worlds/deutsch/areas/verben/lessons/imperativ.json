@@ -1,0 +1,121 @@
+{
+  "id": "imperativ",
+  "title": "Befehlsform: Imperativ",
+  "intro": "Du lernst, wie man Aufforderungen bildet.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 12
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Befehle für den Besen",
+      "text": "Grammatikus ruft seinem Zauberbesen zu: „Feg den Boden!“\n\nDiese Befehlsform heißt Imperativ. Das Verb steht ganz vorne. Er ist einer der Modi des Verbs: Der Indikativ sagt, was wirklich ist („Der Besen fegt.“), der Imperativ fordert auf.",
+      "tip": "Imperativ = Befehlsform. Das Verb steht vorne.",
+      "image": {
+        "sprite": "ill-deutsch-besen",
+        "alt": "Ein Zauberer zeigt mit dem Zauberstab auf einen Besen, der von allein fegt"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welcher Satz steht im Imperativ?",
+      "options": [
+        "Feg den Boden!",
+        "Er fegt den Boden.",
+        "Fegst du den Boden?"
+      ],
+      "answer": 0,
+      "explanation": "Beim Imperativ steht das Verb vorne und es gibt kein „du“."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "du, ihr und Sie",
+      "text": "Den Imperativ gibt es für drei Fälle:\n\ndu: Komm! / Spiel! oder Spiele!\n\nihr: Kommt! (wie „ihr kommt“, nur ohne ihr)\n\nSie: Kommen Sie! (höflich, mit Sie)",
+      "tip": "du: Komm! · ihr: Kommt! · Sie: Kommen Sie!"
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Welcher Imperativ passt?",
+      "pairs": [
+        {
+          "left": "zu einer Person, die du duzt",
+          "right": "Komm!"
+        },
+        {
+          "left": "zu mehreren, die du duzt",
+          "right": "Kommt!"
+        },
+        {
+          "left": "höflich",
+          "right": "Kommen Sie!"
+        }
+      ],
+      "explanation": "Für ihr nimmst du die ihr-Form ohne „ihr“. Höflich steht „Sie“ hinter dem Verb."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Setze den Imperativ von „helfen“ für ihr ein.",
+      "text": "Kasimir und Grammatikus, ___ mir!",
+      "answers": [
+        "helft"
+      ],
+      "distractors": [
+        "hilf",
+        "helfen"
+      ],
+      "explanation": "Für mehrere Personen nimmst du die ihr-Form: ihr helft → Helft!"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "e → i bleibt, a → ä nicht",
+      "text": "Verben mit dem Wechsel e → i(e) behalten ihn im du-Imperativ, ganz ohne Endung:\n\ngeben → Gib!\n\nlesen → Lies!\n\nhelfen → Hilf!\n\nDer Wechsel a → ä verschwindet dagegen: fahren → Fahr!, schlafen → Schlaf!",
+      "tip": "Gib! Lies! Hilf! – aber: Fahr!"
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Wie heißt der du-Imperativ von „geben“?",
+      "answers": [
+        "gib",
+        "gib!"
+      ],
+      "explanation": "e wird zu i und es gibt keine Endung: Gib!"
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Der du-Imperativ von „fahren“ heißt „Fähr!“.",
+      "answer": false,
+      "explanation": "Der Wechsel a → ä fällt im Imperativ weg: Fahr!"
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Wie heißt der du-Imperativ von „lesen“?",
+      "answers": [
+        "lies",
+        "lies!"
+      ],
+      "explanation": "e wird zu ie: Lies!"
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Welche Form passt? „Bitte ___ Sie Platz!“",
+      "options": [
+        "nehmen",
+        "nimm",
+        "nehmt"
+      ],
+      "answer": 0,
+      "explanation": "Höflich nimmst du die Form wie bei „sie“ (Plural) und setzt „Sie“ dahinter: Nehmen Sie!"
+    }
+  ]
+}

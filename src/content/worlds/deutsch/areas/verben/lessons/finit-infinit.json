@@ -1,0 +1,127 @@
+{
+  "id": "finit-infinit",
+  "title": "Gebeugt oder nicht?",
+  "intro": "Du lernst, welche Verbformen gebeugt sind und welche nicht.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 12
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Gebeugt: finit",
+      "text": "Ein Verb, das sich nach der Person richtet, heißt finit: ich gehe, du gehst, er ging.\n\nJeder einfache Satz hat genau ein finites Verb. „Kasimir will fliegen.“ Hier ist „will“ finit.",
+      "tip": "Finit = nach der Person gebeugt. Ein einfacher Satz hat genau ein finites Verb."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welches Verb ist in „Kasimir will fliegen.“ finit?",
+      "options": [
+        "will",
+        "fliegen",
+        "Kasimir"
+      ],
+      "answer": 0,
+      "explanation": "„will“ richtet sich nach Kasimir: er will. „fliegen“ bleibt die Grundform."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Nicht gebeugt: infinit",
+      "text": "Infinite Formen verraten nicht, wer handelt:\n\nInfinitiv: gehen\n\nzu-Infinitiv: zu gehen\n\nPartizip I: gehend\n\nPartizip II: gegangen\n\nDas Partizip II brauchst du oft für Zeiten wie „ich bin gegangen“.",
+      "tip": "Infinitiv, zu-Infinitiv, Partizip I und II sind infinit."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "gehen",
+          "right": "Infinitiv"
+        },
+        {
+          "left": "zu gehen",
+          "right": "zu-Infinitiv"
+        },
+        {
+          "left": "gehend",
+          "right": "Partizip I"
+        },
+        {
+          "left": "gegangen",
+          "right": "Partizip II"
+        }
+      ],
+      "explanation": "Keine dieser Formen zeigt eine Person. Darum sind alle infinit."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Welche Formen sind finit? Mehrere Antworten sind richtig.",
+      "options": [
+        "du liest",
+        "gelesen",
+        "wir lesen",
+        "lesend",
+        "zu lesen"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "„du liest“ und „wir lesen“ zeigen, wer liest. Die anderen Formen sind infinit."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die Probe",
+      "text": "So findest du das finite Verb: Tausche die Person aus. Das Verb, das sich dabei verändert, ist finit.\n\n„Grammatikus hat den Hut gesucht.“\n\n„Wir haben den Hut gesucht.“\n\n„hat“ wird zu „haben“, „gesucht“ bleibt gleich. Also ist „hat“ finit.",
+      "tip": "Tausche die Person: Das Verb, das sich ändert, ist finit."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "In „Grammatikus hat den Hut gesucht.“ ist „gesucht“ das finite Verb.",
+      "answer": false,
+      "explanation": "Bei „Wir haben den Hut gesucht.“ ändert sich nur „hat“. Also ist „hat“ finit."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Finde das finite Verb: „Kasimir möchte heute lesen.“",
+      "answers": [
+        "möchte"
+      ],
+      "explanation": "Mit „wir“ hieße es „Wir möchten heute lesen.“ Nur „möchte“ ändert sich."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Setze die passende infinite Form ein.",
+      "text": "Kasimir hat ein Buch ___.",
+      "answers": [
+        "gelesen"
+      ],
+      "distractors": [
+        "lesen",
+        "liest"
+      ],
+      "explanation": "Nach „hat“ steht das Partizip II: gelesen."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Wie viele finite Verben hat der Satz „Ich will morgen fliegen.“?",
+      "options": [
+        "eins",
+        "zwei",
+        "keins"
+      ],
+      "answer": 0,
+      "explanation": "Nur „will“ ist gebeugt. „fliegen“ ist der Infinitiv."
+    }
+  ]
+}

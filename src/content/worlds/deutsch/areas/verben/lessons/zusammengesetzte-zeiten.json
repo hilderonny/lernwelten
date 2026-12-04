@@ -1,0 +1,160 @@
+{
+  "id": "zusammengesetzte-zeiten",
+  "title": "Perfekt, Plusquamperfekt und Futur",
+  "intro": "Du lernst Zeitformen, die aus zwei Teilen bestehen.",
+  "audience": {
+    "minAge": 10,
+    "maxAge": 12
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Zeiten mit Helfer",
+      "text": "Manche Zeitformen brauchen ein Hilfsverb. Das Perfekt bildest du mit haben oder sein im Präsens und dem Partizip II:\n\n„Kasimir hat gelesen.“\n\nIm Gespräch erzählen wir Vergangenes meist im Perfekt.",
+      "tip": "Perfekt = haben/sein (Präsens) + Partizip II."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welcher Satz steht im Perfekt?",
+      "options": [
+        "Ich habe gelacht.",
+        "Ich lachte.",
+        "Ich lache."
+      ],
+      "answer": 0,
+      "explanation": "„habe“ plus das Partizip II „gelacht“ ergibt das Perfekt."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "haben oder sein?",
+      "text": "Die meisten Verben bilden das Perfekt mit haben: „Ich habe gelesen.“\n\nMit sein stehen Verben, die eine Bewegung von einem Ort zum anderen zeigen (gehen, fahren, fliegen) oder eine Veränderung (wachsen, einschlafen). Auch sein und bleiben: „Ich bin geblieben.“",
+      "tip": "Bewegung zu einem Ort oder Veränderung: Perfekt mit sein."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Setze die Formen von haben oder sein ein.",
+      "text": "Kasimir ___ in die Küche geflogen. Grammatikus ___ ein Buch gelesen.",
+      "answers": [
+        "ist",
+        "hat"
+      ],
+      "distractors": [
+        "sind",
+        "haben"
+      ],
+      "explanation": "Fliegen ist eine Bewegung zu einem Ort: ist geflogen. Lesen bildet das Perfekt mit haben."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Wie heißt das Perfekt?",
+      "pairs": [
+        {
+          "left": "fliegen",
+          "right": "ist geflogen"
+        },
+        {
+          "left": "lesen",
+          "right": "hat gelesen"
+        },
+        {
+          "left": "wachsen",
+          "right": "ist gewachsen"
+        },
+        {
+          "left": "schreiben",
+          "right": "hat geschrieben"
+        }
+      ],
+      "explanation": "Bewegung und Veränderung stehen mit sein, die meisten anderen Verben mit haben."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Plusquamperfekt und Futur",
+      "text": "Das Plusquamperfekt zeigt, was noch früher geschah: hatte oder war + Partizip II. „Er hatte den Hut verloren. Dann suchte er ihn.“\n\nDas Futur I zeigt, was kommen wird: werden + Infinitiv. „Ich werde dir helfen.“",
+      "tip": "Plusquamperfekt = hatte/war + Partizip II. Futur I = werden + Infinitiv."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Welche Zeitform ist das?",
+      "pairs": [
+        {
+          "left": "er hatte gelesen",
+          "right": "Plusquamperfekt"
+        },
+        {
+          "left": "er wird lesen",
+          "right": "Futur I"
+        },
+        {
+          "left": "er hat gelesen",
+          "right": "Perfekt"
+        },
+        {
+          "left": "er las",
+          "right": "Präteritum"
+        }
+      ],
+      "explanation": "Das Hilfsverb verrät die Zeit: hatte → Plusquamperfekt, wird → Futur, hat → Perfekt."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "„Wir werden zaubern.“ steht im Futur I.",
+      "answer": true,
+      "explanation": "werden + Infinitiv ergibt das Futur I."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Sechs Zeitformen",
+      "text": "Jetzt kennst du fast alle Zeitformen:\n\nPräsens: er liest\n\nPräteritum: er las\n\nPerfekt: er hat gelesen\n\nPlusquamperfekt: er hatte gelesen\n\nFutur I: er wird lesen\n\nFutur II: er wird gelesen haben\n\nDas Futur II sagt, was in der Zukunft schon vorbei sein wird. Es ist selten.",
+      "image": {
+        "sprite": "ill-deutsch-zeitstrahl",
+        "alt": "Drei Kerzen auf einem Brett: eine heruntergebrannte, eine brennende und eine neue; darunter ein Pfeil"
+      }
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Setze ins Perfekt: „Ich lese.“ → „Ich habe …“",
+      "answers": [
+        "gelesen"
+      ],
+      "explanation": "Perfekt: habe + Partizip II. Das Partizip II von lesen heißt gelesen."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Welche Zeitform ist „Sie waren gekommen.“?",
+      "options": [
+        "Plusquamperfekt",
+        "Perfekt",
+        "Präteritum"
+      ],
+      "answer": 0,
+      "explanation": "„waren“ ist Präteritum von sein. Mit dem Partizip II ergibt das Plusquamperfekt."
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Bilde das Futur I.",
+      "text": "Morgen ___ Grammatikus seinen Hut ___.",
+      "answers": [
+        "wird",
+        "finden"
+      ],
+      "distractors": [
+        "hat",
+        "gefunden"
+      ],
+      "explanation": "Futur I: werden + Infinitiv. Also: wird … finden."
+    }
+  ]
+}

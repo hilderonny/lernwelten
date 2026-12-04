@@ -183,7 +183,9 @@ The curriculum of an area lives in `areas/<area>/outline.json` (schema `Outline`
   | Agreement (Kongruenz) | partner look (Partnerlook) |
   | Preposition + case | sign on the door that decides the case; Wechselpräposition: arrow (Pfeil, wohin? → Akkusativ) / point (Punkt, wo? → Dativ) |
   | Valency | a spell's recipe: the verb says which ingredients (Ergänzungen) it needs |
-  | Sentence bracket (Satzklammer) | bookends (Buchstützen) holding the books of the Mittelfeld |
+  | Tenses (Präsens / Präteritum / Futur) | candles: one burning now, one already burnt down, one still new |
+  | Imperativ | Grammatikus commanding his magic broom (Zauberbesen) |
+  | Sentence bracket (Satzklammer), separable verbs | bookends (Buchstützen) holding the books of the Mittelfeld: „ruft … an“ |
   | Sentence parts (Satzglieder) | train carriages: they move as a whole (Umstellprobe) |
   | Subordinate clause | a bike trailer (Fahrradanhänger): cannot drive alone |
   | Readings (Lesarten) | one word, several costumes (Verkleidungen) |
