@@ -1,0 +1,101 @@
+{
+  "worldId": "deutsch",
+  "areaId": "verben",
+  "lessons": [
+    {
+      "id": "personalformen",
+      "title": "Wer tut es? Die Personalendungen",
+      "topic": "Konjugation im Präsens: Person (1., 2., 3.) und Numerus (Singular, Plural) zeigen sich an der Endung.",
+      "goals": [
+        "Du kannst die Präsensformen eines regelmäßigen Verbs bilden.",
+        "Du kannst an der Endung erkennen, wer etwas tut.",
+        "Du kannst das eingeschobene e erklären (du arbeitest, er redet)."
+      ]
+    },
+    {
+      "id": "finit-infinit",
+      "title": "Gebeugt oder nicht?",
+      "topic": "Finite Formen (nach Person gebeugt) und infinite Formen (Infinitiv, zu-Infinitiv, Partizip I und II); jeder einfache Satz hat genau ein finites Verb.",
+      "goals": [
+        "Du kannst finite und infinite Verbformen unterscheiden.",
+        "Du kannst das finite Verb in einem Satz finden."
+      ]
+    },
+    {
+      "id": "praeteritum",
+      "title": "Was war? Präsens und Präteritum",
+      "topic": "Die einfachen Zeiten Präsens und Präteritum; Präteritum schwacher Verben mit -te.",
+      "goals": [
+        "Du kannst Präsens und Präteritum unterscheiden.",
+        "Du kannst das Präteritum schwacher Verben bilden (spielte, spieltest)."
+      ]
+    },
+    {
+      "id": "starke-verben",
+      "title": "Starke Verben verwandeln sich",
+      "topic": "Starke Verben ändern den Stammvokal (Ablaut: singen – sang); Vokalwechsel im Präsens (geben – gibt, fahren – fährt); gemischte Verben (bringen – brachte).",
+      "goals": [
+        "Du kannst starke und schwache Verben unterscheiden.",
+        "Du kannst das Präteritum häufiger starker Verben bilden.",
+        "Du kannst den Vokalwechsel e → i(e) und a → ä im Präsens anwenden."
+      ]
+    },
+    {
+      "id": "stammformen",
+      "title": "Stammformen und Partizip II",
+      "topic": "Die vier Stammformen; Partizip II mit ge- und ohne ge- (verkauft, studiert).",
+      "goals": [
+        "Du kannst die Stammformen eines Verbs nennen.",
+        "Du kannst das Partizip II schwacher und starker Verben bilden.",
+        "Du kannst erklären, wann das Partizip II kein ge- bekommt."
+      ]
+    },
+    {
+      "id": "zusammengesetzte-zeiten",
+      "title": "Perfekt, Plusquamperfekt und Futur",
+      "topic": "Zusammengesetzte Zeiten mit Hilfsverb: Perfekt mit haben oder sein, Plusquamperfekt, Futur I.",
+      "goals": [
+        "Du kannst das Perfekt mit haben oder sein bilden.",
+        "Du kannst Plusquamperfekt und Futur I erkennen und bilden.",
+        "Du kannst die sechs Zeitformen eines Satzes bestimmen."
+      ]
+    },
+    {
+      "id": "trennbare-verben",
+      "title": "Trennbare Verben",
+      "topic": "Betonte Vorsilben werden im Hauptsatz abgetrennt und stehen am Ende (Er ruft mich an.); Partizip II und zu-Infinitiv (angerufen, anzurufen).",
+      "goals": [
+        "Du kannst trennbare und untrennbare Verben unterscheiden.",
+        "Du kannst trennbare Verben im Satz richtig verwenden.",
+        "Du kannst Partizip II und zu-Infinitiv trennbarer Verben bilden."
+      ]
+    },
+    {
+      "id": "hilfs-modalverben",
+      "title": "Hilfsverben und Modalverben",
+      "topic": "sein, haben, werden mit ihren unregelmäßigen Formen; Modalverben können, dürfen, müssen, sollen, wollen, mögen mit Infinitiv.",
+      "goals": [
+        "Du kannst die Präsensformen von sein, haben und werden bilden.",
+        "Du kannst Modalverben erkennen und richtig beugen (ich kann, er kann)."
+      ]
+    },
+    {
+      "id": "imperativ",
+      "title": "Befehlsform: Imperativ",
+      "topic": "Imperativ im Singular, Plural und in der Höflichkeitsform; Modus Indikativ und Imperativ.",
+      "goals": [
+        "Du kannst den Imperativ für du, ihr und Sie bilden.",
+        "Du kannst den Imperativ von Verben mit e → i bilden (gib!, lies!)."
+      ]
+    },
+    {
+      "id": "review-verben",
+      "title": "Die Zeitenuhr läuft wieder",
+      "topic": "Wiederholung: Personalformen, Zeitformen, starke, schwache und trennbare Verben, Modalverben, Imperativ.",
+      "goals": [
+        "Du kannst eine Verbform vollständig bestimmen (Person, Numerus, Zeit).",
+        "Du kannst Sätze in eine andere Zeitform setzen."
+      ]
+    }
+  ]
+}

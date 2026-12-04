@@ -1,0 +1,90 @@
+{
+  "worldId": "deutsch",
+  "areaId": "faelle",
+  "lessons": [
+    {
+      "id": "vier-faelle",
+      "title": "Die vier Fälle",
+      "topic": "Kasus, Genus und Numerus; die vier Fälle mit ihren Fragen (Wer oder was? Wessen? Wem? Wen oder was?).",
+      "goals": [
+        "Du kannst die vier Fälle mit ihren Fragen nennen.",
+        "Du kannst Kasus, Genus und Numerus unterscheiden.",
+        "Du kannst den Fall eines Nomens mit der Frage bestimmen."
+      ]
+    },
+    {
+      "id": "nominativ-akkusativ",
+      "title": "Nominativ und Akkusativ",
+      "topic": "Nominativ für das Subjekt, Akkusativ für das Objekt; nur der maskuline Artikel ändert sich (der → den).",
+      "goals": [
+        "Du kannst Nominativ und Akkusativ im Satz unterscheiden.",
+        "Du kannst den richtigen Artikel im Akkusativ einsetzen."
+      ]
+    },
+    {
+      "id": "dativ",
+      "title": "Der Dativ",
+      "topic": "Dativ mit der Frage Wem?; Artikel dem, der, den; Dativ Plural mit -n (den Kindern).",
+      "goals": [
+        "Du kannst den Dativ mit der Frage Wem? erkennen.",
+        "Du kannst Artikel im Dativ einsetzen.",
+        "Du kannst die Dativ-Plural-Endung -n anhängen."
+      ]
+    },
+    {
+      "id": "genitiv",
+      "title": "Der Genitiv",
+      "topic": "Genitiv mit der Frage Wessen?; des + -(e)s, der.",
+      "goals": [
+        "Du kannst den Genitiv mit der Frage Wessen? erkennen.",
+        "Du kannst Genitivformen wie des Hundes und der Katze bilden."
+      ]
+    },
+    {
+      "id": "artikeltabelle",
+      "title": "Die große Artikeltabelle",
+      "topic": "Bestimmte und unbestimmte Artikel in allen Fällen; kein und Possessivpronomen wie ein.",
+      "goals": [
+        "Du kannst die Artikel aller Fälle aus einer Tabelle ablesen.",
+        "Du kannst kein und mein wie ein beugen."
+      ]
+    },
+    {
+      "id": "n-deklination",
+      "title": "Besondere Nomen: n-Deklination",
+      "topic": "Nomen ändern sich im Genitiv und Plural; n-Deklination (der Junge, den Jungen), Feminina bleiben im Singular gleich.",
+      "goals": [
+        "Du kannst n-Deklinations-Nomen wie Junge, Mensch und Bär richtig beugen.",
+        "Du kannst erkennen, dass feminine Nomen im Singular unverändert bleiben."
+      ]
+    },
+    {
+      "id": "adjektiv-schwach",
+      "title": "Adjektivendungen nach der, die, das",
+      "topic": "Schwache Adjektivdeklination: nach dem bestimmten Artikel nur -e oder -en.",
+      "goals": [
+        "Du kannst nach dem bestimmten Artikel die Endung -e oder -en wählen.",
+        "Du kannst begründen, warum hier das Adjektiv nur -e oder -en braucht."
+      ]
+    },
+    {
+      "id": "adjektiv-stark-gemischt",
+      "title": "Adjektivendungen ohne Artikel und nach ein",
+      "topic": "Starke Deklination ohne Artikel (guter Wein) und gemischte nach ein, kein, mein (ein alter Hund).",
+      "goals": [
+        "Du kannst Adjektivendungen ohne Artikel bilden.",
+        "Du kannst Adjektivendungen nach ein, kein und mein bilden.",
+        "Du kannst erklären, warum das Adjektiv die Endung übernimmt, wenn der Artikel keine hat."
+      ]
+    },
+    {
+      "id": "review-faelle",
+      "title": "Die Fälle-Küche ist aufgeräumt",
+      "topic": "Wiederholung: Fälle bestimmen, Artikel, Nomen und Adjektive in allen Fällen.",
+      "goals": [
+        "Du kannst in einem Satz für jede Nomengruppe den Fall bestimmen.",
+        "Du kannst Artikel, Adjektiv und Nomen einer Gruppe passend beugen."
+      ]
+    }
+  ]
+}

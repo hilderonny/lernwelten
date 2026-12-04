@@ -1,0 +1,98 @@
+{
+  "worldId": "deutsch",
+  "areaId": "satzbau",
+  "lessons": [
+    {
+      "id": "satzarten",
+      "title": "Satzarten",
+      "topic": "Aussagesatz, Ergänzungsfrage, Entscheidungsfrage, Ausrufesatz und Aufforderungssatz; Satzzeichen und Kurzäußerungen.",
+      "goals": [
+        "Du kannst die fünf Satzarten unterscheiden.",
+        "Du kannst Ergänzungs- und Entscheidungsfragen bilden."
+      ]
+    },
+    {
+      "id": "satzglieder",
+      "title": "Satzglieder und Umstellprobe",
+      "topic": "Satzglieder lassen sich als Ganzes umstellen; Subjekt und Prädikat.",
+      "goals": [
+        "Du kannst Satzglieder mit der Umstellprobe finden.",
+        "Du kannst Subjekt und Prädikat bestimmen."
+      ]
+    },
+    {
+      "id": "objekte",
+      "title": "Objekte und Adverbiale",
+      "topic": "Akkusativ-, Dativ- und Präpositionalobjekt; adverbiale Bestimmungen für Zeit, Ort, Art und Grund.",
+      "goals": [
+        "Du kannst Akkusativ- und Dativobjekte mit der Frage bestimmen.",
+        "Du kannst Adverbiale nach Zeit, Ort, Art und Grund unterscheiden."
+      ]
+    },
+    {
+      "id": "verbstellung",
+      "title": "Wo steht das Verb?",
+      "topic": "Verberststellung (Entscheidungsfrage, Aufforderung), Verbzweitstellung (Aussage, W-Frage), Verbletztstellung (Nebensatz); zweite Stelle = zweites Satzglied.",
+      "goals": [
+        "Du kannst die Stellung des finiten Verbs bestimmen.",
+        "Du kannst aus der Verbstellung auf die Satzart schließen.",
+        "Du kannst erklären, warum „zweite Stelle“ das zweite Satzglied meint."
+      ]
+    },
+    {
+      "id": "satzklammer",
+      "title": "Die Satzklammer",
+      "topic": "Feldermodell: linke und rechte Klammer, Vorfeld, Mittelfeld, Nachfeld; im Vorfeld steht genau ein Satzglied.",
+      "goals": [
+        "Du kannst linke und rechte Satzklammer in einem Satz finden.",
+        "Du kannst Vorfeld, Mittelfeld und Nachfeld zuordnen."
+      ]
+    },
+    {
+      "id": "kongruenz",
+      "title": "Was zusammengehört, passt zusammen",
+      "topic": "Kongruenz: Subjekt und Verb in Person und Numerus; Artikel, Adjektiv und Nomen in Kasus, Genus und Numerus.",
+      "goals": [
+        "Du kannst Fehler in der Übereinstimmung von Subjekt und Verb finden.",
+        "Du kannst die Übereinstimmung in einer Nomengruppe prüfen."
+      ]
+    },
+    {
+      "id": "rektion",
+      "title": "Wörter bestimmen den Fall",
+      "topic": "Rektion: Präpositionen mit Akkusativ, Dativ oder Genitiv; Wechselpräpositionen (wohin? / wo?); Verben mit Dativ oder Akkusativ.",
+      "goals": [
+        "Du kannst den Fall nach häufigen Präpositionen bestimmen.",
+        "Du kannst bei Wechselpräpositionen Akkusativ und Dativ richtig wählen.",
+        "Du kannst Verben wie helfen und sehen mit dem richtigen Fall verwenden."
+      ]
+    },
+    {
+      "id": "valenz",
+      "title": "Was braucht ein Verb?",
+      "topic": "Valenz: wie viele und welche Ergänzungen ein Verb verlangt (schlafen, sehen, helfen, geben, warten auf).",
+      "goals": [
+        "Du kannst bestimmen, welche Ergänzungen ein Verb braucht.",
+        "Du kannst unvollständige Sätze erkennen und ergänzen."
+      ]
+    },
+    {
+      "id": "lesarten",
+      "title": "Ein Wort, viele Verkleidungen",
+      "topic": "Mehrdeutige Wörter (die, sein, laufen, Weg/weg) und wie Kongruenz, Rektion und Stellung die richtige Lesart verraten.",
+      "goals": [
+        "Du kannst mehrere Lesarten eines Wortes nennen.",
+        "Du kannst mit Grammatikregeln entscheiden, welche Lesart im Satz gemeint ist."
+      ]
+    },
+    {
+      "id": "review-satzbau",
+      "title": "Die Satzwerkstatt läuft",
+      "topic": "Wiederholung: Satzarten, Satzglieder, Verbstellung, Satzklammer, Kongruenz, Rektion, Valenz.",
+      "goals": [
+        "Du kannst einen Satz vollständig untersuchen: Satzart, Satzglieder, Verbstellung.",
+        "Du kannst fehlerhafte Sätze des Zauberers verbessern."
+      ]
+    }
+  ]
+}
