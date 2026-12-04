@@ -59,6 +59,7 @@ New art must look like it belongs to the existing set. Before drawing, render th
 - Main colour must stand out against the biome `background` (the inner field) and should not be the world's `accent` (the ring around it), so the symbol does not melt into the badge.
 - The motif matches the area's emoji (change the emoji if you change the motif) and is **not used by any other area** in any world (e.g. bricks are taken by `html/first-page`).
 - Symbols of one world are clearly different in shape **and** main colour.
+- At 16×16 many round objects with a handle look alike (hand mirror, magnifier, light bulb, lollipop). Compare the silhouette with all existing symbols, not only the motif name; if it can be mistaken for another symbol, pick another motif.
 
 **Achievement icon** (`ach-*` in `src/pixel/sprites/icons.js`)
 - One icon per category, 16×16, same rules as badge symbols.
