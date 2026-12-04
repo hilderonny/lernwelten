@@ -11,5 +11,14 @@
   },
   "badgeIcon": "area-deutsch-wortarten",
   "unlock": {},
-  "lessons": []
+  "lessons": [
+    "nomen",
+    "artikel",
+    "verb",
+    "adjektiv",
+    "pronomen",
+    "verbindungswoerter",
+    "kleine-woerter",
+    "review-wortarten"
+  ]
 }

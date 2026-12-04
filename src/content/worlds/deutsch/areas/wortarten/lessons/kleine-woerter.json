@@ -1,0 +1,143 @@
+{
+  "id": "kleine-woerter",
+  "title": "Adverbien, Zahlwörter, Interjektionen",
+  "intro": "Du lernst kleine Wörter kennen, die sich nie verändern.",
+  "audience": {
+    "minAge": 9,
+    "maxAge": 11
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Adverbien",
+      "text": "Adverbien sagen, unter welchen Umständen etwas passiert:\n\nZeit: heute, morgen\n\nOrt: hier, oben\n\nArt und Weise: gern\n\nGrund: deshalb\n\nAdverbien verändern sich nie. Sie bekommen keine Endung.",
+      "tip": "Adverbien sagen wann, wo, wie oder warum. Sie verändern sich nie."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Was gibt das Adverb an?",
+      "pairs": [
+        {
+          "left": "heute",
+          "right": "Zeit"
+        },
+        {
+          "left": "oben",
+          "right": "Ort"
+        },
+        {
+          "left": "gern",
+          "right": "Art und Weise"
+        },
+        {
+          "left": "deshalb",
+          "right": "Grund"
+        }
+      ],
+      "explanation": "Adverbien beantworten Fragen wie: Wann? Wo? Wie? Warum?"
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Adverbien bekommen vor einem Nomen eine Endung.",
+      "answer": false,
+      "explanation": "Adverbien verändern sich nie. Eine Endung bekommen Adjektive."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Zahlwörter",
+      "text": "Zahlwörter geben eine Anzahl an: eins, zwei, hundert.\n\nOder sie zeigen eine Reihenfolge: der erste, der zweite.",
+      "tip": "Zahlwörter nennen eine Anzahl oder Reihenfolge."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Welche Wörter sind Zahlwörter? „Der erste Band hat hundert Seiten und zwei Bilder.“ Mehrere Antworten sind richtig.",
+      "options": [
+        "erste",
+        "hundert",
+        "zwei",
+        "Band",
+        "Seiten"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "„erste“ zeigt eine Reihenfolge, „hundert“ und „zwei“ eine Anzahl."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Ausrufe",
+      "text": "Wörter wie au, oh, ach, hallo und hurra heißen Interjektionen. Es sind Ausrufe.\n\nSie stehen für sich und sind nicht fest in den Satz eingebaut: „Oh, mein Hut!“",
+      "tip": "Interjektionen sind Ausrufe wie au, oh, hurra."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Welches Wort ist in „Au, das tut weh!“ eine Interjektion?",
+      "options": [
+        "Au",
+        "das",
+        "tut",
+        "weh"
+      ],
+      "answer": 0,
+      "explanation": "„Au“ ist ein Ausruf. Er steht für sich, abgetrennt durch ein Komma."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Zu welcher Wortart gehört „hurra“?",
+      "answers": [
+        "Interjektion",
+        "Interjektionen",
+        "Ausruf"
+      ],
+      "explanation": "„hurra“ ist ein Ausruf, also eine Interjektion."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Partikeln",
+      "text": "Kleine Wörter wie doch, mal, ja und eben heißen Partikeln. Sie färben einen Satz.\n\n„Komm mal her!“ klingt freundlicher als „Komm her!“. Auch Partikeln verändern sich nie.",
+      "tip": "Partikeln wie doch und mal färben einen Satz."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Wörter sind in „Hilf mir doch mal!“ Partikeln? Mehrere Antworten sind richtig.",
+      "options": [
+        "doch",
+        "mal",
+        "Hilf",
+        "mir"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "„doch“ und „mal“ machen die Bitte freundlicher. „Hilf“ ist ein Verb, „mir“ ein Pronomen."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Setze zuerst ein Adverb der Zeit, dann ein Adverb des Ortes ein.",
+      "text": "Grammatikus sucht ___ seinen Hut. Er findet ihn ___.",
+      "answers": [
+        "heute",
+        "oben"
+      ],
+      "distractors": [
+        "Kerze",
+        "klug"
+      ],
+      "explanation": "„heute“ sagt wann, „oben“ sagt wo. Beide bleiben immer gleich."
+    }
+  ]
+}

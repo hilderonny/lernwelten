@@ -1,0 +1,158 @@
+{
+  "id": "review-wortarten",
+  "title": "Das Wörterregal ist sortiert",
+  "intro": "Du wiederholst alle Wortarten und hilfst Grammatikus, sein Regal fertig zu sortieren.",
+  "audience": {
+    "minAge": 9,
+    "maxAge": 11
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Offene und geschlossene Fächer",
+      "text": "Manche Fächer wachsen ständig. Immer kommen neue Nomen, Verben und Adjektive dazu, zum Beispiel „Smartphone“. Das sind offene Wortarten.\n\nAndere Fächer sind wie eine Schachtel Schachfiguren: Der Inhalt bleibt gleich. Artikel, Pronomen, Präpositionen und Konjunktionen sind geschlossene Wortarten.",
+      "tip": "Offen: Nomen, Verben, Adjektive. Geschlossen: Artikel, Pronomen, Präpositionen, Konjunktionen.",
+      "image": {
+        "sprite": "ill-deutsch-regal",
+        "alt": "Ein Regal mit neun Fächern, in jedem Fach stehen Bücher derselben Farbe"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welche Wortart ist offen, bekommt also immer neue Wörter?",
+      "options": [
+        "Nomen",
+        "Artikel",
+        "Präposition",
+        "Konjunktion"
+      ],
+      "answer": 0,
+      "explanation": "Für neue Dinge braucht man neue Namen. Darum wächst das Fach der Nomen ständig."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Welche Wortarten sind geschlossen? Mehrere Antworten sind richtig.",
+      "options": [
+        "Artikel",
+        "Pronomen",
+        "Verb",
+        "Präposition",
+        "Adjektiv"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Artikel, Pronomen und Präpositionen sind eine feste Menge. Verben und Adjektive kommen ständig dazu."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Alle Fächer im Überblick",
+      "text": "Das sind die Fächer im Wörterregal:\n\nNomen · Artikel · Verb · Adjektiv · Pronomen · Präposition · Konjunktion · Subjunktion · Adverb · Zahlwort · Interjektion · Partikel\n\nEin Tipp: Frage dich, was das Wort im Satz tut. Benennt es etwas? Begleitet es? Beschreibt es?"
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "„Die kluge Eule fliegt.“ Ordne jedes Wort seiner Wortart zu.",
+      "pairs": [
+        {
+          "left": "Die",
+          "right": "Artikel"
+        },
+        {
+          "left": "kluge",
+          "right": "Adjektiv"
+        },
+        {
+          "left": "Eule",
+          "right": "Nomen"
+        },
+        {
+          "left": "fliegt",
+          "right": "Verb"
+        }
+      ],
+      "explanation": "Der Artikel begleitet, das Adjektiv beschreibt, das Nomen benennt, das Verb sagt, was passiert."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne jedes Wort seiner Wortart zu.",
+      "pairs": [
+        {
+          "left": "mit",
+          "right": "Präposition"
+        },
+        {
+          "left": "er",
+          "right": "Pronomen"
+        },
+        {
+          "left": "und",
+          "right": "Konjunktion"
+        },
+        {
+          "left": "heute",
+          "right": "Adverb"
+        }
+      ],
+      "explanation": "„mit“ verbindet, „er“ steht für ein Nomen, „und“ verbindet Wörter, „heute“ sagt wann."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Ein Wort, zwei Fächer",
+      "text": "Manche Wörter passen in zwei Fächer. Dann entscheidet der Satz.\n\n„Der Weg ist lang.“ – Nomen, großgeschrieben.\n\n„Der Hut ist weg.“ – Adverb, kleingeschrieben.\n\nWie ein Wort mit zwei Verkleidungen: Erst der Satz zeigt, welche es gerade trägt.",
+      "tip": "Welches Fach passt, zeigt erst der Satz."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "„Weg“ in „Der Weg ist lang.“ ist ein Nomen.",
+      "answer": true,
+      "explanation": "Vor „Weg“ steht ein Artikel und es ist großgeschrieben. Es ist ein Nomen."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Was ist „weg“ in „Der Hut ist weg.“?",
+      "options": [
+        "ein Adverb",
+        "ein Nomen",
+        "ein Verb"
+      ],
+      "answer": 0,
+      "explanation": "„weg“ sagt, wo der Hut ist – nämlich nicht da. Es ist ein Adverb und klein geschrieben."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Zu welcher Wortart gehört „unter“?",
+      "answers": [
+        "Präposition",
+        "Präpositionen"
+      ],
+      "explanation": "„unter“ zeigt, wo etwas ist: „unter dem Tisch“. Es ist eine Präposition."
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Grammatikus sortiert die letzten Wörter. Hilf ihm.",
+      "text": "„fliegt“ ist ein ___. „klug“ ist ein ___.",
+      "answers": [
+        "Verb",
+        "Adjektiv"
+      ],
+      "distractors": [
+        "Nomen",
+        "Artikel"
+      ],
+      "explanation": "„fliegt“ sagt, was passiert, „klug“ beschreibt. Das Wörterregal ist sortiert!"
+    }
+  ]
+}

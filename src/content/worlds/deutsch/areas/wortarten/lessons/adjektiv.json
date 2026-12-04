@@ -1,0 +1,135 @@
+{
+  "id": "adjektiv",
+  "title": "Adjektive – wie ist etwas?",
+  "intro": "Du lernst, was Adjektive sind und wie man sie steigert.",
+  "audience": {
+    "minAge": 9,
+    "maxAge": 11
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Wie ist etwas?",
+      "text": "Adjektive beschreiben, wie etwas ist: alt, klug, hell, weich. Man nennt sie auch Wiewörter.\n\nFrage: Wie ist der Zauberer? – Alt und zerstreut.",
+      "tip": "Adjektive beschreiben, wie etwas ist."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Welche Wörter sind Adjektive? Mehrere Antworten sind richtig.",
+      "options": [
+        "klug",
+        "Kerze",
+        "hell",
+        "schläft",
+        "weich"
+      ],
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "klug, hell und weich beschreiben, wie etwas ist. „Kerze“ ist ein Nomen, „schläft“ ein Verb."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Mit Endung vor dem Nomen",
+      "text": "Steht ein Adjektiv vor einem Nomen, bekommt es eine Endung: der alte Zauberer, eine kluge Eule.\n\nSteht es nach „ist“ oder „sind“, bleibt es ohne Endung: „Der Zauberer ist alt.“",
+      "tip": "Vor dem Nomen bekommt das Adjektiv eine Endung."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "In „Die Eule ist klug.“ hat das Adjektiv keine Endung.",
+      "answer": true,
+      "explanation": "„klug“ steht nach „ist“ und nicht vor einem Nomen. Darum hat es keine Endung."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Setze das Adjektiv „spitz“ richtig ein.",
+      "text": "Grammatikus hat einen ___ Hut.",
+      "answers": [
+        "spitzen"
+      ],
+      "distractors": [
+        "spitz",
+        "spitzer"
+      ],
+      "explanation": "Vor dem Nomen bekommt das Adjektiv eine Endung: einen spitzen Hut."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Steigern",
+      "text": "Viele Adjektive kann man steigern. So vergleichst du Dinge:\n\nPositiv: hoch\n\nKomparativ: höher (als)\n\nSuperlativ: am höchsten\n\nViele kurze Adjektive bekommen dabei einen Umlaut: alt – älter – am ältesten.",
+      "tip": "Positiv – Komparativ – Superlativ: hoch – höher – am höchsten.",
+      "image": {
+        "sprite": "ill-deutsch-steigerung",
+        "alt": "Drei Bücherstapel nebeneinander: ein niedriger, ein höherer und ein sehr hoher"
+      }
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "prompt": "Bringe die Formen in die richtige Reihenfolge: vom Positiv zum Superlativ.",
+      "items": [
+        "klein",
+        "kleiner",
+        "am kleinsten"
+      ],
+      "explanation": "Erst die Grundstufe (Positiv), dann der Komparativ mit -er, dann der Superlativ mit am …-sten."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne die Stufe zu.",
+      "pairs": [
+        {
+          "left": "schnell",
+          "right": "Positiv"
+        },
+        {
+          "left": "schneller",
+          "right": "Komparativ"
+        },
+        {
+          "left": "am schnellsten",
+          "right": "Superlativ"
+        }
+      ],
+      "explanation": "Der Komparativ endet auf -er. Der Superlativ steht mit „am“ und endet auf -sten."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Ausnahmen",
+      "text": "Manche Adjektive steigern sich ganz anders:\n\ngut – besser – am besten\n\nviel – mehr – am meisten\n\nDiese Formen musst du dir merken.",
+      "tip": "gut – besser – am besten. viel – mehr – am meisten."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Ergänze die Steigerung: gut – besser – am …",
+      "answers": [
+        "besten",
+        "am besten"
+      ],
+      "explanation": "„gut“ ist eine Ausnahme: gut – besser – am besten."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Welcher Satz ist richtig?",
+      "options": [
+        "Die Eule ist klüger als die Katze.",
+        "Die Eule ist kluger als die Katze.",
+        "Die Eule ist mehr klug als die Katze."
+      ],
+      "answer": 0,
+      "explanation": "„klug“ bekommt im Komparativ einen Umlaut: klug – klüger – am klügsten."
+    }
+  ]
+}
