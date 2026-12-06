@@ -75,6 +75,7 @@ bewusst nicht: alles funktioniert auch unterwegs ohne Kopfhörer.
 - **Erfolge:** 12 Erfolge in drei Gruppen (Meilensteine, Perfektion, Entdecker), z. B. 10 Lektionen, ein Gebiet mit lauter 3 Sternen oder Lektionen in jeder Welt. Alle sind im Profil mit Fortschritt sichtbar, werden nie wieder entzogen und hängen nie von Zeit oder Tempo ab. Drei Erfolge schalten besondere Avatar-Gegenstände frei.
 - **Keine Währung:** Es gibt keine Münzen und keinen Shop – Gegenstände gibt es nur über Level und Erfolge.
 - **Spielstand übertragen:** per Export/Import einer JSON-Datei.
+- **Weitergeben:** Im Profil steht ein QR-Code zur App – Freunde fotografieren ihn ab und können sofort mitspielen. „Link teilen“ verschickt den Link über das Teilen-Menü des Geräts (oder kopiert ihn).
 
 ## Entwicklung
 
@@ -103,9 +104,10 @@ src/pixel/                   Palette, Sprites als Text, Biome, Rasterisierer, Av
 src/map/                     Kartengenerator und -zeichnung
 src/lib/progression.js       Spielregeln: XP, Level, Herzen, Freischaltungen, Abzeichen, Erfolge
 src/lib/grade.js             Antwortprüfung
+src/lib/share.js             App-Link und Teilen
 src/stores/game.js           Spielstand (localStorage, Export/Import)
 src/views/, src/components/  Oberfläche
-scripts/                     Inhaltsgenerierung und -validierung
+scripts/                     Inhaltsgenerierung und -validierung, QR-Code (make-qr.mjs)
 ```
 
 ## Inhalte erstellen

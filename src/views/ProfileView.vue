@@ -11,11 +11,17 @@ import PixelBadge from '../components/pixel/PixelBadge.vue'
 import { worlds, areasOf, badgeOf } from '../content/index.js'
 import { CATEGORIES, STAT_UNITS, achievementById } from '../content/achievements.js'
 import PixelAchievement from '../components/pixel/PixelAchievement.vue'
-import { appQr, share } from '../pixel/sprites/qr.js'
+import { APP_URL, shareApp } from '../lib/share.js'
 
 const game = useGameStore()
 const slotNames = { hair: 'Frisur', top: 'Oberteil', bottom: 'Unterteil', hat: 'Kopf', accessory: 'Accessoire' }
 const message = ref('')
+const shareMessage = ref('')
+const shareTexts = { copied: 'Link kopiert – füge ihn in eine Nachricht ein.', failed: `Teilen geht hier nicht. Der Link: ${APP_URL}` }
+
+async function onShare() {
+  shareMessage.value = shareTexts[await shareApp()] ?? ''
+}
 
 // Every area that can be earned (has lessons) or already was, grouped by world.
 const badgeGroups = computed(() => worlds.map((w) => ({
@@ -149,8 +155,9 @@ function onReset() {
     <section class="card share-card">
       <h2>Lernwelten weitergeben</h2>
       <p>Zeig diesen Code deinen Freunden. Sie fotografieren ihn mit der Handykamera und können sofort mitspielen.</p>
-      <div class="qr-frame"><PixelSprite :sprite="appQr" :scale="6" alt="QR-Code zu hilderonny.github.io/lernwelten" /></div>
-      <button class="share-button"><PixelSprite :sprite="share" :scale="3" /> Link teilen</button>
+      <div class="qr-frame"><PixelSprite sprite="app-qr" :scale="6" alt="QR-Code zur Lernwelten-Webseite" /></div>
+      <div><button class="share-button" @click="onShare"><PixelSprite sprite="share" :scale="3" /> Link teilen</button></div>
+      <p v-if="shareMessage" role="status">{{ shareMessage }}</p>
     </section>
 
     <section class="card">
