@@ -115,7 +115,19 @@ export const sparkle = sprite('sparkle', `
 `)
 sparkle.fps = 6
 
-export const icons = [heart, heartEmpty, star, starEmpty, lock, check, cross, flame, arrowRight, arrowLeft, book, sparkle]
+// Share: arrow out of a tray (profile „Link teilen“).
+export const share = sprite('share', `
+  ...00...
+  ..0000..
+  .0.00.0.
+  ...00...
+  00.00.00
+  0......0
+  0......0
+  00000000
+`)
+
+export const icons = [heart, heartEmpty, star, starEmpty, lock, check, cross, flame, arrowRight, arrowLeft, book, sparkle, share]
 
 // Achievement icons, 16×16, one per category (unearned = grey recolour).
 export const achMilestone = sprite('ach-milestone', `
