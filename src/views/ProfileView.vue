@@ -11,6 +11,7 @@ import PixelBadge from '../components/pixel/PixelBadge.vue'
 import { worlds, areasOf, badgeOf } from '../content/index.js'
 import { CATEGORIES, STAT_UNITS, achievementById } from '../content/achievements.js'
 import PixelAchievement from '../components/pixel/PixelAchievement.vue'
+import { appQr, share } from '../pixel/sprites/qr.js'
 
 const game = useGameStore()
 const slotNames = { hair: 'Frisur', top: 'Oberteil', bottom: 'Unterteil', hat: 'Kopf', accessory: 'Accessoire' }
@@ -143,6 +144,13 @@ function onReset() {
           </li>
         </ul>
       </div>
+    </section>
+
+    <section class="card share-card">
+      <h2>Lernwelten weitergeben</h2>
+      <p>Zeig diesen Code deinen Freunden. Sie fotografieren ihn mit der Handykamera und können sofort mitspielen.</p>
+      <div class="qr-frame"><PixelSprite :sprite="appQr" :scale="6" alt="QR-Code zu hilderonny.github.io/lernwelten" /></div>
+      <button class="share-button"><PixelSprite :sprite="share" :scale="3" /> Link teilen</button>
     </section>
 
     <section class="card">

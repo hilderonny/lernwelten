@@ -210,3 +210,7 @@ code.mono { background: var(--c-4); padding: 0 .25em; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .node-fog { display: none; }
 }
+
+.share-card { text-align: center; }
+.qr-frame { display: inline-block; line-height: 0; box-shadow: var(--frame); margin: .5rem 0; }
+.share-button { display: inline-flex; align-items: center; gap: .6rem; background: var(--accent); font-weight: 700; }
