@@ -179,7 +179,7 @@ body:has(.bottom-nav) .page { min-height: calc(100dvh - 60px - var(--nav-space))
 
 /* Profile */
 .profile { display: flex; gap: 1.5rem; align-items: center; flex-wrap: wrap; }
-.profile > div { flex: 1; min-width: 200px; }
+.profile > div:not(.avatar-stage) { flex: 1; min-width: 200px; }
 .avatar-stage { background: var(--c-c); box-shadow: var(--frame); line-height: 0; margin: var(--px); }
 .swatch { width: 52px; height: 52px; padding: 8px; display: grid; }
 .swatch > span { display: block; box-shadow: 0 0 0 2px var(--line); }
