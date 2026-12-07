@@ -63,7 +63,7 @@ Wahr/Falsch, Lückentext, Reihenfolge, Zuordnen und Freitext – auf Wunsch mit
 Code-Beispielen. Lernkarten können eine Pixel-Illustration zeigen. Ton gibt es
 bewusst nicht: alles funktioniert auch unterwegs ohne Kopfhörer.
 
-Unten am Bildschirm führt eine Leiste zu den Seiten **Welten**, **Ich** (Name und Avatar), **Abzeichen**, **Erfolge** und **Mehr** (Weitergeben und Spielstand). In Lektionen ist sie ausgeblendet.
+Unten am Bildschirm führt eine Leiste zu den Seiten **Welten**, **Ich** (Name und Avatar), **Abzeichen**, **Erfolge** und **Mehr** (Weitergeben und Spielstand). „Welten“ bringt dich zurück in das Gebiet, in dem du zuletzt warst; nochmal antippen führt zur Weltenübersicht. In Lektionen ist sie ausgeblendet.
 
 ## Spielregeln
 

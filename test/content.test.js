@@ -6,7 +6,7 @@ import { EXERCISE_TYPES, Exercise } from '../src/content/schema.js'
 import { items, SLOTS } from '../src/content/items.js'
 import { achievements, achievementById, CATEGORIES, STATS, STAT_UNITS } from '../src/content/achievements.js'
 import { getSprite } from '../src/pixel/sprites/index.js'
-import { NAV_ITEMS, isNavActive } from '../src/nav.js'
+import { NAV_ITEMS, isNavActive, worldsPathOf, navTarget } from '../src/nav.js'
 import { existsSync } from 'node:fs'
 import { worlds, areasOf, lessonTitle, loadLesson } from '../src/content/index.js'
 
@@ -157,6 +157,17 @@ describe('bottom navigation (M7)', () => {
     expect(isNavActive(worldsItem, '/me')).toBe(false)
     expect(isNavActive(me, '/me')).toBe(true)
     expect(isNavActive(me, '/')).toBe(false)
+  })
+  it('„Welten“ returns to the last world/area page, re-tap goes to the overview', () => {
+    const [worldsItem, me] = NAV_ITEMS
+    expect(worldsPathOf('/world/python/basics/lesson/l1')).toBe('/world/python/basics')
+    expect(worldsPathOf('/world/python')).toBe('/world/python')
+    expect(worldsPathOf('/')).toBe('/')
+    expect(worldsPathOf('/me')).toBe(null)
+    expect(navTarget(worldsItem, '/me', '/world/python/basics')).toBe('/world/python/basics')
+    expect(navTarget(worldsItem, '/world/python/basics', '/world/python/basics')).toBe('/')
+    expect(navTarget(me, '/badges', '/world/python')).toBe('/me')
+    expect(src('src/main.js')).toContain('rememberWorldsPath(to.path)')
   })
   it('is wired into the app (hidden in lessons), routes come from it, old /profile redirects', () => {
     expect(src('src/App.vue')).toMatch(/<BottomNav v-if="!inLesson"/)

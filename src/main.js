@@ -9,7 +9,7 @@ import '@fontsource/handjet/latin-700.css'
 import '@fontsource/jetbrains-mono/latin-400.css'
 import './style.css'
 import { applyPaletteVars } from './pixel/css.js'
-import { NAV_ITEMS } from './nav.js'
+import { NAV_ITEMS, rememberWorldsPath } from './nav.js'
 
 const router = createRouter({
   // Hash history works on any static host without rewrite rules.
@@ -31,6 +31,9 @@ if (import.meta.env.DEV) {
   router.addRoute({ path: '/review', component: () => import('./views/ReviewView.vue') })
   router.addRoute({ path: '/styleguide', component: () => import('./views/StyleguideView.vue') })
 }
+
+// „Welten“ in the bottom nav returns to the last world/area page.
+router.afterEach((to) => rememberWorldsPath(to.path))
 
 applyPaletteVars(document.documentElement)
 const app = createApp(App).use(createPinia()).use(router)
