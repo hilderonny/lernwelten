@@ -90,12 +90,13 @@ describe('biomes', () => {
 })
 
 describe('avatar items', () => {
-  it('reference existing sprites of the right size', () => {
+  it('reference existing sprites of the right size for their slot', () => {
+    const size = { pet: [16, 16], mount: [48, 16], background: [64, 48] }
     for (const i of items) {
       expect(SLOTS).toContain(i.slot)
       const s = getSprite(i.sprite)
       expect(s, i.id).toBeTruthy()
-      expect([s.w, s.h]).toEqual([32, 32])
+      expect([s.w, s.h], i.id).toEqual(size[i.slot] ?? [32, 32])
     }
   })
   it('starter set and unlockables match the plan', () => {

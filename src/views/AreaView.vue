@@ -21,6 +21,8 @@ const unlocked = computed(() => game.isAreaUnlocked(area.value))
 const ref_ = computed(() => `${props.worldId}/${props.areaId}`)
 // The map celebrates once when it opens with an unseen badge.
 const celebrate = computed(() => game.unseenBadge(ref_.value))
+// Area item unlocked with the badge (M8), shown as „Belohnung“.
+const reward = computed(() => game.areaItem(ref_.value))
 const showDialog = ref(false)
 function closeDialog() {
   showDialog.value = false
@@ -47,6 +49,10 @@ const nodes = computed(() => {
       <PixelBadge v-if="game.hasBadge(ref_)" v-bind="badge" :title="area.title" :scale="1" />
       {{ game.doneCount(worldId, area) }}/{{ area.lessons.length }} Lektionen geschafft<template v-if="game.hasBadge(ref_)"> · Abzeichen verdient</template>
     </p>
+    <p v-if="reward" class="hint area-reward">
+      <PixelSprite v-if="!game.hasBadge(ref_)" sprite="lock" />
+      Belohnung: {{ reward.name }}<template v-if="!game.hasBadge(ref_)"> (für das Abzeichen)</template><template v-else> · freigeschaltet</template>
+    </p>
     <p v-if="!unlocked" class="note"><PixelSprite sprite="lock" /> Dieses Gebiet ist noch gesperrt.</p>
     <p v-if="game.fitsAge(area.audience) === false" class="note">
       Empfohlen für {{ area.audience.minAge }}–{{ area.audience.maxAge }} Jahre – du kannst trotzdem loslegen.
@@ -55,7 +61,7 @@ const nodes = computed(() => {
     <AreaMap v-else :key="`${worldId}/${areaId}`" :world-id="worldId" :area-id="areaId" :biome="theme.biome"
       :nodes="nodes" :unlocked="unlocked" :done-id="route.query.done ?? null" :celebrate="celebrate" @celebrate="showDialog = true" />
     <!-- Order: level-up/achievements (App) first, then the area badge. -->
-    <BadgeDialog v-if="showDialog && !game.pendingRewards" :badge="badge" :title="area.title" @close="closeDialog" />
+    <BadgeDialog v-if="showDialog && !game.pendingRewards" :badge="badge" :title="area.title" :item="reward" @close="closeDialog" />
   </main>
   <main v-else class="page"><p class="note">Dieses Gebiet gibt es nicht. <RouterLink to="/">Zu den Welten</RouterLink></p></main>
 </template>

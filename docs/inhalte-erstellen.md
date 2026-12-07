@@ -17,7 +17,7 @@ Welten sind immer offen. Gesperrt sein können nur Gebiete (z. B. „Fortgeschri
 ## Überblick
 
 ```
-1. /welt-gliedern <welt>                 → Welt und ihre Gebiete anlegen – du gibst frei
+1. /welt-gliedern <welt>                 → Welt, Gebiete und Gebiets-Items anlegen – du gibst frei
 2. /gebiet-gliedern <welt> <gebiet>      → Gliederung eines Gebiets (Lektionen, Lernziele) – du gibst frei
 3. /lektionen-erstellen <welt> <gebiet>  → Lektionen schreiben, prüfen, eintragen
 4. Prüfen in der Vorschau                → Rückmeldung, Korrekturen
@@ -44,6 +44,8 @@ Optional gleich mit Wünschen, dann entfällt die Rückfrage:
 ```
 
 Die Sitzung legt `world.json` und für jedes Gebiet eine `area.json` an und zeigt dir die Gebiete als Tabelle. Erst wenn du zustimmst, wird committet.
+
+**Gebiets-Items:** Für jedes neue Gebiet schlägt die Sitzung außerdem einen Avatar-Gegenstand vor (Name, Platz, Idee), den man zusammen mit dem Abzeichen bekommt. Regeln: genau einer pro Gebiet (auch für Nebengebiete), innerhalb einer Welt jeder auf einem anderen Platz (Oberteil, Unterteil, Kopf, Accessoire, Begleiter, Fahrzeug, Hintergrund – nie Frisur), damit die ganze Welt ein tragbares Set ergibt; kein Name doppelt; Fahrzeuge sind Dinge, auf denen die Figur steht (keine Reittiere). Gezeichnet wird erst, wenn du die Vorschläge freigegeben hast. Ansehen kannst du sie im Style-Guide (`#/styleguide`, Abschnitte „Ausrüstung ab Level 11 und Gebiets-Items“ und „Welt-Sets“). Fehlt einem Gebiet sein Item, schlägt `npm test` fehl.
 
 ## 2. Gebiet gliedern
 

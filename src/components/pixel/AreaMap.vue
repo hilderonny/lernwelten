@@ -7,6 +7,7 @@ import { useRouter } from 'vue-router'
 import { generateMap, TILE, WIDTH } from '../../map/generate.js'
 import { biomes } from '../../pixel/biomes/index.js'
 import { reducedMotion } from '../../pixel/raster.js'
+import { FIGURE_X, FIGURE_Y } from '../../pixel/avatar.js'
 import { useGameStore } from '../../stores/game.js'
 import MapCanvas from './MapCanvas.vue'
 import PixelSprite from './PixelSprite.vue'
@@ -150,8 +151,8 @@ onBeforeUnmount(() => observer?.disconnect())
         </template>
       </div>
       <div v-if="avatarCell && unlocked" class="map-avatar" aria-hidden="true"
-        :style="{ left: (avatarCell.x * TILE - 8) * scale + 'px', top: (avatarCell.y * TILE + 7 - 31) * scale + 'px' }">
-        <PixelAvatar :avatar="game.avatar" :scale="scale" alt="" />
+        :style="{ left: (avatarCell.x * TILE - 8 - FIGURE_X) * scale + 'px', top: (avatarCell.y * TILE + 7 - 31 - FIGURE_Y) * scale + 'px' }">
+        <PixelAvatar :avatar="game.avatar" view="companions" :scale="scale" alt="" />
       </div>
     </div>
     <p class="map-hint" aria-live="polite">{{ hint }}</p>

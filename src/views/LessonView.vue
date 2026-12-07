@@ -8,7 +8,7 @@ import { loadLesson, getWorld, getArea, areaTheme } from '../content/index.js'
 import { exercisesOf } from '../content/schema.js'
 import { useGameStore } from '../stores/game.js'
 import { grade, solutionText } from '../lib/grade.js'
-import { MAX_HEARTS, HEART_REGEN_RUN, lessonStars } from '../lib/progression.js'
+import { HEART_REGEN_RUN, lessonStars } from '../lib/progression.js'
 import ExerciseView from '../components/exercises/ExerciseView.vue'
 import LearnCard from '../components/LearnCard.vue'
 import InlineText from '../components/InlineText.vue'
@@ -26,7 +26,8 @@ const lesson = ref(null)
 const queue = ref([])
 const total = ref(0)
 const solved = ref(0)
-const hearts = ref(MAX_HEARTS)
+const maxHearts = ref(game.maxHearts) // level at lesson start counts
+const hearts = ref(maxHearts.value)
 const run = ref(0)
 const mistakes = ref(0)
 const response = ref(null)
@@ -44,7 +45,8 @@ async function start() {
   lesson.value ??= await loadLesson(props.worldId, props.areaId, props.lessonId)
   queue.value = [...lesson.value.steps]
   total.value = queue.value.length
-  solved.value = 0; hearts.value = MAX_HEARTS; run.value = 0; mistakes.value = 0
+  maxHearts.value = game.maxHearts
+  solved.value = 0; hearts.value = maxHearts.value; run.value = 0; mistakes.value = 0
   xpGained.value = 0; feedback.value = null; response.value = null
   state.value = 'play'
 }
@@ -54,7 +56,7 @@ function check() {
   const correct = grade(ex, response.value)
   if (correct) {
     run.value++
-    if (run.value % HEART_REGEN_RUN === 0 && hearts.value < MAX_HEARTS) hearts.value++
+    if (run.value % HEART_REGEN_RUN === 0 && hearts.value < maxHearts.value) hearts.value++
   } else {
     run.value = 0
     mistakes.value++
@@ -98,8 +100,8 @@ onMounted(async () => { lesson.value = await loadLesson(props.worldId, props.are
       <div class="progress" role="progressbar" :aria-valuenow="Math.round(progress * 100)" aria-valuemin="0" aria-valuemax="100" aria-label="Fortschritt">
         <div :style="{ width: progress * 100 + '%' }" />
       </div>
-      <span class="hearts" role="img" :aria-label="`${hearts} von ${MAX_HEARTS} Herzen`">
-        <PixelSprite v-for="i in MAX_HEARTS" :key="i" :sprite="i <= hearts ? 'heart' : 'heart-empty'" :scale="2"
+      <span class="hearts" role="img" :aria-label="`${hearts} von ${maxHearts} Herzen`">
+        <PixelSprite v-for="i in maxHearts" :key="i" :sprite="i <= hearts ? 'heart' : 'heart-empty'" :scale="2"
           :class="{ 'heart-lost': i - 1 === lostHeart }" />
       </span>
     </header>

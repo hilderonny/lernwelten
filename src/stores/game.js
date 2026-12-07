@@ -4,13 +4,14 @@ import { z } from 'zod'
 import {
   levelFromXp, lessonXp, lessonStars, isAreaUnlocked, visibleRewards, newBadges,
   gameStats, achievementProgress, newAchievements, levelUpRewards, isItemUnlocked,
+  maxHearts, levelUpHearts,
 } from '../lib/progression.js'
 import { items, SLOTS, skinTones, hairColors, itemById, defaultAvatar } from '../content/items.js'
 import { getArea, allAreaRefs, worlds, areasOf } from '../content/index.js'
 import { achievements as achievementDefs, achievementById } from '../content/achievements.js'
 
 const STORAGE_KEY = 'lernwelten.save'
-export const SAVE_VERSION = 6
+export const SAVE_VERSION = 7
 
 export const SaveGame = z.object({
   version: z.literal(SAVE_VERSION),
@@ -52,6 +53,8 @@ function freshSave() {
  * (no celebration for old progress).
  * v5 → v6: achievements and level-up; everything already reached is stored
  * as seen and `seenLevel` = current level (no celebration for old progress).
+ * v6 → v7: new avatar slots `pet`, `mount`, `background` (empty); area items
+ * of badges already earned are unlocked silently (derived from `badges`).
  * Unknown achievement ids (content changed) are dropped on every load.
  */
 export function migrateSave(data) {
@@ -70,6 +73,10 @@ export function migrateSave(data) {
     const earnedAt = new Date().toISOString()
     const ids = newAchievements(achievementDefs, statsOf(data), {})
     data = { ...data, version: 6, achievements: Object.fromEntries(ids.map((id) => [id, { earnedAt, seen: true }])), seenLevel: levelFromXp(data.xp ?? 0) }
+  }
+  if (data?.version === 6) {
+    const equipped = { pet: null, mount: null, background: null, ...data.avatar?.equipped }
+    data = { ...data, version: 7, avatar: { ...data.avatar, equipped } }
   }
   if (data?.achievements && typeof data.achievements === 'object') {
     data = { ...data, achievements: Object.fromEntries(Object.entries(data.achievements).filter(([id]) => achievementById(id))) }
@@ -127,16 +134,22 @@ export const useGameStore = defineStore('game', {
   state: load,
   getters: {
     level: (s) => levelFromXp(s.xp),
-    /** Unlocked items plus the next level's rewards (`locked: true`). */
+    /**
+     * Unlocked items plus the next level's rewards (`locked: true`), and all
+     * achievement and area items (locked until earned, never a surprise).
+     */
     visibleItems() {
-      const unlocked = { level: this.level, achievements: this.achievements }
       return [
         ...visibleRewards(items, this.level),
-        ...items.filter((i) => i.achievement).map((i) => ({ ...i, locked: !isItemUnlocked(i, unlocked) })),
+        ...items.filter((i) => i.achievement || i.area).map((i) => ({ ...i, locked: !this.isItemUnlocked(i) })),
       ]
     },
     isItemUnlocked() {
-      return (item) => isItemUnlocked(item, { level: this.level, achievements: this.achievements })
+      return (item) => isItemUnlocked(item, { level: this.level, achievements: this.achievements, badges: this.badges })
+    },
+    /** Hearts per lesson at the current level (3/4/5). */
+    maxHearts() {
+      return maxHearts(this.level)
     },
     stats: (s) => statsOf(s),
     /** Every achievement with progress (`{ current, goal, done }`) and `earned`. */
@@ -145,15 +158,21 @@ export const useGameStore = defineStore('game', {
     },
     achievementCount: (s) => Object.keys(s.achievements).length,
     /**
-     * Rewards not celebrated yet, or null: `{ level, levelItems, achievements }`
-     * (`level` null without level-up; achievement entries carry their `item`).
+     * Rewards not celebrated yet, or null: `{ level, levelItems, hearts, achievements }`
+     * (`level` null without level-up; `hearts` = new hearts per lesson or null;
+     * achievement entries carry their `item`).
      */
     pendingRewards() {
       const up = this.level > this.seenLevel
       const fresh = achievementDefs.filter((d) => this.achievements[d.id]?.seen === false)
         .map((d) => ({ ...d, item: items.find((i) => i.achievement === d.id) ?? null }))
       if (!up && !fresh.length) return null
-      return { level: up ? this.level : null, levelItems: up ? levelUpRewards(items, this.seenLevel, this.level) : [], achievements: fresh }
+      return {
+        level: up ? this.level : null,
+        levelItems: up ? levelUpRewards(items, this.seenLevel, this.level) : [],
+        hearts: up ? levelUpHearts(this.seenLevel, this.level) : null,
+        achievements: fresh,
+      }
     },
     isLessonDone: (s) => (worldId, areaId, lessonId) => !!s.completed[`${worldId}/${areaId}/${lessonId}`],
     starsOf: (s) => (worldId, areaId, lessonId) => s.completed[`${worldId}/${areaId}/${lessonId}`]?.stars ?? 0,
@@ -164,6 +183,8 @@ export const useGameStore = defineStore('game', {
     /** `ref` = "world/area". An area without lessons is never done. */
     isAreaDone: (s) => areaDoneIn(s.completed),
     hasBadge: (s) => (ref) => !!s.badges[ref],
+    /** The item unlocked by the badge of area `ref` ("world/area"), or null. */
+    areaItem: () => (ref) => items.find((i) => i.area === ref) ?? null,
     /** True when the area's badge is earned but its celebration not shown yet. */
     unseenBadge: (s) => (ref) => s.badges[ref]?.seen === false,
     badgeCount: (s) => Object.keys(s.badges).length,
