@@ -4,7 +4,7 @@
 Jugendliche und alle, die gern Neues lernen. In thematischen **Welten** –
 Programmieren, Schulfächer, Sprachen, KI-Kompetenz und mehr – folgst du
 **Lernpfaden** aus kurzen Lektionen, sammelst Erfahrungspunkte, steigst Level
-auf und schaltest Kleidung für deinen Pixel-Avatar frei. Jeder Lernpfad ist eine
+auf und schaltest Kleidung, Begleiter, Fahrzeuge und Hintergründe für deinen Pixel-Avatar frei. Jeder Lernpfad ist eine
 begehbare Pixel-Karte – vom Dschungel bis zur Wüstenpyramide.
 
 ▶️ **Jetzt spielen: <https://hilderonny.github.io/lernwelten/#/>**
@@ -68,14 +68,16 @@ Unten am Bildschirm führt eine Leiste zu den Seiten **Welten**, **Ich** (Name u
 ## Spielregeln
 
 - **XP & Level:** 10 XP pro richtiger Antwort, +20 für eine fehlerfreie Lektion. Level schalten Lernpfade und Avatar-Gegenstände frei.
-- **Herzen:** 5 pro Lektion. Falsche Antwort −1, fünf richtige in Folge +1. Bei 0 beginnt die Lektion einfach neu.
+- **Herzen:** 3 pro Lektion, ab Level 5 vier, ab Level 10 fünf (mehr nie). Falsche Antwort −1, fünf richtige in Folge +1. Bei 0 beginnt die Lektion einfach neu.
 - **Fehler** werden am Ende der Lektion noch einmal gestellt.
 - **Sterne:** fehlerfrei 3, bis zu 2 Fehler 2, sonst 1 – Wiederholen verbessert die Sterne, bringt aber keine XP.
 - **Karte:** Lektionen liegen als Stationen auf einem Weg und werden nacheinander freigeschaltet; am Ende wartet ein Wahrzeichen.
 - **Abzeichen:** Wer alle Lektionen eines Gebiets abschließt, bekommt dessen Abzeichen (einmalig, mit kleiner Feier auf der Karte). Sterne spielen dafür keine Rolle. Alle Abzeichen stehen auf der Seite „Abzeichen“.
-- **Level-up:** Nach der Lektion zeigt ein Dialog das neue Level und die dabei freigeschalteten Avatar-Gegenstände.
+- **Level-up:** Nach der Lektion zeigt ein Dialog das neue Level, die dabei freigeschalteten Avatar-Gegenstände und ein zusätzliches Herz (Level 5 und 10).
+- **Ausrüstung:** Neben Kleidung gibt es Begleiter (Tiere), Fahrzeuge und Hintergründe; ab Level 11 bringt jedes Level bis 20 eines davon.
+- **Gebiets-Items:** Jedes Gebiet hat einen eigenen Gegenstand, den du zusammen mit seinem Abzeichen bekommst (z. B. Kasimir die Eule in der Satzwerkstatt). Die Gegenstände einer Welt ergeben zusammen ein komplettes Set.
 - **Erfolge:** 12 Erfolge in drei Gruppen (Meilensteine, Perfektion, Entdecker), z. B. 10 Lektionen, ein Gebiet mit lauter 3 Sternen oder Lektionen in jeder Welt. Alle sind auf der Seite „Erfolge“ mit Fortschritt sichtbar, werden nie wieder entzogen und hängen nie von Zeit oder Tempo ab. Drei Erfolge schalten besondere Avatar-Gegenstände frei.
-- **Keine Währung:** Es gibt keine Münzen und keinen Shop – Gegenstände gibt es nur über Level und Erfolge.
+- **Keine Währung:** Es gibt keine Münzen und keinen Shop – Gegenstände gibt es nur über Level, Erfolge und Gebiete.
 - **Spielstand übertragen:** per Export/Import einer JSON-Datei (unter „Mehr“).
 - **Weitergeben:** Unter „Mehr“ steht ein QR-Code zur App – Freunde fotografieren ihn ab und können sofort mitspielen. „Link teilen“ verschickt den Link über das Teilen-Menü des Geräts (oder kopiert ihn).
 
@@ -104,7 +106,7 @@ src/content/items.js         Avatar-Gegenstände (verweisen auf Pixel-Sprites)
 src/content/achievements.js  Erfolge
 src/pixel/                   Palette, Sprites als Text, Biome, Rasterisierer, Avatar, Abzeichen
 src/map/                     Kartengenerator und -zeichnung
-src/lib/progression.js       Spielregeln: XP, Level, Herzen, Freischaltungen, Abzeichen, Erfolge
+src/lib/progression.js       Spielregeln: XP, Level, Herzen je Level, Freischaltungen, Abzeichen, Erfolge
 src/lib/grade.js             Antwortprüfung
 src/lib/share.js             App-Link und Teilen
 src/stores/game.js           Spielstand (localStorage, Export/Import)

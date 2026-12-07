@@ -1,6 +1,6 @@
 ---
 name: welt-gliedern
-description: Create or revise a Lernwelten world (subject area such as Python or Geschichte) – world.json (title, theme) and its areas (learning paths such as "Einsteiger", "Fortgeschritten") as area.json files with audience, unlock rules and a pixel badge symbol per area. No lesson outlines. Use when the owner asks for a new world, a new area in a world, or changes to a world's set of areas. Argument: the world id, e.g. "python".
+description: Create or revise a Lernwelten world (subject area such as Python or Geschichte) – world.json (title, theme) and its areas (learning paths such as "Einsteiger", "Fortgeschritten") as area.json files with audience, unlock rules, a pixel badge symbol and an area item (avatar reward, after the owner's approval) per area. No lesson outlines. Use when the owner asks for a new world, a new area in a world, or changes to a world's set of areas. Argument: the world id, e.g. "python".
 ---
 
 # Welt gliedern
@@ -21,20 +21,22 @@ Ask the owner in **one** message, offering sensible defaults they can just confi
 - Recommended age per area (default from `docs/assumptions.md`, currently 12 → range 11–14; follow-up areas may be older)
 - Prerequisites: which area builds on which (also across worlds)
 - Name/theme idea and map look (biome) (otherwise propose one)
-If the owner already gave this information, skip the question.
+- **Area items** (one avatar reward per new area, unlocked with its badge): propose a table area → name (German) → slot → short idea, following these rules: exactly one item per area (side areas too); within the world every item has a **different slot** (`top`, `bottom`, `hat`, `accessory`, `pet`, `mount`, `background`; never `hair`); the motif fits the area's story or subject; the name is not used by any item in `src/content/items.js` (similar ideas differ by colour and name); mounts are vehicles or magical objects the figure stands on, no ridden animals. For a whole new world, aim for a set that looks good worn together.
+If the owner already gave this information, skip the question. **Do not draw or add area items before the owner approved the table** (changes allowed: show it again until approved).
 
 ## 3. Write
 - `src/content/worlds/<world>/world.json`: id = folder name; German `title` and `description`; `category`; `theme` (`primary` and `accent` as palette keys from `PRIMARY_KEYS` / `ACCENT_KEYS` in `src/pixel/palette.js`, `biome` from `BIOMES` in `src/content/schema.js`, `icon` as emoji); `areas` = area ids in display order (simple → advanced).
 - Per area `src/content/worlds/<world>/areas/<area>/area.json`: id = folder name (short kebab-case English, e.g. `basics`, `advanced`); German `title` and `description` (one or two sentences: what you can do afterwards); `audience`; `theme` with at least an `icon` emoji for the area (plus only the fields that differ from the world); `badgeIcon` = `"area-<world>-<area>"` (required, see „Badge symbols“); `unlock` (default `{}`; follow-up area: `{ "after": ["<world>/<area>"] }`, optional `minLevel`); `"lessons": []` for a new area.
 - Never write `outline.json` or lessons here.
 - **Badge symbols (always, for every new area):** draw the area's 16×16 badge symbol following `.claude/skills/pixel-art/SKILL.md` („Area badge symbol“): id `area-<world>-<area>` in `src/pixel/sprites/area-icons.js` (+ `areaIcons` list), modelled on the area's emoji, dark outline, 3–5 colours, readable on the biome background. Symbols of one world must clearly differ from each other and should not repeat a symbol of another area. `npm test` fails if an area has no symbol.
+- **Area items (after approval only):** draw each sprite following `.claude/skills/pixel-art/SKILL.md` (sizes and „Avatar items“ consistency rules; figure items in `src/pixel/sprites/avatar.js`, pets/mounts/backgrounds in `src/pixel/sprites/gear.js`) and add the item to `src/content/items.js`: `{ id: '<world>-<name>', slot, name, area: '<world>/<area>', sprite }`, in the block „Area items“, grouped by world. Item ids are permanent. `npm test` fails if an area has no item, two items of a world share a slot or a name repeats.
 - **Biome:** pick the fitting map tileset (`jungle`, `roman`, `desert`, `tech`, … see `BIOMES`). An area may override `biome` in its partial `theme`. If no existing biome fits the subject, use the closest one for now and tell the owner in step 5 that a new biome is needed (`/pixel-art biome <id>`).
 
 ## 4. Check
 `npm run validate` and `npm test` must be green (the validator checks area folders ↔ `areas`, unlock refs and cycles). Fix and repeat.
 
 ## 5. Present
-Show the world compactly as a table (area → emoji → description → age → prerequisites) and ask for approval or changes. Ask the owner to check the badge symbols in the style guide (`npm run dev` → `#/styleguide`, section „Abzeichen“); redraw symbols the owner does not like. Apply changes and show again until approved.
+Show the world compactly as a table (area → emoji → description → age → prerequisites → area item) and ask for approval or changes. Ask the owner to check the badge symbols in the style guide (`npm run dev` → `#/styleguide`, section „Abzeichen“) and the area items (sections „Ausrüstung ab Level 11 und Gebiets-Items“ and „Welt-Sets“); redraw symbols and items the owner does not like. Apply changes and show again until approved.
 
 ## 6. Finish
-Commit (`content: world <world>`, including the badge symbols), push to the working branch. Tell the owner the next step: `/gebiet-gliedern <world> <area>` for each area, starting with the first one.
+Commit (`content: world <world>`, including the badge symbols and area items), push to the working branch. Tell the owner the next step: `/gebiet-gliedern <world> <area>` for each area, starting with the first one.

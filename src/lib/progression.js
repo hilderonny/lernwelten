@@ -1,9 +1,11 @@
-// Pure game rules: XP, levels, hearts, rewards, area unlocks, area badges,
+// Pure game rules: XP, levels, hearts per level, rewards, area unlocks, area badges,
 // achievements and level-up rewards.
 
 export const XP_PER_CORRECT = 10
 export const XP_PERFECT_BONUS = 20
-export const MAX_HEARTS = 5
+export const MAX_HEARTS = 5 // absolute cap
+export const BASE_HEARTS = 3 // hearts per lesson at level 1
+export const HEART_LEVELS = [5, 10] // each of these levels adds one heart
 export const HEART_REGEN_RUN = 5 // correct answers in a row to regain a heart
 
 /**
@@ -18,6 +20,17 @@ export function lessonXp({ exercises, mistakes, firstClear }) {
 /** Stars for a finished lesson: 0 mistakes = 3, ≤ 2 = 2, else 1. */
 export function lessonStars(mistakes) {
   return mistakes === 0 ? 3 : mistakes <= 2 ? 2 : 1
+}
+
+/** Hearts per lesson at `level`: 3, +1 at each level in HEART_LEVELS, never above MAX_HEARTS. */
+export function maxHearts(level) {
+  return Math.min(MAX_HEARTS, BASE_HEARTS + HEART_LEVELS.filter((l) => level >= l).length)
+}
+
+/** New hearts maximum if a level-up from `fromLevel` to `toLevel` adds hearts, else null. */
+export function levelUpHearts(fromLevel, toLevel) {
+  const now = maxHearts(toLevel)
+  return now > maxHearts(fromLevel) ? now : null
 }
 
 /** Total XP needed to reach `level` (level 1 = 0 XP). */
@@ -53,10 +66,12 @@ export function visibleRewards(items, level) {
 
 /**
  * Whether an item can be worn: level items need `minLevel` ≤ level,
- * achievement items need their achievement in `achievements` (id → record).
+ * achievement items their achievement in `achievements` (id → record),
+ * area items the badge of their area in `badges` ("world/area" → record).
  */
-export function isItemUnlocked(item, { level, achievements }) {
+export function isItemUnlocked(item, { level, achievements = {}, badges = {} }) {
   if (item.achievement) return !!achievements[item.achievement]
+  if (item.area) return !!badges[item.area]
   return item.minLevel <= level
 }
 

@@ -107,11 +107,12 @@ describe('review page', () => {
 })
 
 describe('avatar items', () => {
-  it('have unique ids, known slots and exactly one unlock (level or achievement)', () => {
+  it('have unique ids and names, known slots and exactly one unlock (level, achievement or area)', () => {
     expect(new Set(items.map((i) => i.id)).size).toBe(items.length)
+    expect(new Set(items.map((i) => i.name)).size).toBe(items.length)
     for (const i of items) {
       expect(SLOTS).toContain(i.slot)
-      expect((i.minLevel != null) !== (i.achievement != null), i.id).toBe(true)
+      expect([i.minLevel != null, i.achievement != null, i.area != null].filter(Boolean), i.id).toHaveLength(1)
       if (i.minLevel != null) expect(i.minLevel).toBeGreaterThanOrEqual(1)
       if (i.achievement) expect(achievementById(i.achievement), i.id).toBeTruthy()
     }

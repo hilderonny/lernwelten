@@ -80,7 +80,7 @@ body:has(.bottom-nav) .page { min-height: calc(100dvh - 60px - var(--nav-space))
 
 /* Area map */
 .area-map { margin: 1rem -1rem 0; }
-.map-stage { position: relative; margin: 0 auto; box-shadow: var(--frame); }
+.map-stage { position: relative; margin: 0 auto; box-shadow: var(--frame); overflow: hidden; } /* scene avatar may reach past the edge */
 .map-canvas { display: block; }
 .map-node { position: absolute; padding: 0; margin: 0; background: transparent; box-shadow: none; display: grid; place-items: center; z-index: 1; }
 .map-node:active:not(:disabled) { transform: none; box-shadow: none; }
@@ -186,6 +186,11 @@ body:has(.bottom-nav) .page { min-height: calc(100dvh - 60px - var(--nav-space))
 .item-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: .75rem; }
 .item { display: flex; flex-direction: column; align-items: center; gap: .25rem; padding: .4rem .25rem .6rem; font-size: 1rem; overflow-wrap: anywhere; hyphens: auto; text-align: center; }
 .item-mystery { width: 64px; height: 64px; display: grid; place-items: center; }
+.item-grid.wide { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: .5rem; } /* 2 columns at 360 px */
+.item-grid.wide .item { padding-inline: 0; }
+.item-grid.wide .item-mystery { width: 128px; height: 96px; }
+.reward-hearts { display: flex; align-items: center; justify-content: center; gap: .5rem; }
+.hearts-info { display: flex; align-items: center; gap: .5rem; }
 
 /* Learn cards */
 .learn h2 { margin: .25rem 0 .75rem; }

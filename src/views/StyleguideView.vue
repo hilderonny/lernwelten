@@ -6,7 +6,7 @@ import { palette, ui } from '../pixel/palette.js'
 import { allSprites } from '../pixel/sprites/index.js'
 import { biomes } from '../pixel/biomes/index.js'
 import { generateMap } from '../map/generate.js'
-import { items, SLOTS, OPTIONAL_SLOTS, skinTones, hairColors } from '../content/items.js'
+import { items, SLOTS, OPTIONAL_SLOTS, skinTones, hairColors, defaultAvatar, previewView } from '../content/items.js'
 import PixelSprite from '../components/pixel/PixelSprite.vue'
 import PixelAvatar from '../components/pixel/PixelAvatar.vue'
 import MapCanvas from '../components/pixel/MapCanvas.vue'
@@ -43,8 +43,14 @@ const rewardDialog = ref(false)
 const sampleRewards = {
   level: 5,
   levelItems: levelUpRewards(items, 4, 5),
+  hearts: 4,
   achievements: achievements.map((a) => ({ ...a, item: items.find((i) => i.achievement === a.id) ?? null })).filter((a) => a.item),
 }
+// M8 gear: every level item from 11 and every area item worn by a default
+// avatar, plus one avatar per world wearing the whole world set.
+const wear = (list) => { const a = defaultAvatar(); for (const i of list) a.equipped[i.slot] = i.id; return a }
+const gear = items.filter((i) => i.area || i.minLevel > 10)
+const worldSets = worlds.map((w) => ({ id: w.id, title: w.title, avatar: wear(items.filter((i) => i.area?.startsWith(`${w.id}/`))) }))
 const maps = Object.values(biomes).map((b) => ({ biome: b, map: generateMap({ lessonCount: 4, biome: b, seed: `styleguide/${b.id}` }) }))
 </script>
 
@@ -86,8 +92,23 @@ const maps = Object.values(biomes).map((b) => ({ biome: b, map: generateMap({ le
     <div class="card"><LearnCard :step="sampleCard" /></div>
 
     <h2>Avatare</h2>
-    <div class="row wrap"><PixelAvatar v-for="(a, i) in avatars" :key="i" :avatar="a" :scale="3" /></div>
+    <div class="row wrap"><PixelAvatar v-for="(a, i) in avatars" :key="i" :avatar="a" view="scene" :scale="3" /></div>
     <button @click="reroll">Neu würfeln</button>
+
+    <h2>Ausrüstung ab Level 11 und Gebiets-Items</h2>
+    <div class="sg-sprites">
+      <figure v-for="i in gear" :key="i.id">
+        <PixelAvatar :avatar="wear([i])" :view="previewView(i.slot)" :scale="3" :animate="false" :alt="i.name" />
+        <figcaption><code>{{ i.id }}</code> {{ i.name }} · {{ i.area ?? `Level ${i.minLevel}` }}</figcaption>
+      </figure>
+    </div>
+    <h3>Welt-Sets</h3>
+    <div class="sg-sprites">
+      <figure v-for="w in worldSets" :key="w.id">
+        <PixelAvatar :avatar="w.avatar" view="scene" :scale="3" :alt="w.title" />
+        <figcaption><code>{{ w.id }}</code></figcaption>
+      </figure>
+    </div>
 
     <h2>Biome</h2>
     <div class="sg-maps">
@@ -109,7 +130,7 @@ const maps = Object.values(biomes).map((b) => ({ biome: b, map: generateMap({ le
       </figure>
     </div>
     <button @click="dialog = true">Feier-Dialog zeigen</button>
-    <BadgeDialog v-if="dialog" :badge="badges[0].badge" :title="badges[0].title" @close="dialog = false" />
+    <BadgeDialog v-if="dialog" :badge="badges[0].badge" :title="badges[0].title" :item="items.find((i) => i.area === badges[0].key) ?? null" @close="dialog = false" />
 
     <h2>Erfolge</h2>
     <div class="sg-sprites">
