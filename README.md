@@ -25,12 +25,12 @@ Server. Dein Spielstand bleibt auf deinem Gerät.
   </tr>
   <tr>
     <td><img src="docs/screenshots/exercise.png" width="240" alt="Übung mit Rückmeldung"></td>
-    <td><img src="docs/screenshots/profile.png" width="240" alt="Profil mit Pixel-Avatar"></td>
+    <td><img src="docs/screenshots/profile.png" width="240" alt="Seite „Ich“ mit Pixel-Avatar"></td>
     <td><img src="docs/screenshots/achievements.png" width="240" alt="Erfolge mit Fortschritt"></td>
   </tr>
   <tr>
     <td align="center">Übung</td>
-    <td align="center">Profil und Avatar</td>
+    <td align="center">Ich (Profil und Avatar)</td>
     <td align="center">Erfolge</td>
   </tr>
 </table>
@@ -63,6 +63,8 @@ Wahr/Falsch, Lückentext, Reihenfolge, Zuordnen und Freitext – auf Wunsch mit
 Code-Beispielen. Lernkarten können eine Pixel-Illustration zeigen. Ton gibt es
 bewusst nicht: alles funktioniert auch unterwegs ohne Kopfhörer.
 
+Unten am Bildschirm führt eine Leiste zu den Seiten **Welten**, **Ich** (Name und Avatar), **Abzeichen**, **Erfolge** und **Mehr** (Weitergeben und Spielstand). In Lektionen ist sie ausgeblendet.
+
 ## Spielregeln
 
 - **XP & Level:** 10 XP pro richtiger Antwort, +20 für eine fehlerfreie Lektion. Level schalten Lernpfade und Avatar-Gegenstände frei.
@@ -70,12 +72,12 @@ bewusst nicht: alles funktioniert auch unterwegs ohne Kopfhörer.
 - **Fehler** werden am Ende der Lektion noch einmal gestellt.
 - **Sterne:** fehlerfrei 3, bis zu 2 Fehler 2, sonst 1 – Wiederholen verbessert die Sterne, bringt aber keine XP.
 - **Karte:** Lektionen liegen als Stationen auf einem Weg und werden nacheinander freigeschaltet; am Ende wartet ein Wahrzeichen.
-- **Abzeichen:** Wer alle Lektionen eines Gebiets abschließt, bekommt dessen Abzeichen (einmalig, mit kleiner Feier auf der Karte). Sterne spielen dafür keine Rolle. Alle Abzeichen stehen im Profil.
+- **Abzeichen:** Wer alle Lektionen eines Gebiets abschließt, bekommt dessen Abzeichen (einmalig, mit kleiner Feier auf der Karte). Sterne spielen dafür keine Rolle. Alle Abzeichen stehen auf der Seite „Abzeichen“.
 - **Level-up:** Nach der Lektion zeigt ein Dialog das neue Level und die dabei freigeschalteten Avatar-Gegenstände.
-- **Erfolge:** 12 Erfolge in drei Gruppen (Meilensteine, Perfektion, Entdecker), z. B. 10 Lektionen, ein Gebiet mit lauter 3 Sternen oder Lektionen in jeder Welt. Alle sind im Profil mit Fortschritt sichtbar, werden nie wieder entzogen und hängen nie von Zeit oder Tempo ab. Drei Erfolge schalten besondere Avatar-Gegenstände frei.
+- **Erfolge:** 12 Erfolge in drei Gruppen (Meilensteine, Perfektion, Entdecker), z. B. 10 Lektionen, ein Gebiet mit lauter 3 Sternen oder Lektionen in jeder Welt. Alle sind auf der Seite „Erfolge“ mit Fortschritt sichtbar, werden nie wieder entzogen und hängen nie von Zeit oder Tempo ab. Drei Erfolge schalten besondere Avatar-Gegenstände frei.
 - **Keine Währung:** Es gibt keine Münzen und keinen Shop – Gegenstände gibt es nur über Level und Erfolge.
-- **Spielstand übertragen:** per Export/Import einer JSON-Datei.
-- **Weitergeben:** Im Profil steht ein QR-Code zur App – Freunde fotografieren ihn ab und können sofort mitspielen. „Link teilen“ verschickt den Link über das Teilen-Menü des Geräts (oder kopiert ihn).
+- **Spielstand übertragen:** per Export/Import einer JSON-Datei (unter „Mehr“).
+- **Weitergeben:** Unter „Mehr“ steht ein QR-Code zur App – Freunde fotografieren ihn ab und können sofort mitspielen. „Link teilen“ verschickt den Link über das Teilen-Menü des Geräts (oder kopiert ihn).
 
 ## Entwicklung
 

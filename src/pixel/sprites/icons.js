@@ -127,7 +127,60 @@ export const share = sprite('share', `
   00000000
 `)
 
-export const icons = [heart, heartEmpty, star, starEmpty, lock, check, cross, flame, arrowRight, arrowLeft, book, sparkle, share]
+// Bottom navigation (M7): worlds, me, badges, achievements, more.
+export const navWorlds = sprite('nav-worlds', `
+  ..0000..
+  .0cBlG0.
+  0cBlGlB0
+  0BBlGBB0
+  0BBBBlG0
+  0BlBBBb0
+  .0BBBb0.
+  ..0000..
+`)
+export const navMe = sprite('nav-me', `
+  ..0000..
+  .0aaaA0.
+  .0aaAA0.
+  ..0000..
+  .0cBBB0.
+  0cBBBBb0
+  0BBBBBb0
+  00000000
+`)
+export const navBadges = sprite('nav-badges', `
+  .0R00B0.
+  .0R00B0.
+  ..0RB0..
+  ..0000..
+  .0YYYy0.
+  0Y5YYyy0
+  .0YYyy0.
+  ..0000..
+`)
+export const navAchievements = sprite('nav-achievements', `
+  .000000.
+  0Y5YYYy0
+  0YYYYYy0
+  .0YYYy0.
+  ..0Yy0..
+  ...00...
+  ..0yy0..
+  .000000.
+`)
+export const navMore = sprite('nav-more', `
+  ........
+  ........
+  ........
+  00.00.00
+  00.00.00
+  ........
+  ........
+  ........
+`)
+
+export const icons = [heart, heartEmpty, star, starEmpty, lock, check, cross, flame, arrowRight, arrowLeft, book, sparkle, share,
+  navWorlds, navMe, navBadges, navAchievements, navMore]
 
 // Achievement icons, 16×16, one per category (unearned = grey recolour).
 export const achMilestone = sprite('ach-milestone', `

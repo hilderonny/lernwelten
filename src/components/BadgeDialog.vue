@@ -18,7 +18,7 @@ onMounted(() => dlg.value?.showModal?.())
     </p>
     <h2 id="badge-dialog-title">Gebiet abgeschlossen!</h2>
     <PixelBadge v-bind="badge" :title="title" :scale="4" />
-    <p>Du hast alle Lektionen in „{{ title }}“ geschafft und dir das Abzeichen verdient. Du findest es in deinem Profil.</p>
+    <p>Du hast alle Lektionen in „{{ title }}“ geschafft und dir das Abzeichen verdient. Du findest es unter „Abzeichen“.</p>
     <form method="dialog"><button class="primary" autofocus>Weiter</button></form>
   </dialog>
 </template>

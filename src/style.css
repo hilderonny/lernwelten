@@ -4,6 +4,8 @@
 :root {
   --primary: var(--c-b); --accent: var(--c-Y); --bg: var(--c-4);
   --px: 3px; /* frame thickness */
+  --nav-h: 64px; /* bottom navigation (M7) */
+  --nav-space: calc(var(--nav-h) + env(safe-area-inset-bottom));
   --frame: 0 calc(-1 * var(--px)) 0 0 var(--line), 0 var(--px) 0 0 var(--line),
     calc(-1 * var(--px)) 0 0 0 var(--line), var(--px) 0 0 0 var(--line);
   --font: 'Handjet', system-ui, sans-serif; /* body text */
@@ -37,6 +39,7 @@ button:disabled { cursor: default; color: var(--muted); background: var(--c-4); 
 .icon-btn { background: transparent; box-shadow: none; padding: 0; min-width: 44px; display: grid; place-items: center; margin: 0; }
 
 .page { max-width: 760px; margin: 0 auto; padding: 1rem; min-height: calc(100dvh - 60px); }
+body:has(.bottom-nav) .page { min-height: calc(100dvh - 60px - var(--nav-space)); }
 .themed { background: var(--bg); }
 .card { background: var(--paper); box-shadow: var(--frame), inset 0 -4px 0 0 var(--c-4); padding: 1.25rem; margin: 1.25rem var(--px); }
 .center { text-align: center; }
@@ -50,6 +53,13 @@ button:disabled { cursor: default; color: var(--muted); background: var(--c-4); 
 .brand { font-size: 1.6rem; color: var(--c-b); min-height: 44px; display: flex; align-items: center; }
 .stats { display: flex; gap: 1rem; align-items: center; font-weight: 700; }
 .level { display: flex; align-items: center; gap: .5rem; }
+.bottom-nav-spacer { height: var(--nav-space); }
+.bottom-nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 3; display: flex; justify-content: center;
+  height: var(--nav-space); padding-bottom: env(safe-area-inset-bottom); background: var(--paper); box-shadow: 0 calc(-1 * var(--px)) 0 0 var(--line); }
+.bottom-nav-item { flex: 1; max-width: 152px; min-height: 44px; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 2px; font-size: 1.1rem; line-height: 1; color: var(--muted); }
+.bottom-nav-item.active { color: var(--ink); font-weight: 700; background: var(--accent); box-shadow: inset 0 var(--px) 0 0 var(--line); }
+.bottom-nav-item.active .px-sprite { transform: translateY(-2px); }
 .avatar-link { display: grid; place-items: center; min-width: 44px; min-height: 44px; }
 .bar { display: inline-block; width: 64px; height: 12px; background: var(--shade); box-shadow: 0 0 0 2px var(--line); }
 .bar > span { display: block; height: 100%; background: var(--c-Y); box-shadow: inset 0 -3px 0 0 var(--c-y); }
@@ -84,7 +94,7 @@ button:disabled { cursor: default; color: var(--muted); background: var(--c-4); 
   animation: fog 1.2s steps(6) .3s forwards; }
 .map-avatar { position: absolute; z-index: 2; pointer-events: none; line-height: 0;
   transition: left var(--step) linear, top var(--step) linear; }
-.map-hint { position: sticky; bottom: 0; margin: 0; min-height: 1.4em; padding: .25rem 1rem; text-align: center; font-weight: 700; }
+.map-hint { position: sticky; bottom: var(--nav-space); margin: 0; min-height: 1.4em; padding: .25rem 1rem; text-align: center; font-weight: 700; }
 .map-hint:not(:empty) { background: var(--paper); box-shadow: var(--frame); }
 .map-landmark { position: absolute; z-index: 1; pointer-events: none; display: flex; justify-content: space-around; align-items: center; }
 .map-landmark.sparkling .px-sprite { animation: sparkle .6s steps(3) infinite alternate; }
