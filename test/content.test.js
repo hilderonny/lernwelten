@@ -6,6 +6,8 @@ import { EXERCISE_TYPES, Exercise } from '../src/content/schema.js'
 import { items, SLOTS } from '../src/content/items.js'
 import { achievements, achievementById, CATEGORIES, STATS, STAT_UNITS } from '../src/content/achievements.js'
 import { getSprite } from '../src/pixel/sprites/index.js'
+import { NAV_ITEMS, isNavActive, worldsPathOf, navTarget } from '../src/nav.js'
+import { existsSync } from 'node:fs'
 import { worlds, areasOf, lessonTitle, loadLesson } from '../src/content/index.js'
 
 const src = (p) => readFileSync(new URL(`../${p}`, import.meta.url), 'utf8')
@@ -136,5 +138,40 @@ describe('achievements', () => {
   it('the reward dialog is wired into the lesson result and the app fallback', () => {
     expect(src('src/views/LessonView.vue')).toMatch(/<RewardDialog/)
     expect(src('src/App.vue')).toMatch(/<RewardDialog/)
+  })
+})
+
+describe('bottom navigation (M7)', () => {
+  it('every entry has a unique path, a label, an existing icon and view', () => {
+    expect(new Set(NAV_ITEMS.map((n) => n.path)).size).toBe(NAV_ITEMS.length)
+    for (const n of NAV_ITEMS) {
+      expect(n.label, n.path).toBeTruthy()
+      expect(getSprite(n.icon), n.icon).toBeTruthy()
+      expect(existsSync(new URL(`../src/views/${n.view}.vue`, import.meta.url)), n.view).toBe(true)
+      expect(src('src/nav.js')).toContain(`import('./views/${n.view}.vue')`)
+    }
+  })
+  it('„Welten“ stays active on world and area pages, others only on their own page', () => {
+    const [worldsItem, me] = NAV_ITEMS
+    expect(isNavActive(worldsItem, '/world/python/basics')).toBe(true)
+    expect(isNavActive(worldsItem, '/me')).toBe(false)
+    expect(isNavActive(me, '/me')).toBe(true)
+    expect(isNavActive(me, '/')).toBe(false)
+  })
+  it('„Welten“ returns to the last world/area page, re-tap goes to the overview', () => {
+    const [worldsItem, me] = NAV_ITEMS
+    expect(worldsPathOf('/world/python/basics/lesson/l1')).toBe('/world/python/basics')
+    expect(worldsPathOf('/world/python')).toBe('/world/python')
+    expect(worldsPathOf('/')).toBe('/')
+    expect(worldsPathOf('/me')).toBe(null)
+    expect(navTarget(worldsItem, '/me', '/world/python/basics')).toBe('/world/python/basics')
+    expect(navTarget(worldsItem, '/world/python/basics', '/world/python/basics')).toBe('/')
+    expect(navTarget(me, '/badges', '/world/python')).toBe('/me')
+    expect(src('src/main.js')).toContain('rememberWorldsPath(to.path)')
+  })
+  it('is wired into the app (hidden in lessons), routes come from it, old /profile redirects', () => {
+    expect(src('src/App.vue')).toMatch(/<BottomNav v-if="!inLesson"/)
+    expect(src('src/main.js')).toContain('NAV_ITEMS.map')
+    expect(src('src/main.js')).toMatch(/path: '\/profile', redirect: '\/me'/)
   })
 })
