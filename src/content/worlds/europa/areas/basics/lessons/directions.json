@@ -44,7 +44,11 @@
       "type": "learn",
       "title": "Die Windrose",
       "text": "Zwischen den Hauptrichtungen liegen vier Zwischenrichtungen: Nordosten (NO), Südosten (SO), Südwesten (SW) und Nordwesten (NW). Zusammen sind das acht Richtungen. Ein Bild mit allen Richtungen heißt Windrose.\n\nStell dir eine Uhr vor: Norden ist bei 12, Osten bei 3, Süden bei 6 und Westen bei 9. Nordosten liegt dann zwischen 12 und 3.",
-      "tip": "Zwischenrichtungen: NO, SO, SW, NW – die Windrose hat acht Richtungen."
+      "tip": "Zwischenrichtungen: NO, SO, SW, NW – die Windrose hat acht Richtungen.",
+      "image": {
+        "sprite": "ill-europa-compass",
+        "alt": "Eine Windrose mit vier großen und vier kleinen Spitzen, die Nordspitze ist rot"
+      }
     },
     {
       "id": "e3",

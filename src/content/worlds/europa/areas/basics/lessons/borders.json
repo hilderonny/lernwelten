@@ -46,7 +46,11 @@
       "type": "learn",
       "title": "Die Grenze im Osten",
       "text": "Im Osten gibt es kein Meer zwischen Europa und Asien. Deshalb haben Fachleute eine Grenze festgelegt. Sie ist wie eine Kreidelinie auf dem Schulhof: Die Natur malt sie nicht, Menschen haben sich auf sie geeinigt.\n\nMeist zieht man sie von Norden nach Süden so: entlang des Uralgebirges, dann des Flusses Ural, durch das Kaspische Meer und am Kaukasusgebirge entlang.",
-      "tip": "Ostgrenze von Norden nach Süden: Uralgebirge, Fluss Ural, Kaspisches Meer, Kaukasus."
+      "tip": "Ostgrenze von Norden nach Süden: Uralgebirge, Fluss Ural, Kaspisches Meer, Kaukasus.",
+      "image": {
+        "sprite": "ill-europa-ural",
+        "alt": "Karte der Ostgrenze: Uralgebirge, Fluss Ural, Kaspisches Meer und Kaukasus"
+      }
     },
     {
       "id": "e3",

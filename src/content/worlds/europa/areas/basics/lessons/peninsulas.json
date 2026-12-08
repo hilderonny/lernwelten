@@ -39,7 +39,11 @@
       "type": "learn",
       "title": "Vier große Halbinseln",
       "text": "Im Süden ragen drei große Halbinseln ins Mittelmeer. Von Westen nach Osten: die Iberische Halbinsel mit Spanien und Portugal, die Apenninenhalbinsel mit Italien – sie sieht aus wie ein Stiefel – und die Balkanhalbinsel mit Griechenland und vielen anderen Ländern.\n\nIm Norden liegt die Skandinavische Halbinsel mit Norwegen und Schweden.",
-      "tip": "Große Halbinseln: Iberische, Apenninen-, Balkan- und Skandinavische Halbinsel."
+      "tip": "Große Halbinseln: Iberische, Apenninen-, Balkan- und Skandinavische Halbinsel.",
+      "image": {
+        "sprite": "ill-europa-peninsulas",
+        "alt": "Karte Europas mit vier farbigen Halbinseln: Iberische, Apenninen-, Balkan- und Skandinavische Halbinsel"
+      }
     },
     {
       "id": "e3",

@@ -12,7 +12,11 @@
       "type": "learn",
       "title": "Ein Netz um die Erde",
       "text": "Um jeden Ort der Erde genau zu finden, hat man sich ein Netz aus Linien ausgedacht, das über der Erde liegt: das Gradnetz. Auf der echten Erde sind die Linien nicht zu sehen.\n\nEs funktioniert wie im Kino: Mit Reihe und Platz findest du deinen Sitz. Auf der Erde heißen die beiden Angaben Breite und Länge.",
-      "tip": "Das Gradnetz ist ein gedachtes Netz: Mit Breite und Länge findest du jeden Ort."
+      "tip": "Das Gradnetz ist ein gedachtes Netz: Mit Breite und Länge findest du jeden Ort.",
+      "image": {
+        "sprite": "ill-europa-globe",
+        "alt": "Globus mit Gradnetz, Äquator und Nullmeridian sind rot, Europa ist gelb"
+      }
     },
     {
       "id": "e1",

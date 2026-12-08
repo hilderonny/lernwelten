@@ -49,7 +49,11 @@
       "type": "learn",
       "title": "Binnenmeere",
       "text": "Ein Binnenmeer ist fast ganz von Land umgeben und hat nur eine schmale Verbindung zum Ozean – wie ein Nebenzimmer mit einer schmalen Tür.\n\nEuropa hat drei große: Das Mittelmeer im Süden ist über die Straße von Gibraltar mit dem Atlantik verbunden. Die Ostsee im Norden, an der auch Deutschland liegt, ist über enge Meeresstraßen bei Dänemark mit der Nordsee verbunden. Das Schwarze Meer im Südosten ist über den Bosporus mit dem Mittelmeer verbunden.",
-      "tip": "Binnenmeere: Mittelmeer, Ostsee, Schwarzes Meer."
+      "tip": "Binnenmeere: Mittelmeer, Ostsee, Schwarzes Meer.",
+      "image": {
+        "sprite": "ill-europa-seas",
+        "alt": "Karte Europas: Atlantik und Nordsee dunkelblau, Mittelmeer, Ostsee und Schwarzes Meer hellblau"
+      }
     },
     {
       "id": "e3",

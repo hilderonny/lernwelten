@@ -76,7 +76,11 @@
       "type": "learn",
       "title": "Klein, aber gut zu finden",
       "text": "Europa ist etwa 10 Millionen Quadratkilometer groß. Damit ist es einer der kleinsten Kontinente: Nur Australien ist kleiner. Asien ist mehr als viermal so groß wie Europa.\n\nSo findest du Europa auf der Weltkarte: Suche Afrika. Direkt darüber, auf der anderen Seite des Mittelmeers, liegt Europa. Rechts daneben schließt Asien an.",
-      "tip": "Europa liegt auf der Weltkarte über Afrika und links neben Asien."
+      "tip": "Europa liegt auf der Weltkarte über Afrika und links neben Asien.",
+      "image": {
+        "sprite": "ill-europa-world",
+        "alt": "Weltkarte mit allen Kontinenten, Europa ist gelb hervorgehoben"
+      }
     },
     {
       "id": "e5",
