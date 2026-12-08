@@ -1,0 +1,116 @@
+{
+  "worldId": "europa",
+  "areaId": "climate",
+  "lessons": [
+    {
+      "id": "weather-climate",
+      "title": "Wetter oder Klima?",
+      "topic": "Der Unterschied zwischen Wetter (heute, hier) und Klima (Durchschnitt über mindestens 30 Jahre) und die Klimaelemente Temperatur und Niederschlag.",
+      "goals": [
+        "Du kannst Aussagen als Wetter oder Klima einordnen.",
+        "Du kannst erklären, dass Klima der Durchschnitt des Wetters über mindestens 30 Jahre ist.",
+        "Du kannst Temperatur und Niederschlag als wichtigste Klimaelemente nennen."
+      ]
+    },
+    {
+      "id": "climate-chart",
+      "title": "Das Klimadiagramm",
+      "topic": "Aufbau eines Klimadiagramms (Temperaturkurve, Niederschlagssäulen, Monate) und das Ablesen einfacher Werte am Beispiel Berlin.",
+      "goals": [
+        "Du kannst die Temperaturkurve und die Niederschlagssäulen in einem Klimadiagramm unterscheiden.",
+        "Du kannst den wärmsten und den kältesten Monat ablesen.",
+        "Du kannst den Monat mit dem meisten Niederschlag ablesen."
+      ]
+    },
+    {
+      "id": "sun-latitude",
+      "title": "Je nördlicher, desto kälter",
+      "topic": "Warum die Sonne im Süden Europas steiler steht und mehr wärmt als im Norden, dazu Mitternachtssonne und Polarnacht nördlich des Polarkreises.",
+      "goals": [
+        "Du kannst erklären, warum es in Europa nach Norden hin im Durchschnitt kälter wird.",
+        "Du kannst Mitternachtssonne und Polarnacht beschreiben.",
+        "Du kannst Orte nördlich des Polarkreises erkennen (z. B. Tromsø, Nordkap)."
+      ]
+    },
+    {
+      "id": "gulf-stream",
+      "title": "Die Warmwasserheizung Europas",
+      "topic": "Der Golfstrom und seine Verlängerung, der Nordatlantikstrom, bringen warmes Wasser nach Europa; Westwinde tragen die milde Luft ins Land.",
+      "goals": [
+        "Du kannst erklären, woher das warme Wasser des Golfstroms kommt.",
+        "Du kannst beschreiben, warum Norwegens Küste trotz der nördlichen Lage im Winter meist eisfrei ist.",
+        "Du kannst erklären, welche Rolle die Westwinde für das Klima Europas spielen."
+      ]
+    },
+    {
+      "id": "maritime-continental",
+      "title": "Seeklima und Landklima",
+      "topic": "Das Meer gleicht Temperaturen aus: milde Winter und kühle Sommer an der Atlantikküste, große Unterschiede zwischen Sommer und Winter im Osten (Lissabon/Dublin gegen Moskau).",
+      "goals": [
+        "Du kannst Seeklima und Landklima mit je zwei Merkmalen beschreiben.",
+        "Du kannst erklären, warum es in Lissabon im Winter milder ist als in Moskau.",
+        "Du kannst ein Klimadiagramm als Seeklima oder Landklima einordnen."
+      ]
+    },
+    {
+      "id": "review-climate",
+      "title": "Wiederholung: Klima verstehen",
+      "topic": "Wiederholung von Wetter und Klima, Klimadiagramm, Breitenlage, Golfstrom sowie See- und Landklima an gemischten Beispielen.",
+      "goals": [
+        "Du kannst die Begriffe Wetter, Klima, Seeklima und Landklima sicher zuordnen.",
+        "Du kannst mit Breitenlage und Golfstrom begründen, warum ein Ort wärmer oder kälter ist.",
+        "Du kannst Klimadiagramme europäischer Städte vergleichen."
+      ]
+    },
+    {
+      "id": "climate-zones",
+      "title": "Die Klimazonen Europas",
+      "topic": "Die großen Klimaräume Europas von Nord nach Süd: polares und subpolares Klima, gemäßigtes Klima (See- und Landklima) und Mittelmeerklima mit trockenen, heißen Sommern.",
+      "goals": [
+        "Du kannst die Klimazonen Europas in der richtigen Reihenfolge von Nord nach Süd nennen.",
+        "Du kannst das Mittelmeerklima mit seinen trockenen Sommern und feuchten Wintern beschreiben.",
+        "Du kannst europäische Städte ihrer Klimazone zuordnen."
+      ]
+    },
+    {
+      "id": "mountain-climate",
+      "title": "Je höher, desto kälter",
+      "topic": "In den Bergen sinkt die Temperatur mit der Höhe (etwa 0,6 °C je 100 m); daraus entstehen die Höhenstufen der Alpen von Laubwald bis zu Fels, Schnee und Gletschern.",
+      "goals": [
+        "Du kannst berechnen, wie viel kälter es ungefähr 1000 m höher ist.",
+        "Du kannst die Höhenstufen der Alpen in der richtigen Reihenfolge nennen.",
+        "Du kannst erklären, warum auf hohen Bergen auch im Sommer Schnee liegt."
+      ]
+    },
+    {
+      "id": "vegetation-zones",
+      "title": "Tundra, Taiga und Olivenhain",
+      "topic": "Die Vegetationszonen Europas folgen dem Klima: Tundra, Nadelwald (Taiga), Laub- und Mischwald, Steppe im Südosten und Hartlaubgewächse wie Olivenbaum am Mittelmeer.",
+      "goals": [
+        "Du kannst die Vegetationszonen Europas den Klimazonen zuordnen.",
+        "Du kannst typische Pflanzen einer Vegetationszone nennen.",
+        "Du kannst erklären, wie Hartlaubgewächse die trockenen Sommer am Mittelmeer überstehen."
+      ]
+    },
+    {
+      "id": "climate-change",
+      "title": "Europas Klima verändert sich",
+      "topic": "Gut belegte Folgen der Erderwärmung in Europa: schmelzende Alpengletscher, häufigere Hitzewellen und Dürren im Süden, steigender Meeresspiegel an flachen Küsten.",
+      "goals": [
+        "Du kannst erklären, dass sich das Klima in Europa durch die Erderwärmung verändert.",
+        "Du kannst drei sichtbare Folgen in Europa nennen.",
+        "Du kannst Regionen Europas zuordnen, die von einer Folge besonders betroffen sind."
+      ]
+    },
+    {
+      "id": "review-nature",
+      "title": "Abschluss: Klima und Natur",
+      "topic": "Abschlusswiederholung des ganzen Gebiets: Klimafaktoren, Klimazonen, Höhenstufen, Vegetationszonen und Klimawandel an Reisebeispielen quer durch Europa.",
+      "goals": [
+        "Du kannst für einen Ort in Europa Klima und typische Pflanzen begründet vorhersagen.",
+        "Du kannst Klimadiagramme der passenden Klimazone zuordnen.",
+        "Du kannst die wichtigsten Begriffe des Gebiets erklären."
+      ]
+    }
+  ]
+}
