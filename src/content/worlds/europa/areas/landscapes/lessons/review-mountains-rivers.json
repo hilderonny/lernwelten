@@ -1,0 +1,143 @@
+{
+  "id": "review-mountains-rivers",
+  "title": "Wiederholung: Berge und Flüsse",
+  "intro": "Du wiederholst, was du über Gebirge, Vulkane und Flüsse gelernt hast.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Gebirge",
+      "text": "Die Erdkruste besteht aus Platten. Drücken zwei Platten gegeneinander, falten sich Gesteinsschichten zu einem Faltengebirge auf – wie eine zusammengeschobene Tischdecke. So entstanden die Alpen; ihr höchster Berg ist der Mont Blanc.\n\nHochgebirge sind hoch und spitz, Mittelgebirge niedriger und rund. Weitere Gebirge: Pyrenäen, Apennin, Karpaten, Skandinavisches Gebirge und Ural.",
+      "tip": "Faltengebirge entstehen, wenn Platten gegeneinanderdrücken."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne jedem Gebirge seine Lage zu.",
+      "pairs": [
+        {
+          "left": "Alpen",
+          "right": "Bogen mitten in Europa"
+        },
+        {
+          "left": "Pyrenäen",
+          "right": "zwischen Spanien und Frankreich"
+        },
+        {
+          "left": "Ural",
+          "right": "Grenze zwischen Europa und Asien"
+        },
+        {
+          "left": "Apennin",
+          "right": "längs durch Italien"
+        }
+      ],
+      "explanation": "Pyrenäen, Apennin und Skandinavisches Gebirge liegen auf den großen Halbinseln, der Ural ganz im Osten."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Was für ein Gebirge ist der Schwarzwald?",
+      "options": [
+        "ein Mittelgebirge",
+        "ein Hochgebirge",
+        "ein Vulkan"
+      ],
+      "answer": 0,
+      "explanation": "Der Schwarzwald hat runde, bewaldete Kuppen und ist niedriger als 1500 Meter."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Vulkane",
+      "text": "Vulkane und Erdbeben gibt es meist an Plattengrenzen. Magma steigt aus der Magmakammer durch den Schlot zum Krater. An der Oberfläche heißt es Lava.\n\nIn Italien liegen der Ätna auf Sizilien und der Vesuv bei Neapel. Auf Island driften zwei Platten auseinander: Dort gibt es viele Vulkane und Geysire.",
+      "tip": "Magma an der Oberfläche heißt Lava."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Auf Island gibt es viele Vulkane, weil dort zwei Platten auseinanderdriften.",
+      "answer": true,
+      "explanation": "Island liegt auf der Grenze zwischen der Eurasischen und der Nordamerikanischen Platte."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Wie heißt der Vulkan auf der Insel Sizilien?",
+      "answers": [
+        "Ätna",
+        "Aetna",
+        "Etna",
+        "der Ätna"
+      ],
+      "explanation": "Der Ätna ist einer der aktivsten Vulkane Europas."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Flüsse",
+      "text": "Ein Fluss fließt von der Quelle über Ober-, Mittel- und Unterlauf zur Mündung. Er mündet als Delta mit vielen Armen oder als breite Trichtermündung.\n\nDie Wolga ist der längste Fluss Europas und mündet ins Kaspische Meer. Die Donau fließt durch zehn Länder ins Schwarze Meer, Rhein und Elbe münden in die Nordsee.",
+      "tip": "Längster Fluss Europas: Wolga."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Die Donau mündet mit einem ___ ins Schwarze Meer.",
+      "answers": [
+        "Delta"
+      ],
+      "distractors": [
+        "Gletscher",
+        "Pass"
+      ],
+      "explanation": "Die Donau teilt sich vor dem Schwarzen Meer in viele Arme: ein Delta."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Aussagen stimmen? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Die Wolga ist der längste Fluss Europas.",
+        "Der Rhein mündet in die Nordsee.",
+        "Der Main ist ein Nebenfluss des Rheins.",
+        "Die Donau fließt nach Westen.",
+        "Die Seine fließt durch Warschau."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Die Donau fließt nach Osten, und die Seine fließt durch Paris. Durch Warschau fließt die Weichsel."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Ordne von unten nach oben: Welchen Weg nimmt das Magma bei einem Ausbruch?",
+      "items": [
+        "Magmakammer",
+        "Schlot",
+        "Krater"
+      ],
+      "explanation": "Das Magma steigt aus der Kammer durch den Schlot nach oben und tritt am Krater aus."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Wie heißt der höchste Berg der Alpen?",
+      "options": [
+        "Mont Blanc",
+        "Zugspitze",
+        "Ätna",
+        "Brocken"
+      ],
+      "answer": 0,
+      "explanation": "Der Mont Blanc ist etwa 4800 Meter hoch. Die Zugspitze ist der höchste Berg Deutschlands."
+    }
+  ]
+}

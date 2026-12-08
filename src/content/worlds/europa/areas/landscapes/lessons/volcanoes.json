@@ -1,0 +1,139 @@
+{
+  "id": "volcanoes",
+  "title": "Vulkane und Erdbeben",
+  "intro": "Du lernst, warum es in Teilen Europas Vulkane und Erdbeben gibt.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Unruhe an den Rändern",
+      "text": "Erinnerst du dich an das Puzzle der Platten? Wo zwei Platten aneinanderstoßen oder auseinanderdriften, ist die Erde unruhig. Dort gibt es meist Vulkane und Erdbeben.\n\nIn Italien und Griechenland drückt die Afrikanische Platte gegen die Eurasische Platte. Darum gibt es dort Vulkane und öfter Erdbeben als zum Beispiel in Deutschland.",
+      "tip": "Vulkane und Erdbeben gibt es meist an Plattengrenzen."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wo gibt es meist Vulkane und Erdbeben?",
+      "options": [
+        "dort, wo Platten zusammenstoßen oder auseinanderdriften",
+        "immer in der Mitte einer Platte",
+        "nur an flachen Küsten",
+        "nur in Gebieten mit viel Regen"
+      ],
+      "answer": 0,
+      "explanation": "An den Plattengrenzen ist die Erdkruste in Bewegung. Dort steigt Magma auf und es ruckt immer wieder."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "In Italien gibt es Vulkane, weil dort die Afrikanische Platte gegen die Eurasische Platte drückt.",
+      "answer": true,
+      "explanation": "Die gleiche Bewegung hat auch die Alpen aufgefaltet."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "So ist ein Vulkan gebaut",
+      "text": "Tief unter einem Vulkan liegt die Magmakammer. Dort ist das Gestein so heiß, dass es geschmolzen ist. Dieses glühende, flüssige Gestein heißt Magma.\n\nDurch einen Kanal, den Schlot, steigt das Magma nach oben. Oben auf dem Berg öffnet sich der Krater. Tritt das Magma an der Oberfläche aus, nennt man es Lava. Bei einem Ausbruch fliegt oft auch Asche in die Luft.",
+      "tip": "Magmakammer → Schlot → Krater. Magma an der Oberfläche heißt Lava.",
+      "image": {
+        "sprite": "ill-europa-volcano",
+        "alt": "Schnitt durch einen Vulkan: Magmakammer, Schlot nach oben und Krater mit Lava und Asche"
+      }
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "prompt": "Welchen Weg nimmt das Magma bei einem Ausbruch? Ordne von unten nach oben.",
+      "items": [
+        "Magmakammer",
+        "Schlot",
+        "Krater"
+      ],
+      "explanation": "Das Magma sammelt sich in der Kammer, steigt durch den Schlot und tritt oben am Krater aus."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Wenn Magma an der Oberfläche austritt, nennt man es ___.",
+      "answers": [
+        "Lava"
+      ],
+      "distractors": [
+        "Asche",
+        "Gletscher"
+      ],
+      "explanation": "Unter der Erde heißt das flüssige Gestein Magma, an der Oberfläche Lava."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Ätna und Vesuv",
+      "text": "Der Ätna liegt auf der Insel Sizilien. Er ist einer der aktivsten Vulkane Europas und bricht immer wieder aus.\n\nDer Vesuv liegt bei der Stadt Neapel in Italien. Im Jahr 79 n. Chr. begrub er bei einem großen Ausbruch die römische Stadt Pompeji unter Asche. Heute beobachten Fachleute beide Vulkane genau, um Ausbrüche früh zu erkennen.",
+      "tip": "Ätna: auf Sizilien. Vesuv: bei Neapel."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne jedem Vulkan zu, wo er liegt.",
+      "pairs": [
+        {
+          "left": "Ätna",
+          "right": "auf der Insel Sizilien"
+        },
+        {
+          "left": "Vesuv",
+          "right": "bei der Stadt Neapel"
+        },
+        {
+          "left": "Pompeji",
+          "right": "römische Stadt unter Asche"
+        }
+      ],
+      "explanation": "Beide Vulkane liegen in Italien, wo die Afrikanische gegen die Eurasische Platte drückt."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Island: eine Insel aus Vulkanen",
+      "text": "Island liegt mitten im Atlantik genau auf einer Plattengrenze. Hier driften die Eurasische und die Nordamerikanische Platte auseinander. In den Spalt dazwischen steigt Magma auf.\n\nDarum gibt es auf Island viele Vulkane, heiße Quellen und Geysire. Ein Geysir ist eine heiße Quelle, die immer wieder Wasser hoch in die Luft spritzt. Die Isländer heizen viele Häuser mit der Wärme aus der Erde.",
+      "tip": "Island liegt dort, wo zwei Platten auseinanderdriften: viele Vulkane und Geysire."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Was findest du auf Island? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Vulkane",
+        "heiße Quellen",
+        "Geysire",
+        "den Ätna",
+        "den Vesuv"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Ätna und Vesuv liegen in Italien. Island hat eigene Vulkane, dazu heiße Quellen und Geysire."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Warum gibt es auf Island so viele Vulkane?",
+      "options": [
+        "Die Insel liegt dort, wo zwei Platten auseinanderdriften.",
+        "Die Insel liegt mitten auf einer Platte, weit weg von jeder Grenze.",
+        "Auf Island ist es besonders kalt.",
+        "Island liegt im Mittelmeer."
+      ],
+      "answer": 0,
+      "explanation": "Zwischen der Eurasischen und der Nordamerikanischen Platte entsteht ein Spalt, in dem Magma aufsteigt."
+    }
+  ]
+}

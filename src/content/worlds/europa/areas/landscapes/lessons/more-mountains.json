@@ -1,0 +1,141 @@
+{
+  "id": "more-mountains",
+  "title": "Weitere Gebirge Europas",
+  "intro": "Du lernst weitere große Gebirge Europas und die Mittelgebirge Deutschlands kennen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Pyrenäen und Apennin",
+      "text": "Im Südwesten liegen die Pyrenäen. Sie bilden die Grenze zwischen Spanien und Frankreich. Mitten in den Bergen liegt das kleine Land Andorra.\n\nDurch Italien zieht sich der Apennin. Er verläuft wie ein Rückgrat einmal längs durch den italienischen Stiefel, die Apenninenhalbinsel.",
+      "tip": "Pyrenäen: zwischen Spanien und Frankreich. Apennin: längs durch Italien."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welches Gebirge bildet die Grenze zwischen Spanien und Frankreich?",
+      "options": [
+        "die Pyrenäen",
+        "der Apennin",
+        "die Karpaten",
+        "der Ural"
+      ],
+      "answer": 0,
+      "explanation": "Die Pyrenäen trennen die Iberische Halbinsel vom übrigen Europa."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Der ___ zieht sich wie ein Rückgrat längs durch Italien.",
+      "answers": [
+        "Apennin"
+      ],
+      "distractors": [
+        "Ural",
+        "Harz"
+      ],
+      "explanation": "Nach dem Apennin ist auch die Halbinsel benannt: die Apenninenhalbinsel."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Karpaten und Skandinavisches Gebirge",
+      "text": "Im Osten Europas liegen die Karpaten. Sie bilden einen großen Bogen, vor allem durch Rumänien, aber auch durch die Slowakei, Polen und die Ukraine.\n\nIm Norden zieht sich das Skandinavische Gebirge über die Skandinavische Halbinsel. Es liegt in Norwegen und Schweden.",
+      "tip": "Karpaten: Bogen im Osten (v. a. Rumänien). Skandinavisches Gebirge: Norwegen und Schweden."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jedem Gebirge ein Land zu, in dem es liegt.",
+      "pairs": [
+        {
+          "left": "Pyrenäen",
+          "right": "Spanien"
+        },
+        {
+          "left": "Apennin",
+          "right": "Italien"
+        },
+        {
+          "left": "Karpaten",
+          "right": "Rumänien"
+        },
+        {
+          "left": "Skandinavisches Gebirge",
+          "right": "Norwegen"
+        }
+      ],
+      "explanation": "Merke dir die Gebirge zusammen mit den Halbinseln: Pyrenäen an der Iberischen, Apennin auf der Apenninen-, das Skandinavische Gebirge auf der Skandinavischen Halbinsel."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Die Karpaten liegen im Westen Europas.",
+      "answer": false,
+      "explanation": "Die Karpaten liegen im Osten Europas und ziehen sich in einem Bogen vor allem durch Rumänien."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Der Ural",
+      "text": "Ganz im Osten, in Russland, liegt der Ural. Er ist ein altes, eher niedriges Gebirge und zieht sich von Norden nach Süden.\n\nDu kennst ihn schon: Der Ural ist meist ein Teil der Grenze zwischen Europa und Asien – wie ein Kreidestrich auf dem Schulhof.",
+      "tip": "Der Ural bildet meist einen Teil der Grenze zwischen Europa und Asien.",
+      "image": {
+        "sprite": "ill-europa-ural",
+        "alt": "Karte der Ostgrenze: Uralgebirge, Fluss Ural, Kaspisches Meer und Kaukasus"
+      }
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Welches Gebirge bildet meist einen Teil der Grenze zwischen Europa und Asien?",
+      "options": [
+        "der Ural",
+        "die Alpen",
+        "die Pyrenäen"
+      ],
+      "answer": 0,
+      "explanation": "Der Ural in Russland verläuft von Norden nach Süden. Westlich davon liegt Europa, östlich Asien."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Mittelgebirge in Deutschland",
+      "text": "In Deutschland gibt es viele Mittelgebirge. Ganz im Südwesten liegt der Schwarzwald, mit dem Feldberg als höchstem Berg. Weiter nördlich liegt der Harz mit dem Brocken. Im Osten bildet das Erzgebirge einen Teil der Grenze zu Tschechien.\n\nDer Name „Erzgebirge“ kommt vom Erz, einem Gestein mit Metall, das dort früher abgebaut wurde.",
+      "tip": "Deutsche Mittelgebirge: Schwarzwald, Harz, Erzgebirge."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche dieser Gebirge sind Mittelgebirge in Deutschland? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Harz",
+        "Schwarzwald",
+        "Erzgebirge",
+        "Pyrenäen",
+        "Karpaten"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Pyrenäen und Karpaten liegen nicht in Deutschland."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Wie heißt das Mittelgebirge, in dem der Brocken liegt?",
+      "answers": [
+        "Harz",
+        "der Harz"
+      ],
+      "explanation": "Der Brocken ist der höchste Berg im Harz."
+    }
+  ]
+}

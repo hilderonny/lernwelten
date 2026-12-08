@@ -1,0 +1,139 @@
+{
+  "id": "coasts",
+  "title": "Küsten Europas",
+  "intro": "Du lernst verschiedene Küsten Europas kennen und wie sie entstanden sind.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Steilküste",
+      "text": "An einer Steilküste fällt das Land mit einer hohen Felswand zum Meer ab. Die Wellen schlagen immer wieder gegen den Fels und nagen ihn langsam ab. Stücke brechen heraus und stürzen ins Meer. Die steile Wand heißt Kliff.\n\nBekannt sind die weißen Kreidefelsen auf der Insel Rügen in der Ostsee.",
+      "tip": "Steilküste: hohe Felswand am Meer, von Wellen abgenagt."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wie heißt die steile Felswand an einer Steilküste?",
+      "options": [
+        "Kliff",
+        "Düne",
+        "Watt",
+        "Delta"
+      ],
+      "answer": 0,
+      "explanation": "Die Wellen nagen am Fels, bis eine steile Wand entsteht: das Kliff."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "An einer Steilküste nagen die Wellen langsam am Fels.",
+      "answer": true,
+      "explanation": "Die Brandung trägt das Gestein ab. Darum wandert manches Kliff mit der Zeit landeinwärts."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Flachküste",
+      "text": "An einer Flachküste geht das Land ganz flach ins Meer über. Hier gibt es breite Sandstrände. Der Wind weht den Sand zu Hügeln auf, den Dünen.\n\nViele Flachküsten findest du an der Nordsee und an der Ostsee.",
+      "tip": "Flachküste: flacher Sandstrand mit Dünen."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jedem Begriff die passende Beschreibung zu.",
+      "pairs": [
+        {
+          "left": "Steilküste",
+          "right": "hohe Felswand am Meer"
+        },
+        {
+          "left": "Flachküste",
+          "right": "flacher Sandstrand"
+        },
+        {
+          "left": "Düne",
+          "right": "vom Wind aufgewehter Sandhügel"
+        }
+      ],
+      "explanation": "Steilküsten bestehen aus Fels, Flachküsten aus Sand. Dünen entstehen durch Wind."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Ebbe, Flut und Wattenmeer",
+      "text": "An der Nordsee steigt und fällt das Meer zweimal am Tag. Das nennt man Gezeiten; sie entstehen vor allem durch die Anziehung des Mondes. Geht das Wasser zurück, ist Ebbe. Kommt es wieder, ist Flut. In der Ostsee merkt man davon kaum etwas.\n\nAn der flachen Nordseeküste fällt bei Ebbe ein breiter Streifen Meeresboden trocken: das Watt. Im Wattenmeer leben Wattwürmer, Muscheln und Seehunde. Ins Watt geht man nur mit einer erfahrenen Führung, denn die Flut kommt schnell zurück.",
+      "tip": "Ebbe: Wasser geht zurück. Flut: Wasser kommt. Watt: Meeresboden, der bei Ebbe trocken fällt."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Wenn das Wasser zurückgeht und das Watt trocken fällt, ist ___.",
+      "answers": [
+        "Ebbe"
+      ],
+      "distractors": [
+        "Flut",
+        "Wind"
+      ],
+      "explanation": "Bei Ebbe zieht sich das Meer zurück, bei Flut kommt es wieder."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Das Wattenmeer liegt an der Ostsee.",
+      "answer": false,
+      "explanation": "In der Ostsee gibt es kaum Ebbe und Flut. Das Wattenmeer liegt an der Nordsee."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Fjorde",
+      "text": "In der Eiszeit schliffen Gletscher tiefe U-Täler in die Küste Norwegens. Als das Eis schmolz, stieg das Meer und floss in diese Täler hinein.\n\nSo entstanden Fjorde: lange, schmale Meeresbuchten mit steilen Felswänden, die weit ins Land reichen. Der längste Fjord Norwegens, der Sognefjord, ist über 200 Kilometer lang.",
+      "tip": "Fjord: vom Meer überflutetes Gletschertal.",
+      "image": {
+        "sprite": "ill-europa-fjord",
+        "alt": "Ein schmaler Meeresarm zwischen hohen, steilen Felswänden mit Schnee auf den Gipfeln"
+      }
+    },
+    {
+      "id": "e6",
+      "type": "order",
+      "prompt": "Wie entstand ein Fjord? Bring die Schritte in die richtige Reihenfolge.",
+      "items": [
+        "Ein Gletscher schleift ein tiefes U-Tal aus.",
+        "Das Eis schmilzt.",
+        "Das Meer fließt in das Tal hinein."
+      ],
+      "explanation": "Erst formte das Eis das Tal, dann füllte das Meer es, als das Eis geschmolzen war."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "In welchem Land gibt es besonders viele Fjorde?",
+      "options": [
+        "Norwegen",
+        "Niederlande",
+        "Italien",
+        "Ungarn"
+      ],
+      "answer": 0,
+      "explanation": "Die Gletscher der Eiszeit formten die Küste Norwegens. Ungarn hat gar keine Küste."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Wie heißt eine lange, schmale Meeresbucht mit steilen Wänden, die ein Gletscher geformt hat?",
+      "answers": [
+        "Fjord",
+        "ein Fjord",
+        "Fjorde"
+      ],
+      "explanation": "Fjorde sind überflutete Gletschertäler, typisch für Norwegen."
+    }
+  ]
+}

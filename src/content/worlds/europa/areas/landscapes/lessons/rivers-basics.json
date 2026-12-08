@@ -1,0 +1,140 @@
+{
+  "id": "rivers-basics",
+  "title": "Vom Bach zum Strom",
+  "intro": "Du lernst, wie ein Fluss aufgebaut ist – von der Quelle bis zur Mündung.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Von der Quelle zur Mündung",
+      "text": "Jeder Fluss beginnt an einer Quelle. Dort kommt Wasser aus dem Boden, oft in den Bergen. Aus vielen kleinen Bächen wird ein Fluss. Ein sehr großer Fluss, der bis ins Meer fließt, heißt Strom.\n\nDie Stelle, an der ein Fluss endet, heißt Mündung. Ein Fluss mündet ins Meer, in einen See oder in einen anderen Fluss.",
+      "tip": "Ein Fluss beginnt an der Quelle und endet an der Mündung.",
+      "image": {
+        "sprite": "ill-europa-river",
+        "alt": "Ein Fluss entspringt in den Bergen, fließt durch grünes Land und teilt sich vor dem Meer in mehrere Arme"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Die Stelle, an der ein Fluss endet, heißt Quelle.",
+      "answer": false,
+      "explanation": "Ein Fluss beginnt an der Quelle und endet an der Mündung."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Wie heißt die Stelle, an der ein Fluss beginnt?",
+      "answers": [
+        "Quelle",
+        "die Quelle"
+      ],
+      "explanation": "An der Quelle tritt Wasser aus dem Boden. Viele Flüsse entspringen in den Bergen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Oberlauf, Mittellauf, Unterlauf",
+      "text": "Der Oberlauf liegt nahe der Quelle in den Bergen. Hier ist das Gefälle steil, das Wasser fließt schnell und reißt Steine mit.\n\nIm Mittellauf wird der Fluss breiter und fließt ruhiger. Im Unterlauf, im flachen Tiefland, ist er breit und langsam. Dort lässt er Sand und Schlamm liegen, die er mitgebracht hat.",
+      "tip": "Oberlauf: steil und schnell. Unterlauf: flach, breit und langsam."
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "prompt": "Ordne die Abschnitte eines Flusses von der Quelle bis zur Mündung.",
+      "items": [
+        "Quelle",
+        "Oberlauf",
+        "Mittellauf",
+        "Unterlauf",
+        "Mündung"
+      ],
+      "explanation": "Der Fluss fließt von der Quelle in den Bergen über Ober-, Mittel- und Unterlauf bis zur Mündung."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne jedem Abschnitt sein Merkmal zu.",
+      "pairs": [
+        {
+          "left": "Oberlauf",
+          "right": "steil, schnell, reißt Steine mit"
+        },
+        {
+          "left": "Mittellauf",
+          "right": "breiter und ruhiger"
+        },
+        {
+          "left": "Unterlauf",
+          "right": "breit, langsam, lässt Sand liegen"
+        }
+      ],
+      "explanation": "Je flacher das Land, desto langsamer fließt der Fluss – und desto mehr Sand und Schlamm bleiben liegen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Nebenflüsse",
+      "text": "Ein Flusssystem sieht auf der Karte aus wie ein Baum: Der Hauptfluss ist der Stamm, die Nebenflüsse sind die Äste. Ein Nebenfluss mündet in einen größeren Fluss und gibt ihm sein Wasser.\n\nZum Beispiel ist der Main ein Nebenfluss des Rheins. Er mündet bei der Stadt Mainz in den Rhein.",
+      "tip": "Ein Nebenfluss mündet in einen größeren Fluss."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Der Main mündet bei Mainz in den Rhein. Was ist der Main?",
+      "options": [
+        "ein Nebenfluss des Rheins",
+        "die Quelle des Rheins",
+        "ein Delta",
+        "ein Strom, der ins Meer mündet"
+      ],
+      "answer": 0,
+      "explanation": "Der Main gibt sein Wasser an den Rhein ab – wie ein Ast, der am Stamm hängt."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Ein Fluss, der in einen größeren Fluss mündet, heißt ___.",
+      "answers": [
+        "Nebenfluss"
+      ],
+      "distractors": [
+        "Strom",
+        "Quelle"
+      ],
+      "explanation": "Der größere Fluss ist der Hauptfluss, der kleinere, der in ihn mündet, der Nebenfluss."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Delta und Trichtermündung",
+      "text": "Manche Flüsse bringen so viel Sand und Schlamm mit, dass sie ihre Mündung damit zuschütten. Der Fluss teilt sich dann in viele Arme. Das heißt Delta, nach dem griechischen Buchstaben Δ, der wie ein Dreieck aussieht. Die Donau hat ein Delta am Schwarzen Meer.\n\nAndere Flüsse werden zum Meer hin immer breiter, wie ein Trichter. Dort steigt und fällt das Meer jeden Tag und spült den Sand fort. Das ist eine Trichtermündung, wie bei der Elbe an der Nordsee.",
+      "tip": "Delta: viele Arme. Trichtermündung: immer breiter wie ein Trichter."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Ein Fluss teilt sich vor dem Meer in viele Arme. Wie heißt diese Mündung?",
+      "options": [
+        "Delta",
+        "Trichtermündung",
+        "Quelle",
+        "Oberlauf"
+      ],
+      "answer": 0,
+      "explanation": "Der Fluss schüttet seine Mündung mit Sand und Schlamm zu und bahnt sich viele Wege – ein Delta."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "Die Elbe mündet mit einer Trichtermündung in die Nordsee.",
+      "answer": true,
+      "explanation": "An der Nordsee steigt und fällt das Meer stark. Das Wasser spült den Sand fort, und die Mündung bleibt breit wie ein Trichter."
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "mountains-formation",
+  "title": "Wie Gebirge entstehen",
+  "intro": "Du lernst, wie Gebirge entstehen und woran du Hochgebirge und Mittelgebirge erkennst.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Erde ist ein Puzzle",
+      "text": "Die feste Hülle der Erde heißt Erdkruste. Sie ist nicht aus einem Stück, sondern zerbrochen wie ein Puzzle aus riesigen Teilen. Diese Teile heißen Platten.\n\nDie Platten bewegen sich ganz langsam, nur wenige Zentimeter im Jahr – etwa so schnell, wie deine Fingernägel wachsen. Europa liegt größtenteils auf der Eurasischen Platte.",
+      "tip": "Die Erdkruste besteht aus Platten, die sich langsam bewegen."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Die Erdkruste ist ein einziges festes Stück, das sich nie bewegt.",
+      "answer": false,
+      "explanation": "Die Erdkruste ist in große Platten zerbrochen. Sie bewegen sich langsam, wenige Zentimeter im Jahr."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Wie schnell bewegen sich die Platten der Erdkruste ungefähr?",
+      "options": [
+        "wenige Zentimeter im Jahr",
+        "wenige Meter am Tag",
+        "einen Kilometer im Jahr",
+        "gar nicht"
+      ],
+      "answer": 0,
+      "explanation": "Die Platten wandern etwa so schnell, wie Fingernägel wachsen. Nach Millionen Jahren werden daraus aber riesige Strecken."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Gestein wird gefaltet",
+      "text": "Schiebst du eine Tischdecke auf dem Tisch zusammen, wirft sie Falten. So ähnlich entstehen Gebirge: Zwei Platten drücken gegeneinander. Die Gesteinsschichten dazwischen werden zusammengeschoben, gefaltet und nach oben gedrückt.\n\nSo ein Gebirge heißt Faltengebirge. Die Alpen sind ein Faltengebirge: Die Afrikanische Platte drückt seit vielen Millionen Jahren von Süden gegen die Eurasische Platte.",
+      "tip": "Faltengebirge: Platten schieben Gesteinsschichten zusammen und nach oben.",
+      "image": {
+        "sprite": "ill-europa-folding",
+        "alt": "Gesteinsschichten in Streifen, die von zwei Seiten zusammengeschoben werden und sich zu einem Berg auffalten"
+      }
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "prompt": "Wie entsteht ein Faltengebirge? Bring die Schritte in die richtige Reihenfolge.",
+      "items": [
+        "Zwei Platten bewegen sich aufeinander zu.",
+        "Die Gesteinsschichten werden zusammengeschoben.",
+        "Die Schichten falten sich und werden nach oben gedrückt.",
+        "Über Millionen Jahre wächst ein Gebirge."
+      ],
+      "explanation": "Wie bei einer Tischdecke, die man zusammenschiebt: erst drücken, dann falten, dann wächst langsam ein Gebirge."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Die Alpen entstanden, weil die ___ Platte gegen die Eurasische Platte drückt.",
+      "answers": [
+        "Afrikanische"
+      ],
+      "distractors": [
+        "Amerikanische",
+        "Australische"
+      ],
+      "explanation": "Afrika liegt südlich von Europa. Seine Platte schiebt von Süden gegen die Eurasische Platte und faltet die Alpen auf."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Hochgebirge und Mittelgebirge",
+      "text": "Hochgebirge sind meist über 1500 Meter hoch. Sie haben spitze Gipfel, steile Felswände und oft Schnee und Eis. Sie sind jung und werden noch heute langsam hochgedrückt.\n\nMittelgebirge sind niedriger. Sie haben runde Kuppen und sind oft bis oben bewaldet. Sie sind sehr alt: Wind, Regen und Eis haben ihre Gipfel über lange Zeit abgetragen und rund geschliffen.",
+      "tip": "Hochgebirge: hoch, spitz, Schnee. Mittelgebirge: niedriger, rund, Wald."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Ein Gebirge hat runde Kuppen, die bis oben bewaldet sind. Was für ein Gebirge ist das?",
+      "options": [
+        "ein Mittelgebirge",
+        "ein Hochgebirge",
+        "ein Vulkan"
+      ],
+      "answer": 0,
+      "explanation": "Runde, bewaldete Kuppen sind typisch für alte Mittelgebirge. Hochgebirge sind jung, hoch und spitz."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Merkmale passen zu einem Hochgebirge? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "steile Felswände",
+        "Schnee und Eis auf den Gipfeln",
+        "meist über 1500 Meter hoch",
+        "runde Kuppen mit Wald bis oben",
+        "sehr alt und stark abgetragen"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Runde, bewaldete Kuppen und starke Abtragung sind typisch für Mittelgebirge."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Beispiele aus Europa",
+      "text": "Die Alpen und die Pyrenäen sind Hochgebirge. Auch der höchste Berg Deutschlands liegt in den Alpen: die Zugspitze, fast 3000 Meter hoch.\n\nDer Harz und der Schwarzwald sind Mittelgebirge in Deutschland. Ihre höchsten Berge sind nur etwa 1100 bis 1500 Meter hoch.",
+      "tip": "Hochgebirge: Alpen, Pyrenäen. Mittelgebirge: Harz, Schwarzwald."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Welches Gebirge ist ein Mittelgebirge?",
+      "options": [
+        "der Harz",
+        "die Alpen",
+        "die Pyrenäen"
+      ],
+      "answer": 0,
+      "explanation": "Der Harz ist niedrig, rund und bewaldet – ein Mittelgebirge. Alpen und Pyrenäen sind Hochgebirge."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Wie heißt der höchste Berg Deutschlands?",
+      "answers": [
+        "Zugspitze",
+        "die Zugspitze"
+      ],
+      "explanation": "Die Zugspitze liegt in den Alpen an der Grenze zu Österreich und ist fast 3000 Meter hoch."
+    }
+  ]
+}

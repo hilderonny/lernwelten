@@ -1,0 +1,144 @@
+{
+  "id": "ice-age",
+  "title": "Spuren der Eiszeit",
+  "intro": "Du lernst, wie riesige Gletscher in der Eiszeit Europas Landschaften geformt haben.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Europa unter Eis",
+      "text": "Vor etwa 20 000 Jahren war es in Europa viel kälter als heute. Das war die letzte Eiszeit. Eine riesige Eisdecke lag über Skandinavien und reichte bis nach Norddeutschland. Auch die Gletscher der Alpen waren viel größer.\n\nVor etwa 12 000 Jahren wurde es wärmer, und das meiste Eis schmolz. Seine Spuren sieht man aber bis heute.",
+      "tip": "In der letzten Eiszeit lag Eis über Skandinavien bis nach Norddeutschland."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "In der letzten Eiszeit reichte das Eis aus Skandinavien bis nach Norddeutschland.",
+      "answer": true,
+      "explanation": "Die Eisdecke war an manchen Stellen mehrere Kilometer dick und bedeckte den Norden Europas."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Wann endete die letzte Eiszeit ungefähr?",
+      "options": [
+        "vor etwa 12 000 Jahren",
+        "vor etwa 100 Jahren",
+        "vor etwa 1000 Jahren",
+        "vor etwa 100 Millionen Jahren"
+      ],
+      "answer": 0,
+      "explanation": "Vor etwa 12 000 Jahren wurde es wärmer. Das ist für die Erde eine kurze Zeit."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Gletscher als Schneeschieber",
+      "text": "Ein Gletscher arbeitet wie ein riesiger Schneeschieber. Er schleift den Fels unter sich ab und schiebt Steine, Kies und Sand vor sich her. Als das Eis schmolz, blieb alles liegen.\n\nSo kamen große Steine aus Skandinavien bis nach Norddeutschland. Sie heißen Findlinge, weil sie dort einfach „gefunden“ wurden, ohne dass jemand wusste, woher sie kamen.",
+      "tip": "Findlinge: große Steine, die das Eis aus Skandinavien mitgebracht hat."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Große Steine, die das Eis aus Skandinavien nach Norddeutschland gebracht hat, heißen ___.",
+      "answers": [
+        "Findlinge"
+      ],
+      "distractors": [
+        "Gletscher",
+        "Geysire"
+      ],
+      "explanation": "Die Findlinge blieben liegen, als das Eis schmolz – wie Steine, die ein Schneeschieber zurücklässt."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Woher stammen viele Findlinge in Norddeutschland?",
+      "options": [
+        "aus Skandinavien",
+        "aus den Alpen",
+        "von einem Vulkan",
+        "aus dem Meer"
+      ],
+      "answer": 0,
+      "explanation": "Die Eisdecke kam aus Skandinavien und schob die Steine bis nach Norddeutschland."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "U-Tal und V-Tal",
+      "text": "Ein Fluss gräbt sich im Gebirge tief in den Boden. So entsteht ein schmales Tal mit schrägen Hängen. Von vorne sieht es aus wie ein V: ein V-Tal.\n\nEin Gletscher ist viel breiter als ein Fluss. Er schleift ein breites Tal mit steilen Wänden und rundem Boden aus. Es sieht aus wie ein U: ein U-Tal. In den Alpen findest du viele U-Täler.",
+      "tip": "V-Tal: vom Fluss gegraben. U-Tal: vom Gletscher geschliffen.",
+      "image": {
+        "sprite": "ill-europa-valleys",
+        "alt": "Zwei Täler nebeneinander: links ein schmales Tal in V-Form mit einem Fluss, rechts ein breites Tal in U-Form"
+      }
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "V-Tal",
+          "right": "schmal, von einem Fluss gegraben"
+        },
+        {
+          "left": "U-Tal",
+          "right": "breit, von einem Gletscher geschliffen"
+        },
+        {
+          "left": "Findling",
+          "right": "großer Stein, vom Eis verschleppt"
+        }
+      ],
+      "explanation": "Die Form eines Tals verrät, wer es geformt hat: Fluss (V) oder Gletscher (U)."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "Ein Tal mit breitem, rundem Boden und steilen Wänden wurde von einem Fluss gegraben.",
+      "answer": false,
+      "explanation": "Breit und rund wie ein U – das war ein Gletscher. Ein Fluss gräbt ein schmales V-Tal."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Seen und Tiefland",
+      "text": "Die Gletscher hobelten tiefe Mulden aus. Als das Eis schmolz, füllten sie sich mit Schmelzwasser. So entstanden viele Seen, zum Beispiel der Bodensee, die vielen Seen in Mecklenburg und die zahllosen Seen in Finnland.\n\nIm Norden Deutschlands ließen Eis und Schmelzwasser Sand, Kies und Lehm liegen. So entstand das flache Norddeutsche Tiefland.",
+      "tip": "Spuren der Eiszeit: Seen, Findlinge, U-Täler und das Norddeutsche Tiefland."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Was sind Spuren der Eiszeit? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Findlinge in Norddeutschland",
+        "U-Täler in den Alpen",
+        "der Bodensee",
+        "der Krater des Ätna",
+        "das Donaudelta"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Den Krater hat ein Vulkan geformt, das Delta hat die Donau aus Sand und Schlamm aufgeschüttet."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Welches Land im Norden Europas ist für seine zahllosen Seen aus der Eiszeit bekannt?",
+      "answers": [
+        "Finnland"
+      ],
+      "explanation": "Die Gletscher hobelten in Finnland viele Mulden aus, die sich mit Wasser füllten."
+    }
+  ]
+}
