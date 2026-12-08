@@ -1,0 +1,134 @@
+{
+  "id": "north",
+  "title": "Nordeuropa",
+  "intro": "Du lernst die Länder Nordeuropas und ihre Hauptstädte kennen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Länder im Norden",
+      "text": "Zu Nordeuropa gehören fünf Länder: Dänemark, Norwegen, Schweden, Finnland und Island.\n\nNorwegen und Schweden teilen sich die Skandinavische Halbinsel: Norwegen im Westen, Schweden im Osten. Finnland liegt östlich von Schweden, Dänemark südlich davon. Island ist eine Insel weit draußen im Atlantik.",
+      "tip": "Nordeuropa: Dänemark, Norwegen, Schweden, Finnland, Island."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Welche Länder gehören zu Nordeuropa? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Norwegen",
+        "Finnland",
+        "Island",
+        "Irland",
+        "Polen"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Norwegen, Finnland und Island liegen im Norden. Irland gehört zu Westeuropa, Polen zu Mitteleuropa."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Norwegen und Schweden liegen auf der Skandinavischen Halbinsel.",
+      "answer": true,
+      "explanation": "Die beiden Länder teilen sich die große Halbinsel im Norden Europas."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die Hauptstädte",
+      "text": "Dänemark: Kopenhagen. Norwegen: Oslo. Schweden: Stockholm. Finnland: Helsinki. Island: Reykjavík.\n\nAlle fünf Hauptstädte liegen am Meer. Reykjavík ist die nördlichste Hauptstadt eines Staates auf der ganzen Welt.",
+      "tip": "Oslo, Stockholm, Helsinki, Kopenhagen, Reykjavík."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jedem Land seine Hauptstadt zu.",
+      "pairs": [
+        {
+          "left": "Norwegen",
+          "right": "Oslo"
+        },
+        {
+          "left": "Schweden",
+          "right": "Stockholm"
+        },
+        {
+          "left": "Finnland",
+          "right": "Helsinki"
+        },
+        {
+          "left": "Island",
+          "right": "Reykjavík"
+        },
+        {
+          "left": "Dänemark",
+          "right": "Kopenhagen"
+        }
+      ],
+      "explanation": "Alle fünf Hauptstädte Nordeuropas liegen an der Küste – das Meer war für Handel und Fischfang immer wichtig."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Wie heißt die Hauptstadt von Schweden?",
+      "answers": [
+        "Stockholm"
+      ],
+      "explanation": "Stockholm ist auf vielen Inseln gebaut, dort wo ein großer See in die Ostsee mündet."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Skandinavien oder Nordische Länder?",
+      "text": "Für den Norden gibt es zwei Namen. Skandinavien sind Norwegen, Schweden und meist auch Dänemark. Die Nordischen Länder sind alle fünf: dazu kommen Finnland und Island.\n\nDas ist wie bei deiner Klasse und deinem Jahrgang: Die Klasse ist die kleine Gruppe, der Jahrgang die große, in der die Klasse mit drin ist.",
+      "tip": "Skandinavien: Norwegen, Schweden, Dänemark. Nordische Länder: zusätzlich Finnland und Island."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Welches Land gehört zu den Nordischen Ländern, aber nicht zu Skandinavien?",
+      "options": [
+        "Finnland",
+        "Norwegen",
+        "Schweden",
+        "Dänemark"
+      ],
+      "answer": 0,
+      "explanation": "Finnland zählt zu den Nordischen Ländern, aber nicht zu Skandinavien. Dasselbe gilt für Island."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Die Nordischen Länder sind wie der ___, Skandinavien ist wie die ___ darin.",
+      "answers": [
+        "Jahrgang",
+        "Klasse"
+      ],
+      "distractors": [
+        "Schulhof",
+        "Pause"
+      ],
+      "explanation": "Die kleinere Gruppe Skandinavien steckt in der größeren Gruppe der Nordischen Länder – wie eine Klasse im Jahrgang."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Ordne die Hauptstädte von Westen nach Osten.",
+      "items": [
+        "Reykjavík",
+        "Oslo",
+        "Stockholm",
+        "Helsinki"
+      ],
+      "explanation": "Island liegt weit draußen im Atlantik. Dann folgen Norwegen im Westen der Halbinsel, Schweden im Osten und dahinter Finnland."
+    }
+  ]
+}

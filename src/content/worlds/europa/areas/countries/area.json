@@ -15,5 +15,16 @@
       "europa/basics"
     ]
   },
-  "lessons": []
+  "lessons": [
+    "neighbors",
+    "west",
+    "north",
+    "south",
+    "review-west",
+    "central-east",
+    "east",
+    "southeast",
+    "microstates",
+    "review-all"
+  ]
 }

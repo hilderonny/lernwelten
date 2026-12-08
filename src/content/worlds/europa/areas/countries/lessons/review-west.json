@@ -1,0 +1,134 @@
+{
+  "id": "review-west",
+  "title": "Wiederholung: Von Lissabon bis Helsinki",
+  "intro": "Du wiederholst die Nachbarn Deutschlands und die Länder West-, Nord- und Südeuropas.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Nachbarn und Westen",
+      "text": "Deutschlands neun Nachbarn: Dänemark, Polen, Tschechien, Österreich, Schweiz, Frankreich, Luxemburg, Belgien, Niederlande.\n\nIm Westen liegen außerdem das Vereinigte Königreich (London) und Irland (Dublin). Benelux heißen Belgien, Niederlande und Luxemburg zusammen.",
+      "tip": "Benelux = Belgien, Niederlande, Luxemburg."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne jedem Land seine Hauptstadt zu.",
+      "pairs": [
+        {
+          "left": "Österreich",
+          "right": "Wien"
+        },
+        {
+          "left": "Belgien",
+          "right": "Brüssel"
+        },
+        {
+          "left": "Irland",
+          "right": "Dublin"
+        },
+        {
+          "left": "Schweiz",
+          "right": "Bern"
+        },
+        {
+          "left": "Niederlande",
+          "right": "Amsterdam"
+        }
+      ],
+      "explanation": "Bern ist die Bundesstadt der Schweiz. In den Niederlanden ist Amsterdam die Hauptstadt, die Regierung sitzt in Den Haag."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Dieses Land grenzt an Deutschland, liegt im Westen und hat eine Hauptstadt mit demselben Namen wie das Land. Welches ist es?",
+      "options": [
+        "Luxemburg",
+        "Belgien",
+        "Frankreich",
+        "Dänemark"
+      ],
+      "answer": 0,
+      "explanation": "Das Land Luxemburg und seine Hauptstadt Luxemburg heißen gleich. Belgien und Frankreich liegen auch im Westen, haben aber andere Hauptstädte."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Norden",
+      "text": "Nordeuropa: Dänemark (Kopenhagen), Norwegen (Oslo), Schweden (Stockholm), Finnland (Helsinki) und Island (Reykjavík).\n\nSkandinavien ist die kleine Gruppe – wie eine Klasse. Die Nordischen Länder sind die große Gruppe – wie der ganze Jahrgang.",
+      "tip": "Nordische Länder = Skandinavien + Finnland + Island."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Wie heißt die Hauptstadt von Finnland?",
+      "answers": [
+        "Helsinki"
+      ],
+      "explanation": "Helsinki liegt an der Ostsee, gegenüber von Tallinn in Estland."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Island gehört zu den Nordischen Ländern.",
+      "answer": true,
+      "explanation": "Island gehört zu den fünf Nordischen Ländern, aber nicht zu Skandinavien."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Süden",
+      "text": "Iberische Halbinsel: Spanien (Madrid) und Portugal (Lissabon). Apenninenhalbinsel: Italien (Rom). Balkanhalbinsel, ganz im Süden: Griechenland (Athen).\n\nIm Mittelmeer liegen die Inselstaaten Malta (Valletta) und Zypern (Nikosia).",
+      "tip": "Die Hauptstadt ist nicht immer die bekannteste Großstadt: Madrid, nicht Barcelona."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Die Hauptstadt von Portugal ist ___, die Hauptstadt von Italien ist ___.",
+      "answers": [
+        "Lissabon",
+        "Rom"
+      ],
+      "distractors": [
+        "Porto",
+        "Mailand"
+      ],
+      "explanation": "Porto und Mailand sind große Städte, aber keine Hauptstädte. Lissabon liegt am Atlantik, Rom am Fluss Tiber."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche dieser Städte sind Hauptstädte? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Athen",
+        "Oslo",
+        "Valletta",
+        "Barcelona",
+        "Zürich"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Athen (Griechenland), Oslo (Norwegen) und Valletta (Malta) sind Hauptstädte. Barcelona und Zürich sind große Städte, aber keine Hauptstädte."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Ordne die Hauptstädte von Norden nach Süden.",
+      "items": [
+        "Oslo",
+        "Kopenhagen",
+        "Paris",
+        "Madrid"
+      ],
+      "explanation": "Oslo liegt in Norwegen ganz oben, Kopenhagen in Dänemark, Paris in der Mitte Frankreichs und Madrid in der Mitte Spaniens."
+    }
+  ]
+}

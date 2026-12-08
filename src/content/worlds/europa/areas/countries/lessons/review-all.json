@@ -1,0 +1,142 @@
+{
+  "id": "review-all",
+  "title": "Großer Europa-Check",
+  "intro": "Du wiederholst alle Länder Europas mit ihren Hauptstädten und ihrer Lage.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Westen, Norden, Süden",
+      "text": "Westen: Frankreich (Paris), Benelux (Brüssel, Amsterdam, Luxemburg), Vereinigtes Königreich (London), Irland (Dublin).\n\nNorden: Dänemark (Kopenhagen), Norwegen (Oslo), Schweden (Stockholm), Finnland (Helsinki), Island (Reykjavík).\n\nSüden: Portugal (Lissabon), Spanien (Madrid), Italien (Rom), Griechenland (Athen), Malta (Valletta), Zypern (Nikosia).",
+      "tip": "Die Hauptstadt ist nicht immer die größte Stadt."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne jedem Land seine Hauptstadt zu.",
+      "pairs": [
+        {
+          "left": "Norwegen",
+          "right": "Oslo"
+        },
+        {
+          "left": "Portugal",
+          "right": "Lissabon"
+        },
+        {
+          "left": "Irland",
+          "right": "Dublin"
+        },
+        {
+          "left": "Griechenland",
+          "right": "Athen"
+        },
+        {
+          "left": "Schweden",
+          "right": "Stockholm"
+        }
+      ],
+      "explanation": "Oslo und Stockholm liegen im Norden, Dublin im Westen, Lissabon und Athen im Süden Europas."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "In welcher Großregion liegt Finnland?",
+      "options": [
+        "Nordeuropa",
+        "Westeuropa",
+        "Südeuropa",
+        "Südosteuropa"
+      ],
+      "answer": 0,
+      "explanation": "Finnland gehört zu den Nordischen Ländern und liegt östlich von Schweden."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Mitte und Osten",
+      "text": "Ostmitteleuropa: Polen (Warschau), Tschechien (Prag), Slowakei (Bratislava), Ungarn (Budapest), dazu Slowenien (Ljubljana).\n\nBaltikum: Estland (Tallinn), Lettland (Riga), Litauen (Vilnius).\n\nOsteuropa: Belarus (Minsk), Ukraine (Kiew), Moldau (Chișinău), Russland (Moskau).",
+      "tip": "Baltikum von Norden nach Süden: Estland, Lettland, Litauen."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Die Hauptstadt der Slowakei ist ___, die Hauptstadt von Lettland ist ___.",
+      "answers": [
+        "Bratislava",
+        "Riga"
+      ],
+      "distractors": [
+        "Ljubljana",
+        "Vilnius"
+      ],
+      "explanation": "Bratislava liegt an der Donau nahe Wien, Riga an der Ostsee. Ljubljana ist die Hauptstadt Sloweniens, Vilnius die Litauens."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Moskau liegt im asiatischen Teil Russlands.",
+      "answer": false,
+      "explanation": "Moskau liegt westlich des Urals und damit im europäischen Teil Russlands."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Südosten und die Zwerge",
+      "text": "Südosteuropa: Rumänien (Bukarest), Bulgarien (Sofia), Kroatien (Zagreb), Bosnien und Herzegowina (Sarajevo), Serbien (Belgrad), Montenegro (Podgorica), Kosovo (Pristina), Nordmazedonien (Skopje), Albanien (Tirana).\n\nKleinstaaten: Vatikanstadt, Monaco, San Marino, Liechtenstein (Vaduz) und Andorra.",
+      "tip": "Die Vatikanstadt ist das kleinste Land der Welt."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Welche Städte sind Hauptstädte in Südosteuropa? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Sofia",
+        "Belgrad",
+        "Tirana",
+        "Bratislava",
+        "Tallinn"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Sofia (Bulgarien), Belgrad (Serbien) und Tirana (Albanien) liegen in Südosteuropa. Bratislava liegt in Ostmitteleuropa, Tallinn im Baltikum."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Länder-Rätsel",
+      "text": "Mit Lage, Nachbarn und Meer kannst du ein Land erkennen, auch ohne Karte.\n\nBeispiel: ein Land im Norden, mit dem Nachbarn Schweden im Osten und langer Küste am Atlantik? Das ist Norwegen.",
+      "tip": "Lage, Nachbarn und Meer verraten ein Land."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Ich liege an der Adria, mein Nachbar im Norden ist Slowenien und meine Hauptstadt heißt Zagreb. Wer bin ich?",
+      "options": [
+        "Kroatien",
+        "Albanien",
+        "Serbien",
+        "Italien"
+      ],
+      "answer": 0,
+      "explanation": "Kroatien liegt an der Adria und grenzt im Norden an Slowenien. Seine Hauptstadt ist Zagreb."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Ich bin ein Inselstaat im Atlantik, habe die nördlichste Hauptstadt der Welt und gehöre zu den Nordischen Ländern. Wie heiße ich?",
+      "answers": [
+        "Island"
+      ],
+      "explanation": "Island liegt weit draußen im Atlantik. Seine Hauptstadt Reykjavík ist die nördlichste Hauptstadt eines Staates."
+    }
+  ]
+}

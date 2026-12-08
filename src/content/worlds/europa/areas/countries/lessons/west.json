@@ -1,0 +1,140 @@
+{
+  "id": "west",
+  "title": "Westeuropa",
+  "intro": "Du lernst die Länder Westeuropas und ihre Hauptstädte kennen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Frankreich und die Benelux-Länder",
+      "text": "Westlich von Deutschland liegt Frankreich, das größte Land Westeuropas. Seine Hauptstadt ist Paris mit dem Eiffelturm.\n\nZwischen Deutschland und dem Meer liegen drei kleinere Länder: Belgien, die Niederlande und Luxemburg. Nach ihren Anfangsbuchstaben nennt man sie zusammen Benelux-Länder (Belgien, Nederland, Luxemburg).",
+      "tip": "Benelux = Belgien, Niederlande, Luxemburg.",
+      "image": {
+        "sprite": "ill-europa-eiffel",
+        "alt": "Der Eiffelturm aus Stahl vor blauem Himmel"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Welche Länder gehören zu den Benelux-Ländern? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Belgien",
+        "Niederlande",
+        "Luxemburg",
+        "Frankreich",
+        "Dänemark"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "„Benelux“ setzt sich aus den Anfängen von Belgien, Nederland (Niederlande auf Niederländisch) und Luxemburg zusammen."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welches ist das größte Land Westeuropas?",
+      "options": [
+        "Frankreich",
+        "Belgien",
+        "Irland",
+        "Luxemburg"
+      ],
+      "answer": 0,
+      "explanation": "Frankreich ist etwa anderthalbmal so groß wie Deutschland. Paris ist seine Hauptstadt."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Großbritannien und Irland",
+      "text": "Im Atlantik, westlich vom Festland, liegen zwei große Inseln: Großbritannien und Irland.\n\nAuf ihnen liegen zwei Staaten: das Vereinigte Königreich mit der Hauptstadt London und Irland mit der Hauptstadt Dublin. Irland nimmt den größten Teil der Insel Irland ein.",
+      "tip": "London: Vereinigtes Königreich. Dublin: Irland."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jedem Land seine Hauptstadt zu.",
+      "pairs": [
+        {
+          "left": "Vereinigtes Königreich",
+          "right": "London"
+        },
+        {
+          "left": "Irland",
+          "right": "Dublin"
+        },
+        {
+          "left": "Belgien",
+          "right": "Brüssel"
+        },
+        {
+          "left": "Niederlande",
+          "right": "Amsterdam"
+        }
+      ],
+      "explanation": "London liegt an der Themse, Dublin an der Ostküste Irlands, Brüssel in der Mitte Belgiens und Amsterdam ist für seine vielen Kanäle bekannt."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Dublin ist die Hauptstadt des Vereinigten Königreichs.",
+      "answer": false,
+      "explanation": "Dublin ist die Hauptstadt von Irland. Die Hauptstadt des Vereinigten Königreichs ist London."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Vier Landesteile, ein Staat",
+      "text": "Das Vereinigte Königreich besteht aus vier Landesteilen: England, Schottland und Wales auf der Insel Großbritannien und Nordirland im Norden der Insel Irland.\n\nBeim Fußball spielen die vier sogar mit eigenen Mannschaften. Trotzdem bilden sie zusammen einen Staat mit der Hauptstadt London.",
+      "tip": "Vereinigtes Königreich = England, Schottland, Wales und Nordirland."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Welche Landesteile gehören zum Vereinigten Königreich? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Schottland",
+        "Wales",
+        "Nordirland",
+        "Irland",
+        "Belgien"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Zum Vereinigten Königreich gehören England, Schottland, Wales und Nordirland. Irland ist ein eigener Staat."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Nordirland liegt auf der Insel ___ und gehört zum ___.",
+      "answers": [
+        "Irland",
+        "Vereinigten Königreich"
+      ],
+      "distractors": [
+        "Großbritannien",
+        "Staat Irland"
+      ],
+      "explanation": "Auf der Insel Irland liegen zwei Teile: der Staat Irland und Nordirland, das zum Vereinigten Königreich gehört."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Wie heißt die Hauptstadt von Frankreich?",
+      "answers": [
+        "Paris"
+      ],
+      "explanation": "Paris ist die größte Stadt Frankreichs und liegt an der Seine."
+    }
+  ]
+}

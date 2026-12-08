@@ -1,0 +1,131 @@
+{
+  "id": "south",
+  "title": "Südeuropa",
+  "intro": "Du lernst die Länder am Mittelmeer und ihre Hauptstädte kennen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Iberische Halbinsel",
+      "text": "Ganz im Südwesten Europas liegt die Iberische Halbinsel. Auf ihr liegen zwei große Länder: Spanien mit der Hauptstadt Madrid und Portugal mit der Hauptstadt Lissabon.\n\nMadrid liegt fast genau in der Mitte Spaniens. Lissabon liegt an der Küste des Atlantiks.",
+      "tip": "Spanien: Madrid. Portugal: Lissabon."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "Spanien",
+          "right": "Madrid"
+        },
+        {
+          "left": "Portugal",
+          "right": "Lissabon"
+        },
+        {
+          "left": "Iberische Halbinsel",
+          "right": "Spanien und Portugal"
+        }
+      ],
+      "explanation": "Spanien und Portugal teilen sich die Iberische Halbinsel. Madrid liegt in der Mitte Spaniens, Lissabon am Atlantik."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Hauptstadt oder Großstadt?",
+      "text": "Nicht jede bekannte Großstadt ist eine Hauptstadt. Barcelona ist eine große Stadt in Spanien, aber die Hauptstadt ist Madrid. Porto ist eine große Stadt in Portugal, die Hauptstadt ist Lissabon.\n\nAuf der Apenninenhalbinsel liegt Italien. Seine Hauptstadt ist Rom, nicht Mailand oder Neapel.",
+      "tip": "Spanien: Madrid, nicht Barcelona. Italien: Rom, nicht Mailand."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Wie heißt die Hauptstadt von Spanien?",
+      "options": [
+        "Madrid",
+        "Barcelona",
+        "Sevilla",
+        "Valencia"
+      ],
+      "answer": 0,
+      "explanation": "Barcelona, Sevilla und Valencia sind große Städte in Spanien. Die Hauptstadt ist aber Madrid."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Mailand ist die Hauptstadt von Italien.",
+      "answer": false,
+      "explanation": "Mailand ist eine große Stadt in Norditalien. Die Hauptstadt von Italien ist Rom."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Griechenland",
+      "text": "Griechenland liegt im Süden der Balkanhalbinsel und hat dazu viele Inseln im Mittelmeer. Die Hauptstadt ist Athen mit der Akropolis, einem Hügel mit uralten Tempeln.\n\nMeist zählt man Griechenland zu Südeuropa, manchmal auch zu Südosteuropa.",
+      "tip": "Griechenland: Athen.",
+      "image": {
+        "sprite": "ill-europa-acropolis",
+        "alt": "Ein Tempel mit Säulen auf einem Felsen"
+      }
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Wie heißt die Hauptstadt von Griechenland?",
+      "answers": [
+        "Athen"
+      ],
+      "explanation": "Athen ist eine der ältesten Städte Europas. Auf der Akropolis stehen Tempel, die über 2 000 Jahre alt sind."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Inselstaaten im Mittelmeer",
+      "text": "Zwei Länder im Mittelmeer bestehen nur aus Inseln. Malta liegt südlich von Sizilien, seine Hauptstadt ist Valletta.\n\nZypern liegt ganz im Osten des Mittelmeers, schon nahe an Asien. Es gehört aber zur Europäischen Union und wird darum oft zu Europa gezählt. Die Hauptstadt ist Nikosia.",
+      "tip": "Malta: Valletta. Zypern: Nikosia."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Die Hauptstadt von Malta ist ___, die Hauptstadt von Zypern ist ___.",
+      "answers": [
+        "Valletta",
+        "Nikosia"
+      ],
+      "distractors": [
+        "Athen",
+        "Palermo"
+      ],
+      "explanation": "Malta und Zypern sind Inselstaaten im Mittelmeer. Athen ist die Hauptstadt Griechenlands, Palermo liegt auf Sizilien in Italien."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Auf welcher Halbinsel oder Insel liegt das Land?",
+      "pairs": [
+        {
+          "left": "Portugal",
+          "right": "Iberische Halbinsel"
+        },
+        {
+          "left": "Italien",
+          "right": "Apenninenhalbinsel"
+        },
+        {
+          "left": "Griechenland",
+          "right": "Balkanhalbinsel"
+        },
+        {
+          "left": "Malta",
+          "right": "Inseln südlich von Sizilien"
+        }
+      ],
+      "explanation": "Portugal teilt sich die Iberische Halbinsel mit Spanien, Italien bildet die Apenninenhalbinsel, Griechenland liegt im Süden der Balkanhalbinsel."
+    }
+  ]
+}
