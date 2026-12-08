@@ -29,7 +29,7 @@ Welten sind immer offen. Gesperrt sein können nur Gebiete (z. B. „Fortgeschri
 - `/gebiet-gliedern` legt fest, *was* in einem Gebiet gelernt wird (`outline.json`: Lektionen mit Thema und Lernzielen).
 - `/lektionen-erstellen` schreibt die Inhalte (`lessons/<id>.json`: Lernkarten und Aufgaben) und trägt sie in `area.json` ein – erst dann erscheinen sie in der App.
 
-**Gebiets-Sitzungen:** Nach der Freigabe einer Welt kann die Sitzung (in der Cloud) für jedes Gebiet eine eigene Sitzung starten, z. B. „1. Geographie Europas: basics“. Die Sitzungen starten alle gleichzeitig, melden sich aber nur bereit und warten auf dein **Go** – vorher schreiben, committen und pushen sie nichts. Nach deinem Go holt die Sitzung zuerst den neuesten Stand des Branches, macht dann die Gliederung und – sobald du sie freigibst – gleich die Lektionen. Gib das Go in der Reihenfolge der Nummern, jeweils wenn die vorige Sitzung fertig ist. Lokal nennt dir die Sitzung stattdessen die Befehle.
+**Gebiets-Sitzungen:** Nach der Freigabe einer Welt kann die Sitzung (in der Cloud) für jedes Gebiet eine eigene Sitzung starten, z. B. „1. Geographie Europas: basics“. Die Sitzungen starten alle gleichzeitig, melden sich aber nur bereit und warten auf dein **Go** – vorher schreiben, committen und pushen sie nichts. Nach deinem Go holt die Sitzung zuerst den neuesten Stand des Branches, macht dann die Gliederung und – sobald du sie freigibst – gleich die Lektionen samt Bildern für die Lernkarten. Gib das Go in der Reihenfolge der Nummern, jeweils wenn die vorige Sitzung fertig ist. Lokal nennt dir die Sitzung stattdessen die Befehle.
 
 ## 1. Welt anlegen
 
