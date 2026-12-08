@@ -1,0 +1,19 @@
+{
+  "id": "people",
+  "title": "Menschen und Wirtschaft",
+  "description": "Sprachen, Städte, Arbeit und die EU: Du weißt, wie Menschen in Europa leben und zusammenarbeiten.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "theme": {
+    "icon": "🏙️"
+  },
+  "badgeIcon": "area-europa-people",
+  "unlock": {
+    "after": [
+      "europa/countries"
+    ]
+  },
+  "lessons": []
+}

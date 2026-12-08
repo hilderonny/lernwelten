@@ -1,0 +1,19 @@
+{
+  "id": "countries",
+  "title": "Länder und Hauptstädte",
+  "description": "Von Portugal bis Finnland: Du kennst die Länder Europas, ihre Hauptstädte und Nachbarn – auch die ganz kleinen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "theme": {
+    "icon": "🚩"
+  },
+  "badgeIcon": "area-europa-countries",
+  "unlock": {
+    "after": [
+      "europa/basics"
+    ]
+  },
+  "lessons": []
+}

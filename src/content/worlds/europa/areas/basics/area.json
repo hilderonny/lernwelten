@@ -1,0 +1,15 @@
+{
+  "id": "basics",
+  "title": "Europa entdecken",
+  "description": "Wo liegt Europa, wo hört es auf? Du kannst Karten lesen, dich mit Himmelsrichtungen orientieren und kennst Großregionen und Meere.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "theme": {
+    "icon": "🗺️"
+  },
+  "badgeIcon": "area-europa-basics",
+  "unlock": {},
+  "lessons": []
+}

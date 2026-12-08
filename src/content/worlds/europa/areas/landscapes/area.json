@@ -1,0 +1,19 @@
+{
+  "id": "landscapes",
+  "title": "Gebirge, Flüsse und Küsten",
+  "description": "Alpen, Donau, Fjorde: Du kennst die großen Landschaften Europas und weißt, wie sie entstanden sind.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "theme": {
+    "icon": "⛰️"
+  },
+  "badgeIcon": "area-europa-landscapes",
+  "unlock": {
+    "after": [
+      "europa/basics"
+    ]
+  },
+  "lessons": []
+}

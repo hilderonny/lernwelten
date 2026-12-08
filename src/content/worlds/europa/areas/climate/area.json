@@ -1,0 +1,19 @@
+{
+  "id": "climate",
+  "title": "Klima und Natur",
+  "description": "Warum ist es in Lissabon milder als in Moskau? Du verstehst Klimazonen, den Golfstrom und die Pflanzenwelt Europas.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "theme": {
+    "icon": "🌦️"
+  },
+  "badgeIcon": "area-europa-climate",
+  "unlock": {
+    "after": [
+      "europa/landscapes"
+    ]
+  },
+  "lessons": []
+}
