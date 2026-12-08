@@ -100,16 +100,6 @@
         "Du kannst ein Land seiner Region zuordnen.",
         "Du kannst ein Land anhand von Hinweisen zu Lage und Nachbarn erraten."
       ]
-    },
-    {
-      "id": "flags",
-      "title": "Nebenquest: Flaggen Europas",
-      "topic": "Optionale Zusatzlektion: die Flaggen wichtiger Länder Europas, ihre Farben und Muster (Trikolore, Kreuzflagge) und wie man ähnliche Flaggen unterscheidet.",
-      "goals": [
-        "Du kannst die Flaggen der Nachbarländer Deutschlands und weiterer großer Länder Europas dem richtigen Land zuordnen.",
-        "Du kannst die Kreuzflaggen der Nordischen Länder unterscheiden.",
-        "Du kannst ähnliche Flaggen auseinanderhalten (z. B. Italien und Irland, Niederlande und Luxemburg)."
-      ]
     }
   ]
 }
