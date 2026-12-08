@@ -1,0 +1,162 @@
+{
+  "id": "big-rivers",
+  "title": "Europas große Flüsse",
+  "intro": "Du lernst die großen Flüsse Europas kennen und weißt, wohin sie fließen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Wolga",
+      "text": "Der längste Fluss Europas ist die Wolga. Sie ist etwa 3500 Kilometer lang und fließt ganz in Russland.\n\nDie Wolga mündet ins Kaspische Meer. Du weißt schon: Das Kaspische Meer ist eigentlich ein riesiger See.",
+      "tip": "Längster Fluss Europas: Wolga, etwa 3500 km, mündet ins Kaspische Meer."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welcher ist der längste Fluss Europas?",
+      "options": [
+        "die Wolga",
+        "die Donau",
+        "der Rhein",
+        "die Elbe"
+      ],
+      "answer": 0,
+      "explanation": "Die Wolga ist etwa 3500 Kilometer lang, deutlich länger als die Donau."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Die Wolga mündet ins ___ Meer.",
+      "answers": [
+        "Kaspische"
+      ],
+      "distractors": [
+        "Schwarze",
+        "Rote"
+      ],
+      "explanation": "Das Kaspische Meer ist eigentlich ein See, der größte der Erde."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die Donau",
+      "text": "Die Donau ist mit etwa 2850 Kilometern der zweitlängste Fluss Europas. Sie entspringt im Schwarzwald in Deutschland und fließt nach Osten bis ins Schwarze Meer, wo sie ein Delta bildet.\n\nDie Donau fließt durch zehn Länder, mehr als jeder andere Fluss der Erde. An ihr liegen vier Hauptstädte: Wien, Bratislava, Budapest und Belgrad.",
+      "tip": "Donau: vom Schwarzwald nach Osten ins Schwarze Meer, vier Hauptstädte."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Welche Hauptstädte liegen an der Donau? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Wien",
+        "Budapest",
+        "Belgrad",
+        "Prag",
+        "Warschau"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Prag liegt an der Moldau, Warschau an der Weichsel. An der Donau liegen Wien, Bratislava, Budapest und Belgrad."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Die Donau fließt nach Westen in den Atlantik.",
+      "answer": false,
+      "explanation": "Die Donau fließt vom Schwarzwald nach Osten und mündet ins Schwarze Meer."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "In welches Meer mündet die Donau?",
+      "answers": [
+        "Schwarzes Meer",
+        "Schwarze Meer",
+        "ins Schwarze Meer",
+        "das Schwarze Meer"
+      ],
+      "explanation": "Am Schwarzen Meer bildet die Donau ein großes Delta in Rumänien und der Ukraine."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Rhein und Elbe",
+      "text": "Der Rhein ist etwa 1200 Kilometer lang. Er entspringt in den Alpen der Schweiz, fließt durch den Bodensee und dann nach Norden, vorbei an Köln. In den Niederlanden mündet er in die Nordsee. Auf keinem Fluss Europas fahren so viele Schiffe wie auf dem Rhein.\n\nDie Elbe entspringt in Tschechien. Sie fließt durch Dresden und Hamburg und mündet ebenfalls in die Nordsee.",
+      "tip": "Rhein und Elbe münden in die Nordsee."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "Der Rhein entspringt in den Alpen der Schweiz.",
+      "answer": true,
+      "explanation": "Der Rhein beginnt in den Schweizer Alpen und fließt dann nach Norden bis zur Nordsee."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Seine und Weichsel",
+      "text": "Die Seine fließt durch Paris, die Hauptstadt Frankreichs. Sie mündet in den Ärmelkanal, den Teil des Atlantiks zwischen Frankreich und Großbritannien.\n\nDie Weichsel ist der längste Fluss Polens. Sie fließt durch die Hauptstadt Warschau und mündet in die Ostsee.",
+      "tip": "Seine: Paris. Weichsel: Warschau, mündet in die Ostsee."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Ordne jedem Fluss eine Stadt zu, die an ihm liegt.",
+      "pairs": [
+        {
+          "left": "Rhein",
+          "right": "Köln"
+        },
+        {
+          "left": "Elbe",
+          "right": "Hamburg"
+        },
+        {
+          "left": "Seine",
+          "right": "Paris"
+        },
+        {
+          "left": "Weichsel",
+          "right": "Warschau"
+        }
+      ],
+      "explanation": "Viele große Städte liegen an Flüssen: Früher brachten Schiffe Waren und die Menschen hatten Wasser."
+    },
+    {
+      "id": "e8",
+      "type": "multi",
+      "prompt": "Welche Flüsse münden in die Nordsee? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Rhein",
+        "Elbe",
+        "Weichsel",
+        "Donau",
+        "Wolga"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Die Weichsel mündet in die Ostsee, die Donau ins Schwarze Meer und die Wolga ins Kaspische Meer."
+    },
+    {
+      "id": "e9",
+      "type": "order",
+      "prompt": "Ordne die Flüsse nach ihrer Länge, den längsten zuerst.",
+      "items": [
+        "Wolga",
+        "Donau",
+        "Rhein"
+      ],
+      "explanation": "Wolga etwa 3500 km, Donau etwa 2850 km, Rhein etwa 1200 km."
+    }
+  ]
+}

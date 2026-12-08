@@ -268,3 +268,8 @@ The curriculum of an area lives in `areas/<area>/outline.json` (schema `Outline`
   | Ocean / marginal sea / inland sea | a large hall / an alcove open to the hall / a side room with a narrow door |
   | Peninsula | a jetty reaching into the water |
   | Scandinavia inside the Nordic countries | a class inside its school year (Klasse / Jahrgang) |
+  | Plates of the earth's crust / their speed | puzzle pieces / as fast as fingernails grow |
+  | Fold mountains | a tablecloth pushed together |
+  | Mountain pass | the lowest point of a wall you climb over |
+  | Glacier (flowing / carving and pushing rock) | a very thick, slow river / a giant snow shovel |
+  | River system (main river, tributaries) | a tree (trunk and branches) |

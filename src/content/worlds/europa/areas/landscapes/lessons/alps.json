@@ -1,0 +1,150 @@
+{
+  "id": "alps",
+  "title": "Die Alpen",
+  "intro": "Du lernst das größte Hochgebirge Europas kennen: die Alpen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ein Bogen mitten in Europa",
+      "text": "Die Alpen ziehen sich wie ein großer Bogen durch die Mitte Europas, etwa 1200 Kilometer lang. Sie reichen von Frankreich am Mittelmeer bis nach Österreich.\n\nAcht Länder haben Anteil an den Alpen, zum Beispiel Frankreich, Italien, die Schweiz und Österreich. Auch Deutschland hat im Süden ein kleines Stück davon.",
+      "tip": "Alpenländer sind z. B. Frankreich, Italien, Schweiz, Österreich und Deutschland.",
+      "image": {
+        "sprite": "ill-europa-alps",
+        "alt": "Schneebedeckte, spitze Berggipfel mit einem Gletscher und grünen Almwiesen im Tal"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Welche Länder haben Anteil an den Alpen? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Schweiz",
+        "Österreich",
+        "Italien",
+        "Polen",
+        "Niederlande"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Polen und die Niederlande liegen weit nördlich der Alpen. Die Niederlande sind sogar besonders flach."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Deutschland hat keinen Anteil an den Alpen.",
+      "answer": false,
+      "explanation": "Im Süden Bayerns liegt ein Stück der Alpen – dort steht auch die Zugspitze."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Der höchste Gipfel",
+      "text": "Der höchste Berg der Alpen ist der Mont Blanc. Das ist Französisch und heißt „weißer Berg“, denn sein Gipfel ist das ganze Jahr mit Schnee und Eis bedeckt.\n\nEr ist etwa 4800 Meter hoch und liegt an der Grenze von Frankreich und Italien. Viele Alpengipfel sind über 4000 Meter hoch.",
+      "tip": "Höchster Berg der Alpen: Mont Blanc, etwa 4800 m."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Welcher Berg ist der höchste der Alpen?",
+      "options": [
+        "Mont Blanc",
+        "Zugspitze",
+        "Brocken",
+        "Feldberg"
+      ],
+      "answer": 0,
+      "explanation": "Der Mont Blanc ist etwa 4800 Meter hoch. Die Zugspitze ist mit fast 3000 Metern nur der höchste Berg Deutschlands."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Der Name „Mont Blanc“ ist Französisch. Was bedeutet „blanc“ auf Deutsch?",
+      "answers": [
+        "weiß",
+        "weiss",
+        "weißer",
+        "weisser"
+      ],
+      "explanation": "„Mont Blanc“ heißt „weißer Berg“ – nach dem Schnee, der immer auf seinem Gipfel liegt."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Gletscher: Flüsse aus Eis",
+      "text": "Hoch oben schmilzt der Schnee auch im Sommer nicht ganz. Jahr für Jahr kommt neuer Schnee dazu und drückt den alten zu Eis zusammen. So entsteht ein Gletscher.\n\nDas Eis ist so schwer, dass es ganz langsam talwärts fließt, wie ein sehr zäher Fluss. Der größte Gletscher der Alpen ist der Große Aletschgletscher in der Schweiz. Weil es wärmer wird, werden die Gletscher heute kleiner.",
+      "tip": "Gletscher: Eis aus zusammengedrücktem Schnee, das langsam talwärts fließt."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Ein Gletscher entsteht, wenn Schnee über viele Jahre zu ___ zusammengedrückt wird.",
+      "answers": [
+        "Eis"
+      ],
+      "distractors": [
+        "Wasser",
+        "Stein"
+      ],
+      "explanation": "Der Schnee wird vom Gewicht des neuen Schnees immer dichter, bis festes Gletschereis entsteht."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "Ein Gletscher bewegt sich nie, er liegt immer an derselben Stelle.",
+      "answer": false,
+      "explanation": "Das schwere Eis fließt ganz langsam talwärts, oft nur einige Meter im Jahr."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Pässe und Tunnel",
+      "text": "Die Alpen sind ein Hindernis zwischen dem Norden und dem Süden Europas. Wer hinüber will, nimmt einen Pass: die niedrigste Stelle zwischen zwei Bergen, über die eine Straße führt – wie die tiefste Stelle einer Mauer, über die man klettert. Ein bekannter Pass ist der Brenner zwischen Österreich und Italien.\n\nHeute führen auch lange Tunnel durch die Berge. Der Gotthard-Basistunnel in der Schweiz ist etwa 57 Kilometer lang, einer der längsten Eisenbahntunnel der Welt.",
+      "tip": "Pass: niedrigste Stelle zwischen Bergen, über die ein Weg führt."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Ordne jeden Begriff der passenden Erklärung zu.",
+      "pairs": [
+        {
+          "left": "Pass",
+          "right": "niedrigste Stelle zwischen Bergen"
+        },
+        {
+          "left": "Tunnel",
+          "right": "Weg durch den Berg hindurch"
+        },
+        {
+          "left": "Gletscher",
+          "right": "langsam fließendes Eis"
+        },
+        {
+          "left": "Gipfel",
+          "right": "höchster Punkt eines Berges"
+        }
+      ],
+      "explanation": "Pässe und Tunnel helfen, die Alpen zu überqueren. Ein Tunnel spart den Weg über den Berg."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Welcher Pass verbindet Österreich und Italien?",
+      "options": [
+        "der Brenner",
+        "der Mont Blanc",
+        "der Aletsch"
+      ],
+      "answer": 0,
+      "explanation": "Über den Brennerpass führen eine Autobahn und eine Bahnstrecke von Österreich nach Italien."
+    }
+  ]
+}

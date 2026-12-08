@@ -1,0 +1,145 @@
+{
+  "id": "review-landscapes",
+  "title": "Abschluss: Landschaften Europas",
+  "intro": "Du wiederholst alle Landschaften Europas, die du in diesem Gebiet kennengelernt hast.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Kräfte aus dem Inneren der Erde",
+      "text": "Die Platten der Erdkruste bewegen sich. Wo sie gegeneinanderdrücken, falten sich Gebirge wie die Alpen auf. An Plattengrenzen gibt es meist Vulkane und Erdbeben, etwa in Italien und auf Island.",
+      "tip": "Platten formen Gebirge und Vulkane.",
+      "image": {
+        "sprite": "ill-europa-alps",
+        "alt": "Schneebedeckte, spitze Berggipfel mit einem Gletscher und grünen Almwiesen im Tal"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Was entsteht durch die Bewegung der Platten? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Faltengebirge wie die Alpen",
+        "Vulkane wie der Vesuv",
+        "Erdbeben",
+        "Dünen am Strand",
+        "Findlinge"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Dünen formt der Wind, Findlinge hat das Eis gebracht. Gebirge, Vulkane und Erdbeben kommen von den Platten."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Was für ein Gebirge sind die Alpen?",
+      "options": [
+        "ein Faltengebirge",
+        "ein Mittelgebirge",
+        "ein Vulkan"
+      ],
+      "answer": 0,
+      "explanation": "Die Afrikanische Platte drückt gegen die Eurasische und faltet die Alpen auf."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Wasser formt das Land",
+      "text": "Flüsse graben V-Täler und bringen Sand und Schlamm zur Mündung. Manche bilden dort ein Delta, wie die Donau am Schwarzen Meer, andere eine Trichtermündung, wie die Elbe an der Nordsee.\n\nAn der Küste nagen die Wellen am Fels und formen Steilküsten mit Kliffs. An Flachküsten weht der Wind den Sand zu Dünen auf.",
+      "tip": "Flüsse formen Täler und Mündungen, das Meer formt die Küsten."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jeder Landschaft zu, was sie geformt hat.",
+      "pairs": [
+        {
+          "left": "V-Tal",
+          "right": "ein Fluss"
+        },
+        {
+          "left": "Kliff",
+          "right": "die Wellen"
+        },
+        {
+          "left": "Düne",
+          "right": "der Wind"
+        },
+        {
+          "left": "U-Tal",
+          "right": "ein Gletscher"
+        }
+      ],
+      "explanation": "Jede Kraft hinterlässt ihre eigene Form: Wasser, Wellen, Wind und Eis."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Die Donau mündet mit einer Trichtermündung in die Nordsee.",
+      "answer": false,
+      "explanation": "Die Donau mündet mit einem Delta ins Schwarze Meer. Eine Trichtermündung in die Nordsee hat die Elbe."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Spuren des Eises",
+      "text": "In der letzten Eiszeit lag Eis über Skandinavien bis nach Norddeutschland. Gletscher schliffen U-Täler, hobelten Mulden für Seen aus und brachten Findlinge mit.\n\nIn Norwegen floss das Meer in die Gletschertäler: So entstanden die Fjorde. An der Nordsee fällt bei Ebbe das Watt trocken.",
+      "tip": "Eiszeit: U-Täler, Seen, Findlinge, Fjorde."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Was ist ein Fjord?",
+      "options": [
+        "ein vom Meer überflutetes Gletschertal",
+        "eine Flussmündung mit vielen Armen",
+        "ein Vulkan im Meer",
+        "ein Sandhügel am Strand"
+      ],
+      "answer": 0,
+      "explanation": "In Norwegen floss nach der Eiszeit das Meer in die tiefen U-Täler."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "An der Nordsee fällt bei Ebbe das ___ trocken.",
+      "answers": [
+        "Watt"
+      ],
+      "distractors": [
+        "Kliff",
+        "Delta"
+      ],
+      "explanation": "Das Watt ist Meeresboden, der bei Ebbe frei liegt und bei Flut wieder überspült wird."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Ordne die Berge nach ihrer Höhe, den höchsten zuerst.",
+      "items": [
+        "Mont Blanc",
+        "Zugspitze",
+        "Brocken"
+      ],
+      "explanation": "Mont Blanc etwa 4800 m, Zugspitze fast 3000 m, der Brocken im Harz ist nur ein Mittelgebirgsberg."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Wie heißt der längste Fluss Europas?",
+      "answers": [
+        "Wolga",
+        "die Wolga"
+      ],
+      "explanation": "Die Wolga ist etwa 3500 Kilometer lang und mündet ins Kaspische Meer."
+    }
+  ]
+}
