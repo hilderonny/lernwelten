@@ -5,8 +5,8 @@
   "description": "Länder, Hauptstädte, Gebirge und Flüsse: Reise durch Europa und lerne kennen, wie die Menschen auf unserem Kontinent leben.",
   "theme": {
     "primary": "b",
-    "accent": "Y",
-    "biome": "jungle",
+    "accent": "c",
+    "biome": "reiseland",
     "icon": "🇪🇺"
   },
   "areas": [
