@@ -82,6 +82,12 @@ export const items = [
   { id: 'tierschutz-paw-shirt', slot: 'top', name: 'Pfotenshirt', area: 'tierschutz/basics', sprite: 'avatar-top-tierschutz-paw-shirt' },
   { id: 'tierschutz-hedgehog', slot: 'pet', name: 'Igel', area: 'tierschutz/everyday', sprite: 'avatar-pet-tierschutz-hedgehog' },
   { id: 'tierschutz-meadow', slot: 'background', name: 'Naturschutzgebiet', area: 'tierschutz/society', sprite: 'avatar-bg-tierschutz-meadow' },
+  { id: 'europa-compass', slot: 'accessory', name: 'Kompass', area: 'europa/basics', sprite: 'avatar-acc-europa-compass' },
+  { id: 'europa-flag-vest', slot: 'top', name: 'Flaggenweste', area: 'europa/countries', sprite: 'avatar-top-europa-flag-vest' },
+  { id: 'europa-ibex', slot: 'pet', name: 'Steinbock', area: 'europa/landscapes', sprite: 'avatar-pet-europa-ibex' },
+  { id: 'europa-sou-wester', slot: 'hat', name: 'Südwester', area: 'europa/climate', sprite: 'avatar-hat-europa-sou-wester' },
+  { id: 'europa-map', slot: 'background', name: 'Europakarte', area: 'europa/people', sprite: 'avatar-bg-europa-map' },
+  { id: 'europa-ferry', slot: 'mount', name: 'Fähre', area: 'europa/records', sprite: 'avatar-mount-europa-ferry' },
 ]
 
 // Swaps for the body sprite (a = base, A = shade).

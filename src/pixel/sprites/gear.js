@@ -817,4 +817,93 @@ export const bgMeadow = sprite('avatar-bg-tierschutz-meadow', `
     GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG
   `)
 
-export const gearSprites = [dog, parrot, babyDragon, kasimir, mouse, robodog, wolfCub, snake, hedgehog, skateboard, cloud, scooter, flyingBook, hoverboard, chariot, rocketBoard, bgNightSky, bgBeach, bgMountain, bgSpace, bgLibrary, bgBlueprint, bgDataCity, bgBaths, bgColosseum, bgMeadow]
+export const ibex = sprite('avatar-pet-europa-ibex', `
+    ................
+    .....0000.......
+    ....003300......
+    ...0032230......
+    .000320030......
+    .0kkkk0000......
+    .0k0kk0.........
+    .0kkkk000000000.
+    .0Nkkkkkkkkkkk0.
+    .00N0kkkkkkkkk0.
+    ..000kkkkkkkkk0.
+    ....0kkkkkkkkk0.
+    ....0NNNNNNNNN0.
+    ....00NN000NN00.
+    .....0NN0.0NN0..
+    .....0000.0000..
+  `)
+
+export const ferry = sprite('avatar-mount-europa-ferry', `
+    ................................................
+    ................................................
+    .......0000.....................................
+    .......055000...................................
+    .......055550.....................0000..........
+    .......055550.....................0330..........
+    .......0555500000000000000000000000330..........
+    .......00555kkkkkkkkkkkkkkkkkkkkkkkkk0..........
+    ........055555555555555555555555555550..........
+    ........055555555555555555555555555550..........
+    ........0000RRRRRRRRRRRRRRRRRRRRRRRR00..........
+    ...........000rrrrrrrrrrrrrrrrrrrrr00...........
+    .............00000000000000000000000............
+    ......BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB......
+    ..........c..c..c..c..c..c..c..c..c..c..........
+    ................................................
+  `)
+
+export const bgEuropeMap = sprite('avatar-bg-europa-map', `
+    ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+    ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+    ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+    sssnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnsss
+    sssnccccccccccccccccccccccccccccccGGGGGccGGGGGGGccccccccccccnsss
+    sssncccccccccccccccccccccccccccccGGGGGGGGGGGGGGGGcccccccccccnsss
+    sssnccccccccccccccccccccccccccccGGGGGGGGGGGGGGGGGGccccccccccnsss
+    sssnccccccccccccccccccccccccccccGGGGGGGGGGGGGGGGGGccccccccccnsss
+    sssnccccccccccccccccccccccccccccGGGGGGGGGGGGGGGGGGGcccccccccnsss
+    sssnccccccccccccccccccccccccccccGGGGGGGGGGGGGGGGGGccccccccccnsss
+    sssncccccccccccccccccccccccccccGGGGGGGGGGGGGGGGGGGccccccccccnsss
+    sssnccccccccGcccccccccccccccccccGGGGGGGGGGGGGGGGGcccccccccccnsss
+    sssncccccccGGGccccccccccccccccccGGGGGGGGGGGGGGGGccccccccccccnsss
+    sssncccccccGGGccGcccccccccccccccGGGGGGGGGcccGcccccccccccccccnsss
+    sssnccccccGGGGGGGGccccccccccccccGGGGGGGGGcccccccccccccccccccnsss
+    sssncccccccGGGGGGGGcccccccccccccGGGGGGGGGGGGGGGGGcccccccccccnsss
+    sssncccccccGGGGGGGGcccccccccGGGGGGGGGGGGGGGGGGGGGGGGGcccccccnsss
+    sssnccccccccGcGGGGGcccccccGGGGGGGGGGGGGGGGGGGGGGGGGGGGGcccccnsss
+    sssncccccccccGGGGGGGccccGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGcccnsss
+    sssnccccccccccGGGGGccccGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGccnsss
+    sssnccccccccccGGGGGcccGGGGGGGGGGGGGGGGGGlGGGGGGGGGGGGGGGGGGcnsss
+    sssnccccccccccGGGGGccGGGGGGGGGGGGGlllllllllllllGGGGGGGGGGGGGnsss
+    sssncccccccccccGGGcccGGGGGGGGGGGlllllllllllllllllGGGGGGGGGGGnsss
+    sssnccccccccccccGccccGGGGGGGGGGlllllllllllllllllllGGGGGGGGGGnsss
+    sssnccccccccccccccccGGGGGGGGGGlllllllllllllllllllllGGGGGGGGGnsss
+    sssncccccccccccccccccGGGGGGGGGGlllllllllllllllllllGGGGGGGGGGnsss
+    sssnccccccccccccccGccGGGGGGGGGGGlllllllllllllllllGGGGGGGGGGGnsss
+    sssncccccccccccGGGGGGGGGGGGGG44444lllllllllllllGGGGGGGGGGGGGnsss
+    sssnccccccccccGGGGGGGGGGGGG444444444GGGGlGGGGGGGGGGGGGGGGGGcnsss
+    sssnccccccccccGGGGGGGGGGGGGGG44444GGGGGGGGGGGGGGGGGGGGGGGGccnsss
+    sssncccccccccGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGcccnsss
+    sssnccccccccccGGGGGGGGGcccGGGGGGGGGGGGGGGGGGGGGGGGGGGGGcccccnsss
+    sssnccccccccccGGGGGGGGGcccccGGGGGGGGGGGGGGGGGGGGGGGGGcccccccnsss
+    sssncccccccccccGGGGGGGcccccccccGGGGGGGGGGGGGGGGGGcccccccccccnsss
+    sssnccccccccccccccGcccccccccccccGGGcccccGcccccccccccccccccccnsss
+    sssnccccccccccccccccccccccccccccGGGcccccccccccccccccccccccccnsss
+    sssnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnsss
+    ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+    ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+    ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+    kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk
+    NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN
+    NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN
+    NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN
+    NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN
+    NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN
+    NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN
+    NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN
+  `)
+
+export const gearSprites = [dog, parrot, babyDragon, kasimir, mouse, robodog, wolfCub, snake, hedgehog, skateboard, cloud, scooter, flyingBook, hoverboard, chariot, rocketBoard, bgNightSky, bgBeach, bgMountain, bgSpace, bgLibrary, bgBlueprint, bgDataCity, bgBaths, bgColosseum, bgMeadow, ibex, ferry, bgEuropeMap]

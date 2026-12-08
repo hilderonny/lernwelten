@@ -1,0 +1,150 @@
+{
+  "id": "grid",
+  "title": "Das Gradnetz",
+  "intro": "Du lernst, wie Breitenkreise und Längenhalbkreise ein Netz um die Erde bilden und wo Europa darin liegt.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ein Netz um die Erde",
+      "text": "Um jeden Ort der Erde genau zu finden, hat man sich ein Netz aus Linien ausgedacht, das über der Erde liegt: das Gradnetz. Auf der echten Erde sind die Linien nicht zu sehen.\n\nEs funktioniert wie im Kino: Mit Reihe und Platz findest du deinen Sitz. Auf der Erde heißen die beiden Angaben Breite und Länge.",
+      "tip": "Das Gradnetz ist ein gedachtes Netz: Mit Breite und Länge findest du jeden Ort.",
+      "image": {
+        "sprite": "ill-europa-globe",
+        "alt": "Globus mit Gradnetz, Äquator und Nullmeridian sind rot, Europa ist gelb"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Die Linien des Gradnetzes sind auf der Erde wirklich aufgemalt.",
+      "answer": false,
+      "explanation": "Die Linien sind nur ausgedacht. Man sieht sie auf Karten und Globen, aber nicht in der Natur."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Breitenkreise und Äquator",
+      "text": "Breitenkreise laufen einmal rund um die Erde, alle nebeneinander wie Ringe um einen Ball. Der längste Breitenkreis ist der Äquator. Er teilt die Erde in die Nordhalbkugel und die Südhalbkugel.\n\nDer Äquator hat 0 Grad. Von dort zählt man nach Norden und nach Süden bis 90 Grad an den Polen.",
+      "tip": "Der Äquator hat 0 Grad Breite und teilt die Erde in Nord- und Südhalbkugel."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welche Linie teilt die Erde in Nord- und Südhalbkugel?",
+      "options": [
+        "der Äquator",
+        "der Nullmeridian",
+        "das Uralgebirge",
+        "der Nordpol"
+      ],
+      "answer": 0,
+      "explanation": "Der Äquator läuft genau in der Mitte zwischen Nord- und Südpol um die Erde."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Der Äquator liegt bei ___ Grad Breite, der Nordpol bei ___ Grad.",
+      "answers": [
+        "0",
+        "90"
+      ],
+      "distractors": [
+        "180",
+        "45"
+      ],
+      "explanation": "Die Breite zählt man vom Äquator aus: 0 Grad am Äquator, 90 Grad an den Polen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Längenhalbkreise und Nullmeridian",
+      "text": "Längenhalbkreise laufen vom Nordpol zum Südpol, wie die Linien zwischen den Schnitzen einer Orange.\n\nDer Längenhalbkreis mit 0 Grad heißt Nullmeridian. Er läuft durch Greenwich, einen Stadtteil von London. Von dort zählt man nach Osten und nach Westen bis 180 Grad.",
+      "tip": "Der Nullmeridian hat 0 Grad Länge und läuft durch London-Greenwich."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne jedem Begriff die passende Beschreibung zu.",
+      "pairs": [
+        {
+          "left": "Breitenkreis",
+          "right": "läuft rund um die Erde"
+        },
+        {
+          "left": "Längenhalbkreis",
+          "right": "läuft von Pol zu Pol"
+        },
+        {
+          "left": "Äquator",
+          "right": "hat 0 Grad Breite"
+        },
+        {
+          "left": "Nullmeridian",
+          "right": "hat 0 Grad Länge"
+        }
+      ],
+      "explanation": "Breite zählt man vom Äquator aus, Länge vom Nullmeridian aus."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Durch welche Stadt läuft der Nullmeridian?",
+      "answers": [
+        "London",
+        "Greenwich",
+        "London-Greenwich",
+        "London Greenwich"
+      ],
+      "explanation": "Der Nullmeridian läuft durch Greenwich, einen Stadtteil von London."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Europa im Gradnetz",
+      "text": "Europa liegt ganz nördlich des Äquators, also auf der Nordhalbkugel.\n\nDer Nullmeridian läuft mitten durch Europa: durch Großbritannien, Frankreich und Spanien. Deutschland liegt östlich davon, etwa zwischen 47 und 55 Grad nördlicher Breite.",
+      "tip": "Europa liegt auf der Nordhalbkugel, der Nullmeridian läuft hindurch."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Aussagen über Europa stimmen? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Europa liegt auf der Nordhalbkugel.",
+        "Der Nullmeridian läuft durch Frankreich.",
+        "Der Äquator läuft durch Europa.",
+        "Deutschland liegt westlich des Nullmeridians."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Der Äquator liegt weit südlich von Europa. Deutschland liegt östlich des Nullmeridians."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "Deutschland liegt auf der Südhalbkugel.",
+      "answer": false,
+      "explanation": "Deutschland liegt bei etwa 47 bis 55 Grad nördlicher Breite, also auf der Nordhalbkugel."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Ein Ort liegt bei 50 Grad nördlicher Breite. Wo ist das?",
+      "options": [
+        "nördlich des Äquators",
+        "südlich des Äquators",
+        "genau auf dem Äquator",
+        "genau am Nordpol"
+      ],
+      "answer": 0,
+      "explanation": "„Nördliche Breite“ heißt: nördlich des Äquators. Der Nordpol hätte 90 Grad."
+    }
+  ]
+}

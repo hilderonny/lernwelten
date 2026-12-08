@@ -1,0 +1,104 @@
+{
+  "worldId": "europa",
+  "areaId": "landscapes",
+  "lessons": [
+    {
+      "id": "mountains-formation",
+      "title": "Wie Gebirge entstehen",
+      "topic": "Erdplatten schieben sich zusammen und falten Gestein auf; Hochgebirge und Mittelgebirge im Vergleich.",
+      "goals": [
+        "Du kannst erklären, wie ein Faltengebirge entsteht.",
+        "Du kannst Hochgebirge und Mittelgebirge an Höhe und Form unterscheiden.",
+        "Du kannst Beispiele für beide Arten nennen."
+      ]
+    },
+    {
+      "id": "alps",
+      "title": "Die Alpen",
+      "topic": "Lage, Alpenländer, höchster Gipfel (Mont Blanc), Gletscher und Pässe der Alpen.",
+      "goals": [
+        "Du kannst die Alpen auf der Karte finden und Alpenländer nennen.",
+        "Du kannst den Mont Blanc als höchsten Berg der Alpen nennen.",
+        "Du kannst erklären, wozu Pässe und Tunnel dienen."
+      ]
+    },
+    {
+      "id": "more-mountains",
+      "title": "Weitere Gebirge Europas",
+      "topic": "Pyrenäen, Apennin, Karpaten, Skandinavisches Gebirge und Ural sowie deutsche Mittelgebirge wie Harz und Schwarzwald.",
+      "goals": [
+        "Du kannst große Gebirge Europas ihrer Lage oder ihren Ländern zuordnen.",
+        "Du kannst den Ural als Teil der Grenze zwischen Europa und Asien nennen.",
+        "Du kannst deutsche Mittelgebirge nennen."
+      ]
+    },
+    {
+      "id": "volcanoes",
+      "title": "Vulkane und Erdbeben",
+      "topic": "Warum es in Italien, Griechenland und auf Island Vulkane und Erdbeben gibt: Ätna, Vesuv und Island an Plattengrenzen.",
+      "goals": [
+        "Du kannst erklären, dass Vulkane und Erdbeben meist an Plattengrenzen auftreten.",
+        "Du kannst Ätna, Vesuv und Island als Vulkangebiete zuordnen.",
+        "Du kannst die Teile eines Vulkans benennen."
+      ]
+    },
+    {
+      "id": "rivers-basics",
+      "title": "Vom Bach zum Strom",
+      "topic": "Quelle, Oberlauf, Unterlauf, Nebenfluss, Mündung, Delta und Trichtermündung.",
+      "goals": [
+        "Du kannst die Teile eines Flusses von der Quelle bis zur Mündung benennen.",
+        "Du kannst Delta und Trichtermündung unterscheiden.",
+        "Du kannst erklären, was ein Nebenfluss ist."
+      ]
+    },
+    {
+      "id": "big-rivers",
+      "title": "Europas große Flüsse",
+      "topic": "Wolga, Donau, Rhein, Elbe, Seine und Weichsel: Verlauf, Mündung und Städte am Fluss.",
+      "goals": [
+        "Du kannst die Wolga als längsten Fluss Europas nennen.",
+        "Du kannst große Flüsse ihren Ländern und Meeren zuordnen.",
+        "Du kannst Hauptstädte an der Donau nennen."
+      ]
+    },
+    {
+      "id": "review-mountains-rivers",
+      "title": "Wiederholung: Berge und Flüsse",
+      "topic": "Gebirge, Vulkane und Flüsse aus den bisherigen Lektionen gemischt üben.",
+      "goals": [
+        "Du kannst Gebirge, Vulkane und Flüsse Europas sicher zuordnen.",
+        "Du kannst erklären, wie Gebirge und Vulkane entstehen."
+      ]
+    },
+    {
+      "id": "ice-age",
+      "title": "Spuren der Eiszeit",
+      "topic": "Gletscher der Eiszeit formten U-Täler, Seen, Findlinge und das Norddeutsche Tiefland.",
+      "goals": [
+        "Du kannst erklären, wie Gletscher Landschaften formen.",
+        "Du kannst ein U-Tal von einem V-Tal unterscheiden.",
+        "Du kannst Spuren der Eiszeit in Europa nennen (Seen, Findlinge, Tiefland)."
+      ]
+    },
+    {
+      "id": "coasts",
+      "title": "Küsten Europas",
+      "topic": "Steilküste, Flachküste, Wattenmeer mit Ebbe und Flut und die Fjorde Norwegens.",
+      "goals": [
+        "Du kannst Steilküste und Flachküste unterscheiden.",
+        "Du kannst erklären, wie Ebbe und Flut das Wattenmeer formen.",
+        "Du kannst erklären, wie ein Fjord entstanden ist."
+      ]
+    },
+    {
+      "id": "review-landscapes",
+      "title": "Abschluss: Landschaften Europas",
+      "topic": "Alle Landschaften des Gebiets gemischt: Gebirge, Flüsse, Eiszeit und Küsten.",
+      "goals": [
+        "Du kannst die großen Landschaften Europas auf der Karte zuordnen.",
+        "Du kannst erklären, welche Kräfte sie geformt haben."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "id": "borders",
+  "title": "Wo hört Europa auf?",
+  "intro": "Du lernst, wo die Grenzen Europas verlaufen und welche Länder auf zwei Kontinenten liegen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Meer im Norden, Westen und Süden",
+      "text": "An drei Seiten ist Europa von Wasser umgeben. Im Norden liegt das Nordpolarmeer, im Westen der Atlantische Ozean, kurz Atlantik. Im Süden trennt das Mittelmeer Europa von Afrika.\n\nAn der schmalsten Stelle, der Straße von Gibraltar, sind Europa und Afrika nur etwa 14 Kilometer voneinander entfernt.",
+      "tip": "Norden: Nordpolarmeer. Westen: Atlantik. Süden: Mittelmeer."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne jeder Richtung das Wasser zu, an das Europa dort grenzt.",
+      "pairs": [
+        {
+          "left": "Norden",
+          "right": "Nordpolarmeer"
+        },
+        {
+          "left": "Westen",
+          "right": "Atlantik"
+        },
+        {
+          "left": "Süden",
+          "right": "Mittelmeer"
+        }
+      ],
+      "explanation": "Im Norden, Westen und Süden ist die Grenze Europas leicht zu sehen: Dort endet das Land am Meer."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Das Mittelmeer trennt Europa von Afrika.",
+      "answer": true,
+      "explanation": "Südlich des Mittelmeers liegt Afrika. An der Straße von Gibraltar kommen sich beide Kontinente sehr nahe."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die Grenze im Osten",
+      "text": "Im Osten gibt es kein Meer zwischen Europa und Asien. Deshalb haben Fachleute eine Grenze festgelegt. Sie ist wie eine Kreidelinie auf dem Schulhof: Die Natur malt sie nicht, Menschen haben sich auf sie geeinigt.\n\nMeist zieht man sie von Norden nach Süden so: entlang des Uralgebirges, dann des Flusses Ural, durch das Kaspische Meer und am Kaukasusgebirge entlang.",
+      "tip": "Ostgrenze von Norden nach Süden: Uralgebirge, Fluss Ural, Kaspisches Meer, Kaukasus.",
+      "image": {
+        "sprite": "ill-europa-ural",
+        "alt": "Karte der Ostgrenze: Uralgebirge, Fluss Ural, Kaspisches Meer und Kaukasus"
+      }
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "prompt": "Bring die Teile der Ostgrenze in die richtige Reihenfolge. Beginne im Norden.",
+      "items": [
+        "Uralgebirge",
+        "Fluss Ural",
+        "Kaspisches Meer",
+        "Kaukasus"
+      ],
+      "explanation": "Die Grenzlinie beginnt am Nordpolarmeer, folgt dem Uralgebirge und dem Fluss Ural, quert das Kaspische Meer und läuft am Kaukasus entlang."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Warum mussten Menschen die Ostgrenze Europas festlegen?",
+      "options": [
+        "Weil im Osten kein Meer Europa und Asien trennt.",
+        "Weil die Weltkarte dort zu Ende ist.",
+        "Weil im Osten niemand wohnt.",
+        "Weil dort der Atlantik beginnt."
+      ],
+      "answer": 0,
+      "explanation": "Wo kein Meer ist, sieht man keine natürliche Grenze. Deshalb hat man sich auf eine Linie geeinigt."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Welches Gebirge bildet im Norden die Ostgrenze Europas?",
+      "answers": [
+        "Ural",
+        "Uralgebirge",
+        "Ural-Gebirge"
+      ],
+      "explanation": "Das Uralgebirge zieht sich von Norden nach Süden und trennt dort Europa von Asien."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Länder auf zwei Kontinenten",
+      "text": "Die Grenze läuft mitten durch manche Länder. Russland: Der westliche Teil mit der Hauptstadt Moskau gehört zu Europa. Der viel größere Teil östlich des Urals gehört zu Asien.\n\nTürkei: Ein kleiner Teil liegt in Europa, der größte Teil in Asien. Die Grenze ist dort eine schmale Meerenge, der Bosporus. Sie teilt die Stadt Istanbul in einen europäischen und einen asiatischen Teil.",
+      "tip": "Russland und die Türkei liegen in Europa und in Asien."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Länder liegen zum Teil in Europa und zum Teil in Asien? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Russland",
+        "Türkei",
+        "Polen",
+        "Deutschland",
+        "Österreich"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Durch Russland läuft der Ural, durch die Türkei der Bosporus. Polen, Deutschland und Österreich liegen ganz in Europa."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Der größte Teil Russlands liegt in ___, der Teil mit Moskau liegt in ___.",
+      "answers": [
+        "Asien",
+        "Europa"
+      ],
+      "distractors": [
+        "Afrika",
+        "Amerika"
+      ],
+      "explanation": "Russland ist so groß, dass es über den Ural hinweg bis weit nach Asien reicht."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "Die Stadt Istanbul liegt zum Teil in Europa und zum Teil in Asien.",
+      "answer": true,
+      "explanation": "Der Bosporus fließt mitten durch Istanbul und bildet dort die Grenze zwischen den Kontinenten."
+    }
+  ]
+}

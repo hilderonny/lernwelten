@@ -1,0 +1,20 @@
+{
+  "id": "europa",
+  "title": "Geographie Europas",
+  "category": "school",
+  "description": "Länder, Hauptstädte, Gebirge und Flüsse: Reise durch Europa und lerne kennen, wie die Menschen auf unserem Kontinent leben.",
+  "theme": {
+    "primary": "b",
+    "accent": "c",
+    "biome": "reiseland",
+    "icon": "🇪🇺"
+  },
+  "areas": [
+    "basics",
+    "countries",
+    "landscapes",
+    "climate",
+    "people",
+    "records"
+  ]
+}

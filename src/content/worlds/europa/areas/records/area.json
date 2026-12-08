@@ -1,0 +1,19 @@
+{
+  "id": "records",
+  "title": "Europas Rekorde",
+  "description": "Höchster Berg, längster Fluss, kleinstes Land: Teste dein Wissen mit den Rekorden Europas.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "theme": {
+    "icon": "📏"
+  },
+  "badgeIcon": "area-europa-records",
+  "unlock": {
+    "after": [
+      "europa/basics"
+    ]
+  },
+  "lessons": []
+}

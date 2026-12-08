@@ -32,4 +32,4 @@ Ask the owner in **one** message, offering defaults they can just confirm: focus
 Show the outline compactly as a table (lesson title → goals) and ask for approval or changes. Apply changes and show again until approved.
 
 ## 6. Finish
-Commit (`content: outline <world>/<area>`), push to the working branch. Tell the owner the next step: `/lektionen-erstellen <world> <area>`.
+Commit (`content: outline <world>/<area>`), push to the working branch. Then continue in the same session with the skill `lektionen-erstellen` for this area (the approval of the outline is the go-ahead; no new session needed). Only if the owner wants to stop here, tell them the next step: `/lektionen-erstellen <world> <area>`.

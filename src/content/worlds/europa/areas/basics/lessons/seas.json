@@ -1,0 +1,134 @@
+{
+  "id": "seas",
+  "title": "Meere rund um Europa",
+  "intro": "Du lernst die Ozeane und Meere rund um Europa kennen und unterscheidest Randmeer und Binnenmeer.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Zwei Ozeane",
+      "text": "Ozeane sind die größten Wasserflächen der Erde. Europa grenzt an zwei davon: im Westen an den Atlantik und im Norden an das Nordpolarmeer.\n\nStell dir einen Ozean wie einen riesigen Saal vor. Am Rand dieses Saals gibt es kleinere Bereiche – die Meere.",
+      "tip": "Europa grenzt an zwei Ozeane: Atlantik und Nordpolarmeer."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "An welche Ozeane grenzt Europa? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Atlantik",
+        "Nordpolarmeer",
+        "Pazifik",
+        "Indischer Ozean"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Pazifik und Indischer Ozean liegen weit weg von Europa, auf der anderen Seite Asiens und Afrikas."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Randmeere",
+      "text": "Ein Randmeer liegt am Rand eines Ozeans. Es ist nur zum Teil von Land oder Inseln umgeben und weit zum Ozean hin offen – wie eine Nische am Rand des Saals.\n\nEin Beispiel ist die Nordsee. Sie liegt zwischen Großbritannien, Norwegen, Dänemark, Deutschland und den Niederlanden und ist im Norden weit zum Atlantik offen.",
+      "tip": "Randmeer: weit zum Ozean offen, z. B. die Nordsee."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Ein Randmeer ist weit zum Ozean hin offen.",
+      "answer": true,
+      "explanation": "Genau das unterscheidet ein Randmeer von einem Binnenmeer, das nur eine schmale Verbindung hat."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Binnenmeere",
+      "text": "Ein Binnenmeer ist fast ganz von Land umgeben und hat nur eine schmale Verbindung zum Ozean – wie ein Nebenzimmer mit einer schmalen Tür.\n\nEuropa hat drei große: Das Mittelmeer im Süden ist über die Straße von Gibraltar mit dem Atlantik verbunden. Die Ostsee im Norden, an der auch Deutschland liegt, ist über enge Meeresstraßen bei Dänemark mit der Nordsee verbunden. Das Schwarze Meer im Südosten ist über den Bosporus mit dem Mittelmeer verbunden.",
+      "tip": "Binnenmeere: Mittelmeer, Ostsee, Schwarzes Meer.",
+      "image": {
+        "sprite": "ill-europa-seas",
+        "alt": "Karte Europas: Atlantik und Nordsee dunkelblau, Mittelmeer, Ostsee und Schwarzes Meer hellblau"
+      }
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jedem Meer seine Lage in Europa zu.",
+      "pairs": [
+        {
+          "left": "Mittelmeer",
+          "right": "Süden"
+        },
+        {
+          "left": "Ostsee",
+          "right": "Norden"
+        },
+        {
+          "left": "Schwarzes Meer",
+          "right": "Südosten"
+        },
+        {
+          "left": "Atlantik",
+          "right": "Westen"
+        }
+      ],
+      "explanation": "Das Mittelmeer trennt Europa von Afrika, das Schwarze Meer liegt im Südosten am Bosporus."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Welches dieser Meere ist ein Randmeer?",
+      "options": [
+        "Nordsee",
+        "Ostsee",
+        "Mittelmeer",
+        "Schwarzes Meer"
+      ],
+      "answer": 0,
+      "explanation": "Die Nordsee ist weit zum Atlantik offen. Die anderen drei sind Binnenmeere mit schmaler Verbindung."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Das Mittelmeer ist über die Straße von ___ mit dem Atlantik verbunden.",
+      "answers": [
+        "Gibraltar"
+      ],
+      "distractors": [
+        "Bosporus",
+        "Dover"
+      ],
+      "explanation": "Die Straße von Gibraltar ist die schmale „Tür“ zwischen Mittelmeer und Atlantik."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Ein Meer, das ein See ist",
+      "text": "Das Kaspische Meer an der Ostgrenze Europas heißt zwar Meer, hat aber keine Verbindung zu einem Ozean.\n\nEigentlich ist es ein riesiger See – sogar der größte See der Erde. Den Namen „Meer“ hat es nur wegen seiner Größe.",
+      "tip": "Das Kaspische Meer ist eigentlich ein See, der größte der Erde."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "Das Kaspische Meer ist mit dem Atlantik verbunden.",
+      "answer": false,
+      "explanation": "Das Kaspische Meer hat keine Verbindung zu einem Ozean. Darum ist es eigentlich ein See."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Wie heißt das Binnenmeer im Norden Europas, an dem auch Deutschland liegt?",
+      "answers": [
+        "Ostsee",
+        "die Ostsee"
+      ],
+      "explanation": "Die Ostsee ist fast ganz von Land umgeben und nur über enge Meeresstraßen mit der Nordsee verbunden."
+    }
+  ]
+}

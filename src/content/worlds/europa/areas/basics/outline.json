@@ -1,0 +1,106 @@
+{
+  "worldId": "europa",
+  "areaId": "basics",
+  "lessons": [
+    {
+      "id": "continents",
+      "title": "Europa, ein Kontinent",
+      "topic": "Die Erde hat sieben Kontinente; Europa ist einer der kleinsten und hängt mit Asien zusammen (Eurasien).",
+      "goals": [
+        "Du kannst die sieben Kontinente nennen.",
+        "Du kannst erklären, warum Europa und Asien zusammen Eurasien heißen.",
+        "Du kannst Europa auf einer Weltkarte erkennen."
+      ]
+    },
+    {
+      "id": "borders",
+      "title": "Wo hört Europa auf?",
+      "topic": "Im Norden, Westen und Süden begrenzen Meere Europa, im Osten meist Uralgebirge, Uralfluss, Kaspisches Meer und Kaukasus; Russland und die Türkei liegen auf zwei Kontinenten.",
+      "goals": [
+        "Du kannst die Grenzen Europas in jeder Richtung nennen.",
+        "Du kannst erklären, warum die Ostgrenze auf dem Land festgelegt werden musste.",
+        "Du kannst Länder nennen, die zu Europa und Asien gehören."
+      ]
+    },
+    {
+      "id": "map-reading",
+      "title": "Karten lesen",
+      "topic": "Eine Karte zeigt die Welt verkleinert von oben; Legende, Farben und Symbole erklären, was man sieht.",
+      "goals": [
+        "Du kannst mit der Legende Symbole einer Karte deuten.",
+        "Du kannst die Farben einer physischen Karte (Tiefland, Gebirge, Wasser) erklären.",
+        "Du kannst eine physische und eine politische Karte unterscheiden."
+      ]
+    },
+    {
+      "id": "directions",
+      "title": "Himmelsrichtungen",
+      "topic": "Mit Norden, Osten, Süden, Westen und den Zwischenrichtungen beschreibst du, wo etwas auf der Karte liegt.",
+      "goals": [
+        "Du kannst die vier Haupt- und vier Zwischenrichtungen auf der Windrose zeigen.",
+        "Du kannst beschreiben, in welcher Richtung ein Ort von einem anderen liegt.",
+        "Du kannst erklären, dass Norden auf Karten meist oben ist."
+      ]
+    },
+    {
+      "id": "scale",
+      "title": "Der Maßstab",
+      "topic": "Der Maßstab gibt an, wie stark eine Karte verkleinert ist, und damit kannst du Entfernungen ausrechnen.",
+      "goals": [
+        "Du kannst einen Maßstab wie 1 : 1 000 000 in Worten erklären.",
+        "Du kannst mit Maßstab oder Maßstabsleiste eine Entfernung bestimmen.",
+        "Du kannst sagen, welche von zwei Karten mehr Einzelheiten zeigt."
+      ]
+    },
+    {
+      "id": "grid",
+      "title": "Das Gradnetz",
+      "topic": "Breitenkreise und Längenhalbkreise bilden ein Netz um die Erde; Äquator und Nullmeridian sind die Ausgangslinien.",
+      "goals": [
+        "Du kannst Breitenkreise und Längenhalbkreise unterscheiden.",
+        "Du kannst erklären, wo Äquator und Nullmeridian verlaufen.",
+        "Du kannst sagen, dass Europa nördlich des Äquators liegt und vom Nullmeridian geschnitten wird."
+      ]
+    },
+    {
+      "id": "seas",
+      "title": "Meere rund um Europa",
+      "topic": "Atlantik und Nordpolarmeer sowie Nordsee, Ostsee, Mittelmeer und Schwarzes Meer umgeben Europa.",
+      "goals": [
+        "Du kannst die Ozeane und Meere rund um Europa nennen.",
+        "Du kannst ein Meer seiner Lage (Norden, Süden, Westen) zuordnen.",
+        "Du kannst Ozean, Randmeer und Binnenmeer an Beispielen unterscheiden."
+      ]
+    },
+    {
+      "id": "peninsulas",
+      "title": "Halbinseln und Inseln",
+      "topic": "Europa ist stark gegliedert: große Halbinseln wie die Iberische, Apenninen-, Balkan- und Skandinavische Halbinsel und Inseln wie Großbritannien, Island und Sizilien.",
+      "goals": [
+        "Du kannst Halbinsel und Insel unterscheiden.",
+        "Du kannst die vier großen Halbinseln Europas nennen und zeigen.",
+        "Du kannst große Inseln Europas ihrer Lage zuordnen."
+      ]
+    },
+    {
+      "id": "regions",
+      "title": "Großregionen Europas",
+      "topic": "Eine übliche Einteilung gliedert Europa nach Himmelsrichtungen in Nord-, West-, Mittel-, Süd-, Südost- und Osteuropa.",
+      "goals": [
+        "Du kannst die Großregionen Europas nennen.",
+        "Du kannst eine Halbinsel oder ein Meer einer Großregion zuordnen.",
+        "Du kannst sagen, in welcher Großregion Deutschland liegt."
+      ]
+    },
+    {
+      "id": "review",
+      "title": "Wiederholung: Europa entdecken",
+      "topic": "Kontinent, Grenzen, Kartenlesen, Himmelsrichtungen, Maßstab, Gradnetz, Meere, Halbinseln und Großregionen gemischt geübt.",
+      "goals": [
+        "Du kannst Lage und Grenzen Europas beschreiben.",
+        "Du kannst mit Legende, Himmelsrichtungen und Maßstab eine Karte auswerten.",
+        "Du kannst Meere, Halbinseln und Großregionen Europas zuordnen."
+      ]
+    }
+  ]
+}

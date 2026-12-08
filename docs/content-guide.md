@@ -252,3 +252,18 @@ The curriculum of an area lives in `areas/<area>/outline.json` (schema `Outline`
   | Group animal kept alone | living alone on an island; rabbit and guinea pig „speak different languages“ |
   | Egg code | a profile (Steckbrief) of the hens |
   | Native wild flowers / double flowers | a buffet for insects / an empty package |
+
+### Geography (world `europa`)
+- Ages 11–15. Write for 11-year-olds in `basics`, `countries`, `landscapes`, `records`; for 12 in `climate` and `people`.
+- Only well-established facts. Where geographers draw lines differently (the eastern border of Europe, the borders of the large regions, which countries belong to which region), say so („meist“, „eine übliche Einteilung“) and only test unambiguous cases (e.g. no Greece in a Süd- vs. Südosteuropa question).
+- Numbers rounded and marked as such („etwa 10 Millionen Quadratkilometer“); scales with spaces as thousands separators („1 : 1 000 000“).
+- **Analogies in use** (world `europa`, all areas; reuse them, add new ones here):
+  | Concept | Analogy |
+  |---|---|
+  | Eastern border of Europe / borders of large regions | a chalk line on the schoolyard / the quarters of a town |
+  | Map / legend / colour steps of a physical map | view from an aeroplane window / key to a secret code / steps of a staircase |
+  | Compass rose | clock face (N 12, O 3, S 6, W 9) |
+  | Scale | model car 1 : 18 |
+  | Grid (Gradnetz) / parallels / meridians | row and seat in the cinema / rings around a ball / lines between orange segments |
+  | Ocean / marginal sea / inland sea | a large hall / an alcove open to the hall / a side room with a narrow door |
+  | Peninsula | a jetty reaching into the water |

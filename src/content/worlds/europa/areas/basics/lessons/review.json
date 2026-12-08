@@ -1,0 +1,171 @@
+{
+  "id": "review",
+  "title": "Wiederholung: Europa entdecken",
+  "intro": "Du wiederholst alles aus diesem Gebiet: Lage, Grenzen, Kartenlesen, Meere, Halbinseln und Großregionen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Europa auf der Erde",
+      "text": "Europa ist einer von sieben Kontinenten und hängt mit Asien zusammen: Eurasien.\n\nGrenzen: im Norden das Nordpolarmeer, im Westen der Atlantik, im Süden das Mittelmeer. Im Osten folgt die Grenze dem Uralgebirge, dem Fluss Ural, dem Kaspischen Meer und dem Kaukasus.\n\nEuropa liegt auf der Nordhalbkugel, der Nullmeridian läuft hindurch.",
+      "tip": "Europa: Teil von Eurasien, auf der Nordhalbkugel."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Woran grenzt Europa in welcher Richtung?",
+      "pairs": [
+        {
+          "left": "Norden",
+          "right": "Nordpolarmeer"
+        },
+        {
+          "left": "Westen",
+          "right": "Atlantik"
+        },
+        {
+          "left": "Süden",
+          "right": "Mittelmeer"
+        },
+        {
+          "left": "Osten",
+          "right": "Uralgebirge"
+        }
+      ],
+      "explanation": "Nur im Osten gibt es keine Meeresgrenze. Dort haben Menschen eine Grenze am Ural festgelegt."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Europa liegt auf der Nordhalbkugel.",
+      "answer": true,
+      "explanation": "Europa liegt ganz nördlich des Äquators."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Karten auswerten",
+      "text": "Die Legende erklärt die Zeichen. Auf der physischen Karte ist Grün Tiefland und Braun Gebirge, die politische Karte zeigt Länder und Grenzen.\n\nNorden ist oben, Süden unten, Osten rechts, Westen links.\n\nBeim Maßstab streichst du fünf Nullen: Dann weißt du, wie viele Kilometer 1 cm sind.",
+      "tip": "Legende, Himmelsrichtungen und Maßstab sind deine Werkzeuge zum Kartenlesen."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Auf einer physischen Karte ist ein Gebiet grün. Was bedeutet das?",
+      "options": [
+        "Dort ist flaches Tiefland.",
+        "Dort ist ein hohes Gebirge.",
+        "Dort liegt ein anderes Land.",
+        "Dort ist tiefes Meer."
+      ],
+      "answer": 0,
+      "explanation": "Grün ist auf der physischen Karte die niedrigste Stufe: Tiefland."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Eine Karte hat den Maßstab 1 : 500 000. Zwei Orte sind auf der Karte 4 cm voneinander entfernt. Wie viele Kilometer sind das? Schreib nur die Zahl.",
+      "answers": [
+        "20",
+        "20 km",
+        "20km",
+        "zwanzig"
+      ],
+      "explanation": "Fünf Nullen streichen: 1 cm sind 5 km. 4 × 5 km = 20 km."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Auf einer Karte mit Norden oben liegt Westen ___.",
+      "answers": [
+        "links"
+      ],
+      "distractors": [
+        "rechts",
+        "oben",
+        "unten"
+      ],
+      "explanation": "Denk an die Uhr: Westen liegt bei 9, also links."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Meere, Halbinseln, Regionen",
+      "text": "Die Nordsee ist ein Randmeer. Mittelmeer, Ostsee und Schwarzes Meer sind Binnenmeere. Das Kaspische Meer ist eigentlich ein See.\n\nIns Mittelmeer ragen die Iberische, die Apenninen- und die Balkanhalbinsel, im Norden liegt die Skandinavische Halbinsel.\n\nDeutschland liegt in Mitteleuropa.",
+      "tip": "Randmeer, Binnenmeer, Halbinsel, Großregion – du kennst sie jetzt alle."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Ordne jedem Gewässer die passende Art zu.",
+      "pairs": [
+        {
+          "left": "Nordsee",
+          "right": "Randmeer"
+        },
+        {
+          "left": "Mittelmeer",
+          "right": "Binnenmeer"
+        },
+        {
+          "left": "Atlantik",
+          "right": "Ozean"
+        },
+        {
+          "left": "Kaspisches Meer",
+          "right": "See"
+        }
+      ],
+      "explanation": "Randmeere sind weit offen, Binnenmeere haben nur eine schmale Verbindung, und das Kaspische Meer hat gar keine."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Halbinseln ragen ins Mittelmeer? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Iberische Halbinsel",
+        "Apenninenhalbinsel",
+        "Balkanhalbinsel",
+        "Skandinavische Halbinsel",
+        "Kaukasus"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Die Skandinavische Halbinsel liegt im Norden, der Kaukasus ist ein Gebirge."
+    },
+    {
+      "id": "e8",
+      "type": "order",
+      "prompt": "Ordne von Norden nach Süden.",
+      "items": [
+        "Nordpolarmeer",
+        "Skandinavische Halbinsel",
+        "Mitteleuropa",
+        "Mittelmeer",
+        "Afrika"
+      ],
+      "explanation": "Vom Nordpolarmeer über Skandinavien und die Mitte Europas bis zum Mittelmeer – dahinter liegt Afrika."
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": "In welcher Großregion liegt Polen?",
+      "options": [
+        "Mitteleuropa",
+        "Südeuropa",
+        "Westeuropa",
+        "Nordeuropa"
+      ],
+      "answer": 0,
+      "explanation": "Polen ist Deutschlands östlicher Nachbar und liegt wie Deutschland in Mitteleuropa."
+    }
+  ]
+}
