@@ -1,0 +1,144 @@
+{
+  "id": "review-nature",
+  "title": "Abschluss: Klima und Natur",
+  "intro": "Du wiederholst Klimazonen, Höhenstufen, Vegetationszonen und den Klimawandel auf einer Reise quer durch Europa.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Rückblick: Klimazonen und Höhe",
+      "text": "Von Norden nach Süden folgen in Europa die kalte Zone, die gemäßigte Zone und die subtropische Zone mit dem Mittelmeerklima. In der gemäßigten Zone herrscht im Westen Seeklima, im Osten Landklima.\n\nIn den Bergen wird es je 100 Meter Höhe etwa 0,6 °C kälter. Darum gibt es dort Höhenstufen wie Stockwerke.",
+      "tip": "Je 1000 m höher etwa 6 °C kälter."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne jede Stadt ihrem Klima zu.",
+      "pairs": [
+        {
+          "left": "Barcelona",
+          "right": "Mittelmeerklima"
+        },
+        {
+          "left": "Dublin",
+          "right": "Seeklima"
+        },
+        {
+          "left": "Moskau",
+          "right": "Landklima"
+        },
+        {
+          "left": "Spitzbergen",
+          "right": "polares Klima"
+        }
+      ],
+      "explanation": "Breitenlage und Abstand zum Meer bestimmen, welches Klima ein Ort hat."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Im Tal auf 1000 m Höhe ist es 15 °C warm. Wie warm ist es ungefähr auf 3000 m Höhe? Gib nur die Zahl in °C an.",
+      "answers": [
+        "3",
+        "3 °C",
+        "3°C",
+        "3 grad"
+      ],
+      "explanation": "3000 m liegen 2000 m höher: etwa 12 °C kälter. 15 °C − 12 °C = 3 °C."
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "prompt": "Ordne die Höhenstufen der Alpen von unten nach oben.",
+      "items": [
+        "Laubwald",
+        "Nadelwald",
+        "Almwiesen",
+        "Fels, Schnee und Eis"
+      ],
+      "explanation": "Die Baumgrenze liegt bei etwa 2000 m, die Schneegrenze bei etwa 3000 m."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Rückblick: Vegetation",
+      "text": "Die Vegetationszonen folgen dem Klima: Tundra mit Moosen und Flechten im kalten Norden, Taiga mit Nadelwald, Laub- und Mischwald in der Mitte, Steppe im trockenen Südosten und Hartlaubgewächse wie der Olivenbaum am Mittelmeer.",
+      "tip": "Wo es zu kalt oder zu trocken ist, wachsen keine Bäume."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "An einem Ort ist es selbst im wärmsten Monat nur 7 °C warm. Was wächst dort?",
+      "options": [
+        "Moose und Flechten",
+        "Buchen und Eichen",
+        "Olivenbäume",
+        "Fichten und Kiefern"
+      ],
+      "answer": 0,
+      "explanation": "Unter 10 °C im wärmsten Monat ist es zu kalt für Bäume – das ist die Tundra der kalten Zone."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Hier sind Werte eines Ortes. Welche Pflanzen erwartest du dort?",
+      "options": [
+        "Olivenbäume und Korkeichen",
+        "Moose und Flechten",
+        "Fichten und Kiefern",
+        "Gräser der Steppe"
+      ],
+      "answer": 0,
+      "explanation": "Heißer, trockener Sommer und milder, nasser Winter: Mittelmeerklima. Dort wachsen Hartlaubgewächse.",
+      "code": "Monat  °C   mm\nJan    11   65\nApr    16   40\nJul    27   10\nOkt    20   70"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Rückblick: Klimawandel",
+      "text": "Durch Kohlendioxid aus Kohle, Erdöl und Erdgas wird die Erde wärmer. In Europa schmelzen die Gletscher der Alpen, Hitzewellen und Dürren werden häufiger, und der Meeresspiegel steigt.",
+      "tip": "Folgen in Europa: Gletscher schmelzen, mehr Hitze und Dürre, steigender Meeresspiegel."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "Wenn die Gletscher der Alpen schmelzen, ist das eine Folge der Erwärmung.",
+      "answer": true,
+      "explanation": "Wird es wärmer, schmilzt im Sommer mehr Eis, als im Winter durch Schnee dazukommt."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Aussagen über das Klima Europas stimmen? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Der Golfstrom macht die Winter an der Westküste milder.",
+        "In der Steppe ist es für Wald zu trocken.",
+        "Im Landklima sind die Winter mild.",
+        "Nach Norden hin wird es im Durchschnitt wärmer."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Im Landklima sind die Winter sehr kalt, und nach Norden hin wird es kälter, weil die Sonnenstrahlen flacher auftreffen."
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Das Meer ist wie eine ___: Es speichert Wärme und gibt sie langsam ab.",
+      "answers": [
+        "Wärmflasche"
+      ],
+      "distractors": [
+        "Kühltruhe",
+        "Taschenlampe"
+      ],
+      "explanation": "Darum sind an der Küste die Winter mild und die Sommer kühl: Seeklima."
+    }
+  ]
+}

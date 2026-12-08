@@ -1,0 +1,137 @@
+{
+  "id": "climate-zones",
+  "title": "Die Klimazonen Europas",
+  "intro": "Du lernst die Klimazonen Europas von Norden nach Süden kennen.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Klimazonen: Streifen um die Erde",
+      "text": "Weil die Sonnenstrahlen je nach Breitenlage verschieden steil auftreffen, teilt man die Erde in Klimazonen ein. Sie liegen wie Streifen von Westen nach Osten, ähnlich wie die Breitenkreise.\n\nEine übliche Einteilung für Europa: Ganz im Norden liegt die kalte Zone, in der Mitte die gemäßigte Zone und im Süden, am Mittelmeer, die subtropische Zone.",
+      "tip": "Klimazonen Europas von Nord nach Süd: kalte Zone, gemäßigte Zone, subtropische Zone."
+    },
+    {
+      "id": "e1",
+      "type": "order",
+      "prompt": "Ordne die Klimazonen Europas von Norden nach Süden.",
+      "items": [
+        "kalte Zone",
+        "gemäßigte Zone",
+        "subtropische Zone"
+      ],
+      "explanation": "Je weiter südlich, desto steiler treffen die Sonnenstrahlen auf – und desto wärmer wird die Klimazone."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die kalte Zone im hohen Norden",
+      "text": "Ganz im Norden Europas, zum Beispiel auf der Inselgruppe Spitzbergen und am Nordrand Russlands, liegt die kalte Zone. Dort herrscht polares oder subpolares Klima.\n\nDie Winter sind lang und sehr kalt, die Sommer kurz und kühl. Selbst im wärmsten Monat ist es im Durchschnitt kälter als 10 °C. Das ist zu kalt für Bäume.",
+      "tip": "Kalte Zone: Auch im wärmsten Monat ist es im Durchschnitt unter 10 °C."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "In der kalten Zone ist es selbst im wärmsten Monat im Durchschnitt kälter als 10 °C.",
+      "answer": true,
+      "explanation": "Darum wachsen dort keine Bäume: Der Sommer ist zu kurz und zu kühl."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die gemäßigte Zone in der Mitte",
+      "text": "Der größte Teil Europas liegt in der gemäßigten Zone, auch Deutschland. Es gibt vier Jahreszeiten: Frühling, Sommer, Herbst und Winter.\n\nIm Westen herrscht Seeklima, im Osten Landklima. Dazwischen, zum Beispiel in Deutschland, liegt ein Übergangsklima. Im Norden der gemäßigten Zone, etwa in Finnland, sind die Winter besonders lang und kalt.",
+      "tip": "Gemäßigte Zone: vier Jahreszeiten; im Westen Seeklima, im Osten Landklima."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "In welcher Klimazone liegt Deutschland?",
+      "options": [
+        "in der gemäßigten Zone",
+        "in der kalten Zone",
+        "in der subtropischen Zone"
+      ],
+      "answer": 0,
+      "explanation": "Deutschland hat vier Jahreszeiten und liegt zwischen Seeklima im Westen und Landklima im Osten."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Das Mittelmeerklima",
+      "text": "Rund um das Mittelmeer liegt die subtropische Zone. Dort herrscht Mittelmeerklima, zum Beispiel in Rom, Barcelona oder auf Zypern.\n\nDie Sommer sind heiß und trocken, oft fällt monatelang kaum Regen. Die Winter sind mild und regnerisch. Der Grund: Im Sommer ziehen die Regenwolken vom Atlantik weiter nördlich vorbei, im Winter erreichen sie das Mittelmeer.",
+      "tip": "Mittelmeerklima: heiße, trockene Sommer und milde, regnerische Winter."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Im Mittelmeerklima sind die Sommer heiß und ___.",
+      "answers": [
+        "trocken"
+      ],
+      "distractors": [
+        "regnerisch",
+        "eisig"
+      ],
+      "explanation": "Im Sommer ziehen die Regenwolken weiter nördlich vorbei. Darum regnet es am Mittelmeer vor allem im Winter."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Welche Merkmale hat das Mittelmeerklima? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "heiße, trockene Sommer",
+        "milde, regnerische Winter",
+        "sehr kalte Winter",
+        "viel Regen im Juli"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Am Mittelmeer ist der Sommer die trockene Jahreszeit. Sehr kalte Winter gibt es dort nicht."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Hier sind Werte eines Ortes. Welches Klima hat er?",
+      "options": [
+        "Mittelmeerklima",
+        "Seeklima",
+        "Landklima",
+        "polares Klima"
+      ],
+      "answer": 0,
+      "explanation": "Im Juli ist es heiß (26 °C) und sehr trocken (15 mm), im Winter mild und nass: typisch für das Mittelmeerklima.",
+      "code": "Monat  °C   mm\nJan    10   70\nApr    15   50\nJul    26   15\nOkt    19   80"
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Ordne jede Stadt ihrem Klima zu.",
+      "pairs": [
+        {
+          "left": "Rom",
+          "right": "Mittelmeerklima"
+        },
+        {
+          "left": "Dublin",
+          "right": "Seeklima"
+        },
+        {
+          "left": "Moskau",
+          "right": "Landklima"
+        },
+        {
+          "left": "Spitzbergen",
+          "right": "polares Klima"
+        }
+      ],
+      "explanation": "Von Norden nach Süden und von Westen nach Osten ändert sich das Klima in Europa."
+    }
+  ]
+}

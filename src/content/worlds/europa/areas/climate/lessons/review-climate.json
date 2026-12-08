@@ -1,0 +1,141 @@
+{
+  "id": "review-climate",
+  "title": "Wiederholung: Klima verstehen",
+  "intro": "Du wiederholst Wetter und Klima, das Klimadiagramm und warum es in Europa wärmer oder kälter ist.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Rückblick: Wetter, Klima, Klimadiagramm",
+      "text": "Wetter ist der Zustand der Luft jetzt an einem Ort. Klima ist das durchschnittliche Wetter über mindestens 30 Jahre – wie die Zeugnisnote aus vielen einzelnen Noten.\n\nEin Klimadiagramm zeigt das Klima eines Ortes: die Temperatur als rote Kurve, den Niederschlag als blaue Säulen, für jeden der zwölf Monate.",
+      "tip": "Wetter: jetzt. Klima: Durchschnitt über mindestens 30 Jahre."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne jeden Begriff der passenden Erklärung zu.",
+      "pairs": [
+        {
+          "left": "Wetter",
+          "right": "Zustand der Luft jetzt an einem Ort"
+        },
+        {
+          "left": "Klima",
+          "right": "Durchschnitt über mindestens 30 Jahre"
+        },
+        {
+          "left": "rote Kurve",
+          "right": "Temperatur im Klimadiagramm"
+        },
+        {
+          "left": "blaue Säulen",
+          "right": "Niederschlag im Klimadiagramm"
+        }
+      ],
+      "explanation": "Das Klimadiagramm zeigt keine einzelnen Tage, sondern Durchschnittswerte für jeden Monat."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Ein Klimadiagramm zeigt das Wetter eines einzelnen Tages.",
+      "answer": false,
+      "explanation": "Ein Klimadiagramm zeigt das Klima: Durchschnittswerte für jeden Monat über viele Jahre."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Rückblick: Wärmer oder kälter?",
+      "text": "Je weiter ein Ort vom Äquator entfernt ist, desto flacher treffen die Sonnenstrahlen auf und desto kälter ist es im Durchschnitt. Nördlich des Polarkreises gibt es Mitternachtssonne und Polarnacht.\n\nDer Golfstrom und der Nordatlantikstrom wirken wie eine Warmwasserheizung. Westwinde tragen die milde Meeresluft ins Land.",
+      "tip": "Breitenlage macht den Norden kälter, Golfstrom und Westwinde machen Europa milder."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Ein Ort liegt weit im Norden, aber direkt an der Atlantikküste. Was macht seine Winter mild?",
+      "options": [
+        "Nordatlantikstrom und Westwinde",
+        "die Mitternachtssonne",
+        "die Polarnacht",
+        "die flachen Sonnenstrahlen"
+      ],
+      "answer": 0,
+      "explanation": "Im Winter wärmt dort kaum die Sonne. Die Wärme kommt mit dem Meerwasser und den Westwinden."
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "prompt": "Ordne die Städte von Süden nach Norden. So werden auch die Sonnenstrahlen immer flacher.",
+      "items": [
+        "Madrid",
+        "Paris",
+        "Kopenhagen",
+        "Tromsø"
+      ],
+      "explanation": "Madrid liegt in Spanien ganz im Süden, Tromsø nördlich des Polarkreises."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Nördlich des Polarkreises geht die Sonne im Sommer manchmal nicht unter. Das nennt man ___.",
+      "answers": [
+        "Mitternachtssonne"
+      ],
+      "distractors": [
+        "Polarnacht",
+        "Golfstrom"
+      ],
+      "explanation": "Die Polarnacht ist das Gegenteil: Im Winter geht die Sonne dort manchmal gar nicht auf."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Rückblick: Seeklima und Landklima",
+      "text": "Das Meer ist wie eine Wärmflasche: Es erwärmt sich langsam und kühlt langsam ab.\n\nAn der Küste herrscht darum Seeklima: milde Winter, kühle Sommer, kleiner Unterschied. Weit im Landesinneren herrscht Landklima: heiße Sommer, sehr kalte Winter, großer Unterschied.",
+      "tip": "Kleiner Unterschied zwischen Sommer und Winter: Seeklima. Großer Unterschied: Landklima."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Merkmale gehören zum Seeklima? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "milde Winter",
+        "kühle Sommer",
+        "Regen zu jeder Jahreszeit",
+        "sehr kalte Winter",
+        "großer Unterschied zwischen Sommer und Winter"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Das Meer gleicht die Temperaturen aus, und die Westwinde bringen das ganze Jahr Regen."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Welcher Ort liegt vermutlich am weitesten vom Meer entfernt?",
+      "options": [
+        "Ort B",
+        "Ort A",
+        "Ort C"
+      ],
+      "answer": 0,
+      "explanation": "Ort B hat den größten Unterschied zwischen Januar und Juli (29 °C). So stark schwankt die Temperatur nur weit weg vom Meer.",
+      "code": "      Jan     Jul\nOrt A   6 °C   15 °C\nOrt B  -9 °C   20 °C\nOrt C   1 °C   18 °C"
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "Ort A hat ein typisches Seeklima.",
+      "answer": true,
+      "explanation": "Bei Ort A ist der Winter mild und der Sommer kühl, der Unterschied beträgt nur 9 °C.",
+      "code": "      Jan     Jul\nOrt A   6 °C   15 °C\nOrt B  -9 °C   20 °C\nOrt C   1 °C   18 °C"
+    }
+  ]
+}

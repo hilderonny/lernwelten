@@ -1,0 +1,159 @@
+{
+  "id": "climate-chart",
+  "title": "Das Klimadiagramm",
+  "intro": "Du lernst, wie ein Klimadiagramm aufgebaut ist und wie du Werte daraus abliest.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ein Bild für ein ganzes Jahr",
+      "text": "Ein Klimadiagramm zeigt das Klima eines Ortes auf einen Blick. Es zeigt für jeden Monat, wie warm es dort durchschnittlich ist und wie viel Niederschlag fällt.\n\nUnten stehen die zwölf Monate von Januar bis Dezember, oft nur mit ihren Anfangsbuchstaben: J F M A M J J A S O N D.",
+      "tip": "Ein Klimadiagramm zeigt Temperatur und Niederschlag für jeden Monat eines Ortes.",
+      "image": {
+        "sprite": "ill-europa-climate-chart",
+        "alt": "Ein Klimadiagramm mit blauen Säulen für den Niederschlag und einer roten Kurve für die Temperatur"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was steht unten auf der waagerechten Achse eines Klimadiagramms?",
+      "options": [
+        "die zwölf Monate",
+        "die Jahre von 1990 bis 2020",
+        "die Höhe in Metern",
+        "die Namen der Länder"
+      ],
+      "answer": 0,
+      "explanation": "Ein Klimadiagramm zeigt ein durchschnittliches Jahr – darum stehen unten die zwölf Monate."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die rote Kurve: Temperatur",
+      "text": "Die Temperatur wird als rote Kurve gezeichnet. Die Zahlen dazu stehen links in Grad Celsius (°C).\n\nJeder Punkt der Kurve ist die Durchschnittstemperatur eines Monats. Der höchste Punkt zeigt den wärmsten Monat, der tiefste Punkt den kältesten.\n\nIn den Aufgaben stehen die Werte als Tabelle: links der Monat, dann die Temperatur in °C, rechts der Niederschlag in mm.",
+      "tip": "Rote Kurve = Temperatur. Höchster Punkt = wärmster Monat."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Hier sind die Werte eines Beispielorts in Mitteleuropa. Welcher Monat ist am wärmsten?",
+      "options": [
+        "Juli",
+        "August",
+        "Juni",
+        "Mai"
+      ],
+      "answer": 0,
+      "explanation": "Im Juli ist es mit 19 °C am wärmsten. Im Diagramm wäre das der höchste Punkt der roten Kurve.",
+      "code": "Monat  °C   mm\nJan     0   42\nFeb     1   33\nMär     5   40\nApr    10   37\nMai    14   54\nJun    17   69\nJul    19   55\nAug    18   58\nSep    15   45\nOkt    10   37\nNov     5   44\nDez     1   55"
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Welcher Monat ist an diesem Beispielort am kältesten?",
+      "answers": [
+        "Januar",
+        "Jan"
+      ],
+      "explanation": "Im Januar liegt die Durchschnittstemperatur bei 0 °C – das ist der tiefste Punkt der Kurve.",
+      "code": "Monat  °C   mm\nJan     0   42\nFeb     1   33\nMär     5   40\nApr    10   37\nMai    14   54\nJun    17   69\nJul    19   55\nAug    18   58\nSep    15   45\nOkt    10   37\nNov     5   44\nDez     1   55"
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die blauen Säulen: Niederschlag",
+      "text": "Der Niederschlag wird als blaue Säulen gezeichnet, für jeden Monat eine Säule. Die Zahlen dazu stehen rechts in Millimetern (mm).\n\n1 mm bedeutet: Wenn nichts versickert, stünde das Wasser 1 Millimeter hoch auf dem Boden. Die höchste Säule zeigt den Monat mit dem meisten Niederschlag.",
+      "tip": "Blaue Säulen = Niederschlag. Höchste Säule = nassester Monat."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "In welchem Monat fällt an diesem Beispielort der meiste Niederschlag?",
+      "options": [
+        "Juni",
+        "Juli",
+        "Dezember",
+        "August"
+      ],
+      "answer": 0,
+      "explanation": "Im Juni fallen 69 mm – das wäre die höchste blaue Säule.",
+      "code": "Monat  °C   mm\nJan     0   42\nFeb     1   33\nMär     5   40\nApr    10   37\nMai    14   54\nJun    17   69\nJul    19   55\nAug    18   58\nSep    15   45\nOkt    10   37\nNov     5   44\nDez     1   55"
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne jeden Teil des Klimadiagramms seiner Bedeutung zu.",
+      "pairs": [
+        {
+          "left": "rote Kurve",
+          "right": "Temperatur"
+        },
+        {
+          "left": "blaue Säulen",
+          "right": "Niederschlag"
+        },
+        {
+          "left": "°C",
+          "right": "Einheit der Temperatur"
+        },
+        {
+          "left": "mm",
+          "right": "Einheit des Niederschlags"
+        }
+      ],
+      "explanation": "Ein Klimadiagramm verbindet zwei Klimaelemente in einem Bild: die Temperatur als Kurve, den Niederschlag als Säulen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Ein ganzes Jahr lesen",
+      "text": "Mit einem Klimadiagramm kannst du viele Fragen beantworten: Wann ist Sommer, wann Winter? In welchen Monaten ist es besonders nass, in welchen trocken?\n\nVergleiche dazu die Werte der Monate miteinander: Welcher Wert ist größer, welcher kleiner?",
+      "tip": "Vergleiche die Monate miteinander, um ein Klimadiagramm zu lesen."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "An diesem Beispielort fällt im Februar am wenigsten Niederschlag.",
+      "answer": true,
+      "explanation": "Im Februar fallen nur 33 mm – weniger als in jedem anderen Monat.",
+      "code": "Monat  °C   mm\nJan     0   42\nFeb     1   33\nMär     5   40\nApr    10   37\nMai    14   54\nJun    17   69\nJul    19   55\nAug    18   58\nSep    15   45\nOkt    10   37\nNov     5   44\nDez     1   55"
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Ordne die Monate nach ihrer Temperatur, vom kältesten zum wärmsten.",
+      "items": [
+        "Januar",
+        "März",
+        "Mai",
+        "Juli"
+      ],
+      "explanation": "Januar 0 °C, März 5 °C, Mai 14 °C, Juli 19 °C: Vom Winter zum Sommer steigt die Kurve an.",
+      "code": "Monat  °C   mm\nJan     0   42\nFeb     1   33\nMär     5   40\nApr    10   37\nMai    14   54\nJun    17   69\nJul    19   55\nAug    18   58\nSep    15   45\nOkt    10   37\nNov     5   44\nDez     1   55"
+    },
+    {
+      "id": "e8",
+      "type": "multi",
+      "prompt": "In welchen Monaten ist es an diesem Beispielort im Durchschnitt mindestens 17 °C warm? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Juni",
+        "Juli",
+        "August",
+        "September",
+        "Mai"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Juni (17 °C), Juli (19 °C) und August (18 °C) sind die Sommermonate. Mai und September sind kühler.",
+      "code": "Monat  °C   mm\nJan     0   42\nFeb     1   33\nMär     5   40\nApr    10   37\nMai    14   54\nJun    17   69\nJul    19   55\nAug    18   58\nSep    15   45\nOkt    10   37\nNov     5   44\nDez     1   55"
+    }
+  ]
+}

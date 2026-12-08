@@ -273,3 +273,10 @@ The curriculum of an area lives in `areas/<area>/outline.json` (schema `Outline`
   | Mountain pass | the lowest point of a wall you climb over |
   | Glacier (flowing / carving and pushing rock) | a very thick, slow river / a giant snow shovel |
   | River system (main river, tributaries) | a tree (trunk and branches) |
+  | Weather / climate | a single test grade / the report card grade |
+  | Steep vs. flat sun rays | a torch held straight vs. slanted over a table |
+  | Gulf Stream | a hot-water heating system |
+  | Sea (stores heat, maritime climate) | a hot-water bottle |
+  | Altitude zones | floors of a building |
+  | Wax layer of hard-leaved plants | cling film keeping bread from drying out |
+  | CO₂ in the air | a thicker blanket |

@@ -1,0 +1,144 @@
+{
+  "id": "climate-change",
+  "title": "Europas Klima verändert sich",
+  "intro": "Du lernst, wie sich das Klima in Europa durch die Erderwärmung verändert und welche Folgen das hat.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Erde wird wärmer",
+      "text": "Seit etwa 150 Jahren verbrennen Menschen viel Kohle, Erdöl und Erdgas, zum Beispiel in Kraftwerken, Fabriken und Autos. Dabei entsteht das Gas Kohlendioxid (CO₂).\n\nKohlendioxid wirkt in der Luft wie eine dickere Bettdecke: Die Erde behält mehr Wärme. Darum ist es auf der Erde im Durchschnitt wärmer geworden. Europa erwärmt sich sogar schneller als der Durchschnitt der Erde.",
+      "tip": "Kohlendioxid aus Kohle, Erdöl und Erdgas wirkt wie eine dickere Decke: Die Erde wird wärmer."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Beim Verbrennen von Kohle, Erdöl und Erdgas entsteht Kohlendioxid, das die Erde wärmer macht.",
+      "answer": true,
+      "explanation": "Wie eine dickere Decke hält das Kohlendioxid mehr Wärme auf der Erde zurück."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Warum spricht man vom Klimawandel und nicht nur von einem heißen Sommer?",
+      "options": [
+        "Der Durchschnitt über viele Jahre hat sich verändert.",
+        "Es gab in einem Jahr einen sehr heißen Tag.",
+        "Das Wetter ändert sich jeden Tag.",
+        "Die Sonne steht heute höher als früher."
+      ],
+      "answer": 0,
+      "explanation": "Klima ist der Durchschnitt über mindestens 30 Jahre. Wenn sich dieser Durchschnitt ändert, wandelt sich das Klima."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Gletscher schmelzen",
+      "text": "Die Gletscher der Alpen sind seit etwa 1850 viel kleiner geworden. Zusammen haben sie mehr als die Hälfte ihres Eises verloren, manche kleinen Gletscher sind ganz verschwunden.\n\nWeil es wärmer wird, schmilzt im Sommer mehr Eis, als im Winter durch neuen Schnee dazukommt.",
+      "tip": "Durch die Erwärmung schmelzen die Gletscher der Alpen."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Weil es wärmer wird, werden die ___ in den Alpen immer kleiner.",
+      "answers": [
+        "Gletscher"
+      ],
+      "distractors": [
+        "Berge",
+        "Tunnel"
+      ],
+      "explanation": "Im Sommer schmilzt mehr Gletschereis, als im Winter durch Schnee nachwächst."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Hitze und Dürre im Süden",
+      "text": "In ganz Europa gibt es heute häufiger Hitzewellen: viele sehr heiße Tage hintereinander.\n\nBesonders rund um das Mittelmeer, etwa in Spanien, Italien und Griechenland, werden die trockenen Sommer noch trockener. Lange Zeiten ohne genug Regen heißen Dürre. Dann fehlt Wasser für Felder und Menschen, und Waldbrände entstehen leichter.",
+      "tip": "Dürre: lange Zeit ohne genug Regen. Sie trifft besonders den Mittelmeerraum."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Welche Region Europas ist besonders stark von Dürren betroffen?",
+      "options": [
+        "der Mittelmeerraum",
+        "Island",
+        "die Küste Norwegens",
+        "die Gipfel der Alpen"
+      ],
+      "answer": 0,
+      "explanation": "Am Mittelmeer sind die Sommer schon von Natur aus trocken. Mit der Erwärmung wird es dort noch trockener."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Der Meeresspiegel steigt",
+      "text": "Schmelzendes Eis von Gletschern und großen Eisflächen wie Grönland fließt ins Meer. Außerdem dehnt sich Meerwasser aus, wenn es wärmer wird. Beides lässt den Meeresspiegel steigen.\n\nGefährdet sind flache Küsten, zum Beispiel die Niederlande, wo etwa ein Viertel des Landes unter dem Meeresspiegel liegt, die deutsche Nordseeküste und Venedig. Dort müssen Deiche erhöht werden.",
+      "tip": "Der Meeresspiegel steigt – flache Küsten wie die Niederlande sind besonders gefährdet."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne jede Region der Folge zu, die sie besonders trifft.",
+      "pairs": [
+        {
+          "left": "Alpen",
+          "right": "Gletscher schmelzen"
+        },
+        {
+          "left": "Mittelmeerraum",
+          "right": "längere Dürren"
+        },
+        {
+          "left": "Niederlande",
+          "right": "steigender Meeresspiegel"
+        }
+      ],
+      "explanation": "Der Klimawandel trifft Europa überall, aber nicht überall gleich: Berge, Süden und flache Küsten spüren verschiedene Folgen."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Folgen des Klimawandels gibt es in Europa? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Gletscher schmelzen.",
+        "Hitzewellen werden häufiger.",
+        "Der Meeresspiegel steigt.",
+        "Die Polarnacht wird kürzer.",
+        "Die Alpen werden höher."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Die Polarnacht hängt nur vom Stand der Sonne ab, nicht von der Temperatur. Und Berge wachsen nicht durch Wärme."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "Die Niederlande sind durch einen steigenden Meeresspiegel kaum gefährdet, weil sie hoch liegen.",
+      "answer": false,
+      "explanation": "Die Niederlande sind sehr flach, ein Viertel des Landes liegt sogar unter dem Meeresspiegel. Deiche schützen es."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Wie nennt man eine lange Zeit ohne genug Regen?",
+      "answers": [
+        "Dürre",
+        "Dürren",
+        "Duerre",
+        "eine Dürre",
+        "Trockenheit"
+      ],
+      "explanation": "Bei einer Dürre trocknen Böden aus, Ernten fallen aus und Waldbrände werden wahrscheinlicher."
+    }
+  ]
+}

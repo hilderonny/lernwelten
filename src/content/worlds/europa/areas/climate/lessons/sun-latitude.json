@@ -1,0 +1,137 @@
+{
+  "id": "sun-latitude",
+  "title": "Je nördlicher, desto kälter",
+  "intro": "Du lernst, warum es in Europa nach Norden hin kälter wird und was Mitternachtssonne und Polarnacht sind.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Steile und flache Sonnenstrahlen",
+      "text": "Leuchte mit einer Taschenlampe senkrecht auf einen Tisch: Es entsteht ein kleiner, heller Fleck. Hältst du die Lampe schräg, verteilt sich das gleiche Licht auf eine größere Fläche. Jede Stelle bekommt weniger ab.\n\nSo ist es auch mit der Sonne. Im Süden Europas treffen ihre Strahlen steiler auf den Boden und wärmen ihn stärker. Im Norden treffen sie flacher auf und wärmen weniger.",
+      "tip": "Steile Sonnenstrahlen wärmen stärker als flache.",
+      "image": {
+        "sprite": "ill-europa-sun-angle",
+        "alt": "Die Sonne scheint auf die Erdkugel: In der Mitte treffen die Strahlen steil auf, oben im Norden flach"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Im Süden Europas treffen die Sonnenstrahlen steiler auf den Boden als im Norden.",
+      "answer": true,
+      "explanation": "Wie bei der senkrecht gehaltenen Taschenlampe bündelt sich das Licht im Süden auf einer kleineren Fläche."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Warum ist es in Nordeuropa im Durchschnitt kälter als in Südeuropa?",
+      "options": [
+        "Die Sonnenstrahlen treffen flacher auf und verteilen sich.",
+        "Nordeuropa ist viel weiter von der Sonne entfernt.",
+        "Im Norden gibt es viel mehr hohe Berge.",
+        "Im Norden scheint die Sonne nie."
+      ],
+      "answer": 0,
+      "explanation": "Der Abstand zur Sonne ist für ganz Europa fast gleich. Entscheidend ist, wie steil die Strahlen auftreffen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die Breitenlage",
+      "text": "Du kennst die Breitenkreise: Sie liegen wie Ringe um einen Ball, der längste ist der Äquator.\n\nJe weiter ein Ort vom Äquator entfernt ist, desto flacher treffen die Sonnenstrahlen auf. Darum wird es in Europa nach Norden hin im Durchschnitt kälter. Man sagt: Das Klima hängt von der Breitenlage ab.",
+      "tip": "Je weiter vom Äquator entfernt, desto flacher die Sonnenstrahlen und desto kälter."
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "prompt": "Ordne die Hauptstädte von Süden nach Norden.",
+      "items": [
+        "Athen",
+        "Rom",
+        "Berlin",
+        "Oslo"
+      ],
+      "explanation": "Athen liegt am weitesten südlich, Oslo am weitesten nördlich. In dieser Reihenfolge treffen die Sonnenstrahlen immer flacher auf."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Je weiter ein Ort vom ___ entfernt ist, desto flacher treffen die Sonnenstrahlen auf.",
+      "answers": [
+        "Äquator"
+      ],
+      "distractors": [
+        "Meer",
+        "Gebirge"
+      ],
+      "explanation": "Am Äquator stehen die Sonnenstrahlen am steilsten. Je weiter nach Norden oder Süden, desto flacher werden sie."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Mitternachtssonne",
+      "text": "Ein besonderer Breitenkreis ist der nördliche Polarkreis. Er liegt bei etwa 66,5° Nord und verläuft durch den Norden Norwegens, Schwedens, Finnlands und Russlands.\n\nNördlich davon geht die Sonne im Sommer an mindestens einem Tag gar nicht unter: die Mitternachtssonne. Orte dort sind zum Beispiel Tromsø und das Nordkap in Norwegen. Die Hauptstädte Oslo, Stockholm und Helsinki liegen südlich des Polarkreises.",
+      "tip": "Mitternachtssonne: Nördlich des Polarkreises geht die Sonne im Sommer an manchen Tagen nicht unter."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Polarnacht",
+      "text": "Im Winter ist es nördlich des Polarkreises genau umgekehrt: An mindestens einem Tag geht die Sonne gar nicht auf. Das nennt man Polarnacht.\n\nJe weiter nördlich ein Ort liegt, desto länger dauern Mitternachtssonne und Polarnacht. In Tromsø geht die Sonne im Winter mehrere Wochen lang nicht auf.",
+      "tip": "Polarnacht: Nördlich des Polarkreises geht die Sonne im Winter an manchen Tagen nicht auf."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne jeden Begriff der passenden Erklärung zu.",
+      "pairs": [
+        {
+          "left": "Mitternachtssonne",
+          "right": "Die Sonne geht im Sommer nicht unter."
+        },
+        {
+          "left": "Polarnacht",
+          "right": "Die Sonne geht im Winter nicht auf."
+        },
+        {
+          "left": "Polarkreis",
+          "right": "Breitenkreis bei etwa 66,5° Nord"
+        },
+        {
+          "left": "Äquator",
+          "right": "längster Breitenkreis"
+        }
+      ],
+      "explanation": "Mitternachtssonne und Polarnacht gibt es nur nördlich des Polarkreises."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Orte liegen nördlich des Polarkreises? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Tromsø",
+        "Nordkap",
+        "Oslo",
+        "Stockholm",
+        "Helsinki"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Tromsø und das Nordkap liegen weit im Norden Norwegens. Die drei Hauptstädte liegen südlich des Polarkreises."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "Während der Polarnacht geht die Sonne den ganzen Tag nicht auf.",
+      "answer": true,
+      "explanation": "In der Polarnacht bleibt die Sonne unter dem Horizont. Mittags wird es höchstens ein wenig dämmrig."
+    }
+  ]
+}
