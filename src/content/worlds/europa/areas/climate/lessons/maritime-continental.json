@@ -1,0 +1,134 @@
+{
+  "id": "maritime-continental",
+  "title": "Seeklima und Landklima",
+  "intro": "Du lernst, wie das Meer das Klima ausgleicht und wie sich Seeklima und Landklima unterscheiden.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Das Meer als Wärmflasche",
+      "text": "Wasser erwärmt sich langsam und kühlt auch langsam wieder ab. Land dagegen wird schnell warm und schnell kalt. Das merkst du am Strand: Mittags ist der Sand heiß, das Wasser ist noch kühl.\n\nDas Meer ist wie eine Wärmflasche: Es speichert im Sommer Wärme und gibt sie im Winter langsam wieder ab.",
+      "tip": "Wasser erwärmt sich langsam und kühlt langsam ab – Land schnell."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Wasser erwärmt sich schneller als Land.",
+      "answer": false,
+      "explanation": "Es ist umgekehrt: Land wird schnell warm, Wasser braucht lange. Darum ist der Sand am Strand heißer als das Meer."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Warum ist das Meer wie eine Wärmflasche?",
+      "options": [
+        "Es speichert Wärme lange und gibt sie langsam ab.",
+        "Es ist das ganze Jahr über gleich kalt.",
+        "Es wird im Sommer schneller heiß als das Land.",
+        "Es kühlt die Luft im Winter stark ab."
+      ],
+      "answer": 0,
+      "explanation": "Wie eine Wärmflasche hält das Meer seine Wärme lange und wärmt im Winter die Luft an der Küste."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Seeklima",
+      "text": "In der Nähe des Meeres gleicht das Wasser die Temperaturen aus. Die Winter sind mild, die Sommer kühl. Der Unterschied zwischen Sommer und Winter ist klein. Mit den Westwinden kommt das ganze Jahr über Regen.\n\nDieses Klima heißt Seeklima. Es gibt es vor allem an der Westküste Europas, zum Beispiel in Irland und Großbritannien.",
+      "tip": "Seeklima: milde Winter, kühle Sommer, Regen zu jeder Jahreszeit."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Im Seeklima sind die Winter ___ und die Sommer kühl.",
+      "answers": [
+        "mild"
+      ],
+      "distractors": [
+        "eisig",
+        "heiß"
+      ],
+      "explanation": "Das Meer wärmt im Winter und kühlt im Sommer. So bleiben die Temperaturen ausgeglichen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Landklima",
+      "text": "Weit weg vom Meer fehlt die Wärmflasche. Dort werden die Sommer heiß und die Winter sehr kalt. Der Unterschied zwischen Sommer und Winter ist groß. Es fällt weniger Niederschlag, meist im Sommer.\n\nDieses Klima heißt Landklima. Man findet es im Osten Europas, zum Beispiel in Russland.",
+      "tip": "Landklima: heiße Sommer, sehr kalte Winter, großer Unterschied zwischen beiden."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Welche Merkmale gehören zum Landklima? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "sehr kalte Winter",
+        "heiße Sommer",
+        "großer Unterschied zwischen Sommer und Winter",
+        "milde Winter",
+        "kühle Sommer"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Ohne das ausgleichende Meer wird es im Sommer sehr warm und im Winter sehr kalt."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Lissabon, Dublin und Moskau",
+      "text": "Dublin in Irland und Moskau in Russland liegen etwa gleich weit im Norden. Trotzdem ist ihr Klima sehr verschieden.\n\nDublin am Meer: Januar etwa 5 °C, Juli etwa 16 °C. Der Unterschied beträgt nur 11 °C.\n\nMoskau weit im Landesinneren: Januar etwa −6 °C, Juli etwa 19 °C. Von −6 bis 19 sind es 25 °C Unterschied.\n\nLissabon in Portugal liegt am Atlantik und dazu noch viel weiter südlich. Darum ist es dort im Winter viel milder als in Moskau.",
+      "tip": "Je weiter vom Meer entfernt, desto größer der Unterschied zwischen Sommer und Winter."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Warum ist es in Lissabon im Winter viel milder als in Moskau? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Lissabon liegt viel weiter südlich.",
+        "Lissabon liegt am Atlantik, das Meer wärmt im Winter.",
+        "Moskau liegt hoch in den Bergen.",
+        "In Moskau scheint im Winter nie die Sonne."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Zwei Gründe wirken zusammen: die südlichere Breitenlage und das wärmende Meer. Moskau liegt im Flachland, und die Sonne geht dort auch im Winter jeden Tag auf."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Hier sind die Temperaturen von zwei Orten. Welcher Ort hat Seeklima?",
+      "options": [
+        "Ort B",
+        "Ort A",
+        "beide Orte",
+        "keiner der beiden Orte"
+      ],
+      "answer": 0,
+      "explanation": "Bei Ort B ist der Unterschied zwischen Januar und Juli klein (10 °C), der Winter ist mild: typisch für Seeklima.",
+      "code": "       Jan     Jul\nOrt A  -10 °C  21 °C\nOrt B    7 °C  17 °C"
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Wie groß ist der Temperaturunterschied zwischen Januar und Juli bei Ort A? Gib nur die Zahl in °C an.",
+      "answers": [
+        "31",
+        "31 °C",
+        "31°C",
+        "31 grad"
+      ],
+      "explanation": "Von −10 °C bis 0 °C sind es 10 °C, von 0 °C bis 21 °C noch 21 °C: zusammen 31 °C. So ein großer Unterschied zeigt Landklima.",
+      "code": "       Jan     Jul\nOrt A  -10 °C  21 °C\nOrt B    7 °C  17 °C"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "mountain-climate",
+  "title": "Je höher, desto kälter",
+  "intro": "Du lernst, warum es in den Bergen kälter ist und welche Höhenstufen es in den Alpen gibt.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Oben ist es kälter",
+      "text": "Je höher man auf einen Berg steigt, desto kälter wird es. Die Temperatur sinkt um etwa 0,6 °C je 100 Meter Höhe. Auf 1000 Meter mehr Höhe sind das etwa 6 °C weniger.\n\nEin Beispiel: Im Tal auf 600 Meter Höhe ist es 20 °C warm. Auf einem Gipfel in 1600 Meter Höhe sind es nur noch etwa 14 °C.",
+      "tip": "Je 100 m höher wird es etwa 0,6 °C kälter, je 1000 m etwa 6 °C."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wie viel kälter ist es ungefähr, wenn du 1000 Meter höher steigst?",
+      "options": [
+        "etwa 6 °C",
+        "etwa 0,6 °C",
+        "etwa 60 °C",
+        "gar nicht kälter"
+      ],
+      "answer": 0,
+      "explanation": "0,6 °C je 100 m – das sind bei 1000 m zehnmal so viel, also etwa 6 °C."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Im Tal auf 500 m Höhe ist es 18 °C warm. Wie warm ist es ungefähr auf einem Gipfel in 2500 m Höhe? Gib nur die Zahl in °C an.",
+      "answers": [
+        "6",
+        "6 °C",
+        "6°C",
+        "6 grad"
+      ],
+      "explanation": "Der Gipfel liegt 2000 m höher. Das sind etwa 2 × 6 °C = 12 °C weniger: 18 °C − 12 °C = 6 °C."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Höhenstufen: die Stockwerke der Alpen",
+      "text": "Ein hoher Berg ist wie ein Haus mit Stockwerken. Weil es nach oben kälter wird, wachsen auf jedem Stockwerk andere Pflanzen. Diese Stockwerke heißen Höhenstufen.\n\nIn den Alpen von unten nach oben: Laubwald mit Buchen und Eichen sowie Felder, dann Nadelwald mit Fichten und Lärchen. Bei etwa 2000 Metern liegt die Baumgrenze, darüber ist es zu kalt für Bäume. Es folgen Almwiesen mit Gräsern und Blumen, ganz oben Fels, Schnee und Eis.",
+      "tip": "Höhenstufen der Alpen: Laubwald – Nadelwald – Almwiesen – Fels, Schnee und Eis.",
+      "image": {
+        "sprite": "ill-europa-altitude",
+        "alt": "Ein Berg mit Streifen: unten Laubwald, darüber Nadelwald, dann grüne Wiesen, graue Felsen und ein weißer Gipfel"
+      }
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "prompt": "Ordne die Höhenstufen der Alpen von unten nach oben.",
+      "items": [
+        "Laubwald und Felder",
+        "Nadelwald",
+        "Almwiesen",
+        "Fels, Schnee und Eis"
+      ],
+      "explanation": "Mit jeder Stufe wird es kälter. Nadelbäume halten mehr Kälte aus als Laubbäume, oberhalb der Baumgrenze wachsen nur noch Gräser und Blumen."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Oberhalb der Baumgrenze wachsen keine Bäume mehr.",
+      "answer": true,
+      "explanation": "Dort ist der Sommer zu kurz und zu kalt für Bäume. Es wachsen nur noch niedrige Pflanzen wie Gräser und Blumen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Schnee im Sommer",
+      "text": "Ab etwa 3000 Metern bleibt in den Alpen auch im Sommer Schnee liegen. Diese Höhe heißt Schneegrenze.\n\nOberhalb der Schneegrenze ist es so kalt, dass im Jahr mehr Schnee fällt, als im Sommer schmelzen kann. Der Schnee wird zu Eis zusammengedrückt – so entstehen die Gletscher.",
+      "tip": "Schneegrenze: Oberhalb davon schmilzt der Schnee auch im Sommer nicht ganz."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Warum liegt auf dem Mont Blanc (etwa 4800 m) auch im Sommer Schnee?",
+      "options": [
+        "Er liegt weit über der Schneegrenze, dort ist es sehr kalt.",
+        "Dort oben scheint die Sonne nie.",
+        "Der Schnee wird jeden Sommer mit Maschinen hinaufgebracht.",
+        "Am Mont Blanc schneit es nur im Sommer."
+      ],
+      "answer": 0,
+      "explanation": "4800 m liegen fast 2000 m über der Schneegrenze. Dort ist es etwa 12 °C kälter als an der Schneegrenze."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Die Höhe, ab der auch im Sommer Schnee liegen bleibt, heißt ___.",
+      "answers": [
+        "Schneegrenze"
+      ],
+      "distractors": [
+        "Baumgrenze",
+        "Polarkreis"
+      ],
+      "explanation": "Die Baumgrenze liegt tiefer, bei etwa 2000 m. Die Schneegrenze liegt in den Alpen bei etwa 3000 m."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Ordne jeder Höhenstufe ihre typischen Pflanzen zu.",
+      "pairs": [
+        {
+          "left": "Laubwald",
+          "right": "Buchen und Eichen"
+        },
+        {
+          "left": "Nadelwald",
+          "right": "Fichten und Lärchen"
+        },
+        {
+          "left": "Almwiesen",
+          "right": "Gräser und Blumen"
+        },
+        {
+          "left": "Gipfelregion",
+          "right": "kaum Pflanzen, Fels und Eis"
+        }
+      ],
+      "explanation": "Je höher die Stufe, desto kälter – und desto weniger und kleinere Pflanzen wachsen dort."
+    }
+  ]
+}

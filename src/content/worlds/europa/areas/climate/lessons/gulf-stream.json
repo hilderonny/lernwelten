@@ -1,0 +1,145 @@
+{
+  "id": "gulf-stream",
+  "title": "Die Warmwasserheizung Europas",
+  "intro": "Du lernst, wie der Golfstrom und die Westwinde Europa wärmen.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ein warmer Strom im Meer",
+      "text": "Im Atlantik fließt warmes Wasser wie ein riesiger Fluss mitten im Meer. Diese Meeresströmung beginnt im warmen Golf von Mexiko und in der Karibik nahe dem Äquator. Sie heißt Golfstrom.\n\nSeine Verlängerung, der Nordatlantikstrom, fließt quer über den Atlantik bis an die Küsten Westeuropas und weiter bis nach Norwegen.",
+      "tip": "Golfstrom und Nordatlantikstrom bringen warmes Wasser aus der Karibik bis nach Norwegen.",
+      "image": {
+        "sprite": "ill-europa-gulf-stream",
+        "alt": "Ein roter Pfeil im blauen Atlantik führt von Amerika im Südwesten bis nach Nordeuropa"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wo beginnt das warme Wasser des Golfstroms?",
+      "options": [
+        "im Golf von Mexiko und in der Karibik",
+        "in der Nordsee",
+        "im Mittelmeer",
+        "im Nordpolarmeer"
+      ],
+      "answer": 0,
+      "explanation": "Nahe dem Äquator wird das Meerwasser stark erwärmt. Der Golfstrom trägt diese Wärme nach Norden."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Der Nordatlantikstrom ist die Verlängerung des Golfstroms und reicht bis nach Norwegen.",
+      "answer": true,
+      "explanation": "Golfstrom und Nordatlantikstrom gehören zusammen: Sie bringen warmes Wasser bis in den hohen Norden."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Eine Heizung für Europa",
+      "text": "In einer Heizung fließt warmes Wasser durch Rohre und wärmt die Zimmer. So ähnlich wirkt der Golfstrom: Er bringt Wärme aus dem Süden nach Europa.\n\nDas Meer vor Westeuropa ist deshalb im Winter wärmer, als es nach der Breitenlage sein müsste.",
+      "tip": "Der Golfstrom wirkt wie eine Warmwasserheizung für Europa."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Der Golfstrom wirkt wie eine ___ für Europa: Er bringt Wärme aus dem Süden.",
+      "answers": [
+        "Heizung"
+      ],
+      "distractors": [
+        "Klimaanlage",
+        "Kühltruhe"
+      ],
+      "explanation": "Wie das warme Wasser in den Heizungsrohren bringt der Golfstrom Wärme in den kühlen Norden."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Eisfreie Häfen im hohen Norden",
+      "text": "Die Stadt Hammerfest liegt in Norwegen, weit nördlich des Polarkreises. Trotzdem friert ihr Hafen im Winter nicht zu, denn das warme Wasser des Nordatlantikstroms fließt dort vorbei.\n\nDer Bottnische Meerbusen zwischen Schweden und Finnland liegt weiter südlich. Dorthin kommt kein warmes Atlantikwasser – er friert im Winter oft zu.",
+      "tip": "Wegen des Nordatlantikstroms bleibt die Küste Norwegens im Winter meist eisfrei."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Warum friert der Hafen von Hammerfest im Winter nicht zu?",
+      "options": [
+        "Warmes Wasser des Nordatlantikstroms fließt vorbei.",
+        "Das Meerwasser dort ist besonders salzig.",
+        "Die Sonne scheint dort im Winter besonders lange.",
+        "Schiffe zerbrechen das Eis jeden Tag."
+      ],
+      "answer": 0,
+      "explanation": "Im Winter herrscht in Hammerfest sogar Polarnacht. Die Wärme kommt also nicht von der Sonne, sondern aus dem Meer."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Der Bottnische Meerbusen liegt südlicher als Hammerfest und friert trotzdem im Winter oft zu.",
+      "answer": true,
+      "explanation": "Ohne warme Meeresströmung friert das Meer dort zu, obwohl es weiter südlich liegt."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Westwinde tragen die Wärme ins Land",
+      "text": "Ein Wind wird nach der Richtung benannt, aus der er kommt: Ein Westwind weht aus Westen.\n\nIn Europa weht der Wind meistens aus Westen, vom Atlantik her. Diese Westwinde streichen über das warme Meer und tragen milde, feuchte Luft ins Land. Darum sind die Winter an der Westküste mild, und es regnet dort oft.",
+      "tip": "Westwinde bringen milde, feuchte Luft vom Atlantik nach Europa."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Aus welcher Himmelsrichtung weht der Wind in Europa meistens?",
+      "answers": [
+        "Westen",
+        "aus Westen",
+        "West",
+        "W"
+      ],
+      "explanation": "Die Westwinde kommen vom Atlantik. Sie bringen die Wärme des Meeres zu uns."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Ordne jeden Begriff der passenden Erklärung zu.",
+      "pairs": [
+        {
+          "left": "Golfstrom",
+          "right": "warme Meeresströmung aus der Karibik"
+        },
+        {
+          "left": "Nordatlantikstrom",
+          "right": "Verlängerung bis nach Norwegen"
+        },
+        {
+          "left": "Westwind",
+          "right": "Wind, der aus Westen kommt"
+        },
+        {
+          "left": "Hammerfest",
+          "right": "eisfreier Hafen im hohen Norden"
+        }
+      ],
+      "explanation": "Meeresströmung und Westwinde arbeiten zusammen: Das Meer speichert die Wärme, der Wind trägt sie ins Land."
+    },
+    {
+      "id": "e8",
+      "type": "order",
+      "prompt": "Ordne die Stationen des warmen Wassers auf seinem Weg nach Norden.",
+      "items": [
+        "Golf von Mexiko",
+        "offener Atlantik",
+        "Britische Inseln",
+        "Küste Norwegens"
+      ],
+      "explanation": "Das Wasser wird nahe dem Äquator erwärmt, überquert den Atlantik und fließt an Westeuropa vorbei bis nach Norwegen."
+    }
+  ]
+}

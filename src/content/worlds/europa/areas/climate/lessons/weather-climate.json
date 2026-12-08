@@ -1,0 +1,127 @@
+{
+  "id": "weather-climate",
+  "title": "Wetter oder Klima?",
+  "intro": "Du lernst, was Wetter und was Klima ist und wie man beide unterscheidet.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Wetter: heute und hier",
+      "text": "Wetter ist, wie die Luft gerade jetzt an einem Ort ist: sonnig oder bewölkt, warm oder kalt, windig oder still, trocken oder nass.\n\nDas Wetter kann sich schnell ändern. Morgens scheint die Sonne, nachmittags gibt es ein Gewitter.",
+      "tip": "Wetter: der Zustand der Luft an einem Ort zu einer bestimmten Zeit."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "„Heute Nachmittag regnet es in Hamburg.“ Dieser Satz beschreibt das Wetter.",
+      "answer": true,
+      "explanation": "Der Satz nennt einen Ort und eine bestimmte Zeit – also geht es um das Wetter."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Klima: der Durchschnitt",
+      "text": "Denk an deine Noten: Eine einzelne Note in einer Probe ist wie das Wetter. Die Zeugnisnote fasst alle Noten des Jahres zusammen – so ist es mit dem Klima.\n\nKlima ist das durchschnittliche Wetter eines Ortes über mindestens 30 Jahre. Ein Beispiel: „In Rom sind die Sommer meist heiß und trocken.“",
+      "tip": "Klima: das durchschnittliche Wetter eines Ortes über mindestens 30 Jahre."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Über wie viele Jahre wird das Wetter mindestens betrachtet, um das Klima zu beschreiben?",
+      "options": [
+        "30 Jahre",
+        "1 Jahr",
+        "5 Jahre",
+        "1000 Jahre"
+      ],
+      "answer": 0,
+      "explanation": "Ein einzelnes Jahr kann zufällig besonders heiß oder nass sein. Erst der Durchschnitt über mindestens 30 Jahre zeigt das Klima."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Welche Sätze beschreiben das Klima? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "In Rom sind die Sommer meist heiß und trocken.",
+        "In Irland regnet es das ganze Jahr über häufig.",
+        "In Moskau sind die Winter meist sehr kalt.",
+        "Gestern hat es in München gehagelt.",
+        "Morgen wird es in Wien sonnig."
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Wörter wie „meist“ oder „häufig“ zeigen einen Durchschnitt über viele Jahre. „Gestern“ und „morgen“ gehören zum Wetter."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Klimaelemente",
+      "text": "Um Wetter und Klima zu beschreiben, misst man Klimaelemente. Die zwei wichtigsten sind Temperatur und Niederschlag.\n\nDie Temperatur sagt, wie warm oder kalt die Luft ist. Sie wird in Grad Celsius (°C) gemessen.\n\nNiederschlag ist alles Wasser, das vom Himmel fällt: Regen, Schnee und Hagel. Er wird in Millimetern (mm) gemessen. Weitere Klimaelemente sind zum Beispiel Wind und Sonnenschein.",
+      "tip": "Die wichtigsten Klimaelemente: Temperatur (°C) und Niederschlag (mm)."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Regen, Schnee und Hagel heißen zusammen ___.",
+      "answers": [
+        "Niederschlag"
+      ],
+      "distractors": [
+        "Temperatur",
+        "Wind",
+        "Wolken"
+      ],
+      "explanation": "Alles Wasser, das vom Himmel fällt, zählt zum Niederschlag – egal ob flüssig oder gefroren."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Welches Klimaelement gibt an, wie warm oder kalt die Luft ist?",
+      "answers": [
+        "Temperatur",
+        "die Temperatur",
+        "Lufttemperatur"
+      ],
+      "explanation": "Die Temperatur misst man mit einem Thermometer in Grad Celsius (°C)."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Ordne jeden Begriff der passenden Erklärung zu.",
+      "pairs": [
+        {
+          "left": "Wetter",
+          "right": "Zustand der Luft jetzt an einem Ort"
+        },
+        {
+          "left": "Klima",
+          "right": "Durchschnitt über mindestens 30 Jahre"
+        },
+        {
+          "left": "Niederschlag",
+          "right": "Wasser, das vom Himmel fällt"
+        },
+        {
+          "left": "Temperatur",
+          "right": "wie warm oder kalt die Luft ist"
+        }
+      ],
+      "explanation": "Wetter ist wie eine einzelne Note, Klima wie die Zeugnisnote: der Durchschnitt aus vielen Werten."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "Ein einziger kalter Sommertag zeigt, dass sich das Klima eines Ortes verändert hat.",
+      "answer": false,
+      "explanation": "Ein einzelner Tag ist Wetter. Ob sich das Klima ändert, sieht man erst am Durchschnitt über viele Jahre."
+    }
+  ]
+}

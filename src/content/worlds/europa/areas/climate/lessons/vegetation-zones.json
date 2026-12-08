@@ -1,0 +1,148 @@
+{
+  "id": "vegetation-zones",
+  "title": "Tundra, Taiga und Olivenhain",
+  "intro": "Du lernst die Vegetationszonen Europas kennen und welche Pflanzen in welchem Klima wachsen.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Pflanzen folgen dem Klima",
+      "text": "Die Pflanzenwelt eines Gebiets heißt Vegetation. Welche Pflanzen wachsen, hängt vor allem vom Klima ab: von Wärme und Niederschlag.\n\nDarum liegen auch die Vegetationszonen wie Streifen über Europa. Von Norden nach Süden: Tundra, Nadelwald (Taiga), Laub- und Mischwald und am Mittelmeer die Hartlaubgewächse. Im trockenen Südosten liegt die Steppe.",
+      "tip": "Vegetationszonen von Nord nach Süd: Tundra – Taiga – Laub- und Mischwald – Hartlaubgewächse."
+    },
+    {
+      "id": "e1",
+      "type": "order",
+      "prompt": "Ordne die Vegetationszonen Europas von Norden nach Süden.",
+      "items": [
+        "Tundra",
+        "Nadelwald (Taiga)",
+        "Laub- und Mischwald",
+        "Hartlaubgewächse"
+      ],
+      "explanation": "Die Vegetationszonen folgen den Klimazonen: von der kalten Zone im Norden bis zum Mittelmeer im Süden."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Tundra und Taiga",
+      "text": "In der kalten Zone ganz im Norden liegt die Tundra. Dort ist es für Bäume zu kalt. Es wachsen Moose, Flechten und Zwergsträucher wie die Zwergbirke, die nur kniehoch wird.\n\nWeiter südlich, im Norden der gemäßigten Zone, beginnt die Taiga: ein riesiger Nadelwald mit Fichten und Kiefern, dazu Birken. Sie bedeckt große Teile von Schweden, Finnland und Russland. Nadelbäume überstehen die langen, kalten Winter gut.",
+      "tip": "Tundra: Moose, Flechten, Zwergsträucher. Taiga: Nadelwald."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Welche Pflanzen wachsen typischerweise in der Tundra? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Moose",
+        "Flechten",
+        "Zwergbirken",
+        "Olivenbäume",
+        "Buchen"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "In der Tundra ist es zu kalt für hohe Bäume. Nur niedrige Pflanzen überstehen den kurzen, kühlen Sommer."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Die Taiga ist ein großer Nadelwald im Norden Europas.",
+      "answer": true,
+      "explanation": "Die Taiga erstreckt sich über Schweden, Finnland und Russland. Fichten und Kiefern halten die langen Winter aus."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Laub- und Mischwald, Steppe",
+      "text": "In der Mitte und im Westen Europas, auch in Deutschland, wächst von Natur aus Laub- und Mischwald, zum Beispiel mit Buchen und Eichen. Laubbäume werfen im Herbst ihre Blätter ab.\n\nIm Südosten, etwa im Süden der Ukraine und Russlands, herrscht Landklima: Die Sommer sind heiß und trocken. Für Wald fällt zu wenig Regen. Dort liegt die Steppe, ein weites Grasland.",
+      "tip": "Steppe: weites Grasland, weil es für Wald zu trocken ist."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Warum wächst in der Steppe kaum Wald?",
+      "options": [
+        "Es fällt zu wenig Regen.",
+        "Es ist zu kalt für Bäume.",
+        "Die Steppe liegt zu hoch.",
+        "Der Boden ist zu salzig."
+      ],
+      "answer": 0,
+      "explanation": "Bäume brauchen viel Wasser. In den heißen, trockenen Sommern der Steppe wachsen nur Gräser."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Hartlaubgewächse am Mittelmeer",
+      "text": "Am Mittelmeer wachsen Hartlaubgewächse wie der Olivenbaum, die Korkeiche und der Lorbeer. Sie überstehen die heißen, trockenen Sommer.\n\nIhre Blätter sind klein, hart und ledrig. Eine Wachsschicht hält das Wasser im Blatt – wie Frischhaltefolie, die ein Brot vor dem Austrocknen schützt. Lange Wurzeln holen Wasser aus der Tiefe.",
+      "tip": "Hartlaubgewächse: kleine, harte Blätter mit Wachsschicht und lange Wurzeln gegen die Sommertrockenheit.",
+      "image": {
+        "sprite": "ill-europa-olive",
+        "alt": "Ein knorriger Olivenbaum mit silbergrünen Blättern auf trockenem Boden unter der Sonne"
+      }
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne jeder Vegetationszone typische Pflanzen zu.",
+      "pairs": [
+        {
+          "left": "Tundra",
+          "right": "Moose und Flechten"
+        },
+        {
+          "left": "Taiga",
+          "right": "Fichten und Kiefern"
+        },
+        {
+          "left": "Laub- und Mischwald",
+          "right": "Buchen und Eichen"
+        },
+        {
+          "left": "Steppe",
+          "right": "Gräser"
+        },
+        {
+          "left": "Hartlaubgewächse",
+          "right": "Olivenbaum und Korkeiche"
+        }
+      ],
+      "explanation": "Jede Pflanzengruppe ist an das Klima ihrer Zone angepasst: an Kälte, Trockenheit oder lange Winter."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Die harten Blätter des Olivenbaums haben eine ___, damit sie im Sommer wenig Wasser verlieren.",
+      "answers": [
+        "Wachsschicht"
+      ],
+      "distractors": [
+        "Rinde",
+        "Schneeschicht"
+      ],
+      "explanation": "Wie Frischhaltefolie hält die Wachsschicht das Wasser im Blatt, auch wenn es monatelang nicht regnet."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Welcher Baum ist typisch für das Mittelmeerklima?",
+      "options": [
+        "Olivenbaum",
+        "Fichte",
+        "Buche",
+        "Zwergbirke"
+      ],
+      "answer": 0,
+      "explanation": "Der Olivenbaum übersteht mit seinen harten Blättern und langen Wurzeln die trockenen Sommer."
+    }
+  ]
+}
