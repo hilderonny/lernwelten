@@ -1,0 +1,142 @@
+{
+  "id": "directions",
+  "title": "Himmelsrichtungen",
+  "intro": "Du lernst die acht Himmelsrichtungen der Windrose und beschreibst damit, wo Orte liegen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Vier Himmelsrichtungen",
+      "text": "Es gibt vier Haupt-Himmelsrichtungen: Norden, Osten, Süden und Westen, kurz N, O, S und W. Im Uhrzeigersinn merkst du sie dir mit dem Satz: „Nie Ohne Seife Waschen“.\n\nDie Sonne hilft dir: Morgens geht sie im Osten auf, mittags steht sie bei uns im Süden, abends geht sie im Westen unter.",
+      "tip": "Im Uhrzeigersinn: Norden, Osten, Süden, Westen – „Nie Ohne Seife Waschen“."
+    },
+    {
+      "id": "e1",
+      "type": "order",
+      "prompt": "Ordne die Himmelsrichtungen im Uhrzeigersinn. Beginne mit Norden.",
+      "items": [
+        "Norden",
+        "Osten",
+        "Süden",
+        "Westen"
+      ],
+      "explanation": "Die Anfangsbuchstaben ergeben N-O-S-W: „Nie Ohne Seife Waschen“."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "In welcher Himmelsrichtung geht die Sonne morgens auf?",
+      "options": [
+        "im Osten",
+        "im Westen",
+        "im Norden",
+        "im Süden"
+      ],
+      "answer": 0,
+      "explanation": "Die Sonne geht im Osten auf und im Westen unter."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die Windrose",
+      "text": "Zwischen den Hauptrichtungen liegen vier Zwischenrichtungen: Nordosten (NO), Südosten (SO), Südwesten (SW) und Nordwesten (NW). Zusammen sind das acht Richtungen. Ein Bild mit allen Richtungen heißt Windrose.\n\nStell dir eine Uhr vor: Norden ist bei 12, Osten bei 3, Süden bei 6 und Westen bei 9. Nordosten liegt dann zwischen 12 und 3.",
+      "tip": "Zwischenrichtungen: NO, SO, SW, NW – die Windrose hat acht Richtungen."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Welche Zwischenrichtung ist gemeint?",
+      "pairs": [
+        {
+          "left": "zwischen Norden und Osten",
+          "right": "Nordosten"
+        },
+        {
+          "left": "zwischen Süden und Osten",
+          "right": "Südosten"
+        },
+        {
+          "left": "zwischen Süden und Westen",
+          "right": "Südwesten"
+        },
+        {
+          "left": "zwischen Norden und Westen",
+          "right": "Nordwesten"
+        }
+      ],
+      "explanation": "Bei Zwischenrichtungen kommt immer zuerst Norden oder Süden, dann Osten oder Westen."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Wie viele Richtungen hat eine Windrose mit Haupt- und Zwischenrichtungen? Schreib die Zahl.",
+      "answers": [
+        "8",
+        "acht"
+      ],
+      "explanation": "Vier Hauptrichtungen und vier Zwischenrichtungen ergeben acht."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Norden ist oben",
+      "text": "Auf fast allen Karten ist Norden oben. Dann ist Süden unten, Osten rechts und Westen links.\n\nWenn du sagst, wo ein Ort liegt, gehst du immer von einem anderen Ort aus: Hamburg liegt nördlich von München, weil Hamburg auf der Karte weiter oben liegt. Italien liegt südlich von Deutschland.",
+      "tip": "Auf Karten: Norden oben, Süden unten, Osten rechts, Westen links."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Auf einer Karte mit Norden oben liegt Osten links.",
+      "answer": false,
+      "explanation": "Osten liegt rechts, Westen links. Denk an die Uhr: Osten ist bei 3, Westen bei 9."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Auf der Karte liegt Polen rechts neben Deutschland. Wo liegt Polen also?",
+      "options": [
+        "östlich von Deutschland",
+        "westlich von Deutschland",
+        "nördlich von Deutschland",
+        "südlich von Deutschland"
+      ],
+      "answer": 0,
+      "explanation": "Rechts auf der Karte ist Osten. Polen ist Deutschlands östlicher Nachbar."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Auf der Karte liegt Spanien links unterhalb von Deutschland. Spanien liegt also ___ von Deutschland.",
+      "answers": [
+        "südwestlich"
+      ],
+      "distractors": [
+        "nordöstlich",
+        "südöstlich",
+        "nordwestlich"
+      ],
+      "explanation": "Links ist Westen, unten ist Süden. Zusammen ergibt das Südwesten."
+    },
+    {
+      "id": "e8",
+      "type": "multi",
+      "prompt": "Hamburg liegt im Norden Deutschlands, München im Süden. Welche Aussagen stimmen? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Hamburg liegt nördlich von München.",
+        "München liegt südlich von Hamburg.",
+        "Hamburg liegt südlich von München.",
+        "München liegt nördlich von Hamburg."
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Dieselbe Lage kannst du von beiden Orten aus beschreiben: Hamburg nördlich von München heißt auch München südlich von Hamburg."
+    }
+  ]
+}

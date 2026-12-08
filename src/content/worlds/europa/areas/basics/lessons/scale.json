@@ -1,0 +1,142 @@
+{
+  "id": "scale",
+  "title": "Der Maßstab",
+  "intro": "Du lernst, was der Maßstab einer Karte bedeutet und wie du damit Entfernungen ausrechnest.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Alles verkleinert",
+      "text": "Ganz Europa passt nur auf eine Karte, weil alles stark verkleinert ist. Wie stark, sagt der Maßstab.\n\nDas kennst du von Modellautos: Steht 1 : 18 auf der Packung, ist das echte Auto 18-mal so groß wie das Modell. Bei Karten ist es genauso, nur ist die Zahl hinter dem Doppelpunkt viel größer.",
+      "tip": "Der Maßstab sagt, wie stark die Karte verkleinert ist."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was gibt der Maßstab einer Karte an?",
+      "options": [
+        "wie stark die Karte verkleinert ist",
+        "wie hoch die Berge sind",
+        "wo Norden liegt",
+        "wie alt die Karte ist"
+      ],
+      "answer": 0,
+      "explanation": "Der Maßstab vergleicht eine Strecke auf der Karte mit der echten Strecke."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Bei einem Modellauto im Maßstab 1 : 18 ist das echte Auto 18-mal so groß wie das Modell.",
+      "answer": true,
+      "explanation": "Die Zahl hinter dem Doppelpunkt sagt, wie oft das Original größer ist."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Den Maßstab lesen",
+      "text": "Der Maßstab 1 : 1 000 000 heißt: 1 cm auf der Karte sind in Wirklichkeit 1 000 000 cm.\n\nWeil 100 000 cm genau 1 km sind, kannst du so rechnen: Streiche bei der großen Zahl fünf Nullen weg. Was übrig bleibt, sind die Kilometer für 1 cm. Bei 1 : 1 000 000 sind das 10 km, bei 1 : 100 000 genau 1 km.",
+      "tip": "Fünf Nullen streichen: 1 : 1 000 000 heißt 1 cm = 10 km."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Wie viele Kilometer ist 1 cm auf der Karte in Wirklichkeit?",
+      "pairs": [
+        {
+          "left": "1 : 100 000",
+          "right": "1 km"
+        },
+        {
+          "left": "1 : 500 000",
+          "right": "5 km"
+        },
+        {
+          "left": "1 : 1 000 000",
+          "right": "10 km"
+        },
+        {
+          "left": "1 : 10 000 000",
+          "right": "100 km"
+        }
+      ],
+      "explanation": "Streich jeweils fünf Nullen: aus 500 000 wird 5, aus 10 000 000 wird 100."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Im Maßstab 1 : 1 000 000 ist 1 cm auf der Karte in Wirklichkeit ___ km lang.",
+      "answers": [
+        "10"
+      ],
+      "distractors": [
+        "1",
+        "100",
+        "1000"
+      ],
+      "explanation": "1 000 000 cm sind 10 000 m, also 10 km."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Entfernungen messen",
+      "text": "Um eine Entfernung zu bestimmen, misst du die Strecke auf der Karte mit dem Lineal. Dann rechnest du mal: Bei 1 : 1 000 000 ist 1 cm gleich 10 km. 3 cm sind also 3 × 10 km = 30 km.\n\nViele Karten haben auch eine Maßstabsleiste. Das ist ein kleines Lineal am Rand, auf dem schon steht, wie viele Kilometer ein Stück der Karte zeigt.",
+      "tip": "Strecke messen, dann mal die Kilometer für 1 cm rechnen."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Eine Karte hat den Maßstab 1 : 1 000 000. Zwei Städte sind auf der Karte 5 cm voneinander entfernt. Wie viele Kilometer sind das? Schreib nur die Zahl.",
+      "answers": [
+        "50",
+        "50 km",
+        "50km",
+        "fünfzig"
+      ],
+      "explanation": "1 cm sind 10 km, also sind 5 cm 5 × 10 km = 50 km."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Auf der Maßstabsleiste einer Karte steht: 1 cm = 20 km. Eine gerade Straße ist auf der Karte 4 cm lang. Wie lang ist sie wirklich?",
+      "options": [
+        "80 km",
+        "24 km",
+        "40 km",
+        "200 km"
+      ],
+      "answer": 0,
+      "explanation": "Du rechnest 4 × 20 km = 80 km."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Große oder kleine Zahl?",
+      "text": "Je größer die Zahl hinter dem Doppelpunkt, desto stärker ist verkleinert. Dann passt mehr Land auf die Karte, aber du siehst weniger Einzelheiten.\n\nEin Stadtplan im Maßstab 1 : 20 000 zeigt einzelne Straßen. Eine Europakarte im Maßstab 1 : 10 000 000 zeigt nur große Städte und Flüsse.",
+      "tip": "Kleine Zahl: viele Einzelheiten. Große Zahl: viel Land, wenig Einzelheiten."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Welche Karte zeigt die meisten Einzelheiten?",
+      "options": [
+        "eine Karte im Maßstab 1 : 25 000",
+        "eine Karte im Maßstab 1 : 2 500 000",
+        "eine Karte im Maßstab 1 : 25 000 000"
+      ],
+      "answer": 0,
+      "explanation": "Bei 1 : 25 000 ist am wenigsten verkleinert. Darum ist Platz für viele Einzelheiten."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "Eine Karte im Maßstab 1 : 10 000 000 ist stärker verkleinert als eine Karte im Maßstab 1 : 100 000.",
+      "answer": true,
+      "explanation": "10 000 000 ist die größere Zahl. Dort sind 1 cm schon 100 km, bei 1 : 100 000 nur 1 km."
+    }
+  ]
+}

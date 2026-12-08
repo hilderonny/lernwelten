@@ -11,5 +11,16 @@
   },
   "badgeIcon": "area-europa-basics",
   "unlock": {},
-  "lessons": []
+  "lessons": [
+    "continents",
+    "borders",
+    "map-reading",
+    "directions",
+    "scale",
+    "grid",
+    "seas",
+    "peninsulas",
+    "regions",
+    "review"
+  ]
 }

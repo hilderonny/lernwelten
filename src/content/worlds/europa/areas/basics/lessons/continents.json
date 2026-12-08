@@ -1,0 +1,119 @@
+{
+  "id": "continents",
+  "title": "Europa, ein Kontinent",
+  "intro": "Du lernst, was ein Kontinent ist und wo Europa auf der Weltkarte liegt.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Sieben Kontinente",
+      "text": "Das Land der Erde teilt man in sieben große Stücke, die Kontinente: Afrika, Antarktika, Asien, Australien, Europa, Nordamerika und Südamerika.\n\nDas Wort kommt aus dem Lateinischen und heißt so viel wie „zusammenhängend“: Ein Kontinent ist ein riesiges, zusammenhängendes Stück Land.",
+      "tip": "Die Erde hat sieben Kontinente – Europa ist einer davon."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Welche davon sind Kontinente? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Afrika",
+        "Europa",
+        "Asien",
+        "Grönland",
+        "Mittelmeer"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Grönland ist eine Insel, das Mittelmeer ein Meer. Afrika, Europa und Asien gehören zu den sieben Kontinenten."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "Wie viele Kontinente hat die Erde? Schreib die Zahl.",
+      "answers": [
+        "7",
+        "sieben"
+      ],
+      "explanation": "Afrika, Antarktika, Asien, Australien, Europa, Nordamerika und Südamerika – das sind sieben."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Europa und Asien",
+      "text": "Europa und Asien sind gar nicht durch ein Meer getrennt. Sie hängen auf einer riesigen Landfläche zusammen. Zusammen nennt man sie Eurasien: „Eur“ von Europa und „asien“ von Asien.\n\nDass Europa trotzdem als eigener Kontinent zählt, ist eine alte Tradition, keine Regel der Natur.",
+      "tip": "Europa + Asien = Eurasien."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Zwischen Europa und Asien liegt überall ein Meer.",
+      "answer": false,
+      "explanation": "Europa und Asien hängen an Land zusammen. Darum spricht man auch von Eurasien."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Europa und Asien bilden zusammen eine große Landfläche, die man ___ nennt.",
+      "answers": [
+        "Eurasien"
+      ],
+      "distractors": [
+        "Ozeanien",
+        "Skandinavien",
+        "Amerika"
+      ],
+      "explanation": "Der Name setzt sich aus Europa und Asien zusammen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Klein, aber gut zu finden",
+      "text": "Europa ist etwa 10 Millionen Quadratkilometer groß. Damit ist es einer der kleinsten Kontinente: Nur Australien ist kleiner. Asien ist mehr als viermal so groß wie Europa.\n\nSo findest du Europa auf der Weltkarte: Suche Afrika. Direkt darüber, auf der anderen Seite des Mittelmeers, liegt Europa. Rechts daneben schließt Asien an.",
+      "tip": "Europa liegt auf der Weltkarte über Afrika und links neben Asien."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Welcher Kontinent ist kleiner als Europa?",
+      "options": [
+        "Australien",
+        "Asien",
+        "Afrika",
+        "Nordamerika"
+      ],
+      "answer": 0,
+      "explanation": "Australien ist der kleinste Kontinent, Europa der zweitkleinste."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Wo findest du Europa auf einer Weltkarte?",
+      "options": [
+        "über Afrika, links neben Asien",
+        "unter Afrika, neben Australien",
+        "zwischen Nord- und Südamerika",
+        "rechts neben Asien"
+      ],
+      "answer": 0,
+      "explanation": "Afrika und Europa trennt nur das Mittelmeer, und nach rechts geht Europa in Asien über."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Ordne die Kontinente nach ihrer Größe. Der kleinste kommt zuerst.",
+      "items": [
+        "Australien",
+        "Europa",
+        "Asien"
+      ],
+      "explanation": "Australien ist am kleinsten, Asien ist der größte Kontinent der Erde."
+    }
+  ]
+}

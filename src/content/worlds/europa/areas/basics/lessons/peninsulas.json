@@ -1,0 +1,145 @@
+{
+  "id": "peninsulas",
+  "title": "Halbinseln und Inseln",
+  "intro": "Du lernst die großen Halbinseln und Inseln Europas kennen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Insel und Halbinsel",
+      "text": "Eine Insel ist an allen Seiten von Wasser umgeben. Eine Halbinsel ist an drei Seiten von Wasser umgeben und hängt an einer Seite mit dem Festland zusammen – wie ein Steg, der ins Wasser ragt.\n\nEuropa hat besonders viele Halbinseln und Inseln. Darum sagt man: Europa ist stark gegliedert.",
+      "tip": "Insel: rundum Wasser. Halbinsel: an drei Seiten Wasser."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Eine Halbinsel ist an allen Seiten von Wasser umgeben.",
+      "answer": false,
+      "explanation": "An allen Seiten Wasser hat nur eine Insel. Eine Halbinsel hängt an einer Seite am Festland."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Ein Stück Land hat an drei Seiten Wasser und hängt an einer Seite am Festland. Was ist es?",
+      "options": [
+        "eine Halbinsel",
+        "eine Insel",
+        "ein Kontinent",
+        "ein Binnenmeer"
+      ],
+      "answer": 0,
+      "explanation": "Wie ein Steg ragt eine Halbinsel ins Wasser und ist an einer Seite mit dem Land verbunden."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Vier große Halbinseln",
+      "text": "Im Süden ragen drei große Halbinseln ins Mittelmeer. Von Westen nach Osten: die Iberische Halbinsel mit Spanien und Portugal, die Apenninenhalbinsel mit Italien – sie sieht aus wie ein Stiefel – und die Balkanhalbinsel mit Griechenland und vielen anderen Ländern.\n\nIm Norden liegt die Skandinavische Halbinsel mit Norwegen und Schweden.",
+      "tip": "Große Halbinseln: Iberische, Apenninen-, Balkan- und Skandinavische Halbinsel."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jeder Halbinsel ein Land zu, das auf ihr liegt.",
+      "pairs": [
+        {
+          "left": "Iberische Halbinsel",
+          "right": "Spanien"
+        },
+        {
+          "left": "Apenninenhalbinsel",
+          "right": "Italien"
+        },
+        {
+          "left": "Balkanhalbinsel",
+          "right": "Griechenland"
+        },
+        {
+          "left": "Skandinavische Halbinsel",
+          "right": "Norwegen"
+        }
+      ],
+      "explanation": "Auf der Iberischen Halbinsel liegen Spanien und Portugal, auf der Skandinavischen Norwegen und Schweden."
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "prompt": "Ordne die drei Halbinseln im Mittelmeer von Westen nach Osten.",
+      "items": [
+        "Iberische Halbinsel",
+        "Apenninenhalbinsel",
+        "Balkanhalbinsel"
+      ],
+      "explanation": "Ganz im Westen liegt die Iberische Halbinsel, in der Mitte Italien, im Osten der Balkan."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Welche Halbinsel hat die Form eines Stiefels?",
+      "answers": [
+        "Apenninenhalbinsel",
+        "Apenninhalbinsel",
+        "Apenninen-Halbinsel",
+        "Apenninen",
+        "italienische Halbinsel"
+      ],
+      "explanation": "Die Apenninenhalbinsel mit Italien sieht auf der Karte aus wie ein Stiefel."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Große Inseln",
+      "text": "Die größte Insel Europas ist Großbritannien im Westen. Daneben liegt Irland. Weit im Nordwesten, mitten im Atlantik, liegt Island.\n\nIm Mittelmeer liegen Sizilien vor der Spitze des italienischen Stiefels, außerdem Sardinien, Korsika und Kreta.",
+      "tip": "Größte Insel Europas: Großbritannien."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Inseln liegen im Mittelmeer? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Sizilien",
+        "Kreta",
+        "Sardinien",
+        "Island",
+        "Irland"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Island liegt im Atlantik weit im Nordwesten, Irland neben Großbritannien. Sizilien, Kreta und Sardinien liegen im Mittelmeer."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Welche ist die größte Insel Europas?",
+      "options": [
+        "Großbritannien",
+        "Island",
+        "Sizilien",
+        "Irland"
+      ],
+      "answer": 0,
+      "explanation": "Großbritannien ist die größte Insel Europas."
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Island liegt weit im Nordwesten Europas im ___.",
+      "answers": [
+        "Atlantik"
+      ],
+      "distractors": [
+        "Mittelmeer",
+        "Schwarzen Meer"
+      ],
+      "explanation": "Island liegt zwischen Europa und Grönland mitten im Atlantik."
+    }
+  ]
+}

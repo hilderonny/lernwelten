@@ -1,0 +1,146 @@
+{
+  "id": "map-reading",
+  "title": "Karten lesen",
+  "intro": "Du lernst, wie du mit der Legende eine Karte liest und physische und politische Karten unterscheidest.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Welt von oben",
+      "text": "Eine Karte zeigt ein Stück der Erde verkleinert und von oben – so, als würdest du aus dem Flugzeugfenster schauen.\n\nAnders als ein Foto zeigt eine Karte aber nur das Wichtige, zum Beispiel Städte, Flüsse, Straßen und Grenzen. Dafür benutzt sie Farben und Zeichen.",
+      "tip": "Eine Karte zeigt die Erde verkleinert, von oben und nur das Wichtige."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Eine Karte zeigt alles, was man auf einem Foto aus dem Flugzeug sehen würde.",
+      "answer": false,
+      "explanation": "Eine Karte wählt aus: Sie zeigt nur das Wichtige und lässt zum Beispiel einzelne Bäume oder Autos weg."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die Legende",
+      "text": "Jede Karte hat eine Legende, also eine Zeichenerklärung. Sie ist wie der Schlüssel zu einem Geheimcode: Erst mit ihr verstehst du die Zeichen.\n\nIn der Legende steht zum Beispiel: Ein Punkt bedeutet eine Stadt, ein Dreieck einen Berg, eine blaue Linie einen Fluss. Die Zeichen sind nicht auf jeder Karte gleich. Schau darum bei einer neuen Karte zuerst in die Legende.",
+      "tip": "Die Legende erklärt die Zeichen der Karte – schau zuerst dort nach."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "In der Legende einer Karte steht: ● = Stadt, ■ = Hauptstadt, ▲ = Berg, ~ = Fluss. Ordne zu, was die Zeichen auf dieser Karte bedeuten.",
+      "pairs": [
+        {
+          "left": "●",
+          "right": "Stadt"
+        },
+        {
+          "left": "■",
+          "right": "Hauptstadt"
+        },
+        {
+          "left": "▲",
+          "right": "Berg"
+        },
+        {
+          "left": "~",
+          "right": "Fluss"
+        }
+      ],
+      "explanation": "Genau so liest du eine Karte: Zeichen sehen, in der Legende nachschauen, verstehen."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Auf einer Karte siehst du ein Zeichen, das du nicht kennst. Was machst du?",
+      "options": [
+        "Ich schaue in der Legende nach.",
+        "Ich rate, was es bedeuten könnte.",
+        "Ich nehme eine andere Karte.",
+        "Ich überspringe das Zeichen."
+      ],
+      "answer": 0,
+      "explanation": "Die Legende ist der Schlüssel zur Karte. Dort steht, was jedes Zeichen bedeutet."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die physische Karte",
+      "text": "Eine physische Karte zeigt, wie hoch das Land ist. Die Farben sind wie Stufen einer Treppe: Grün ist Tiefland, also flaches Land, das kaum höher liegt als das Meer. Gelb und Hellbraun sind höheres Land. Dunkelbraun sind hohe Gebirge.\n\nWasser ist blau. Je dunkler das Blau, desto tiefer ist das Meer.",
+      "tip": "Physische Karte: Grün = Tiefland, Braun = Gebirge, Blau = Wasser."
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "prompt": "Ordne die Farben einer physischen Karte von niedrigem zu hohem Land.",
+      "items": [
+        "Grün",
+        "Gelb",
+        "Hellbraun",
+        "Dunkelbraun"
+      ],
+      "explanation": "Mit jeder Farbstufe wird das Land höher – von grünem Tiefland bis zu dunkelbraunen Gebirgen."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Auf einer physischen Karte ist ein großes Gebiet dunkelbraun. Was liegt dort?",
+      "options": [
+        "ein hohes Gebirge",
+        "flaches Tiefland",
+        "ein tiefes Meer",
+        "eine große Stadt"
+      ],
+      "answer": 0,
+      "explanation": "Dunkelbraun ist die höchste Stufe: Dort liegen hohe Gebirge."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Die politische Karte",
+      "text": "Eine politische Karte zeigt die Staaten, also die Länder. Jedes Land hat eine eigene Farbe, damit du die Grenzen gut erkennst. Hauptstädte sind besonders markiert.\n\nDie Farben sagen hier nichts über die Höhe. Grün kann auf einer politischen Karte einfach die Farbe eines Landes sein.",
+      "tip": "Politische Karte: Länder, Grenzen und Hauptstädte."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Was zeigt eine politische Karte vor allem? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "die Grenzen der Länder",
+        "die Hauptstädte",
+        "wie hoch die Berge sind",
+        "wie tief die Meere sind"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Höhe und Tiefe zeigt die physische Karte. Die politische Karte zeigt Länder, Grenzen und Hauptstädte."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "Auf einer politischen Karte bedeutet Grün immer Tiefland.",
+      "answer": false,
+      "explanation": "Nur auf der physischen Karte steht Grün für Tiefland. Auf der politischen Karte ist es einfach eine Länderfarbe."
+    },
+    {
+      "id": "e8",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Eine ___ Karte zeigt, wie hoch das Land ist. Eine ___ Karte zeigt Länder und Grenzen.",
+      "answers": [
+        "physische",
+        "politische"
+      ],
+      "distractors": [
+        "alte",
+        "bunte"
+      ],
+      "explanation": "Merke dir die zwei Kartenarten: physisch für Höhen und Tiefen, politisch für Staaten."
+    }
+  ]
+}

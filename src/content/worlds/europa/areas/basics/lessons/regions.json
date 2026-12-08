@@ -1,0 +1,133 @@
+{
+  "id": "regions",
+  "title": "Großregionen Europas",
+  "intro": "Du lernst, wie man Europa in Großregionen einteilt und wo Deutschland liegt.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 13
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Europa einteilen",
+      "text": "Um über Teile Europas zu sprechen, teilt man es in Großregionen ein. Eine übliche Einteilung folgt den Himmelsrichtungen: Nordeuropa, Westeuropa, Mitteleuropa, Südeuropa, Südosteuropa und Osteuropa.\n\nDie Grenzen dazwischen sind nicht überall gleich festgelegt. Das ist wie bei den Vierteln einer Stadt: Jeder weiß ungefähr, wo die Nordstadt liegt, aber nicht jeder zieht die Grenze an derselben Stelle.",
+      "tip": "Sechs Großregionen: Nord-, West-, Mittel-, Süd-, Südost- und Osteuropa."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Welche davon sind Großregionen Europas? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Nordeuropa",
+        "Mitteleuropa",
+        "Südosteuropa",
+        "Obereuropa",
+        "Inneneuropa"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Die Großregionen sind nach Himmelsrichtungen benannt – „Obereuropa“ und „Inneneuropa“ gibt es nicht."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Warum sind die Grenzen der Großregionen nicht überall gleich?",
+      "options": [
+        "Weil Menschen die Einteilung gemacht haben, nicht die Natur.",
+        "Weil sich die Länder jedes Jahr bewegen.",
+        "Weil Karten immer ungenau sind.",
+        "Weil die Regionen unter Wasser liegen."
+      ],
+      "answer": 0,
+      "explanation": "Wie bei Stadtvierteln ist die Einteilung eine Abmachung. Darum ziehen nicht alle die Grenzen gleich."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Norden, Westen und Mitte",
+      "text": "Nordeuropa: die Skandinavische Halbinsel mit Norwegen und Schweden, dazu Finnland, Dänemark und Island.\n\nWesteuropa: zum Beispiel Frankreich, Großbritannien, Irland, Belgien und die Niederlande.\n\nMitteleuropa: zum Beispiel Deutschland, Polen, Tschechien, Österreich und die Schweiz. Deutschland liegt also in Mitteleuropa.",
+      "tip": "Deutschland liegt in Mitteleuropa."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "In welcher Großregion liegt Deutschland?",
+      "options": [
+        "Mitteleuropa",
+        "Westeuropa",
+        "Nordeuropa",
+        "Osteuropa"
+      ],
+      "answer": 0,
+      "explanation": "Deutschland liegt mitten in Europa, zusammen mit Nachbarn wie Polen, Österreich und der Schweiz."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Island gehört zu Nordeuropa.",
+      "answer": true,
+      "explanation": "Island liegt weit im Nordwesten und wird zu Nordeuropa gezählt, wie Norwegen und Schweden."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Süden, Südosten und Osten",
+      "text": "Südeuropa: die Länder auf der Iberischen Halbinsel und der Apenninenhalbinsel, zum Beispiel Spanien, Portugal und Italien.\n\nSüdosteuropa: die Länder auf der Balkanhalbinsel, zum Beispiel Rumänien, Bulgarien, Serbien und Kroatien.\n\nOsteuropa: zum Beispiel die Ukraine, Belarus und der europäische Teil Russlands.",
+      "tip": "Iberische und Apenninenhalbinsel: Südeuropa. Balkan: Südosteuropa."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne zu, in welcher Großregion es liegt.",
+      "pairs": [
+        {
+          "left": "Skandinavische Halbinsel",
+          "right": "Nordeuropa"
+        },
+        {
+          "left": "Frankreich",
+          "right": "Westeuropa"
+        },
+        {
+          "left": "Iberische Halbinsel",
+          "right": "Südeuropa"
+        },
+        {
+          "left": "Balkanhalbinsel",
+          "right": "Südosteuropa"
+        },
+        {
+          "left": "Ukraine",
+          "right": "Osteuropa"
+        }
+      ],
+      "explanation": "Mit den Halbinseln kannst du dir die Großregionen gut merken: Skandinavien im Norden, Iberien im Süden, der Balkan im Südosten."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Italien liegt in ___, Rumänien liegt in ___.",
+      "answers": [
+        "Südeuropa",
+        "Südosteuropa"
+      ],
+      "distractors": [
+        "Westeuropa",
+        "Nordeuropa"
+      ],
+      "explanation": "Italien liegt auf der Apenninenhalbinsel, Rumänien auf der Balkanhalbinsel."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "Die Balkanhalbinsel gehört zu Nordeuropa.",
+      "answer": false,
+      "explanation": "Die Balkanhalbinsel liegt im Südosten. Zu Nordeuropa gehört die Skandinavische Halbinsel."
+    }
+  ]
+}
