@@ -16,6 +16,7 @@
 | — Passing the app on: QR code of the app URL + „Link teilen“ (now on page „Mehr“) | ✔ | (owner request, no plan) |
 | M7 Bottom navigation; profile split into the pages „Ich“, „Abzeichen“, „Erfolge“, „Mehr“ | ✔ | `plans/M7-navigation.md` |
 | M8 Level hearts (3/4/5), scene slots pet/mount/background (64×48 avatar scene), level items 11–20, one area item per area (world sets) | ✔ | `plans/M8-hearts-and-gear.md` |
+| M9 Solar systems: grouping of worlds for navigation only (no game rules) | planned, starts when there are more than 12 worlds (`/welt-gliedern` reminds the owner) | `plans/M9-solar-systems.md` |
 | — Illustrations (only where a picture helps): `rom` 22 pictures on 23 learn cards, `latein` 13 (scenes, myths, „Pfeil/Punkt“ and „Foto/Film“ memory aids), `tierschutz` 10, `deutsch` 29 | ✔ | `/pixel-art`, `docs/content-guide.md` |
 
 ## Modules
