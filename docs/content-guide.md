@@ -267,3 +267,4 @@ The curriculum of an area lives in `areas/<area>/outline.json` (schema `Outline`
   | Grid (Gradnetz) / parallels / meridians | row and seat in the cinema / rings around a ball / lines between orange segments |
   | Ocean / marginal sea / inland sea | a large hall / an alcove open to the hall / a side room with a narrow door |
   | Peninsula | a jetty reaching into the water |
+  | Scandinavia inside the Nordic countries | a class inside its school year (Klasse / Jahrgang) |

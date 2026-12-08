@@ -1,0 +1,139 @@
+{
+  "id": "southeast",
+  "title": "Südosteuropa und Balkan",
+  "intro": "Du lernst die Länder Südosteuropas und ihre Hauptstädte kennen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Am Schwarzen Meer",
+      "text": "Südosteuropa liegt größtenteils auf der Balkanhalbinsel. Ganz im Osten grenzen zwei Länder an das Schwarze Meer: Rumänien mit der Hauptstadt Bukarest und Bulgarien mit der Hauptstadt Sofia.\n\nDie Donau bildet auf einer langen Strecke die Grenze zwischen den beiden Ländern und mündet dann ins Schwarze Meer.",
+      "tip": "Rumänien: Bukarest. Bulgarien: Sofia. Beide liegen am Schwarzen Meer."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne zu.",
+      "pairs": [
+        {
+          "left": "Rumänien",
+          "right": "Bukarest"
+        },
+        {
+          "left": "Bulgarien",
+          "right": "Sofia"
+        },
+        {
+          "left": "Donau",
+          "right": "mündet ins Schwarze Meer"
+        }
+      ],
+      "explanation": "Bukarest und Sofia sind die Hauptstädte der beiden Länder am Schwarzen Meer. Die Donau trennt sie auf einer langen Strecke."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Bulgarien liegt am Schwarzen Meer.",
+      "answer": true,
+      "explanation": "Bulgarien hat eine lange Küste am Schwarzen Meer, genau wie sein nördlicher Nachbar Rumänien."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "An der Adria",
+      "text": "Die Adria ist ein Teil des Mittelmeers zwischen Italien und der Balkanhalbinsel. An ihrer Ostküste liegen Kroatien mit der Hauptstadt Zagreb, Montenegro mit Podgorica und Albanien mit Tirana.\n\nBosnien und Herzegowina mit der Hauptstadt Sarajevo hat nur einen ganz kurzen Küstenstreifen.",
+      "tip": "Kroatien: Zagreb. Montenegro: Podgorica. Albanien: Tirana. Bosnien und Herzegowina: Sarajevo."
+    },
+    {
+      "id": "e3",
+      "type": "multi",
+      "prompt": "Welche Länder liegen an der Adria? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Kroatien",
+        "Montenegro",
+        "Albanien",
+        "Rumänien",
+        "Bulgarien"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Kroatien, Montenegro und Albanien liegen an der Adria. Rumänien und Bulgarien liegen am Schwarzen Meer."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne jedem Land seine Hauptstadt zu.",
+      "pairs": [
+        {
+          "left": "Kroatien",
+          "right": "Zagreb"
+        },
+        {
+          "left": "Albanien",
+          "right": "Tirana"
+        },
+        {
+          "left": "Montenegro",
+          "right": "Podgorica"
+        },
+        {
+          "left": "Bosnien und Herzegowina",
+          "right": "Sarajevo"
+        }
+      ],
+      "explanation": "Zagreb, Tirana, Podgorica und Sarajevo sind die Hauptstädte der Länder an der Adria."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Im Landesinneren",
+      "text": "Drei Länder Südosteuropas haben keine Küste. Serbien mit der Hauptstadt Belgrad liegt an der Donau. Südlich davon liegen Nordmazedonien mit der Hauptstadt Skopje und der Kosovo mit der Hauptstadt Pristina.\n\nDer Kosovo hat sich 2008 für unabhängig erklärt. Viele Staaten, auch Deutschland, erkennen ihn als Staat an, andere, zum Beispiel Serbien, nicht.",
+      "tip": "Serbien: Belgrad. Nordmazedonien: Skopje. Kosovo: Pristina."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Wie heißt die Hauptstadt von Serbien?",
+      "answers": [
+        "Belgrad",
+        "Beograd"
+      ],
+      "explanation": "Belgrad liegt dort, wo die Save in die Donau mündet."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Die Hauptstadt von Nordmazedonien ist ___, die Hauptstadt von Bulgarien ist ___.",
+      "answers": [
+        "Skopje",
+        "Sofia"
+      ],
+      "distractors": [
+        "Tirana",
+        "Zagreb"
+      ],
+      "explanation": "Skopje liegt in Nordmazedonien, Sofia in Bulgarien. Tirana ist die Hauptstadt Albaniens, Zagreb die Kroatiens."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Welches Land hat keine Küste?",
+      "options": [
+        "Serbien",
+        "Kroatien",
+        "Rumänien",
+        "Albanien"
+      ],
+      "answer": 0,
+      "explanation": "Serbien liegt im Landesinneren. Kroatien und Albanien liegen an der Adria, Rumänien am Schwarzen Meer."
+    }
+  ]
+}

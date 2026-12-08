@@ -1,0 +1,142 @@
+{
+  "id": "microstates",
+  "title": "Die Zwerge Europas",
+  "intro": "Du lernst die fünf Kleinstaaten Europas kennen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Fünf Zwergstaaten",
+      "text": "In Europa gibt es fünf ganz kleine Länder, die Kleinstaaten oder Zwergstaaten: Andorra, Monaco, Liechtenstein, San Marino und die Vatikanstadt.\n\nJedes ist ein eigener Staat, auch wenn man manche in ein paar Stunden zu Fuß durchqueren kann.",
+      "tip": "Kleinstaaten: Andorra, Monaco, Liechtenstein, San Marino, Vatikanstadt."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Welche dieser Länder sind Kleinstaaten? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Monaco",
+        "Liechtenstein",
+        "San Marino",
+        "Belgien",
+        "Ungarn"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Monaco, Liechtenstein und San Marino gehören zu den fünf Kleinstaaten. Belgien und Ungarn sind viel größer."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Wo liegen sie?",
+      "text": "Andorra liegt in den Pyrenäen zwischen Frankreich und Spanien. Monaco liegt am Mittelmeer und ist an Land ganz von Frankreich umgeben. Liechtenstein liegt in den Alpen zwischen der Schweiz und Österreich.\n\nSan Marino und die Vatikanstadt sind ganz von Italien umgeben.",
+      "tip": "San Marino und Vatikanstadt: ganz von Italien umgeben."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Von welchen Ländern ist der Kleinstaat umgeben?",
+      "pairs": [
+        {
+          "left": "Andorra",
+          "right": "Frankreich und Spanien"
+        },
+        {
+          "left": "Liechtenstein",
+          "right": "Schweiz und Österreich"
+        },
+        {
+          "left": "Monaco",
+          "right": "Frankreich (und Meer)"
+        },
+        {
+          "left": "San Marino",
+          "right": "Italien"
+        }
+      ],
+      "explanation": "Andorra liegt in den Pyrenäen, Liechtenstein in den Alpen, Monaco an der Mittelmeerküste und San Marino mitten in Italien."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Liechtenstein liegt zwischen Frankreich und Spanien.",
+      "answer": false,
+      "explanation": "Zwischen Frankreich und Spanien liegt Andorra. Liechtenstein liegt zwischen der Schweiz und Österreich."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Das kleinste Land der Welt",
+      "text": "Die Vatikanstadt liegt mitten in Rom. Sie ist das kleinste Land der Welt: etwa so groß wie 60 Fußballfelder. Dort leben nur einige Hundert Menschen. Das Oberhaupt ist der Papst.\n\nIm Vatikan steht der Petersdom, eine der größten Kirchen der Welt.",
+      "tip": "Die Vatikanstadt ist das kleinste Land der Welt.",
+      "image": {
+        "sprite": "ill-europa-dome",
+        "alt": "Eine große Kirche mit Kuppel und Säulen"
+      }
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Welches ist das kleinste Land der Welt?",
+      "options": [
+        "Vatikanstadt",
+        "Monaco",
+        "Malta",
+        "Luxemburg"
+      ],
+      "answer": 0,
+      "explanation": "Die Vatikanstadt ist noch kleiner als Monaco. Malta und Luxemburg sind viel größer."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Die Vatikanstadt liegt mitten in der Stadt ___. Ihr Oberhaupt ist der ___.",
+      "answers": [
+        "Rom",
+        "Papst"
+      ],
+      "distractors": [
+        "Mailand",
+        "König"
+      ],
+      "explanation": "Die Vatikanstadt ist ganz von Rom umgeben. Sie wird vom Papst geleitet."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Hauptorte und Größe",
+      "text": "Bei drei Kleinstaaten heißt der Hauptort fast wie das Land: Monaco, San Marino und Andorra la Vella. Der Hauptort von Liechtenstein ist Vaduz.\n\nVon klein nach groß: Vatikanstadt, Monaco, San Marino, Liechtenstein, Andorra. Selbst Andorra ist kleiner als die Stadt Hamburg.",
+      "tip": "Von klein nach groß: Vatikan, Monaco, San Marino, Liechtenstein, Andorra."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Wie heißt der Hauptort von Liechtenstein?",
+      "answers": [
+        "Vaduz"
+      ],
+      "explanation": "Vaduz liegt am Rhein, der die Grenze zur Schweiz bildet."
+    },
+    {
+      "id": "e7",
+      "type": "order",
+      "prompt": "Ordne die Kleinstaaten nach ihrer Fläche, vom kleinsten zum größten.",
+      "items": [
+        "Vatikanstadt",
+        "Monaco",
+        "San Marino",
+        "Liechtenstein",
+        "Andorra"
+      ],
+      "explanation": "Die Vatikanstadt ist winzig, Monaco nur etwa 2 Quadratkilometer groß. Andorra ist der größte der fünf Kleinstaaten."
+    }
+  ]
+}

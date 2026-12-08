@@ -1,0 +1,141 @@
+{
+  "id": "central-east",
+  "title": "Ostmitteleuropa",
+  "intro": "Du lernst die Länder im Osten Mitteleuropas und ihre Hauptstädte kennen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Der östliche Teil der Mitte",
+      "text": "Mitteleuropa reicht von Deutschland weit nach Osten. Den östlichen Teil nennt man oft Ostmitteleuropa. Dazu gehören Polen, Tschechien, die Slowakei und Ungarn.\n\nSlowenien zählt man mal zu Mitteleuropa, mal zu Südosteuropa – wie beim Stadtviertel, dessen Grenze nicht jeder gleich zieht.",
+      "tip": "Ostmitteleuropa: Polen, Tschechien, Slowakei, Ungarn."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Welche Länder zählt man zu Ostmitteleuropa? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Polen",
+        "Ungarn",
+        "Slowakei",
+        "Portugal",
+        "Irland"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Polen, Ungarn und die Slowakei liegen im Osten Mitteleuropas. Portugal liegt im Südwesten, Irland im Westen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Hauptstädte",
+      "text": "Polen: Warschau. Tschechien: Prag. Slowakei: Bratislava. Ungarn: Budapest. Slowenien: Ljubljana.\n\nBratislava und Budapest liegen an der Donau, genau wie Wien. Wien und Bratislava sind nur etwa 55 Kilometer voneinander entfernt – so nah liegen sonst kaum zwei Hauptstädte.",
+      "tip": "Bratislava (Slowakei) und Budapest (Ungarn) liegen an der Donau."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Ordne jedem Land seine Hauptstadt zu.",
+      "pairs": [
+        {
+          "left": "Ungarn",
+          "right": "Budapest"
+        },
+        {
+          "left": "Slowakei",
+          "right": "Bratislava"
+        },
+        {
+          "left": "Slowenien",
+          "right": "Ljubljana"
+        },
+        {
+          "left": "Tschechien",
+          "right": "Prag"
+        }
+      ],
+      "explanation": "Budapest und Bratislava liegen an der Donau, Prag an der Moldau und Ljubljana zwischen Alpen und Adria."
+    },
+    {
+      "id": "e3",
+      "type": "input",
+      "prompt": "Wie heißt die Hauptstadt von Ungarn?",
+      "answers": [
+        "Budapest"
+      ],
+      "explanation": "Budapest besteht aus zwei früheren Städten: Buda und Pest auf beiden Seiten der Donau."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Slowakei oder Slowenien?",
+      "text": "Die Namen klingen ähnlich, aber die Länder sind verschieden. Die Slowakei grenzt an Tschechien. Bis 1993 waren beide zusammen ein Land: die Tschechoslowakei.\n\nSlowenien liegt weiter im Süden, zwischen Österreich, Italien, Kroatien und Ungarn, und hat ein kleines Stück Küste an der Adria.",
+      "tip": "Slowakei: Nachbar von Tschechien, Bratislava. Slowenien: an der Adria, Ljubljana."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Slowenien und Tschechien bildeten früher zusammen ein Land.",
+      "answer": false,
+      "explanation": "Das war die Slowakei: Tschechien und die Slowakei bildeten bis 1993 die Tschechoslowakei. Slowenien liegt weiter im Süden an der Adria."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Die ___ grenzt an Tschechien. ___ hat eine Küste an der Adria.",
+      "answers": [
+        "Slowakei",
+        "Slowenien"
+      ],
+      "distractors": [
+        "Ukraine",
+        "Ungarn"
+      ],
+      "explanation": "Die Slowakei ist der östliche Nachbar Tschechiens. Slowenien liegt am Nordende der Adria."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Nachbarn von Deutschland und Österreich",
+      "text": "Von diesen Ländern grenzen nur Polen und Tschechien an Deutschland.\n\nAn Österreich grenzen Tschechien, die Slowakei, Ungarn und Slowenien. Polen grenzt nicht an Österreich – dazwischen liegt Tschechien.",
+      "tip": "An Deutschland grenzen Polen und Tschechien."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Welches Land grenzt nicht an Österreich?",
+      "options": [
+        "Polen",
+        "Ungarn",
+        "Slowenien",
+        "Slowakei"
+      ],
+      "answer": 0,
+      "explanation": "Zwischen Polen und Österreich liegt Tschechien. Ungarn, Slowenien und die Slowakei sind Nachbarn von Österreich."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche dieser Länder grenzen an Deutschland? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Polen",
+        "Tschechien",
+        "Ungarn",
+        "Slowakei"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Nur Polen und Tschechien sind Nachbarn Deutschlands. Ungarn und die Slowakei liegen weiter im Südosten."
+    }
+  ]
+}

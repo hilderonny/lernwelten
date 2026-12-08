@@ -1,7 +1,7 @@
 {
   "id": "records",
-  "title": "Europas Rekorde",
-  "description": "Höchster Berg, längster Fluss, kleinstes Land: Teste dein Wissen mit den Rekorden Europas.",
+  "title": "Rekorde und Flaggen",
+  "description": "Höchster Berg, längster Fluss, kleinstes Land – und welche Flagge gehört zu welchem Land? Teste dein Wissen mit Europas Rekorden und Flaggen.",
   "audience": {
     "minAge": 11,
     "maxAge": 14
@@ -12,7 +12,7 @@
   "badgeIcon": "area-europa-records",
   "unlock": {
     "after": [
-      "europa/basics"
+      "europa/countries"
     ]
   },
   "lessons": []

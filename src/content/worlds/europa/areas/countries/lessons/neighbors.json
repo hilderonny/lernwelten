@@ -1,0 +1,167 @@
+{
+  "id": "neighbors",
+  "title": "Deutschlands Nachbarn",
+  "intro": "Du lernst die neun Nachbarländer Deutschlands und ihre Hauptstädte kennen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Neun Nachbarn",
+      "text": "Deutschland hat neun Nachbarländer – so viele wie kaum ein anderes Land in Europa. Ein Nachbarland ist ein Land, mit dem Deutschland eine gemeinsame Grenze an Land hat.\n\nDie neun Nachbarn sind: Dänemark, Polen, Tschechien, Österreich, die Schweiz, Frankreich, Luxemburg, Belgien und die Niederlande.",
+      "tip": "Deutschland hat neun Nachbarländer."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Wie viele Nachbarländer hat Deutschland?",
+      "options": [
+        "neun",
+        "sechs",
+        "zwölf",
+        "vier"
+      ],
+      "answer": 0,
+      "explanation": "Deutschland liegt mitten in Europa. Darum grenzt es an neun Länder – von Dänemark im Norden bis zur Schweiz im Süden."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Welche Länder sind Nachbarn von Deutschland? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Polen",
+        "Belgien",
+        "Österreich",
+        "Italien",
+        "Schweden"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Italien und Schweden grenzen nicht an Deutschland. Zwischen Deutschland und Italien liegen Österreich und die Schweiz, zwischen Deutschland und Schweden die Ostsee."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Wo liegen die Nachbarn?",
+      "text": "Denk an das Zifferblatt einer Uhr: Norden ist oben bei der 12, Osten rechts bei der 3, Süden unten bei der 6, Westen links bei der 9.\n\nIm Norden liegt Dänemark. Im Osten liegen Polen und Tschechien. Im Süden liegen Österreich und die Schweiz. Im Westen liegen Frankreich, Luxemburg, Belgien und die Niederlande.",
+      "tip": "Norden: Dänemark. Osten: Polen, Tschechien. Süden: Österreich, Schweiz. Westen: Frankreich, Luxemburg, Belgien, Niederlande."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "In welcher Himmelsrichtung liegt das Nachbarland von Deutschland aus?",
+      "pairs": [
+        {
+          "left": "Dänemark",
+          "right": "Norden"
+        },
+        {
+          "left": "Polen",
+          "right": "Osten"
+        },
+        {
+          "left": "Schweiz",
+          "right": "Süden"
+        },
+        {
+          "left": "Niederlande",
+          "right": "Westen"
+        }
+      ],
+      "explanation": "Merke dir die Uhr: Dänemark oben im Norden, Polen rechts im Osten, die Schweiz unten im Süden, die Niederlande links im Westen."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Frankreich liegt von Deutschland aus im Osten.",
+      "answer": false,
+      "explanation": "Frankreich liegt im Westen von Deutschland. Im Osten liegen Polen und Tschechien."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die Hauptstädte",
+      "text": "Jedes Land hat eine Hauptstadt. Dort arbeitet meistens die Regierung. Die Hauptstadt von Deutschland ist Berlin.\n\nDänemark: Kopenhagen. Polen: Warschau. Tschechien: Prag. Österreich: Wien. Schweiz: Bern. Frankreich: Paris. Luxemburg: Luxemburg. Belgien: Brüssel. Niederlande: Amsterdam.",
+      "tip": "Das Land Luxemburg und seine Hauptstadt heißen gleich."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne jedem Land seine Hauptstadt zu.",
+      "pairs": [
+        {
+          "left": "Österreich",
+          "right": "Wien"
+        },
+        {
+          "left": "Tschechien",
+          "right": "Prag"
+        },
+        {
+          "left": "Dänemark",
+          "right": "Kopenhagen"
+        },
+        {
+          "left": "Belgien",
+          "right": "Brüssel"
+        },
+        {
+          "left": "Frankreich",
+          "right": "Paris"
+        }
+      ],
+      "explanation": "Wien liegt an der Donau, Prag an der Moldau, Kopenhagen am Meer, Brüssel ist auch Sitz vieler EU-Behörden und Paris liegt an der Seine."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Wie heißt die Hauptstadt von Polen?",
+      "answers": [
+        "Warschau",
+        "Warszawa"
+      ],
+      "explanation": "Warschau liegt an der Weichsel, dem längsten Fluss Polens."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Zwei Besonderheiten",
+      "text": "In den Niederlanden ist Amsterdam die Hauptstadt. Die Regierung arbeitet aber in Den Haag.\n\nDie Schweiz nennt Bern nicht Hauptstadt, sondern Bundesstadt. Dort sitzen Regierung und Parlament. Wenn man nach der Hauptstadt der Schweiz fragt, antwortet man deshalb mit Bern – nicht mit Zürich, der größten Stadt.",
+      "tip": "Niederlande: Hauptstadt Amsterdam, Regierung in Den Haag. Schweiz: Bern."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Die Hauptstadt der Niederlande ist ___, die Bundesstadt der Schweiz ist ___.",
+      "answers": [
+        "Amsterdam",
+        "Bern"
+      ],
+      "distractors": [
+        "Den Haag",
+        "Zürich"
+      ],
+      "explanation": "Den Haag ist Sitz der niederländischen Regierung, aber nicht die Hauptstadt. Zürich ist die größte Stadt der Schweiz, aber nicht die Bundesstadt."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Welche Stadt ist die Hauptstadt eines Nachbarlandes von Deutschland?",
+      "options": [
+        "Wien",
+        "Rom",
+        "Stockholm",
+        "Madrid"
+      ],
+      "answer": 0,
+      "explanation": "Wien ist die Hauptstadt von Österreich. Rom, Stockholm und Madrid liegen in Ländern, die nicht an Deutschland grenzen."
+    }
+  ]
+}

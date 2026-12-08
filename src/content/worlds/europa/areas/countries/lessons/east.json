@@ -1,0 +1,137 @@
+{
+  "id": "east",
+  "title": "Baltikum und Osteuropa",
+  "intro": "Du lernst die Länder im Osten Europas und ihre Hauptstädte kennen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Das Baltikum",
+      "text": "An der Ostküste der Ostsee liegen drei kleine Länder: Estland, Lettland und Litauen. Man nennt sie die baltischen Staaten oder das Baltikum.\n\nEin Trick für die Reihenfolge von Norden nach Süden: Sie stehen im ABC hintereinander – Estland, Lettland, Litauen.",
+      "tip": "Von Norden nach Süden: Estland, Lettland, Litauen (wie im ABC)."
+    },
+    {
+      "id": "e1",
+      "type": "order",
+      "prompt": "Ordne die baltischen Staaten von Norden nach Süden.",
+      "items": [
+        "Estland",
+        "Lettland",
+        "Litauen"
+      ],
+      "explanation": "Wie im ABC: E vor Le vor Li. Estland liegt ganz im Norden, Litauen ganz im Süden."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Hauptstädte im Baltikum",
+      "text": "Estland: Tallinn. Lettland: Riga. Litauen: Vilnius.\n\nTallinn und Riga liegen an der Ostsee. Vilnius liegt im Landesinneren.",
+      "tip": "Tallinn, Riga, Vilnius – von Norden nach Süden."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Ordne jedem baltischen Staat seine Hauptstadt zu.",
+      "pairs": [
+        {
+          "left": "Estland",
+          "right": "Tallinn"
+        },
+        {
+          "left": "Lettland",
+          "right": "Riga"
+        },
+        {
+          "left": "Litauen",
+          "right": "Vilnius"
+        }
+      ],
+      "explanation": "Auch die Hauptstädte kannst du dir von Norden nach Süden merken: Tallinn, Riga, Vilnius."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Vilnius ist die Hauptstadt von Estland.",
+      "answer": false,
+      "explanation": "Vilnius ist die Hauptstadt von Litauen, dem südlichsten baltischen Staat. Estlands Hauptstadt ist Tallinn."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Osteuropa",
+      "text": "Weiter östlich liegen Belarus, früher auch Weißrussland genannt, mit der Hauptstadt Minsk und die Ukraine mit der Hauptstadt Kiew.\n\nZwischen der Ukraine und Rumänien liegt das kleine Land Moldau. Seine Hauptstadt ist Chișinău.",
+      "tip": "Belarus: Minsk. Ukraine: Kiew. Moldau: Chișinău."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne jedem Land seine Hauptstadt zu.",
+      "pairs": [
+        {
+          "left": "Belarus",
+          "right": "Minsk"
+        },
+        {
+          "left": "Ukraine",
+          "right": "Kiew"
+        },
+        {
+          "left": "Moldau",
+          "right": "Chișinău"
+        }
+      ],
+      "explanation": "Minsk, Kiew und Chișinău liegen von Norden nach Süden. Die Ukraine ist das größte Land, das ganz in Europa liegt."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Wie heißt die Hauptstadt der Ukraine?",
+      "answers": [
+        "Kiew",
+        "Kyjiw",
+        "Kyiv",
+        "Kiev"
+      ],
+      "explanation": "Auf Deutsch sagt man meist Kiew, auf Ukrainisch heißt die Stadt Kyjiw."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Russland",
+      "text": "Russland ist das größte Land der Erde. Der Ural trennt es in zwei Teile: Der kleinere Teil im Westen gehört zu Europa, der viel größere Teil im Osten zu Asien.\n\nDie Hauptstadt Moskau liegt im europäischen Teil. Dort leben auch die meisten Menschen Russlands.",
+      "tip": "Russland liegt in Europa und Asien. Moskau liegt in Europa."
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Welcher Satz über Russland stimmt?",
+      "options": [
+        "Russland liegt in Europa und in Asien, Moskau liegt in Europa.",
+        "Russland liegt ganz in Asien.",
+        "Russland liegt ganz in Europa.",
+        "Moskau liegt im asiatischen Teil Russlands."
+      ],
+      "answer": 0,
+      "explanation": "Der Ural teilt Russland. Westlich davon liegt der europäische Teil mit Moskau, östlich der asiatische Teil."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Die Hauptstadt von Belarus ist ___, die Hauptstadt von Russland ist ___.",
+      "answers": [
+        "Minsk",
+        "Moskau"
+      ],
+      "distractors": [
+        "Riga",
+        "Kiew"
+      ],
+      "explanation": "Minsk liegt in Belarus, Moskau im europäischen Teil Russlands. Riga ist die Hauptstadt Lettlands, Kiew die der Ukraine."
+    }
+  ]
+}
