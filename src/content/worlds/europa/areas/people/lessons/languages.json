@@ -1,0 +1,156 @@
+{
+  "id": "languages",
+  "title": "Sprachen und Sprachfamilien",
+  "intro": "Du lernst, welche Sprachen in Europa miteinander verwandt sind.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Sprachen haben Familien",
+      "text": "In Europa spricht man viele Sprachen. Manche sind miteinander verwandt: Sie stammen von einer gemeinsamen, viel älteren Sprache ab – so wie Geschwister dieselben Eltern haben.\n\nWie bei Geschwistern sieht man die Verwandtschaft an Ähnlichkeiten: „Mutter“ heißt auf Englisch „mother“ und auf Niederländisch „moeder“.\n\nFast alle Sprachen Europas gehören zu drei großen Familien: germanisch, romanisch und slawisch.",
+      "tip": "Verwandte Sprachen erkennst du an ähnlichen Wörtern – wie Geschwister, die sich ähnlich sehen."
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Die ähnlichen Wörter „Mutter“ und „mother“ zeigen, dass Deutsch und Englisch verwandt sind.",
+      "answer": true,
+      "explanation": "Ähnliche Wörter für alltägliche Dinge wie Familie, Zahlen oder Körperteile verraten eine gemeinsame Herkunft."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Die germanischen Sprachen",
+      "text": "Zur germanischen Familie gehören Deutsch, Englisch, Niederländisch, Dänisch, Schwedisch, Norwegisch und Isländisch. Man spricht sie vor allem in der Mitte, im Westen und im Norden Europas.\n\nVergleiche: Haus (Deutsch), house (Englisch), huis (Niederländisch), hus (Schwedisch).",
+      "tip": "Deutsch, Englisch, Niederländisch und die skandinavischen Sprachen sind germanisch."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Welche dieser Sprachen sind germanisch? Wähle alle passenden aus.",
+      "options": [
+        "Schwedisch",
+        "Niederländisch",
+        "Spanisch",
+        "Polnisch",
+        "Englisch"
+      ],
+      "answers": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "Schwedisch, Niederländisch und Englisch sind Geschwister des Deutschen. Spanisch ist romanisch, Polnisch slawisch."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die romanischen Sprachen",
+      "text": "Die romanischen Sprachen sind aus Latein entstanden, der Sprache der alten Römer. Dazu gehören Italienisch, Spanisch, Portugiesisch, Französisch und Rumänisch.\n\nMan spricht sie vor allem im Süden und Westen Europas. Rumänisch ist die Ausnahme: Es wird weit im Osten gesprochen.\n\n„Mutter“ heißt auf Italienisch und Spanisch „madre“, auf Französisch „mère“.",
+      "tip": "Romanische Sprachen stammen vom Latein ab – auch das Rumänische im Osten."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Aus welcher alten Sprache sind die romanischen Sprachen entstanden?",
+      "options": [
+        "Latein",
+        "Altgriechisch",
+        "Englisch",
+        "Russisch"
+      ],
+      "answer": 0,
+      "explanation": "Die Römer brachten Latein in große Teile Europas. Daraus entwickelten sich Italienisch, Spanisch, Französisch und die anderen romanischen Sprachen."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Rumänisch ist eine ___ Sprache, obwohl Rumänien im Osten Europas liegt.",
+      "answers": [
+        "romanische"
+      ],
+      "distractors": [
+        "slawische",
+        "germanische"
+      ],
+      "explanation": "Rumänisch stammt wie Italienisch vom Latein ab. Die Römer herrschten einst auch über dieses Gebiet."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Die slawischen Sprachen",
+      "text": "Die dritte große Familie sind die slawischen Sprachen. Dazu gehören Polnisch, Tschechisch, Slowakisch, Russisch, Ukrainisch, Bulgarisch, Kroatisch, Serbisch und Slowenisch. Man spricht sie vor allem im Osten und Südosten Europas.\n\n„Mutter“ heißt auf Polnisch und Tschechisch „matka“. Russisch, Ukrainisch und Bulgarisch schreibt man mit einer eigenen Schrift, der kyrillischen Schrift.",
+      "tip": "Polnisch, Tschechisch, Russisch und Ukrainisch sind slawische Sprachen."
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne jede Sprache ihrer Sprachfamilie zu.",
+      "pairs": [
+        {
+          "left": "Polnisch",
+          "right": "slawisch"
+        },
+        {
+          "left": "Portugiesisch",
+          "right": "romanisch"
+        },
+        {
+          "left": "Dänisch",
+          "right": "germanisch"
+        }
+      ],
+      "explanation": "Dänisch ist eine skandinavische und damit germanische Sprache, Portugiesisch stammt vom Latein ab, Polnisch ist slawisch."
+    },
+    {
+      "id": "l5",
+      "type": "learn",
+      "title": "Die Außenseiter",
+      "text": "Einige Sprachen gehören zu keiner der drei großen Familien.\n\nFinnisch, Estnisch und Ungarisch bilden eine eigene Familie. Sie sind miteinander verwandt, obwohl Ungarn weit weg von Finnland und Estland liegt.\n\nGriechisch ist eine ganz eigene Sprache mit eigener Schrift. Baskisch, das man im Norden Spaniens und im Südwesten Frankreichs spricht, ist mit keiner anderen Sprache der Welt verwandt.",
+      "tip": "Finnisch, Estnisch, Ungarisch und Griechisch gehören zu keiner der drei großen Familien."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Sprachen gehören zu keiner der drei großen Sprachfamilien? Wähle alle passenden aus.",
+      "options": [
+        "Finnisch",
+        "Ungarisch",
+        "Griechisch",
+        "Italienisch",
+        "Tschechisch"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Finnisch und Ungarisch gehören zu einer eigenen Familie, Griechisch steht allein. Italienisch ist romanisch, Tschechisch slawisch."
+    },
+    {
+      "id": "e7",
+      "type": "truefalse",
+      "statement": "Ungarisch ist mit Finnisch verwandt, obwohl die beiden Länder weit auseinanderliegen.",
+      "answer": true,
+      "explanation": "Die Vorfahren der Ungarn wanderten vor über tausend Jahren aus dem Osten in ihr heutiges Land. Ihre Sprache nahmen sie mit."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Welche Sprache ist am engsten mit Spanisch verwandt?",
+      "options": [
+        "Italienisch",
+        "Polnisch",
+        "Schwedisch",
+        "Finnisch"
+      ],
+      "answer": 0,
+      "explanation": "Spanisch und Italienisch sind beide romanisch – darum heißt „Mutter“ in beiden Sprachen „madre“."
+    }
+  ]
+}

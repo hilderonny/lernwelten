@@ -1,0 +1,155 @@
+{
+  "id": "cities",
+  "title": "Großstädte und Ballungsräume",
+  "intro": "Du lernst die größten Städte Europas kennen und warum so viele Menschen in Städten leben.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die größten Städte",
+      "text": "Zählt man nur die Menschen in der Stadt selbst, sind Moskau (etwa 13 Millionen) und London (etwa 9 Millionen) die größten Städte Europas. Istanbul in der Türkei ist noch größer, liegt aber zum Teil in Asien.\n\nDie größte Stadt der EU ist Berlin mit etwa 3,8 Millionen Einwohnern, danach kommt Madrid mit etwa 3,4 Millionen.\n\nParis hat in der Stadt selbst nur etwa 2 Millionen Einwohner. Mit dem Umland wohnen dort aber etwa 12 Millionen Menschen.",
+      "tip": "Moskau und London sind die größten Städte Europas, Berlin ist die größte Stadt der EU."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne jede Großstadt ihrem Land zu.",
+      "pairs": [
+        {
+          "left": "Moskau",
+          "right": "Russland"
+        },
+        {
+          "left": "London",
+          "right": "Vereinigtes Königreich"
+        },
+        {
+          "left": "Madrid",
+          "right": "Spanien"
+        },
+        {
+          "left": "Berlin",
+          "right": "Deutschland"
+        }
+      ],
+      "explanation": "Alle vier sind Hauptstädte – und zugleich die größten Städte ihres Landes."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welche Stadt hat innerhalb ihrer Stadtgrenzen die meisten Einwohner in der EU?",
+      "options": [
+        "Berlin",
+        "Paris",
+        "Madrid",
+        "Rom"
+      ],
+      "answer": 0,
+      "explanation": "Berlin hat etwa 3,8 Millionen Einwohner. Paris ist nur mit seinem Umland größer, die Stadt selbst hat etwa 2 Millionen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Städte wachsen zusammen",
+      "text": "Wenn Städte wachsen, rücken sie immer näher zusammen – wie Regentropfen auf einer Scheibe, die zu einer großen Pfütze zusammenlaufen. So ein Gebiet mit vielen dicht beieinanderliegenden Städten heißt Ballungsraum.\n\nIm Ruhrgebiet in Deutschland liegen Dortmund, Essen, Duisburg und Bochum direkt nebeneinander. Dort leben über 5 Millionen Menschen. In den Niederlanden bilden Amsterdam, Rotterdam, Den Haag und Utrecht einen Ring von Städten: die Randstad.",
+      "tip": "Ein Ballungsraum entsteht, wenn viele Städte zusammenwachsen.",
+      "image": {
+        "sprite": "ill-europa-skyline",
+        "alt": "Viele Hochhäuser und Häuser verschiedener Städte stehen ohne Lücke nebeneinander"
+      }
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Wenn viele Städte zusammenwachsen, entsteht ein ___.",
+      "answers": [
+        "Ballungsraum"
+      ],
+      "distractors": [
+        "Stadtstaat",
+        "Naturpark"
+      ],
+      "explanation": "Im Ballungsraum merkt man oft kaum, wo eine Stadt aufhört und die nächste beginnt."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Welche Städte liegen im Ruhrgebiet? Wähle alle passenden aus.",
+      "options": [
+        "Essen",
+        "Dortmund",
+        "Duisburg",
+        "München",
+        "Amsterdam"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Essen, Dortmund und Duisburg liegen im Ruhrgebiet. München liegt in Bayern, Amsterdam gehört zur Randstad in den Niederlanden."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "In welchem Land liegt der Ballungsraum Randstad?",
+      "options": [
+        "Niederlande",
+        "Belgien",
+        "Dänemark",
+        "Frankreich"
+      ],
+      "answer": 0,
+      "explanation": "Die Randstad ist der Ring aus Amsterdam, Rotterdam, Den Haag und Utrecht im Westen der Niederlande."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Warum Menschen in Städte ziehen",
+      "text": "In Europa leben etwa drei von vier Menschen in Städten. Viele ziehen vom Land in die Stadt.\n\nDie Gründe: In Städten gibt es viele Arbeitsplätze, Universitäten und Schulen, Krankenhäuser und Ärzte, Geschäfte, Kinos und Theater.\n\nDie Kehrseite: Wohnungen in großen Städten sind oft teuer, und es gibt viel Verkehr und Lärm. Manche Dörfer verlieren dagegen Einwohner.",
+      "tip": "Arbeit, Ausbildung und Ärzte ziehen die Menschen in die Städte."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "Die meisten Menschen in Europa leben auf dem Land.",
+      "answer": false,
+      "explanation": "Etwa drei von vier Menschen in Europa leben in Städten."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Gründe bringen Menschen dazu, in eine Großstadt zu ziehen? Wähle alle passenden aus.",
+      "options": [
+        "viele Arbeitsplätze",
+        "Universitäten",
+        "Krankenhäuser",
+        "günstige Wohnungen",
+        "wenig Verkehr"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Arbeit, Studium und gute Ärzte sind wichtige Gründe. Wohnungen sind in Großstädten aber oft teuer, und es gibt viel Verkehr."
+    },
+    {
+      "id": "e8",
+      "type": "order",
+      "prompt": "Ordne die Städte nach ihrer Einwohnerzahl in der Stadt selbst. Die größte kommt zuerst.",
+      "items": [
+        "Moskau",
+        "London",
+        "Berlin",
+        "Madrid"
+      ],
+      "explanation": "Moskau hat etwa 13, London etwa 9, Berlin etwa 3,8 und Madrid etwa 3,4 Millionen Einwohner."
+    }
+  ]
+}

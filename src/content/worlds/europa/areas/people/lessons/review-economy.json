@@ -1,0 +1,168 @@
+{
+  "id": "review-economy",
+  "title": "Wiederholung: Leben und Arbeiten",
+  "intro": "Du wiederholst, welche Sprachen man spricht und wo die Menschen in Europa leben und arbeiten.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Sprachen und Menschen",
+      "text": "Die meisten Sprachen Europas gehören zu drei Familien: germanisch (Deutsch, Englisch, Schwedisch), romanisch (Italienisch, Spanisch, Französisch, Rumänisch) und slawisch (Polnisch, Tschechisch, Russisch). Finnisch, Ungarisch und Griechisch gehören zu keiner davon.\n\nDie Bevölkerungsdichte zeigt, wie eng die Menschen wohnen. Etwa drei von vier Europäern leben in Städten, viele davon in Ballungsräumen wie dem Ruhrgebiet oder der Randstad.",
+      "tip": "Drei große Sprachfamilien; die meisten Menschen leben in Städten."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne jede Sprache ihrer Sprachfamilie zu.",
+      "pairs": [
+        {
+          "left": "Schwedisch",
+          "right": "germanisch"
+        },
+        {
+          "left": "Französisch",
+          "right": "romanisch"
+        },
+        {
+          "left": "Tschechisch",
+          "right": "slawisch"
+        },
+        {
+          "left": "Ungarisch",
+          "right": "keine der drei"
+        }
+      ],
+      "explanation": "Schwedisch ist mit Deutsch verwandt, Französisch stammt vom Latein ab, Tschechisch ist slawisch. Ungarisch ist mit Finnisch verwandt."
+    },
+    {
+      "id": "e2",
+      "type": "input",
+      "prompt": "In einem Gebiet mit 20 km² Fläche leben 2000 Menschen. Wie viele Menschen leben dort pro km²?",
+      "answers": [
+        "100",
+        "100 pro km²",
+        "100 Menschen"
+      ],
+      "explanation": "2000 geteilt durch 20 ergibt 100 Menschen pro Quadratkilometer."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "In den Niederlanden liegt der Ballungsraum Randstad mit Amsterdam und Rotterdam.",
+      "answer": true,
+      "explanation": "Amsterdam, Rotterdam, Den Haag und Utrecht bilden zusammen die Randstad."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Arbeiten in Europa",
+      "text": "In flachen Ebenen wächst Getreide, am Mittelmeer gibt es Oliven und Wein, im feuchten Grünland Milchkühe.\n\nDie Industrie entstand bei der Kohle, etwa im Ruhrgebiet. Heute kommt immer mehr Strom aus Wasser, Wind und Sonne.\n\nViele Menschen arbeiten im Tourismus. Waren kommen über Häfen wie Rotterdam und reisen über den Rhein und durch Tunnel weiter.",
+      "tip": "Getreide in Ebenen, Oliven am Mittelmeer, Milch im Grünland, Industrie bei der Kohle."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Wo wurde die Industrie in Europa zuerst aufgebaut?",
+      "options": [
+        "dort, wo es Kohle gab",
+        "dort, wo Oliven wachsen",
+        "auf Inseln im Mittelmeer",
+        "im hohen Norden Skandinaviens"
+      ],
+      "answer": 0,
+      "explanation": "Die Dampfmaschinen brauchten Kohle. Darum entstanden Fabriken in Kohlegebieten wie dem Ruhrgebiet."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Was passt zum Mittelmeerraum? Wähle alle passenden aus.",
+      "options": [
+        "Olivenbäume",
+        "Weinreben",
+        "viele Urlauber",
+        "Schwarzerde-Ebenen der Ukraine",
+        "Lachszucht in Fjorden"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Heiße, trockene Sommer passen zu Oliven, Wein und Badeurlaub. Schwarzerde gibt es in der Ukraine, Fjorde in Norwegen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Alles hängt zusammen",
+      "text": "Landschaft und Klima bestimmen, wo und wie Menschen leben.\n\nFlaches, fruchtbares Land ernährt viele Menschen. In den Bergen gibt es Almen für Kühe, Wasserkraft und Skiurlaub. Im kalten Norden leben nur wenige Menschen, aber das Meer liefert Fisch, Öl und Gas.",
+      "tip": "Wo die Natur viel bietet, leben und arbeiten viele Menschen."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Ordne jeder Landschaft eine typische Nutzung zu.",
+      "pairs": [
+        {
+          "left": "flache, fruchtbare Ebene",
+          "right": "Getreideanbau"
+        },
+        {
+          "left": "Alpen",
+          "right": "Skiurlaub"
+        },
+        {
+          "left": "Nordsee",
+          "right": "Öl, Gas und Windräder"
+        },
+        {
+          "left": "feuchtes Grünland",
+          "right": "Milchkühe"
+        }
+      ],
+      "explanation": "Jede Landschaft hat ihre eigenen Stärken – und die Menschen nutzen sie."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "In Norwegen kommt fast der ganze Strom aus ___.",
+      "answers": [
+        "Wasserkraft"
+      ],
+      "distractors": [
+        "Kohle",
+        "Sonnenenergie"
+      ],
+      "explanation": "Berge und viel Regen machen Norwegen ideal für Wasserkraftwerke."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Warum ist der Norden Skandinaviens dünn besiedelt?",
+      "options": [
+        "lange, kalte Winter und wenig Ackerland",
+        "zu viele Fabriken",
+        "zu viele Touristen",
+        "heiße, trockene Sommer"
+      ],
+      "answer": 0,
+      "explanation": "Wo kaum etwas wächst und es lange kalt ist, gibt es nur wenige Arbeitsplätze."
+    },
+    {
+      "id": "e9",
+      "type": "order",
+      "prompt": "Ordne die Städte nach ihrer Einwohnerzahl in der Stadt selbst. Die größte kommt zuerst.",
+      "items": [
+        "Moskau",
+        "London",
+        "Berlin",
+        "Madrid"
+      ],
+      "explanation": "Moskau hat etwa 13, London etwa 9, Berlin etwa 3,8 und Madrid etwa 3,4 Millionen Einwohner."
+    }
+  ]
+}

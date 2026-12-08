@@ -15,5 +15,16 @@
       "europa/countries"
     ]
   },
-  "lessons": []
+  "lessons": [
+    "languages",
+    "population",
+    "cities",
+    "agriculture",
+    "industry",
+    "tourism",
+    "review-economy",
+    "eu-founding",
+    "eu-everyday",
+    "review-final"
+  ]
 }

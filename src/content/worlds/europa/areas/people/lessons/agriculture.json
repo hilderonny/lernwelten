@@ -1,0 +1,152 @@
+{
+  "id": "agriculture",
+  "title": "Landwirtschaft",
+  "intro": "Du lernst, was in welchen Gegenden Europas angebaut wird und warum.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Getreide in den Ebenen",
+      "text": "Weizen und anderes Getreide wachsen am besten auf flachem Land mit fruchtbarem Boden. Dort können große Maschinen gut fahren.\n\nIn der EU erntet Frankreich den meisten Weizen. Auch die Ukraine ist ein großes Getreideland: Dort gibt es Schwarzerde, einen dunklen, besonders fruchtbaren Boden.",
+      "tip": "Getreide wächst vor allem in flachen Ebenen mit fruchtbarem Boden."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welches Land erntet in der EU den meisten Weizen?",
+      "options": [
+        "Frankreich",
+        "Griechenland",
+        "Irland",
+        "Finnland"
+      ],
+      "answer": 0,
+      "explanation": "Frankreich hat große, flache Ebenen mit gutem Boden – ideal für Weizen."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Schwarzerde ist ein besonders fruchtbarer Boden, zum Beispiel in der Ukraine.",
+      "answer": true,
+      "explanation": "Der dunkle Boden enthält viele Nährstoffe. Darum wächst dort sehr viel Getreide."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Oliven und Wein am Mittelmeer",
+      "text": "Am Mittelmeer sind die Sommer heiß und trocken, die Winter mild. Dort wachsen Olivenbäume, Weinreben, Orangen und Zitronen.\n\nOlivenbäume vertragen Hitze und Trockenheit gut, aber keinen langen, starken Frost. Darum findest du sie nicht in Skandinavien.\n\nSpanien stellt mehr Olivenöl her als jedes andere Land der Welt. Viel Wein kommt aus Frankreich, Italien und Spanien.",
+      "tip": "Oliven brauchen heiße, trockene Sommer und milde Winter.",
+      "image": {
+        "sprite": "ill-europa-olive",
+        "alt": "Ein knorriger Olivenbaum mit grauen Blättern unter blauem Himmel"
+      }
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Warum wachsen in Skandinavien keine Olivenbäume im Freien?",
+      "options": [
+        "Die Winter sind dort zu kalt und frostig.",
+        "Dort regnet es zu wenig.",
+        "Die Sommer sind dort zu heiß.",
+        "Der Boden ist zu fruchtbar."
+      ],
+      "answer": 0,
+      "explanation": "Olivenbäume halten keinen langen, starken Frost aus. Die Winter im Norden sind dafür zu kalt."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Olivenbäume brauchen heiße, trockene Sommer und ___ Winter.",
+      "answers": [
+        "milde"
+      ],
+      "distractors": [
+        "eisige",
+        "schneereiche"
+      ],
+      "explanation": "Am Mittelmeer friert es im Winter selten. Das passt zum Olivenbaum."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Grünland und Milch",
+      "text": "Wo es kühl ist und oft regnet, wächst Gras sehr gut. Für Getreide sind solche Wiesen oft zu nass oder zu hügelig. Dort halten Bauern Kühe für Milch, Butter und Käse.\n\nBekannt für Milchwirtschaft sind Irland – die „grüne Insel“ –, die Niederlande, Dänemark, Norddeutschland und die Alpen mit ihren Almen.",
+      "tip": "In kühlen, feuchten Gebieten gibt es viel Grünland für Milchkühe."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Welche Gebiete sind für Milchwirtschaft bekannt? Wähle alle passenden aus.",
+      "options": [
+        "Irland",
+        "die Alpen",
+        "die Niederlande",
+        "Südspanien",
+        "Sizilien"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Irland, die Alpen und die Niederlande sind feucht und grün. In Südspanien und auf Sizilien ist es im Sommer zu trocken für saftige Wiesen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Unter Glas und im Meer",
+      "text": "Die Niederlande sind ein kleines Land, ernten aber sehr viel. In riesigen Gewächshäusern wachsen dort Tomaten, Paprika, Gurken und Blumen – das ganze Jahr über.\n\nNorwegen nutzt seine Fjorde: In großen Netzkäfigen im Meer werden dort Lachse gezüchtet. Norwegen liefert mehr Zuchtlachs als jedes andere Land.",
+      "tip": "Die Niederlande sind bekannt für Gemüse aus Gewächshäusern, Norwegen für Lachs."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "In den Niederlanden wächst viel Gemüse in Gewächshäusern.",
+      "answer": true,
+      "explanation": "Unter Glas ist es warm und geschützt. So kann man auch im kühlen Norden das ganze Jahr Gemüse ernten."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Ordne jedes Produkt einem Land zu, das dafür bekannt ist.",
+      "pairs": [
+        {
+          "left": "Olivenöl",
+          "right": "Spanien"
+        },
+        {
+          "left": "Weizen",
+          "right": "Frankreich"
+        },
+        {
+          "left": "Lachs",
+          "right": "Norwegen"
+        },
+        {
+          "left": "Tomaten aus Gewächshäusern",
+          "right": "Niederlande"
+        }
+      ],
+      "explanation": "Jedes Land nutzt, was Klima, Boden oder Meer am besten hergeben."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Ein Bauer in Irland hat feuchte, hügelige Wiesen. Was passt dort am besten?",
+      "options": [
+        "Kühe für Milch und Käse",
+        "Olivenbäume",
+        "Orangenbäume",
+        "große Weizenfelder"
+      ],
+      "answer": 0,
+      "explanation": "Auf nassen, hügeligen Wiesen wächst viel Gras – perfektes Futter für Kühe."
+    }
+  ]
+}

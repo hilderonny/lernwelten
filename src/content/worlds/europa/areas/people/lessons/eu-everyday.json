@@ -1,0 +1,161 @@
+{
+  "id": "eu-everyday",
+  "title": "Die EU im Alltag",
+  "intro": "Du lernst, was die EU im Alltag bedeutet: Euro, offene Grenzen und Austausch.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Der Euro",
+      "text": "Seit 2002 bezahlen die Menschen in vielen EU-Ländern mit Euro-Münzen und -Scheinen. Heute nutzen mehr als 20 EU-Länder den Euro, zum Beispiel Deutschland, Frankreich, Italien, Spanien, Österreich und Kroatien.\n\nAndere EU-Länder haben ihr eigenes Geld behalten: Dänemark und Schweden die Krone, Polen den Złoty, Tschechien die Krone, Ungarn den Forint und Rumänien den Leu.",
+      "tip": "Mehr als 20 EU-Länder zahlen mit dem Euro – aber nicht alle.",
+      "image": {
+        "sprite": "ill-europa-euro",
+        "alt": "Eine goldene Münze und ein Geldschein liegen nebeneinander"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "In welchen Ländern bezahlt man mit dem Euro? Wähle alle passenden aus.",
+      "options": [
+        "Spanien",
+        "Österreich",
+        "Kroatien",
+        "Polen",
+        "Schweden"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Spanien, Österreich und Kroatien nutzen den Euro. Polen zahlt mit dem Złoty, Schweden mit der Krone."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Ordne jedem Land sein Geld zu.",
+      "pairs": [
+        {
+          "left": "Polen",
+          "right": "Złoty"
+        },
+        {
+          "left": "Ungarn",
+          "right": "Forint"
+        },
+        {
+          "left": "Dänemark",
+          "right": "Krone"
+        },
+        {
+          "left": "Deutschland",
+          "right": "Euro"
+        }
+      ],
+      "explanation": "Wer in ein EU-Land ohne Euro reist, muss Geld umtauschen oder mit Karte zahlen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Offene Grenzen",
+      "text": "Zwischen den Ländern des Schengen-Raums gibt es meist keine Passkontrollen. Man fährt über die Grenze wie von einem Zimmer ins nächste in derselben Wohnung. Den Ausweis muss man trotzdem dabeihaben.\n\nDer Name kommt von Schengen, einem Dorf in Luxemburg, wo die Länder 1985 den ersten Vertrag unterschrieben.\n\nZum Schengen-Raum gehören fast alle EU-Länder, aber auch die Schweiz, Norwegen, Island und Liechtenstein. Irland macht nicht mit.",
+      "tip": "Im Schengen-Raum gibt es an den Grenzen meist keine Passkontrollen."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Die Schweiz gehört zum Schengen-Raum, obwohl sie nicht in der EU ist.",
+      "answer": true,
+      "explanation": "Schengen-Raum und EU sind nicht dasselbe: Die Schweiz, Norwegen, Island und Liechtenstein sind bei Schengen dabei, aber keine EU-Mitglieder."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Was bedeutet der Schengen-Raum für Reisende?",
+      "options": [
+        "An den Grenzen gibt es meist keine Passkontrollen.",
+        "Man braucht für jedes Land ein Visum.",
+        "Man darf nur mit dem Zug reisen.",
+        "Man muss an jeder Grenze Geld umtauschen."
+      ],
+      "answer": 0,
+      "explanation": "Wie von Zimmer zu Zimmer: Man reist von Land zu Land, meist ohne anzuhalten."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Ein gemeinsamer Markt",
+      "text": "Ein Zoll ist eine Gebühr, die man zahlen muss, wenn man Waren über eine Grenze bringt. Im Binnenmarkt der EU gibt es zwischen den Mitgliedsländern keine Zölle.\n\nAuch Menschen dürfen sich frei bewegen: Jeder EU-Bürger darf in jedem anderen EU-Land wohnen, arbeiten und studieren.",
+      "tip": "Im Binnenmarkt gibt es keine Zölle, und EU-Bürger dürfen überall in der EU leben und arbeiten."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Im Binnenmarkt der EU zahlt man für Waren an den Grenzen keine ___.",
+      "answers": [
+        "Zölle"
+      ],
+      "distractors": [
+        "Mieten",
+        "Fahrkarten"
+      ],
+      "explanation": "Ohne Zölle werden Waren aus anderen EU-Ländern nicht teurer, nur weil sie über eine Grenze kommen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Was die EU für Jugendliche bedeutet",
+      "text": "Mit dem Programm Erasmus+ können Schülerinnen und Schüler, Auszubildende und Studierende eine Zeit lang in einem anderen EU-Land lernen.\n\nSeit 2017 kostet das Telefonieren und Surfen mit dem Handy im EU-Ausland nicht mehr extra.\n\nUnd wer in den Ferien in ein Euro-Land fährt, muss kein Geld umtauschen.",
+      "tip": "Erasmus+, Handy ohne Extrakosten und der Euro machen Reisen und Lernen in der EU leichter."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Vorteile bringt die EU Jugendlichen? Wähle alle passenden aus.",
+      "options": [
+        "Austausch mit Erasmus+",
+        "Handy im EU-Ausland ohne Extrakosten",
+        "Studieren in einem anderen EU-Land",
+        "kostenlose Zugfahrten durch ganz Europa",
+        "ein gemeinsames Zeugnis für alle Schulen"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Austausch, Studium und Handynutzung ohne Extrakosten gibt es wirklich. Kostenlose Züge und ein EU-Zeugnis gibt es nicht."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Wie heißt das EU-Programm, mit dem Jugendliche eine Zeit lang in einem anderen EU-Land lernen können?",
+      "answers": [
+        "Erasmus+",
+        "Erasmus",
+        "Erasmus plus"
+      ],
+      "explanation": "Erasmus+ ist nach Erasmus von Rotterdam benannt, einem Gelehrten, der vor 500 Jahren durch ganz Europa reiste."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Lena wohnt in Deutschland und fährt in den Ferien nach Italien. Was muss sie nicht tun?",
+      "options": [
+        "Geld umtauschen",
+        "ihren Ausweis mitnehmen",
+        "eine Unterkunft buchen",
+        "ihre Tasche packen"
+      ],
+      "answer": 0,
+      "explanation": "Deutschland und Italien nutzen beide den Euro. Den Ausweis braucht Lena aber trotzdem."
+    }
+  ]
+}
