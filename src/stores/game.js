@@ -4,7 +4,7 @@ import { z } from 'zod'
 import {
   levelFromXp, lessonXp, lessonStars, isAreaUnlocked, visibleRewards, newBadges,
   gameStats, achievementProgress, newAchievements, levelUpRewards, isItemUnlocked,
-  maxHearts, levelUpHearts,
+  maxHearts, levelUpHearts, ageFit,
 } from '../lib/progression.js'
 import { items, SLOTS, skinTones, hairColors, itemById, defaultAvatar } from '../content/items.js'
 import { getArea, allAreaRefs, worlds, areasOf } from '../content/index.js'
@@ -198,6 +198,10 @@ export const useGameStore = defineStore('game', {
         if (age == null || !audience) return null
         return age >= audience.minAge && age <= audience.maxAge
       }
+    },
+    /** Colour class of the age tag: 'fit' | 'near' | 'neutral' (`ageFit`). */
+    ageFit() {
+      return (audience) => ageFit(audience, this.profile.age)
     },
   },
   actions: {

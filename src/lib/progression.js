@@ -90,6 +90,20 @@ export function isAreaUnlocked(area, { level, isAreaDone }) {
   return after.every((ref) => isAreaDone(ref))
 }
 
+export const AGE_NEAR_YEARS = 2 // "soon": recommended minimum age at most this much above the player's age
+
+/**
+ * Age hint for an area (advisory only, never a lock): `fit` when the age lies
+ * within `minAge`–`maxAge`, `near` when `minAge` is 1–2 years above the age,
+ * otherwise `neutral` (also when the age or audience is unknown).
+ */
+export function ageFit(audience, age) {
+  if (age == null || !audience) return 'neutral'
+  if (age >= audience.minAge && age <= audience.maxAge) return 'fit'
+  const gap = audience.minAge - age
+  return gap > 0 && gap <= AGE_NEAR_YEARS ? 'near' : 'neutral'
+}
+
 /**
  * Area badges earned now: refs ("world/area") of areas that are done
  * (`isAreaDone(ref)`, injected) and have no badge in `badges` yet.

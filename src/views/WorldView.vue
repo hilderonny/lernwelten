@@ -37,7 +37,7 @@ function lockReason(area) {
           <h2>{{ areaTheme(world, a).icon }} {{ a.title }}</h2>
           <p>{{ a.description }}</p>
           <div class="tags">
-            <span class="tag" :class="{ warn: game.fitsAge(a.audience) === false }"><template v-if="game.fitsAge(a.audience) === false">Empfohlen: </template>{{ a.audience.minAge }}–{{ a.audience.maxAge }} J.</span>
+            <span class="tag" :class="`age-${game.ageFit(a.audience)}`">Empfohlen: {{ a.audience.minAge }}–{{ a.audience.maxAge }} J.</span>
             <span class="tag">{{ game.doneCount(world.id, a) }}/{{ a.lessons.length }} Lektionen</span>
             <span v-if="game.hasBadge(`${world.id}/${a.id}`)" class="tag badge-tag">
               <PixelBadge v-bind="badgeOf(world, a)" :title="a.title" :scale="1" /> Abzeichen
