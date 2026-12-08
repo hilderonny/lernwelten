@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { lessonXp, lessonStars, xpForLevel, levelFromXp, levelProgress, visibleRewards } from '../src/lib/progression.js'
+import { lessonXp, lessonStars, xpForLevel, levelFromXp, levelProgress, visibleRewards, ageFit } from '../src/lib/progression.js'
 
 describe('levels', () => {
   it('starts at level 1 with 0 XP', () => {
@@ -44,5 +44,23 @@ describe('visibleRewards', () => {
 describe('lessonStars', () => {
   it('0 mistakes = 3, up to 2 = 2, more = 1', () => {
     expect([0, 1, 2, 3, 9].map(lessonStars)).toEqual([3, 2, 2, 1, 1])
+  })
+})
+
+describe('ageFit', () => {
+  const aud = { minAge: 10, maxAge: 12 }
+  it('fits inside the range', () => {
+    expect(ageFit(aud, 10)).toBe('fit')
+    expect(ageFit(aud, 12)).toBe('fit')
+  })
+  it('is near when the minimum age is at most 2 years higher', () => {
+    expect(ageFit(aud, 9)).toBe('near')
+    expect(ageFit(aud, 8)).toBe('near')
+  })
+  it('is neutral otherwise', () => {
+    expect(ageFit(aud, 7)).toBe('neutral')
+    expect(ageFit(aud, 13)).toBe('neutral')
+    expect(ageFit(aud, null)).toBe('neutral')
+    expect(ageFit(null, 10)).toBe('neutral')
   })
 })

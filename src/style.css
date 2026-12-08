@@ -73,6 +73,9 @@ body:has(.bottom-nav) .page { min-height: calc(100dvh - 60px - var(--nav-space))
 .tags { display: flex; flex-wrap: wrap; gap: .5rem; }
 .tag { white-space: nowrap; background: var(--accent); color: var(--ink); padding: 0 .5rem; box-shadow: 0 0 0 2px var(--line); }
 .tag.warn { background: var(--c-p); }
+.tag.age-fit { background: var(--c-l); }
+.tag.age-near { background: var(--c-Y); }
+.tag.age-neutral { background: var(--c-4); }
 .lock { font-weight: 700; display: flex; gap: .4rem; align-items: center; }
 
 .back { font-weight: 700; display: inline-flex; gap: .4rem; align-items: center; min-height: 44px; }
