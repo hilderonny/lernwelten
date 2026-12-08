@@ -1,0 +1,104 @@
+{
+  "worldId": "europa",
+  "areaId": "people",
+  "lessons": [
+    {
+      "id": "languages",
+      "title": "Sprachen und Sprachfamilien",
+      "topic": "Die drei großen Sprachfamilien Europas (germanisch, romanisch, slawisch) und Sprachen, die zu keiner von ihnen gehören.",
+      "goals": [
+        "Du kannst Sprachen wie Deutsch, Italienisch und Polnisch ihrer Sprachfamilie zuordnen.",
+        "Du kannst an ähnlichen Wörtern (z. B. „Mutter“, „madre“, „matka“) erkennen, dass Sprachen verwandt sind.",
+        "Du kannst Sprachen nennen, die zu keiner der drei großen Familien gehören (z. B. Finnisch, Ungarisch, Griechisch)."
+      ]
+    },
+    {
+      "id": "population",
+      "title": "Wo die Menschen leben",
+      "topic": "Bevölkerungszahl der großen Länder und Bevölkerungsdichte: dicht und dünn besiedelte Gebiete Europas.",
+      "goals": [
+        "Du kannst erklären, was Bevölkerungsdichte bedeutet.",
+        "Du kannst die bevölkerungsreichsten Länder Europas nennen.",
+        "Du kannst dicht und dünn besiedelte Gebiete (z. B. Niederlande, Nordskandinavien) zuordnen und Gründe nennen."
+      ]
+    },
+    {
+      "id": "cities",
+      "title": "Großstädte und Ballungsräume",
+      "topic": "Die größten Städte Europas, Ballungsräume wie Ruhrgebiet oder Randstad und warum Menschen in Städte ziehen.",
+      "goals": [
+        "Du kannst die größten Städte Europas ihrem Land zuordnen.",
+        "Du kannst erklären, was ein Ballungsraum ist, und Beispiele nennen.",
+        "Du kannst Gründe nennen, warum viele Menschen in Städte ziehen."
+      ]
+    },
+    {
+      "id": "agriculture",
+      "title": "Landwirtschaft",
+      "topic": "Was wo in Europa angebaut wird: Getreide in den Ebenen, Oliven und Wein am Mittelmeer, Milchwirtschaft im feuchten Grünland.",
+      "goals": [
+        "Du kannst typische Agrarprodukte ihrer Region zuordnen.",
+        "Du kannst erklären, warum Oliven am Mittelmeer und nicht in Skandinavien wachsen.",
+        "Du kannst Länder nennen, die für ein Produkt bekannt sind (z. B. Spanien für Olivenöl)."
+      ]
+    },
+    {
+      "id": "industry",
+      "title": "Industrie und Energie",
+      "topic": "Wichtige Industrieregionen, Rohstoffe wie Kohle und Nordseeöl und der Wandel zu erneuerbaren Energien.",
+      "goals": [
+        "Du kannst wichtige Industrieregionen Europas auf der Karte finden.",
+        "Du kannst erklären, warum Industrie oft dort entstand, wo es Kohle gab.",
+        "Du kannst erneuerbare Energien Regionen zuordnen (z. B. Wasserkraft in Norwegen, Wind an der Nordsee)."
+      ]
+    },
+    {
+      "id": "tourism",
+      "title": "Tourismus und Verkehr",
+      "topic": "Urlaubsregionen Europas, wichtige Verkehrswege (Häfen, Alpentunnel, Eurotunnel) und was Tourismus für Länder bedeutet.",
+      "goals": [
+        "Du kannst beliebte Urlaubsregionen Europas nennen und ihrem Land zuordnen.",
+        "Du kannst wichtige Verkehrsverbindungen (z. B. Gotthard-Basistunnel, Eurotunnel, Hafen Rotterdam) beschreiben.",
+        "Du kannst Vor- und Nachteile des Tourismus für eine Region nennen."
+      ]
+    },
+    {
+      "id": "review-economy",
+      "title": "Wiederholung: Leben und Arbeiten",
+      "topic": "Wiederholung der Lektionen zu Sprachen, Bevölkerung, Städten und Wirtschaft.",
+      "goals": [
+        "Du kannst Sprachen, Städte und Wirtschaftsregionen sicher zuordnen.",
+        "Du kannst erklären, wie Landschaft und Klima beeinflussen, wo Menschen leben und arbeiten."
+      ]
+    },
+    {
+      "id": "eu-founding",
+      "title": "Die Europäische Union entsteht",
+      "topic": "Warum sich Länder nach dem Zweiten Weltkrieg zusammenschlossen, die sechs Gründerstaaten und das Wachsen der EU auf 27 Mitglieder.",
+      "goals": [
+        "Du kannst erklären, warum die europäische Zusammenarbeit nach dem Zweiten Weltkrieg begann.",
+        "Du kannst die sechs Gründerstaaten nennen.",
+        "Du kannst EU-Mitglieder von europäischen Ländern außerhalb der EU (z. B. Schweiz, Norwegen) unterscheiden."
+      ]
+    },
+    {
+      "id": "eu-everyday",
+      "title": "Die EU im Alltag",
+      "topic": "Was die EU im Alltag bedeutet: der Euro, offene Grenzen im Schengen-Raum, Binnenmarkt und Austausch wie Erasmus.",
+      "goals": [
+        "Du kannst Länder nennen, in denen man mit dem Euro bezahlt, und Länder ohne Euro.",
+        "Du kannst erklären, was der Schengen-Raum für Reisende bedeutet.",
+        "Du kannst Beispiele nennen, wie die EU den Alltag von Jugendlichen beeinflusst."
+      ]
+    },
+    {
+      "id": "review-final",
+      "title": "Abschluss: Menschen in Europa",
+      "topic": "Wiederholung des ganzen Gebiets: Sprachen, Bevölkerung, Wirtschaft und EU.",
+      "goals": [
+        "Du kannst Fragen zu Sprachen, Städten und Wirtschaft Europas sicher beantworten.",
+        "Du kannst die Grundideen der EU (Euro, Schengen, Binnenmarkt) erklären."
+      ]
+    }
+  ]
+}
