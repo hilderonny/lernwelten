@@ -14,6 +14,7 @@ Terms: **world** (Welt) = subject area · **area** (Gebiet) = one learning path 
 - `CLAUDE.md`, `docs/content-guide.md` (subject section under "Subject rules"), `src/content/schema.js` (`World`, `Area`).
 - If the world already exists: its `world.json` and every `areas/*/area.json`. Existing world and area ids must stay unchanged (saves reference them). Never remove an area that has lessons unless the owner explicitly says so.
 - Other worlds' areas if an area could build on them (cross-world `unlock.after`).
+- **Solar systems check (M9):** count the folders in `src/content/worlds/` (including a world you are about to create). If there are **more than 12 worlds** and `src/content/systems.js` does not exist yet, remind the owner at the start of your clarify message: „Es gibt dann mehr als 12 Welten – Zeit für die Sonnensysteme? Plan: `plans/M9-solar-systems.md`.“ Mention it once; continue with the world either way.
 
 ## 2. Clarify (short)
 Ask the owner in **one** message, offering sensible defaults they can just confirm:
