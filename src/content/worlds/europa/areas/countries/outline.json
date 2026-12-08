@@ -1,0 +1,105 @@
+{
+  "worldId": "europa",
+  "areaId": "countries",
+  "lessons": [
+    {
+      "id": "neighbors",
+      "title": "Deutschlands Nachbarn",
+      "topic": "Die neun Nachbarländer Deutschlands, ihre Lage (Himmelsrichtung) und ihre Hauptstädte.",
+      "goals": [
+        "Du kannst alle neun Nachbarländer Deutschlands nennen.",
+        "Du kannst angeben, in welcher Himmelsrichtung ein Nachbarland liegt.",
+        "Du kannst jedem Nachbarland seine Hauptstadt zuordnen."
+      ]
+    },
+    {
+      "id": "west",
+      "title": "Westeuropa",
+      "topic": "Frankreich, Belgien, Niederlande, Luxemburg, Vereinigtes Königreich und Irland mit Hauptstädten und Lage.",
+      "goals": [
+        "Du kannst die Länder Westeuropas nennen und auf einer Karte zuordnen.",
+        "Du kannst ihre Hauptstädte zuordnen.",
+        "Du kannst erklären, welche Länder zum Vereinigten Königreich gehören."
+      ]
+    },
+    {
+      "id": "north",
+      "title": "Nordeuropa",
+      "topic": "Dänemark, Norwegen, Schweden, Finnland und Island: Skandinavien, Nordische Länder und ihre Hauptstädte.",
+      "goals": [
+        "Du kannst die Länder Nordeuropas und ihre Hauptstädte nennen.",
+        "Du kannst Skandinavien von den Nordischen Ländern unterscheiden.",
+        "Du kannst die Länder nach ihrer Lage von West nach Ost ordnen."
+      ]
+    },
+    {
+      "id": "south",
+      "title": "Südeuropa",
+      "topic": "Portugal, Spanien, Italien, Griechenland, Malta und Zypern: die Länder am Mittelmeer und ihre Hauptstädte.",
+      "goals": [
+        "Du kannst die Länder Südeuropas und ihre Hauptstädte nennen.",
+        "Du kannst angeben, auf welcher Halbinsel oder Insel ein Land liegt.",
+        "Du kannst Hauptstädte von bekannten anderen Großstädten unterscheiden (z. B. Madrid und Barcelona)."
+      ]
+    },
+    {
+      "id": "review-west",
+      "title": "Wiederholung: Von Lissabon bis Helsinki",
+      "topic": "Wiederholung der Nachbarn Deutschlands, West-, Nord- und Südeuropas.",
+      "goals": [
+        "Du kannst Länder und Hauptstädte aus den bisherigen Lektionen sicher zuordnen.",
+        "Du kannst ein Land anhand von Lage und Nachbarn erkennen."
+      ]
+    },
+    {
+      "id": "central-east",
+      "title": "Ostmitteleuropa",
+      "topic": "Polen, Tschechien, Slowakei, Ungarn und Slowenien mit Hauptstädten und Nachbarn.",
+      "goals": [
+        "Du kannst die Länder Ostmitteleuropas und ihre Hauptstädte nennen.",
+        "Du kannst Tschechien und die Slowakei sowie Slowenien und die Slowakei sicher unterscheiden.",
+        "Du kannst angeben, welche dieser Länder an Deutschland oder Österreich grenzen."
+      ]
+    },
+    {
+      "id": "east",
+      "title": "Baltikum und Osteuropa",
+      "topic": "Estland, Lettland, Litauen, Belarus, Ukraine, Moldau und Russland (europäischer Teil) mit Hauptstädten.",
+      "goals": [
+        "Du kannst die drei baltischen Staaten von Nord nach Süd ordnen und ihre Hauptstädte nennen.",
+        "Du kannst die Länder Osteuropas und ihre Hauptstädte nennen.",
+        "Du kannst erklären, dass Russland zu Europa und Asien gehört und seine Hauptstadt in Europa liegt."
+      ]
+    },
+    {
+      "id": "southeast",
+      "title": "Südosteuropa und Balkan",
+      "topic": "Rumänien, Bulgarien, Kroatien, Bosnien und Herzegowina, Serbien, Montenegro, Kosovo, Nordmazedonien und Albanien mit Hauptstädten.",
+      "goals": [
+        "Du kannst die Länder Südosteuropas nennen und grob auf der Karte zuordnen.",
+        "Du kannst ihre Hauptstädte zuordnen.",
+        "Du kannst angeben, welche dieser Länder an der Adria und welche am Schwarzen Meer liegen."
+      ]
+    },
+    {
+      "id": "microstates",
+      "title": "Die Zwerge Europas",
+      "topic": "Die Kleinstaaten Andorra, Monaco, Liechtenstein, San Marino und Vatikanstadt: Lage, Hauptorte und Besonderheiten.",
+      "goals": [
+        "Du kannst die fünf Kleinstaaten nennen und sagen, von welchen Ländern sie umgeben sind.",
+        "Du kannst die Vatikanstadt als kleinstes Land der Welt erkennen.",
+        "Du kannst Kleinstaaten nach ihrer Fläche ordnen."
+      ]
+    },
+    {
+      "id": "review-all",
+      "title": "Großer Europa-Check",
+      "topic": "Abschlusswiederholung aller Regionen: Länder, Hauptstädte, Nachbarn und Lage.",
+      "goals": [
+        "Du kannst zu jedem Land Europas die Hauptstadt nennen.",
+        "Du kannst ein Land seiner Region zuordnen.",
+        "Du kannst ein Land anhand von Hinweisen zu Lage und Nachbarn erraten."
+      ]
+    }
+  ]
+}
