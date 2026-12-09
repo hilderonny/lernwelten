@@ -1,0 +1,154 @@
+{
+  "id": "population",
+  "title": "Wo die Menschen leben",
+  "intro": "Du lernst, wie viele Menschen in Europa leben und wo es eng oder leer ist.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Wie viele Menschen?",
+      "text": "In Europa leben etwa 740 Millionen Menschen. Die meisten Einwohner hat Russland: etwa 145 Millionen, die meisten davon im europäischen Teil.\n\nIn der Europäischen Union hat Deutschland die meisten Einwohner, etwa 84 Millionen. Danach folgen Frankreich (etwa 68 Millionen), Italien (etwa 59 Millionen), Spanien (etwa 49 Millionen) und Polen (etwa 37 Millionen).",
+      "tip": "Russland hat die meisten Einwohner Europas, Deutschland die meisten in der EU."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welches Land der Europäischen Union hat die meisten Einwohner?",
+      "options": [
+        "Deutschland",
+        "Frankreich",
+        "Italien",
+        "Spanien"
+      ],
+      "answer": 0,
+      "explanation": "Mit etwa 84 Millionen Menschen liegt Deutschland in der EU vorn. Nur Russland hat in Europa noch mehr Einwohner."
+    },
+    {
+      "id": "e2",
+      "type": "order",
+      "prompt": "Ordne die Länder nach ihrer Einwohnerzahl. Das Land mit den meisten Einwohnern kommt zuerst.",
+      "items": [
+        "Deutschland",
+        "Italien",
+        "Spanien",
+        "Polen"
+      ],
+      "explanation": "Deutschland hat etwa 84, Italien etwa 59, Spanien etwa 49 und Polen etwa 37 Millionen Einwohner."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Eng oder leer: die Bevölkerungsdichte",
+      "text": "Stell dir zwei Pausenhöfe vor: Auf beiden spielen 100 Kinder, aber einer ist viel kleiner. Dort ist es enger.\n\nSo ist es auch bei Ländern. Die Bevölkerungsdichte sagt, wie viele Menschen im Durchschnitt auf einem Quadratkilometer (km²) leben. Du rechnest: Einwohner geteilt durch Fläche.\n\nIn Deutschland sind es etwa 235 Menschen pro km², in den Niederlanden über 500, in Island nur etwa 4.",
+      "tip": "Bevölkerungsdichte = Einwohner geteilt durch Fläche, angegeben in Menschen pro km².",
+      "image": {
+        "sprite": "ill-europa-density",
+        "alt": "Links stehen viele Häuser dicht an dicht, rechts stehen nur ein Baum und ein Haus"
+      }
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Die Bevölkerungsdichte gibt an, wie viele Menschen im Durchschnitt auf einem ___ leben.",
+      "answers": [
+        "Quadratkilometer"
+      ],
+      "distractors": [
+        "Kilometer",
+        "Kubikmeter"
+      ],
+      "explanation": "Die Dichte bezieht sich auf eine Fläche. Darum rechnet man in Menschen pro Quadratkilometer."
+    },
+    {
+      "id": "e4",
+      "type": "input",
+      "prompt": "Auf einer Insel mit 10 km² Fläche leben 500 Menschen. Wie viele Menschen leben dort pro km²?",
+      "answers": [
+        "50",
+        "50 pro km²",
+        "50 Menschen"
+      ],
+      "explanation": "500 geteilt durch 10 ergibt 50. Auf jedem Quadratkilometer leben im Durchschnitt 50 Menschen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Wo es eng wird",
+      "text": "Dicht besiedelt sind Gebiete mit flachem, fruchtbarem Land, mit Häfen an Küsten und Flüssen und mit vielen Arbeitsplätzen.\n\nBeispiele sind die Niederlande und Belgien, das Ruhrgebiet in Deutschland, der Südosten Englands rund um London und die Po-Ebene in Norditalien.",
+      "tip": "Flaches, fruchtbares Land und viele Arbeitsplätze ziehen viele Menschen an."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Die Niederlande sind dichter besiedelt als Deutschland.",
+      "answer": true,
+      "explanation": "In den Niederlanden leben über 500 Menschen pro km², in Deutschland etwa 235."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Wo es leer bleibt",
+      "text": "Dünn besiedelt sind Gebiete mit langen, kalten Wintern, wenig Ackerland oder steilen Bergen. Dort gibt es nur wenige Arbeitsplätze und Städte.\n\nBeispiele sind der Norden Skandinaviens, Island, der Norden Russlands und die Gipfelregionen der Hochgebirge.",
+      "tip": "Kälte, steile Berge und wenig Ackerland halten die Bevölkerungsdichte niedrig."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Gebiete sind dünn besiedelt? Wähle alle passenden aus.",
+      "options": [
+        "Island",
+        "Nordskandinavien",
+        "Niederlande",
+        "Ruhrgebiet",
+        "Belgien"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Im kalten Norden leben nur wenige Menschen. Die Niederlande, Belgien und das Ruhrgebiet gehören zu den am dichtesten besiedelten Gebieten Europas."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Warum leben im Norden Skandinaviens nur wenige Menschen?",
+      "options": [
+        "Die Winter sind lang und kalt, und es gibt wenig Ackerland.",
+        "Dort gibt es zu viele große Städte.",
+        "Das Land liegt am Mittelmeer.",
+        "Dort ist es das ganze Jahr sehr heiß."
+      ],
+      "answer": 0,
+      "explanation": "Wo es lange kalt ist und kaum etwas wächst, gibt es wenig Arbeit. Darum ziehen nur wenige Menschen dorthin."
+    },
+    {
+      "id": "e8",
+      "type": "match",
+      "prompt": "Ordne jedem Gebiet den passenden Grund für seine Besiedlung zu.",
+      "pairs": [
+        {
+          "left": "Niederlande",
+          "right": "flaches, fruchtbares Land und große Häfen"
+        },
+        {
+          "left": "Ruhrgebiet",
+          "right": "viele Arbeitsplätze in Städten"
+        },
+        {
+          "left": "Nordskandinavien",
+          "right": "lange, kalte Winter"
+        },
+        {
+          "left": "Gipfel der Alpen",
+          "right": "steile Hänge, kaum Ackerland"
+        }
+      ],
+      "explanation": "Die Natur und die Arbeitsplätze bestimmen, wo sich viele Menschen niederlassen und wo es leer bleibt."
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "extremes",
+  "title": "Ganz außen, ganz extrem",
+  "intro": "Du lernst die äußersten Punkte Europas und seine Temperatur-Rekorde kennen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Das Nordkap",
+      "text": "Das Nordkap in Norwegen ist eine steile Klippe hoch über dem Nordpolarmeer. Viele Reisende fahren hin, um am „Ende Europas“ zu stehen. Oben steht eine große Weltkugel aus Metall.\n\nAber Vorsicht: Das Nordkap liegt auf einer Insel. Der nördlichste Punkt des Festlands liegt etwas weiter östlich und heißt Kinnarodden. Er ist kaum bekannt, weil keine Straße hinführt.",
+      "tip": "Das Nordkap in Norwegen liegt auf einer Insel, nicht auf dem Festland.",
+      "image": {
+        "sprite": "ill-europa-north-cape",
+        "alt": "Eine steile Klippe über dem Meer, oben steht eine Weltkugel aus Metall"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Das Nordkap ist der nördlichste Punkt des europäischen Festlands.",
+      "answer": false,
+      "explanation": "Das Nordkap liegt auf einer Insel. Der nördlichste Festlandpunkt ist Kinnarodden, ebenfalls in Norwegen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Süden und Westen",
+      "text": "Der südlichste Punkt des Festlands liegt bei Tarifa in Spanien an der Straße von Gibraltar. Von dort sind es nur etwa 14 Kilometer bis Afrika.\n\nDer westlichste Punkt des Festlands ist das Cabo da Roca in Portugal, eine Klippe am Atlantik.\n\nZählt man Inseln mit, liegen die Rekorde woanders: Island reicht weiter nach Westen, und die griechische Insel Gavdos südlich von Kreta liegt weiter im Süden.",
+      "tip": "Süden: Tarifa (Spanien). Westen: Cabo da Roca (Portugal). Mit Inseln liegen die Rekorde woanders."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "In welchem Land liegt der äußerste Punkt?",
+      "pairs": [
+        {
+          "left": "Nordkap",
+          "right": "Norwegen"
+        },
+        {
+          "left": "Tarifa",
+          "right": "Spanien"
+        },
+        {
+          "left": "Cabo da Roca",
+          "right": "Portugal"
+        }
+      ],
+      "explanation": "Das Nordkap liegt im hohen Norden Norwegens, Tarifa an der Südspitze Spaniens und das Cabo da Roca an der Atlantikküste Portugals."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Welcher Ort ist der westlichste Punkt des europäischen Festlands?",
+      "options": [
+        "Cabo da Roca",
+        "Tarifa",
+        "Nordkap",
+        "Gavdos"
+      ],
+      "answer": 0,
+      "explanation": "Das Cabo da Roca in Portugal ragt am weitesten in den Atlantik. Gavdos ist eine Insel und zählt nicht zum Festland."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Welche Aussagen stimmen? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Island reicht weiter nach Westen als das Cabo da Roca.",
+        "Die Insel Gavdos liegt weiter im Süden als Tarifa.",
+        "Tarifa liegt auf einer Insel.",
+        "Von Tarifa sind es nur etwa 14 Kilometer bis Afrika."
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Tarifa liegt auf dem Festland. Inseln wie Island und Gavdos reichen weiter hinaus – darum kommt es darauf an, ob Inseln mitzählen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Hauptstadt im Norden, Grenze im Osten",
+      "text": "Reykjavík, die Hauptstadt Islands, ist die nördlichste Hauptstadt eines Staates auf der ganzen Welt.\n\nIm Osten gibt es keinen einzelnen äußersten Punkt. Dort endet Europa an einer festgelegten Grenze, meist am Uralgebirge und am Fluss Ural.",
+      "tip": "Reykjavík ist die nördlichste Hauptstadt der Welt."
+    },
+    {
+      "id": "e5",
+      "type": "input",
+      "prompt": "Wie heißt die nördlichste Hauptstadt der Welt?",
+      "answers": [
+        "Reykjavík",
+        "Reykjavik"
+      ],
+      "explanation": "Reykjavík ist die Hauptstadt Islands und liegt weiter im Norden als jede andere Hauptstadt."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Am heißesten, am kältesten",
+      "text": "Die höchste Temperatur in Europa wurde 2021 auf der Insel Sizilien in Italien gemessen: 48,8 °C.\n\nDie tiefste Temperatur wurde 1978 im Norden Russlands gemessen: −58,1 °C. Eine Tiefkühltruhe ist mit etwa −18 °C viel wärmer.",
+      "tip": "Hitzerekord: 48,8 °C auf Sizilien. Kälterekord: −58,1 °C im Norden Russlands."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Der Hitzerekord Europas wurde auf ___ gemessen, der Kälterekord im Norden von ___.",
+      "answers": [
+        "Sizilien",
+        "Russland"
+      ],
+      "distractors": [
+        "Island",
+        "Spanien",
+        "Norwegen"
+      ],
+      "explanation": "48,8 °C wurden 2021 auf Sizilien gemessen, −58,1 °C im Jahr 1978 im Norden Russlands."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "Wie heiß war es beim Hitzerekord Europas?",
+      "options": [
+        "48,8 °C",
+        "38,8 °C",
+        "58,1 °C",
+        "42,5 °C"
+      ],
+      "answer": 0,
+      "explanation": "48,8 °C wurden 2021 auf Sizilien gemessen – so heiß war es in Europa noch nie."
+    }
+  ]
+}

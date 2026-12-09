@@ -1,0 +1,174 @@
+{
+  "id": "final-quiz",
+  "title": "Das große Rekord- und Flaggen-Quiz",
+  "intro": "Du wiederholst alle Rekorde und Flaggen dieses Gebiets.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Rekorde der Natur",
+      "text": "Höchster Berg: der Elbrus im Kaukasus oder der Mont Blanc in den Alpen, je nachdem, wo man die Grenze zieht. Höchster aktiver Vulkan: der Ätna auf Sizilien.\n\nGrößter See: der Ladogasee, tiefster See: der Hornindalsvatnet in Norwegen. Längster Fluss: die Wolga, die Donau fließt durch zehn Länder.\n\nGrößte Insel: Großbritannien, größte Halbinsel: die Skandinavische Halbinsel.",
+      "tip": "Bei manchen Rekorden entscheidet, wo man die Grenze zieht oder ob Inseln mitzählen."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Welcher Rekord gehört zu welchem Ort?",
+      "pairs": [
+        {
+          "left": "Längster Fluss Europas",
+          "right": "Wolga"
+        },
+        {
+          "left": "Tiefster See Europas",
+          "right": "Hornindalsvatnet"
+        },
+        {
+          "left": "Größte Insel Europas",
+          "right": "Großbritannien"
+        },
+        {
+          "left": "Höchster aktiver Vulkan Europas",
+          "right": "Ätna"
+        }
+      ],
+      "explanation": "Die Wolga fließt durch Russland, der Hornindalsvatnet liegt in Norwegen, der Ätna auf Sizilien."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Warum gilt mal der Elbrus und mal der Mont Blanc als höchster Berg Europas?",
+      "options": [
+        "Weil die Grenze Europas im Kaukasus unterschiedlich gezogen wird",
+        "Weil der Elbrus jedes Jahr kleiner wird",
+        "Weil der Mont Blanc in zwei Ländern liegt",
+        "Weil man Berge nicht genau messen kann"
+      ],
+      "answer": 0,
+      "explanation": "Liegt der Kaukasus nach der gezogenen Grenze in Europa, ist der Elbrus der höchste. Sonst ist es der Mont Blanc."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Länder, Menschen, Extreme",
+      "text": "Größtes Land: Russland, ganz in Europa: die Ukraine. Kleinstes Land der Welt: die Vatikanstadt. Am dichtesten besiedelt: Monaco.\n\nÄußerste Festlandpunkte: Tarifa in Spanien im Süden, das Cabo da Roca in Portugal im Westen. Das Nordkap in Norwegen liegt auf einer Insel. Nördlichste Hauptstadt: Reykjavík.\n\nHitzerekord: 48,8 °C auf Sizilien, Kälterekord: −58,1 °C im Norden Russlands.",
+      "tip": "Bei Ländern unterscheidest du Rekorde nach Fläche und nach Einwohnern."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Die Vatikanstadt ist das kleinste Land der Welt.",
+      "answer": true,
+      "explanation": "Die Vatikanstadt mitten in Rom ist nur etwa so groß wie 60 Fußballfelder."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Der südlichste Punkt des Festlands liegt bei ___ in Spanien, der westlichste am Cabo da Roca in ___.",
+      "answers": [
+        "Tarifa",
+        "Portugal"
+      ],
+      "distractors": [
+        "Gibraltar",
+        "Spanien",
+        "Sizilien"
+      ],
+      "explanation": "Tarifa liegt an der Straße von Gibraltar, das Cabo da Roca an der Atlantikküste Portugals."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Streifen",
+      "text": "Achte bei Flaggen auf die Streifenrichtung und die Farben in ihrer Reihenfolge.\n\nTrikoloren haben drei Streifen in drei Farben, zum Beispiel Deutschland, Italien, Irland, Ungarn oder Russland. Manche Flaggen sind fast gleich, dann entscheidet eine Farbe oder ein Wappen.",
+      "tip": "Streifenrichtung und Farbreihenfolge verraten das Land."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Die Flagge Deutschlands hat die Querstreifen Schwarz, Rot, Gold.",
+      "answer": true,
+      "explanation": "Schwarz oben, Rot in der Mitte, Gold unten. Belgien hat ähnliche Farben, aber längs."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Flaggen haben Querstreifen in Weiß, Blau und Rot? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Russland",
+        "Slowakei",
+        "Slowenien",
+        "Frankreich",
+        "Niederlande"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Russland, die Slowakei und Slowenien haben Weiß, Blau, Rot quer. Frankreich hat Blau-Weiß-Rot längs, die Niederlande Rot-Weiß-Blau quer."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Welches Land hat die Längsstreifen Blau, Gelb, Rot ohne Wappen?",
+      "answers": [
+        "Rumänien"
+      ],
+      "explanation": "Rumäniens Flagge ist schlicht. Moldau und Andorra haben dieselben Farben mit Wappen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Kreuze und Symbole",
+      "text": "Die nordischen Länder haben ein zur Fahnenstange verschobenes Kreuz, Vorbild ist Dänemark. Die Schweiz hat eine quadratische Flagge mit einem Kreuz in der Mitte.\n\nManche Flaggen zeigen ein Wappen, einen Adler wie Albanien oder sogar eine Landkarte wie Zypern und Kosovo.",
+      "tip": "Kreuz, Wappen, Adler oder Landkarte: Symbole machen Flaggen unverwechselbar."
+    },
+    {
+      "id": "e8",
+      "type": "match",
+      "prompt": "Welche Flagge gehört zu welchem Land?",
+      "pairs": [
+        {
+          "left": "Gelbes Kreuz auf Blau",
+          "right": "Schweden"
+        },
+        {
+          "left": "Grün, Weiß, Orange längs",
+          "right": "Irland"
+        },
+        {
+          "left": "Schwarzer Doppeladler auf Rot",
+          "right": "Albanien"
+        },
+        {
+          "left": "Weiße Flagge mit Insel und Olivenzweigen",
+          "right": "Zypern"
+        },
+        {
+          "left": "Blaues Kreuz auf Weiß",
+          "right": "Finnland"
+        }
+      ],
+      "explanation": "Kreuz, Streifen, Adler, Landkarte: Jede dieser Flaggen hat ein eigenes Erkennungszeichen."
+    },
+    {
+      "id": "e9",
+      "type": "choice",
+      "prompt": "Welche Flagge ist quadratisch?",
+      "options": [
+        "Die Flagge der Schweiz",
+        "Die Flagge Dänemarks",
+        "Die Flagge Polens",
+        "Die Flagge Norwegens"
+      ],
+      "answer": 0,
+      "explanation": "Die Schweizer Flagge ist quadratisch mit einem weißen Kreuz in der Mitte."
+    }
+  ]
+}

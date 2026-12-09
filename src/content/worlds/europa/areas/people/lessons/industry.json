@@ -1,0 +1,169 @@
+{
+  "id": "industry",
+  "title": "Industrie und Energie",
+  "intro": "Du lernst, wo in Europa Industrie entstand und woher heute die Energie kommt.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Fabriken bei der Kohle",
+      "text": "Vor etwa 250 Jahren begann in England die Industrialisierung: Maschinen in Fabriken ersetzten die Handarbeit. Angetrieben wurden sie von Dampfmaschinen, die Kohle verbrannten.\n\nKohle ist schwer und teuer zu transportieren. Darum baute man die Fabriken dort, wo Kohle im Boden lag – so wie eine Bäckerei am besten direkt neben der Mühle steht.\n\nSo entstanden Industriegebiete in Mittelengland, im Ruhrgebiet in Deutschland und in Oberschlesien in Polen.",
+      "tip": "Die ersten Industriegebiete entstanden dort, wo es Kohle gab.",
+      "image": {
+        "sprite": "ill-europa-factory",
+        "alt": "Eine Fabrik mit rauchenden Schornsteinen, davor ein Haufen schwarzer Kohle"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "In welchem Land begann die Industrialisierung?",
+      "options": [
+        "England",
+        "Spanien",
+        "Griechenland",
+        "Finnland"
+      ],
+      "answer": 0,
+      "explanation": "In England gab es viel Kohle und Eisenerz. Dort liefen die ersten Dampfmaschinen in Fabriken."
+    },
+    {
+      "id": "e2",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Viele Fabriken entstanden dort, wo es ___ im Boden gab.",
+      "answers": [
+        "Kohle"
+      ],
+      "distractors": [
+        "Sand",
+        "Salz"
+      ],
+      "explanation": "Die Dampfmaschinen brauchten riesige Mengen Kohle. Kurze Wege sparten viel Arbeit und Geld."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Vom Bergwerk zur Universität",
+      "text": "Heute ist Kohle aus Europa meist zu teuer, und beim Verbrennen schadet sie dem Klima. Viele Bergwerke wurden geschlossen. In Deutschland wird seit 2018 keine Steinkohle mehr abgebaut.\n\nDas Ruhrgebiet hat sich gewandelt: Heute gibt es dort Universitäten, Firmen und Museen in alten Zechen.\n\nWichtige Industrien in Europa sind heute zum Beispiel der Autobau, etwa in Wolfsburg, Stuttgart und München, und die Chemie am Rhein.",
+      "tip": "Die Kohlebergwerke im Ruhrgebiet sind geschlossen; heute prägen andere Industrien Europa."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "In Deutschland wird heute noch viel Steinkohle abgebaut.",
+      "answer": false,
+      "explanation": "Das letzte Steinkohlebergwerk Deutschlands wurde 2018 geschlossen."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Ordne jedes Industriegebiet seinem Land zu.",
+      "pairs": [
+        {
+          "left": "Ruhrgebiet",
+          "right": "Deutschland"
+        },
+        {
+          "left": "Oberschlesien",
+          "right": "Polen"
+        },
+        {
+          "left": "Mittelengland",
+          "right": "Vereinigtes Königreich"
+        }
+      ],
+      "explanation": "Alle drei Gebiete wurden durch ihre Kohle zu großen Industrieregionen."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Öl und Gas aus der Nordsee",
+      "text": "Unter dem Boden der Nordsee liegen Erdöl und Erdgas. Bohrinseln mitten im Meer holen es nach oben.\n\nDen größten Teil fördern Norwegen und das Vereinigte Königreich. Wie Kohle sind Öl und Gas aber nicht erneuerbar: Irgendwann sind sie aufgebraucht, und beim Verbrennen entsteht CO₂.",
+      "tip": "Norwegen und das Vereinigte Königreich fördern Öl und Gas aus der Nordsee."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Welche zwei Länder fördern das meiste Öl und Gas aus der Nordsee?",
+      "options": [
+        "Norwegen und das Vereinigte Königreich",
+        "Spanien und Portugal",
+        "Polen und Tschechien",
+        "Italien und Griechenland"
+      ],
+      "answer": 0,
+      "explanation": "Die Nordsee liegt zwischen Großbritannien und Norwegen. Die meisten Bohrinseln gehören zu diesen beiden Ländern."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Energie, die nicht ausgeht",
+      "text": "Erneuerbare Energien gehen nicht zu Ende: Wind, Sonne, Wasser und die Wärme aus der Erde. Jedes Land nutzt, was seine Natur bietet.\n\nNorwegen hat viele Berge und viel Regen. Fast der ganze Strom kommt dort aus Wasserkraft.\n\nAn den windigen Küsten von Nord- und Ostsee drehen sich Windräder. Dänemark gewinnt mehr als die Hälfte seines Stroms aus Wind.\n\nIm sonnigen Spanien gibt es große Solaranlagen. Island nutzt die Wärme seiner Vulkane.",
+      "tip": "Wasserkraft in Norwegen, Wind an der Nordsee, Sonne im Süden, Erdwärme in Island.",
+      "image": {
+        "sprite": "ill-europa-windfarm",
+        "alt": "Drei weiße Windräder stehen im blauen Meer vor einer Küste"
+      }
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Energiequellen sind erneuerbar? Wähle alle passenden aus.",
+      "options": [
+        "Wind",
+        "Sonne",
+        "Wasserkraft",
+        "Kohle",
+        "Erdöl"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Wind, Sonne und fließendes Wasser gibt es immer wieder neu. Kohle und Erdöl sind irgendwann aufgebraucht."
+    },
+    {
+      "id": "e7",
+      "type": "match",
+      "prompt": "Ordne jedem Land die Energiequelle zu, für die es bekannt ist.",
+      "pairs": [
+        {
+          "left": "Norwegen",
+          "right": "Wasserkraft"
+        },
+        {
+          "left": "Dänemark",
+          "right": "Windkraft"
+        },
+        {
+          "left": "Spanien",
+          "right": "Sonnenenergie"
+        },
+        {
+          "left": "Island",
+          "right": "Erdwärme"
+        }
+      ],
+      "explanation": "Berge und Regen, Wind an der Küste, viel Sonne oder Vulkane: Die Natur bestimmt die beste Energiequelle."
+    },
+    {
+      "id": "e8",
+      "type": "choice",
+      "prompt": "Warum eignet sich Norwegen besonders gut für Wasserkraft?",
+      "options": [
+        "Es hat viele Berge und viel Regen.",
+        "Es ist sehr flach und trocken.",
+        "Dort scheint fast immer die Sonne.",
+        "Es hat viele aktive Vulkane."
+      ],
+      "answer": 0,
+      "explanation": "Regenwasser sammelt sich in den Bergen und stürzt ins Tal. Diese Kraft treibt Turbinen an, die Strom erzeugen."
+    }
+  ]
+}

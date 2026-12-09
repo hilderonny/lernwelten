@@ -1,0 +1,149 @@
+{
+  "id": "eu-founding",
+  "title": "Die Europäische Union entsteht",
+  "intro": "Du lernst, warum sich Länder Europas zusammengeschlossen haben und wer heute zur EU gehört.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Nie wieder Krieg",
+      "text": "Im Zweiten Weltkrieg von 1939 bis 1945 kämpften viele Länder Europas gegeneinander. Millionen Menschen starben, viele Städte waren zerstört.\n\nDanach wollten Politiker erreichen, dass es nie wieder Krieg zwischen diesen Ländern gibt. Ihre Idee: Statt Gegner zu sein, sollten die Länder eng zusammenarbeiten – wie Mannschaften, die sich zu einem gemeinsamen Verein mit gemeinsamen Regeln zusammenschließen.",
+      "tip": "Die europäische Zusammenarbeit begann nach dem Zweiten Weltkrieg, um den Frieden zu sichern."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Was war das wichtigste Ziel der europäischen Zusammenarbeit nach dem Zweiten Weltkrieg?",
+      "options": [
+        "dauerhafter Frieden zwischen den Ländern",
+        "eine gemeinsame Sprache für alle",
+        "eine gemeinsame Fußballmannschaft",
+        "ein gemeinsamer König"
+      ],
+      "answer": 0,
+      "explanation": "Wer eng zusammenarbeitet und voneinander abhängt, führt keinen Krieg gegeneinander."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Sechs Länder fangen an",
+      "text": "1951 gründeten sechs Länder die Montanunion: Belgien, Deutschland, Frankreich, Italien, Luxemburg und die Niederlande. Sie verwalteten Kohle und Stahl gemeinsam. Diese waren damals wichtig, um Waffen zu bauen – so konnte kein Land heimlich für einen Krieg aufrüsten.\n\n1957 unterschrieben dieselben sechs Länder in Rom die Römischen Verträge. Damit schufen sie einen gemeinsamen Markt für ihre Waren.",
+      "tip": "Gründer: Belgien, Deutschland, Frankreich, Italien, Luxemburg und die Niederlande."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Welche Länder gehörten zu den sechs Gründern? Wähle alle passenden aus.",
+      "options": [
+        "Frankreich",
+        "Italien",
+        "Belgien",
+        "Spanien",
+        "Vereinigtes Königreich"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Die sechs Gründer waren Belgien, Deutschland, Frankreich, Italien, Luxemburg und die Niederlande. Spanien und das Vereinigte Königreich kamen später dazu."
+    },
+    {
+      "id": "e3",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "In der Montanunion verwalteten sechs Länder gemeinsam Kohle und ___.",
+      "answers": [
+        "Stahl"
+      ],
+      "distractors": [
+        "Erdöl",
+        "Weizen"
+      ],
+      "explanation": "Kohle und Stahl brauchte man für Waffen. Gemeinsam verwaltet, konnte kein Land heimlich aufrüsten."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Warum verwalteten die Länder Kohle und Stahl gemeinsam?",
+      "options": [
+        "So konnte kein Land heimlich für einen Krieg aufrüsten.",
+        "Weil es in Europa keine Kohle mehr gab.",
+        "Damit Kohle teurer wurde.",
+        "Weil nur ein Land Stahl herstellen durfte."
+      ],
+      "answer": 0,
+      "explanation": "Was alle gemeinsam kontrollieren, kann keiner allein gegen die anderen verwenden."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die Gemeinschaft wächst",
+      "text": "Nach und nach kamen weitere Länder dazu, zum Beispiel 1973 Dänemark, Irland und das Vereinigte Königreich und in den 1980er-Jahren Griechenland, Spanien und Portugal.\n\nSeit 1993 heißt die Gemeinschaft Europäische Union (EU). 2004 traten auf einmal zehn Länder bei, die meisten im Osten, etwa Polen und Tschechien.\n\n2020 ist das Vereinigte Königreich wieder ausgetreten. Heute hat die EU 27 Mitgliedsländer.",
+      "tip": "Aus 6 Gründern wurden 27 Mitgliedsländer; das Vereinigte Königreich trat 2020 aus.",
+      "image": {
+        "sprite": "ill-europa-eu-flag",
+        "alt": "Die Flagge der EU: ein Kreis aus zwölf gelben Sternen auf blauem Grund"
+      }
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "prompt": "Bring die Ereignisse in die richtige zeitliche Reihenfolge. Das früheste kommt zuerst.",
+      "items": [
+        "Gründung der Montanunion",
+        "Römische Verträge",
+        "Die Gemeinschaft heißt Europäische Union",
+        "Zehn Länder treten auf einmal bei",
+        "Das Vereinigte Königreich tritt aus"
+      ],
+      "explanation": "1951 Montanunion, 1957 Römische Verträge, 1993 Name EU, 2004 große Erweiterung, 2020 Austritt des Vereinigten Königreichs."
+    },
+    {
+      "id": "e6",
+      "type": "input",
+      "prompt": "Wie viele Mitgliedsländer hat die EU heute?",
+      "answers": [
+        "27",
+        "siebenundzwanzig"
+      ],
+      "explanation": "Nach dem Austritt des Vereinigten Königreichs im Jahr 2020 hat die EU 27 Mitglieder."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Nicht alle sind dabei",
+      "text": "Nicht alle Länder Europas gehören zur EU. Die Schweiz, Norwegen, Island und Liechtenstein arbeiten eng mit der EU zusammen, sind aber keine Mitglieder. Auch das Vereinigte Königreich gehört seit 2020 nicht mehr dazu.\n\nManche Länder möchten Mitglied werden, zum Beispiel Serbien, Albanien, Montenegro und die Ukraine.",
+      "tip": "Die Schweiz, Norwegen und das Vereinigte Königreich sind keine EU-Mitglieder."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Länder gehören nicht zur EU? Wähle alle passenden aus.",
+      "options": [
+        "Schweiz",
+        "Norwegen",
+        "Vereinigtes Königreich",
+        "Österreich",
+        "Polen"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Österreich ist seit 1995 dabei, Polen seit 2004. Die Schweiz und Norwegen waren nie Mitglied, das Vereinigte Königreich ist ausgetreten."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "Das Vereinigte Königreich ist im Jahr 2020 aus der EU ausgetreten.",
+      "answer": true,
+      "explanation": "Diesen Austritt nennt man auch „Brexit“ – aus „Britain“ und „exit“, dem englischen Wort für Ausgang."
+    }
+  ]
+}

@@ -280,3 +280,13 @@ The curriculum of an area lives in `areas/<area>/outline.json` (schema `Outline`
   | Altitude zones | floors of a building |
   | Wax layer of hard-leaved plants | cling film keeping bread from drying out |
   | CO₂ in the air | a thicker blanket |
+  | Language family | siblings who look alike |
+  | Population density | the same number of children on a small or a large schoolyard |
+  | Conurbation (Ballungsraum) | raindrops on a window running together into one puddle |
+  | Industry next to the coal | a bakery right next to the mill |
+  | Rotterdam | the entrance gate to Europe |
+  | European cooperation (EU) | teams joining one club with common rules |
+  | Schengen area | moving from room to room in the same flat |
+  | Area vs. depth of a lake | paddling pool (large, shallow) vs. diving pool (small, deep) |
+  | Flag | a team jersey (Trikot): colours and pattern show who it belongs to |
+  | Coat of arms on a flag | the club badge on the jersey |

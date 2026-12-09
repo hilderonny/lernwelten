@@ -1,0 +1,170 @@
+{
+  "id": "tourism",
+  "title": "Tourismus und Verkehr",
+  "intro": "Du lernst die beliebtesten Reiseziele und die wichtigsten Verkehrswege Europas kennen.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Urlaub am Meer",
+      "text": "Die beliebtesten Urlaubsziele Europas liegen am Mittelmeer: Dort ist es im Sommer warm, sonnig und trocken.\n\nViele Menschen reisen nach Spanien, zum Beispiel auf die Insel Mallorca, nach Italien, etwa auf die Insel Sizilien, nach Griechenland mit seinen vielen Inseln wie Kreta und an die Küste Kroatiens.\n\nFrankreich ist das Land, das jedes Jahr die meisten Touristen der ganzen Welt besuchen.",
+      "tip": "Am Mittelmeer liegen die beliebtesten Urlaubsziele; Frankreich ist das meistbesuchte Land der Welt."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Ordne jede Urlaubsinsel ihrem Land zu.",
+      "pairs": [
+        {
+          "left": "Mallorca",
+          "right": "Spanien"
+        },
+        {
+          "left": "Kreta",
+          "right": "Griechenland"
+        },
+        {
+          "left": "Sizilien",
+          "right": "Italien"
+        }
+      ],
+      "explanation": "Alle drei Inseln liegen im Mittelmeer und gehören zu den beliebtesten Reisezielen Europas."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Welches Land besuchen jedes Jahr die meisten Touristen der Welt?",
+      "options": [
+        "Frankreich",
+        "Norwegen",
+        "Polen",
+        "Irland"
+      ],
+      "answer": 0,
+      "explanation": "Paris, die Alpen und die Küsten am Mittelmeer und Atlantik locken jedes Jahr sehr viele Menschen nach Frankreich."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Berge und Städte",
+      "text": "Im Winter fahren viele Menschen in die Alpen zum Skifahren, vor allem nach Österreich, in die Schweiz, nach Frankreich und Italien. Im Sommer wandern sie dort.\n\nBeliebt sind auch Städtereisen: nach Paris, Rom, London, Barcelona oder Venedig.",
+      "tip": "Die Alpen locken im Winter und im Sommer Touristen an."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "In die Alpen kommen Touristen nur im Winter.",
+      "answer": false,
+      "explanation": "Im Winter kommen Skifahrer, im Sommer Wanderer und Bergsteiger. Die Alpen sind das ganze Jahr ein Reiseziel."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Das Tor zu Europa",
+      "text": "Viele Waren kommen mit riesigen Containerschiffen aus anderen Kontinenten. Der größte Hafen Europas ist Rotterdam in den Niederlanden – wie ein großes Eingangstor für Europa.\n\nVon dort geht es weiter mit Lastwagen, Zügen oder Schiffen auf dem Rhein. Der Rhein ist die wichtigste Wasserstraße Europas.",
+      "tip": "Rotterdam ist der größte Hafen Europas, der Rhein die wichtigste Wasserstraße.",
+      "image": {
+        "sprite": "ill-europa-port",
+        "alt": "Ein Containerschiff mit bunten Containern liegt neben einem Kran im Hafen"
+      }
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Welcher ist der größte Hafen Europas?",
+      "options": [
+        "Rotterdam",
+        "Marseille",
+        "Neapel",
+        "Danzig"
+      ],
+      "answer": 0,
+      "explanation": "Rotterdam liegt an der Mündung des Rheins in die Nordsee. Von dort gelangen Waren schnell ins Innere Europas."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Durch Berge und unter dem Meer",
+      "text": "Berge und Meere sind für den Verkehr Hindernisse. Tunnel helfen.\n\nDer Gotthard-Basistunnel in der Schweiz führt etwa 57 Kilometer unter den Alpen hindurch. Er ist der längste Eisenbahntunnel der Welt.\n\nDer Eurotunnel führt unter dem Ärmelkanal hindurch und verbindet England mit Frankreich. Züge brauchen dafür nur etwa eine halbe Stunde.",
+      "tip": "Gotthard-Basistunnel: unter den Alpen. Eurotunnel: unter dem Ärmelkanal.",
+      "image": {
+        "sprite": "ill-europa-tunnel",
+        "alt": "Ein Zug fährt in einen Tunnel in einem hohen, verschneiten Berg"
+      }
+    },
+    {
+      "id": "e5",
+      "type": "match",
+      "prompt": "Ordne jeden Verkehrsweg seiner Beschreibung zu.",
+      "pairs": [
+        {
+          "left": "Gotthard-Basistunnel",
+          "right": "unter den Alpen in der Schweiz"
+        },
+        {
+          "left": "Eurotunnel",
+          "right": "unter dem Ärmelkanal"
+        },
+        {
+          "left": "Rotterdam",
+          "right": "größter Hafen Europas"
+        },
+        {
+          "left": "Rhein",
+          "right": "wichtigste Wasserstraße Europas"
+        }
+      ],
+      "explanation": "Häfen, Flüsse und Tunnel verbinden die Länder Europas miteinander."
+    },
+    {
+      "id": "l5",
+      "type": "learn",
+      "title": "Gut und schlecht am Tourismus",
+      "text": "Tourismus bringt Geld und Arbeit: Viele Menschen arbeiten in Hotels, Restaurants und Geschäften. In manchen Orten am Mittelmeer leben fast alle vom Tourismus.\n\nZu viele Touristen machen aber auch Probleme: Straßen und Plätze sind überfüllt, etwa in Venedig. Es gibt mehr Müll und Verkehr, und in trockenen Gegenden wird im Sommer das Wasser knapp.",
+      "tip": "Tourismus schafft Arbeitsplätze, kann aber zu Gedränge, Müll und Wassermangel führen."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Nachteile kann zu viel Tourismus haben? Wähle alle passenden aus.",
+      "options": [
+        "überfüllte Straßen und Plätze",
+        "mehr Müll",
+        "Wassermangel im Sommer",
+        "neue Arbeitsplätze in Hotels",
+        "Geld für Restaurants"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Arbeitsplätze und Geld sind Vorteile. Gedränge, Müll und Wassermangel sind Nachteile, wenn sehr viele Gäste kommen."
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Viele Menschen am Mittelmeer arbeiten in Hotels und Restaurants: Der Tourismus schafft ___.",
+      "answers": [
+        "Arbeitsplätze"
+      ],
+      "distractors": [
+        "Gletscher",
+        "Wüsten"
+      ],
+      "explanation": "Jeder Gast braucht ein Bett, Essen und Ausflüge – dafür werden viele Menschen gebraucht."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "Der Eurotunnel verbindet England und Frankreich unter dem Ärmelkanal.",
+      "answer": true,
+      "explanation": "Seit es den Eurotunnel gibt, kann man mit dem Zug von London nach Paris fahren."
+    }
+  ]
+}

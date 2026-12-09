@@ -1,0 +1,163 @@
+{
+  "id": "tricolors",
+  "title": "Drei Streifen: Trikoloren",
+  "intro": "Du lernst, was eine Trikolore ist, und erkennst die Trikoloren vieler Länder Europas.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Was ist eine Trikolore?",
+      "text": "Eine Flagge mit drei gleich breiten Streifen in drei Farben heißt Trikolore. „Tri“ bedeutet drei, wie beim Triathlon mit drei Sportarten.\n\nBerühmt wurde die Trikolore Frankreichs nach der Französischen Revolution vor über 200 Jahren. Sie wurde zum Zeichen für Freiheit, und viele Länder wählten später auch drei Streifen.",
+      "tip": "Trikolore = Flagge mit drei Streifen in drei Farben."
+    },
+    {
+      "id": "e1",
+      "type": "multi",
+      "prompt": "Welche Flaggen sind Trikoloren? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Frankreich",
+        "Deutschland",
+        "Polen",
+        "Belgien",
+        "Dänemark"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "Frankreich, Deutschland und Belgien haben drei Streifen in drei Farben. Polen hat zwei Streifen, Dänemark ein Kreuz."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Längs gestreift",
+      "text": "Diese Trikoloren haben Längsstreifen, gelesen von der Fahnenstange aus:\n\nItalien: Grün, Weiß, Rot.\n\nIrland: Grün, Weiß, Orange.\n\nRumänien: Blau, Gelb, Rot.",
+      "tip": "Italien: Grün-Weiß-Rot. Irland: Grün-Weiß-Orange. Rumänien: Blau-Gelb-Rot.",
+      "image": {
+        "sprite": "ill-europa-tricolors",
+        "alt": "Acht Trikoloren: Italien, Irland, Rumänien, Ungarn, Bulgarien, Russland, Litauen und Estland"
+      }
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Welche Längsstreifen gehören zu welchem Land?",
+      "pairs": [
+        {
+          "left": "Grün, Weiß, Rot",
+          "right": "Italien"
+        },
+        {
+          "left": "Grün, Weiß, Orange",
+          "right": "Irland"
+        },
+        {
+          "left": "Blau, Gelb, Rot",
+          "right": "Rumänien"
+        }
+      ],
+      "explanation": "Italien und Irland beginnen beide mit Grün und Weiß. Der dritte Streifen entscheidet: Rot oder Orange."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Die Flagge Irlands hat die Farben Grün, Weiß und Rot.",
+      "answer": false,
+      "explanation": "Irland hat Grün, Weiß und Orange. Grün, Weiß und Rot ist Italien."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Quer gestreift",
+      "text": "Diese Trikoloren haben Querstreifen, gelesen von oben nach unten:\n\nUngarn: Rot, Weiß, Grün.\n\nBulgarien: Weiß, Grün, Rot.\n\nRussland: Weiß, Blau, Rot.",
+      "tip": "Ungarn: Rot-Weiß-Grün. Bulgarien: Weiß-Grün-Rot. Russland: Weiß-Blau-Rot."
+    },
+    {
+      "id": "e4",
+      "type": "order",
+      "prompt": "Bring die Farben der Flagge Ungarns in die richtige Reihenfolge, von oben nach unten.",
+      "items": [
+        "Rot",
+        "Weiß",
+        "Grün"
+      ],
+      "explanation": "Ungarn: Rot oben, Weiß in der Mitte, Grün unten. Bulgarien hat dieselben Farben in anderer Reihenfolge."
+    },
+    {
+      "id": "e5",
+      "type": "choice",
+      "prompt": "Welches Land hat die Querstreifen Weiß, Blau, Rot?",
+      "options": [
+        "Russland",
+        "Bulgarien",
+        "Ungarn",
+        "Frankreich"
+      ],
+      "answer": 0,
+      "explanation": "Russland hat Weiß, Blau, Rot quer. Frankreich hat Blau, Weiß, Rot längs."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Zwei Länder im Baltikum",
+      "text": "Auch zwei Länder an der Ostsee haben Trikoloren mit Querstreifen:\n\nLitauen: Gelb, Grün, Rot.\n\nEstland: Blau, Schwarz, Weiß.",
+      "tip": "Litauen: Gelb-Grün-Rot. Estland: Blau-Schwarz-Weiß."
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Die Flagge von ___ ist Blau, Schwarz, Weiß. Die Flagge von Litauen beginnt oben mit ___.",
+      "answers": [
+        "Estland",
+        "Gelb"
+      ],
+      "distractors": [
+        "Lettland",
+        "Rot",
+        "Grün"
+      ],
+      "explanation": "Estland hat als einziges Land dieser Lektion einen schwarzen Streifen in der Mitte. Litauen: Gelb, Grün, Rot."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Wie nennt man eine Flagge mit drei Streifen in drei Farben?",
+      "answers": [
+        "Trikolore",
+        "Die Trikolore",
+        "Trikolore-Flagge"
+      ],
+      "explanation": "„Tri“ bedeutet drei – wie beim Triathlon."
+    },
+    {
+      "id": "e8",
+      "type": "match",
+      "prompt": "Welche Querstreifen gehören zu welchem Land? (Farben von oben nach unten)",
+      "pairs": [
+        {
+          "left": "Weiß, Grün, Rot",
+          "right": "Bulgarien"
+        },
+        {
+          "left": "Gelb, Grün, Rot",
+          "right": "Litauen"
+        },
+        {
+          "left": "Rot, Weiß, Grün",
+          "right": "Ungarn"
+        },
+        {
+          "left": "Blau, Schwarz, Weiß",
+          "right": "Estland"
+        }
+      ],
+      "explanation": "Bulgarien und Ungarn haben dieselben Farben, nur in anderer Reihenfolge. Achte genau auf den oberen Streifen."
+    }
+  ]
+}

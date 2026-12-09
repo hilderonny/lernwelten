@@ -1,0 +1,146 @@
+{
+  "id": "review-final",
+  "title": "Abschluss: Menschen in Europa",
+  "intro": "Du wiederholst alles über Sprachen, Städte, Wirtschaft und die EU.",
+  "audience": {
+    "minAge": 12,
+    "maxAge": 15
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Leben in Europa",
+      "text": "Die meisten Sprachen Europas sind germanisch, romanisch oder slawisch. In Europa leben etwa 740 Millionen Menschen, in der EU hat Deutschland die meisten Einwohner.\n\nDicht besiedelt sind flache, fruchtbare Gebiete wie die Niederlande, dünn besiedelt der kalte Norden. Etwa drei von vier Menschen leben in Städten.",
+      "tip": "Drei große Sprachfamilien, dichte Ebenen, leerer Norden, viele Städte."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Zu welcher Sprachfamilie gehört Rumänisch?",
+      "options": [
+        "romanisch",
+        "slawisch",
+        "germanisch",
+        "zu keiner der drei"
+      ],
+      "answer": 0,
+      "explanation": "Rumänisch stammt vom Latein ab – obwohl Rumänien im Osten liegt."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Welche Gebiete sind dicht besiedelt? Wähle alle passenden aus.",
+      "options": [
+        "die Niederlande",
+        "das Ruhrgebiet",
+        "der Südosten Englands",
+        "Island",
+        "Nordskandinavien"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Flaches Land, Häfen und viele Arbeitsplätze ziehen Menschen an. In Island und im hohen Norden ist es kalt und leer."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Arbeiten in Europa",
+      "text": "Getreide wächst in fruchtbaren Ebenen, Oliven und Wein am Mittelmeer, Gras für Milchkühe im feuchten Grünland.\n\nDie Industrie begann bei der Kohle. Heute liefern Wasser, Wind und Sonne immer mehr Strom.\n\nDie Urlauber zieht es ans Mittelmeer und in die Alpen. Rotterdam ist der größte Hafen Europas.",
+      "tip": "Natur und Klima bestimmen, was wo angebaut, gebaut und besucht wird."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Ordne jedes Land dem zu, wofür es bekannt ist.",
+      "pairs": [
+        {
+          "left": "Spanien",
+          "right": "Olivenöl"
+        },
+        {
+          "left": "Norwegen",
+          "right": "Wasserkraft"
+        },
+        {
+          "left": "Dänemark",
+          "right": "Windkraft"
+        },
+        {
+          "left": "Niederlande",
+          "right": "Hafen Rotterdam"
+        }
+      ],
+      "explanation": "Jedes Land nutzt seine Stärken: Sonne, Berge, Wind oder die Lage am Meer."
+    },
+    {
+      "id": "e4",
+      "type": "truefalse",
+      "statement": "Der Gotthard-Basistunnel führt unter dem Ärmelkanal hindurch.",
+      "answer": false,
+      "explanation": "Der Gotthard-Basistunnel führt unter den Alpen hindurch. Unter dem Ärmelkanal liegt der Eurotunnel."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die Europäische Union",
+      "text": "Nach dem Zweiten Weltkrieg schlossen sich sechs Länder zusammen, um den Frieden zu sichern. Heute hat die EU 27 Mitglieder.\n\nIn mehr als 20 EU-Ländern zahlt man mit dem Euro. Im Schengen-Raum gibt es an den Grenzen meist keine Passkontrollen. Im Binnenmarkt gibt es keine Zölle, und EU-Bürger dürfen in jedem EU-Land leben, arbeiten und studieren.",
+      "tip": "Frieden, Euro, offene Grenzen und ein gemeinsamer Markt: Das ist die EU."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Im ___-Raum gibt es an den Grenzen meist keine Passkontrollen.",
+      "answers": [
+        "Schengen"
+      ],
+      "distractors": [
+        "Euro",
+        "Erasmus"
+      ],
+      "explanation": "Der Schengen-Raum ist nach einem Dorf in Luxemburg benannt, wo der erste Vertrag unterschrieben wurde."
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Welche Länder waren Gründer der europäischen Gemeinschaft? Wähle alle passenden aus.",
+      "options": [
+        "Deutschland",
+        "Luxemburg",
+        "die Niederlande",
+        "Norwegen",
+        "Schweden"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Die sechs Gründer waren Belgien, Deutschland, Frankreich, Italien, Luxemburg und die Niederlande. Norwegen ist bis heute kein Mitglied, Schweden kam später."
+    },
+    {
+      "id": "e7",
+      "type": "choice",
+      "prompt": "In welchem EU-Land musst du Geld umtauschen, wenn du aus Deutschland kommst?",
+      "options": [
+        "Ungarn",
+        "Österreich",
+        "Frankreich",
+        "Spanien"
+      ],
+      "answer": 0,
+      "explanation": "Ungarn zahlt mit dem Forint. Österreich, Frankreich und Spanien nutzen wie Deutschland den Euro."
+    },
+    {
+      "id": "e8",
+      "type": "truefalse",
+      "statement": "Jeder EU-Bürger darf in jedem anderen EU-Land wohnen und arbeiten.",
+      "answer": true,
+      "explanation": "Diese Freizügigkeit gehört zum Binnenmarkt der EU."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "longer-bigger",
+  "title": "Länger und größer: Flüsse und Inseln",
+  "intro": "Du lernst die längsten Flüsse und die größte Insel und Halbinsel Europas kennen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die längsten Flüsse",
+      "text": "Der längste Fluss Europas ist die Wolga: etwa 3500 Kilometer. Sie fließt ganz durch Russland und mündet ins Kaspische Meer.\n\nAuf Platz zwei folgt die Donau mit etwa 2850 Kilometern. Sie mündet ins Schwarze Meer. Der Rhein ist mit etwa 1200 Kilometern deutlich kürzer.",
+      "tip": "Längster Fluss Europas: Wolga. Platz zwei: Donau.",
+      "image": {
+        "sprite": "ill-europa-river",
+        "alt": "Ein Fluss fließt zwischen Bergen hindurch, wird breiter und teilt sich vor dem Meer in viele Arme mit Inseln dazwischen"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Der längste Fluss Europas ist die ___. Auf Platz zwei folgt die ___.",
+      "answers": [
+        "Wolga",
+        "Donau"
+      ],
+      "distractors": [
+        "Rhein",
+        "Elbe"
+      ],
+      "explanation": "Wolga etwa 3500 km, Donau etwa 2850 km, Rhein etwa 1200 km."
+    },
+    {
+      "id": "e2",
+      "type": "choice",
+      "prompt": "Wohin fließt die Wolga?",
+      "options": [
+        "Ins Kaspische Meer",
+        "Ins Schwarze Meer",
+        "In die Ostsee",
+        "In die Nordsee"
+      ],
+      "answer": 0,
+      "explanation": "Die Wolga fließt ganz durch Russland und mündet ins Kaspische Meer. Die Donau mündet ins Schwarze Meer."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Der Weltrekord der Donau",
+      "text": "Die Donau fließt durch zehn Länder: Deutschland, Österreich, die Slowakei, Ungarn, Kroatien, Serbien, Rumänien, Bulgarien, Moldau und die Ukraine. Kein anderer Fluss der Welt fließt durch so viele Länder.\n\nDazu fließt sie durch vier Hauptstädte: Wien, Bratislava, Budapest und Belgrad.",
+      "tip": "Die Donau fließt durch mehr Länder als jeder andere Fluss der Welt: zehn."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Die Donau fließt durch mehr Länder als jeder andere Fluss der Welt.",
+      "answer": true,
+      "explanation": "Die Donau durchfließt zehn Länder – das ist Weltrekord."
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Durch wie viele Länder fließt die Donau?",
+      "options": [
+        "Zehn",
+        "Vier",
+        "Sechs",
+        "Zwei"
+      ],
+      "answer": 0,
+      "explanation": "Die Donau fließt durch zehn Länder – von Deutschland bis zur Ukraine. Vier ist die Zahl der Hauptstädte an der Donau."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die größte Insel",
+      "text": "Die größte Insel Europas ist Großbritannien. Dort liegen England, Schottland und Wales. Auf Platz zwei folgt Island, auf Platz drei Irland. Sizilien ist die größte Insel im Mittelmeer, aber viel kleiner.\n\nUnd Grönland? Grönland ist viel größer und gehört zu Dänemark. Es liegt aber viel näher an Nordamerika und zählt geographisch zu diesem Kontinent. Darum zählt es bei den Rekorden Europas nicht mit.",
+      "tip": "Größte Insel Europas: Großbritannien. Grönland zählt zu Nordamerika."
+    },
+    {
+      "id": "e5",
+      "type": "order",
+      "prompt": "Ordne die Inseln nach ihrer Größe, die größte zuerst.",
+      "items": [
+        "Großbritannien",
+        "Island",
+        "Irland",
+        "Sizilien"
+      ],
+      "explanation": "Großbritannien ist die größte Insel Europas, dann folgen Island und Irland. Sizilien, die größte Insel im Mittelmeer, ist viel kleiner."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "Grönland ist die größte Insel Europas.",
+      "answer": false,
+      "explanation": "Grönland gehört zwar zu Dänemark, zählt geographisch aber zu Nordamerika."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Die größte Halbinsel",
+      "text": "Eine Halbinsel ist wie ein Steg, der ins Wasser ragt: an drei Seiten Wasser, an einer Seite fest mit dem Land verbunden. Eine Insel ist dagegen ringsum von Wasser umgeben.\n\nDie größte Halbinsel Europas ist die Skandinavische Halbinsel mit Norwegen und Schweden. Danach folgt die Iberische Halbinsel mit Spanien und Portugal.",
+      "tip": "Größte Halbinsel Europas: die Skandinavische Halbinsel.",
+      "image": {
+        "sprite": "ill-europa-peninsulas",
+        "alt": "Karte Europas mit vier farbigen Halbinseln: Iberische, Apenninen-, Balkan- und Skandinavische Halbinsel"
+      }
+    },
+    {
+      "id": "e7",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Eine ___ ist ringsum von Wasser umgeben. Die größte Halbinsel Europas ist die ___ Halbinsel.",
+      "answers": [
+        "Insel",
+        "Skandinavische"
+      ],
+      "distractors": [
+        "Halbinsel",
+        "Iberische"
+      ],
+      "explanation": "Eine Halbinsel hängt an einer Seite am Land, eine Insel nicht. Die Skandinavische Halbinsel ist größer als die Iberische."
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "heights-depths",
+  "title": "Höher und tiefer: Berge und Seen",
+  "intro": "Du lernst die höchsten Berge und die Rekord-Seen Europas kennen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Elbrus oder Mont Blanc?",
+      "text": "Der Elbrus im Kaukasus in Russland ist etwa 5600 Meter hoch. Der Mont Blanc in den Alpen ist etwa 4800 Meter hoch. Er liegt an der Grenze zwischen Frankreich und Italien.\n\nWelcher ist der höchste Berg Europas? Das hängt von der Grenze im Osten ab. Sie ist wie eine Kreidelinie auf dem Schulhof: Menschen legen sie fest. Zieht man sie über den Kamm des Kaukasus, liegt der Elbrus in Europa und ist der höchste. Zieht man sie weiter nördlich, liegt er in Asien. Dann ist der Mont Blanc der höchste.",
+      "tip": "Elbrus (Kaukasus) oder Mont Blanc (Alpen): Es kommt darauf an, wo man die Grenze zieht."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "In welchem Gebirge liegt der Elbrus?",
+      "options": [
+        "Im Kaukasus",
+        "In den Alpen",
+        "Im Ural",
+        "In den Pyrenäen"
+      ],
+      "answer": 0,
+      "explanation": "Der Elbrus liegt im Kaukasus in Russland. Der Mont Blanc ist der höchste Berg der Alpen."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Zieht man die Grenze Europas nördlich des Kaukasus, ist der Mont Blanc der höchste Berg Europas.",
+      "answer": true,
+      "explanation": "Dann liegt der Elbrus in Asien. Der höchste Berg, der übrig bleibt, ist der Mont Blanc mit etwa 4800 Metern."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Zugspitze und Ätna",
+      "text": "Die Zugspitze ist mit fast 3000 Metern der höchste Berg Deutschlands. Sie liegt in den Alpen an der Grenze zu Österreich.\n\nDer Ätna auf der Insel Sizilien in Italien ist etwa 3300 Meter hoch. Er ist der höchste aktive Vulkan Europas: Immer wieder strömt dort Lava aus.",
+      "tip": "Der Ätna auf Sizilien ist der höchste aktive Vulkan Europas.",
+      "image": {
+        "sprite": "ill-europa-volcano",
+        "alt": "Schnitt durch einen Vulkan: Magmakammer, Schlot nach oben und Krater mit Lava und Asche"
+      }
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "prompt": "Ordne die Berge nach ihrer Höhe, vom höchsten zum niedrigsten.",
+      "items": [
+        "Elbrus",
+        "Mont Blanc",
+        "Ätna",
+        "Zugspitze"
+      ],
+      "explanation": "Elbrus etwa 5600 m, Mont Blanc etwa 4800 m, Ätna etwa 3300 m, Zugspitze fast 3000 m."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "In welchem Land liegt der Berg?",
+      "pairs": [
+        {
+          "left": "Elbrus",
+          "right": "Russland"
+        },
+        {
+          "left": "Mont Blanc",
+          "right": "Frankreich und Italien"
+        },
+        {
+          "left": "Zugspitze",
+          "right": "Deutschland"
+        },
+        {
+          "left": "Ätna",
+          "right": "Italien (Sizilien)"
+        }
+      ],
+      "explanation": "Der Mont Blanc liegt genau auf der Grenze zweier Länder. Die Zugspitze liegt an der Grenze zu Österreich, ihr Gipfel gehört zu Deutschland."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Größter und tiefster See",
+      "text": "Ein See kann auf zwei Arten Rekorde halten. Denk an das Schwimmbad: Das Planschbecken ist groß, aber flach. Das Sprungbecken ist klein, aber tief.\n\nDer größte See, der ganz in Europa liegt, ist der Ladogasee in Russland, nahe Sankt Petersburg. Er ist etwa 18 000 Quadratkilometer groß, über 30-mal so groß wie der Bodensee.\n\nDer tiefste See Europas ist der Hornindalsvatnet in Norwegen: etwa 510 Meter tief.",
+      "tip": "Größter See: Ladogasee (Russland). Tiefster See: Hornindalsvatnet (Norwegen).",
+      "image": {
+        "sprite": "ill-europa-lakes",
+        "alt": "Schnitt durch die Erde: links ein breiter, flacher See, rechts ein schmaler, sehr tiefer See zwischen Bergen"
+      }
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Der größte See Europas ist der ___ in Russland. Der tiefste See Europas liegt in ___.",
+      "answers": [
+        "Ladogasee",
+        "Norwegen"
+      ],
+      "distractors": [
+        "Bodensee",
+        "Italien",
+        "Genfersee"
+      ],
+      "explanation": "Der Ladogasee hat die größte Fläche. Der Hornindalsvatnet in Norwegen reicht am tiefsten hinab."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "Der größte See ist automatisch auch der tiefste See.",
+      "answer": false,
+      "explanation": "Fläche und Tiefe sind zwei verschiedene Rekorde – wie beim breiten Planschbecken und dem tiefen Sprungbecken."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Wie heißt der höchste aktive Vulkan Europas?",
+      "answers": [
+        "Ätna",
+        "Aetna",
+        "Etna",
+        "Der Ätna"
+      ],
+      "explanation": "Der Ätna auf Sizilien ist etwa 3300 Meter hoch und bricht immer wieder aus."
+    }
+  ]
+}

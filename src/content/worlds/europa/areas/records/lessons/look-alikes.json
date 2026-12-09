@@ -1,0 +1,166 @@
+{
+  "id": "look-alikes",
+  "title": "Zum Verwechseln ähnlich",
+  "intro": "Du lernst, woran du Flaggen unterscheidest, die sich fast gleichen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Die Farbe macht den Unterschied",
+      "text": "Manche Flaggen sind wie Zwillinge. Dann musst du genau auf eine einzige Farbe achten.\n\nItalien und Irland: beide Grün, Weiß längs. Italien endet mit Rot, Irland mit Orange.\n\nNiederlande und Luxemburg: beide Rot, Weiß quer. Unten ist es bei den Niederlanden dunkelblau, bei Luxemburg hellblau.",
+      "tip": "Italien rot, Irland orange. Niederlande dunkelblau, Luxemburg hellblau.",
+      "image": {
+        "sprite": "ill-europa-look-alikes",
+        "alt": "Drei Flaggenpaare nebeneinander: Italien und Irland, Niederlande und Luxemburg, Polen und Monaco"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Eine Flagge hat Längsstreifen in Grün, Weiß und Orange. Welches Land ist es?",
+      "options": [
+        "Irland",
+        "Italien",
+        "Ungarn",
+        "Niederlande"
+      ],
+      "answer": 0,
+      "explanation": "Der orange Streifen verrät Irland. Italien hat an dieser Stelle Rot."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Der untere Streifen der niederländischen Flagge ist hellblau.",
+      "answer": false,
+      "explanation": "Die Niederlande haben Dunkelblau. Hellblau unten hat Luxemburg."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Oben oder unten?",
+      "text": "Polen und Monaco haben beide nur zwei Farben: Weiß und Rot.\n\nDer Unterschied ist die Reihenfolge. Polen: Weiß oben, Rot unten. Monaco: Rot oben, Weiß unten.",
+      "tip": "Polen: Weiß oben. Monaco: Rot oben."
+    },
+    {
+      "id": "e3",
+      "type": "match",
+      "prompt": "Welches Land gehört zu welcher Flagge?",
+      "pairs": [
+        {
+          "left": "Weiß oben, Rot unten",
+          "right": "Polen"
+        },
+        {
+          "left": "Rot oben, Weiß unten",
+          "right": "Monaco"
+        },
+        {
+          "left": "Grün, Weiß, Rot längs",
+          "right": "Italien"
+        },
+        {
+          "left": "Rot, Weiß, Hellblau quer",
+          "right": "Luxemburg"
+        }
+      ],
+      "explanation": "Bei Polen und Monaco entscheidet die Reihenfolge, bei Italien und Luxemburg die letzte Farbe."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Blau, Gelb, Rot dreimal",
+      "text": "Drei Länder haben Längsstreifen in Blau, Gelb und Rot.\n\nRumänien: ganz ohne Wappen.\n\nMoldau: mit einem braunen Adler in der Mitte, der einen Wappenschild trägt.\n\nAndorra: mit einem Wappen in der Mitte. Der gelbe Mittelstreifen ist ein wenig breiter als die anderen.",
+      "tip": "Rumänien: ohne Wappen. Moldau: Adler. Andorra: Wappen.",
+      "image": {
+        "sprite": "ill-europa-flag-emblems",
+        "alt": "Oben die Flaggen von Rumänien, Moldau und Andorra, unten die von Russland, der Slowakei und Slowenien"
+      }
+    },
+    {
+      "id": "e4",
+      "type": "choice",
+      "prompt": "Eine Flagge hat die Längsstreifen Blau, Gelb, Rot und kein Wappen. Welches Land ist es?",
+      "options": [
+        "Rumänien",
+        "Moldau",
+        "Andorra",
+        "Belgien"
+      ],
+      "answer": 0,
+      "explanation": "Rumäniens Flagge ist ganz schlicht. Moldau und Andorra tragen ein Wappen in der Mitte."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Auf der Flagge von ___ sitzt ein brauner Adler. Die Flagge von ___ hat ein Wappen und einen etwas breiteren Mittelstreifen.",
+      "answers": [
+        "Moldau",
+        "Andorra"
+      ],
+      "distractors": [
+        "Rumänien",
+        "Albanien"
+      ],
+      "explanation": "Moldau zeigt einen Adler, Andorra ein Wappen. Albanien hat zwar auch einen Adler, aber auf Rot."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Weiß, Blau, Rot dreimal",
+      "text": "Drei Länder haben Querstreifen in Weiß, Blau und Rot.\n\nRussland: ganz ohne Wappen.\n\nSlowakei: ein großes Wappen auf der Seite der Fahnenstange. Es zeigt ein weißes Doppelkreuz auf drei blauen Hügeln.\n\nSlowenien: ein kleineres Wappen oben links. Es zeigt einen weißen Berg, den Triglav, mit drei gelben Sternen.",
+      "tip": "Russland: ohne Wappen. Slowakei: Doppelkreuz. Slowenien: Berg Triglav."
+    },
+    {
+      "id": "e6",
+      "type": "match",
+      "prompt": "Welches Land gehört zur Flagge? Alle drei haben Weiß, Blau, Rot quer.",
+      "pairs": [
+        {
+          "left": "Ohne Wappen",
+          "right": "Russland"
+        },
+        {
+          "left": "Wappen mit Doppelkreuz",
+          "right": "Slowakei"
+        },
+        {
+          "left": "Wappen mit Berg und Sternen",
+          "right": "Slowenien"
+        }
+      ],
+      "explanation": "Slowenien zeigt seinen höchsten Berg, den Triglav. Das Doppelkreuz gehört zur Slowakei."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Flaggen haben ein Wappen oder einen Adler? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Slowenien",
+        "Moldau",
+        "Slowakei",
+        "Russland",
+        "Rumänien"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Russland und Rumänien sind schlicht gestreift. Ihre Doppelgänger Slowenien, Slowakei und Moldau tragen ein Wappen."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Welches Land hat eine weiß-rote Flagge mit Rot oben?",
+      "answers": [
+        "Monaco"
+      ],
+      "explanation": "Bei Monaco ist Rot oben. Bei Polen ist es umgekehrt."
+    }
+  ]
+}

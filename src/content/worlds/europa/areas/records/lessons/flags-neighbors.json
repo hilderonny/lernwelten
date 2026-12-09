@@ -1,0 +1,152 @@
+{
+  "id": "flags-neighbors",
+  "title": "Flaggen lesen: Deutschland und seine Nachbarn",
+  "intro": "Du lernst, wie man Flaggen beschreibt, und erkennst die Flaggen Deutschlands und seiner Nachbarn.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Eine Flagge beschreiben",
+      "text": "Eine Flagge ist wie das Trikot einer Mannschaft: An Farben und Muster erkennt man, zu wem sie gehört.\n\nSo beschreibst du eine Flagge: Laufen die Streifen quer (waagerecht) oder längs (senkrecht)? Welche Farben haben sie, und in welcher Reihenfolge? Bei Querstreifen liest du von oben nach unten, bei Längsstreifen von der Fahnenstange aus, also von links nach rechts. Gibt es ein Kreuz oder ein Symbol?",
+      "tip": "Streifenrichtung, Farben in Reihenfolge, Kreuz oder Symbol: So beschreibst du eine Flagge.",
+      "image": {
+        "sprite": "ill-europa-flag-types",
+        "alt": "Drei Flaggen an Masten: Deutschland mit Querstreifen, Frankreich mit Längsstreifen, Dänemark mit Kreuz"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "In welcher Richtung liest du die Farben einer Flagge mit Längsstreifen?",
+      "options": [
+        "Von der Fahnenstange aus, von links nach rechts",
+        "Von oben nach unten",
+        "Von rechts nach links",
+        "Von unten nach oben"
+      ],
+      "answer": 0,
+      "explanation": "Längsstreifen liest du von der Fahnenstange aus. Querstreifen liest du von oben nach unten."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Quer gestreift",
+      "text": "Die deutsche Flagge hat drei Querstreifen: Schwarz, Rot, Gold.\n\nAuch vier Nachbarn haben Querstreifen. Niederlande: Rot, Weiß, Blau. Luxemburg: Rot, Weiß, Hellblau. Österreich: Rot, Weiß, Rot. Polen: nur zwei Streifen, Weiß oben, Rot unten.\n\nTschechien hat auch Weiß oben und Rot unten, dazu aber einen blauen Keil an der Fahnenstange.",
+      "tip": "Deutschland: Schwarz-Rot-Gold quer. Polen: Weiß-Rot. Tschechien: Weiß-Rot mit blauem Keil."
+    },
+    {
+      "id": "e2",
+      "type": "match",
+      "prompt": "Welche Querstreifen gehören zu welchem Land? (Farben von oben nach unten)",
+      "pairs": [
+        {
+          "left": "Schwarz, Rot, Gold",
+          "right": "Deutschland"
+        },
+        {
+          "left": "Rot, Weiß, Rot",
+          "right": "Österreich"
+        },
+        {
+          "left": "Rot, Weiß, Blau",
+          "right": "Niederlande"
+        },
+        {
+          "left": "Weiß, Rot",
+          "right": "Polen"
+        }
+      ],
+      "explanation": "Österreich hat zweimal Rot mit Weiß in der Mitte. Polen hat nur zwei Streifen."
+    },
+    {
+      "id": "e3",
+      "type": "truefalse",
+      "statement": "Die Flagge Tschechiens hat einen blauen Keil an der Fahnenstange.",
+      "answer": true,
+      "explanation": "Ohne den blauen Keil sähe sie aus wie die polnische Flagge: Weiß oben, Rot unten."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Längs gestreift",
+      "text": "Zwei Nachbarn haben Längsstreifen.\n\nFrankreich: Blau, Weiß, Rot.\n\nBelgien: Schwarz, Gelb, Rot. Belgien hat also fast dieselben Farben wie Deutschland, aber längs statt quer.",
+      "tip": "Frankreich: Blau-Weiß-Rot längs. Belgien: Schwarz-Gelb-Rot längs."
+    },
+    {
+      "id": "e4",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Die Flagge von ___ hat die Längsstreifen Blau, Weiß, Rot. Belgien hat die Längsstreifen Schwarz, ___, Rot.",
+      "answers": [
+        "Frankreich",
+        "Gelb"
+      ],
+      "distractors": [
+        "Niederlande",
+        "Weiß",
+        "Blau"
+      ],
+      "explanation": "Die Niederlande haben auch Rot, Weiß und Blau, aber als Querstreifen. Belgiens Mitte ist gelb."
+    },
+    {
+      "id": "e5",
+      "type": "truefalse",
+      "statement": "Die belgische Flagge hat dieselben Querstreifen wie die deutsche.",
+      "answer": false,
+      "explanation": "Belgien hat Längsstreifen: Schwarz, Gelb, Rot. Deutschland hat Querstreifen."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Kreuze",
+      "text": "Zwei Nachbarn haben ein weißes Kreuz auf Rot.\n\nDänemark: Das Kreuz ist zur Fahnenstange hin verschoben und reicht bis an die Ränder.\n\nSchweiz: Ein kurzes weißes Kreuz in der Mitte. Die Schweizer Flagge ist außerdem quadratisch, nicht rechteckig.",
+      "tip": "Dänemark: verschobenes weißes Kreuz auf Rot. Schweiz: quadratisch, Kreuz in der Mitte.",
+      "image": {
+        "sprite": "ill-europa-flags-neighbors",
+        "alt": "Zehn Flaggen: Deutschland, Dänemark, Polen, Tschechien, Österreich, Schweiz, Frankreich, Luxemburg, Belgien, Niederlande"
+      }
+    },
+    {
+      "id": "e6",
+      "type": "choice",
+      "prompt": "Welche Flagge ist quadratisch und hat ein weißes Kreuz in der Mitte?",
+      "options": [
+        "Schweiz",
+        "Dänemark",
+        "Österreich",
+        "Polen"
+      ],
+      "answer": 0,
+      "explanation": "Die Schweiz hat eine quadratische Flagge. Das dänische Kreuz ist zur Fahnenstange verschoben."
+    },
+    {
+      "id": "e7",
+      "type": "multi",
+      "prompt": "Welche Nachbarländer haben ein Kreuz in der Flagge? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Dänemark",
+        "Schweiz",
+        "Luxemburg",
+        "Frankreich"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Dänemark und die Schweiz zeigen ein weißes Kreuz auf Rot. Luxemburg und Frankreich haben Streifen."
+    },
+    {
+      "id": "e8",
+      "type": "input",
+      "prompt": "Welches Nachbarland hat die Querstreifen Rot, Weiß, Hellblau?",
+      "answers": [
+        "Luxemburg"
+      ],
+      "explanation": "Luxemburg hat ein helleres Blau als die Niederlande, deren unterer Streifen dunkelblau ist."
+    }
+  ]
+}

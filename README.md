@@ -56,9 +56,9 @@ Lernwelten verzichtet bewusst auf die üblichen Tricks von Spiele-Apps:
 | 🤖 **KI verstehen** | Wie KI lernt, Sprachmodelle, Arbeiten mit KI, KI und Gesellschaft |
 | 🐾 **Tierschutz** | Grundlagen, Alltag, Gesellschaft |
 | 🧙 **Grammatikus und die verhexte Bibliothek** (Deutsch) | Wortarten, Verben, Fälle, Satzbau, Satzzeichen, Nebengeschichte „Der Plapperspiegel“ (Jugendsprache) |
-| 🇪🇺 **Geographie Europas** (in Arbeit) | Europa entdecken, Länder und Hauptstädte, Landschaften, Klima und Natur, Menschen und Wirtschaft, Nebengebiet „Rekorde und Flaggen“ |
+| 🇪🇺 **Geographie Europas** | Europa entdecken, Länder und Hauptstädte, Landschaften, Klima und Natur, Menschen und Wirtschaft, Nebengebiet „Rekorde und Flaggen“ |
 
-Insgesamt über 250 Lektionen. Jede Lektion wechselt zwischen **Lernkarten**
+Insgesamt über 300 Lektionen. Jede Lektion wechselt zwischen **Lernkarten**
 (erst erklären) und **Übungen** (dann üben): Auswahl, Mehrfachauswahl,
 Wahr/Falsch, Lückentext, Reihenfolge, Zuordnen und Freitext – auf Wunsch mit
 Code-Beispielen. Lernkarten können eine Pixel-Illustration zeigen. Ton gibt es
