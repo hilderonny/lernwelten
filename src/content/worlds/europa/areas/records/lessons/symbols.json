@@ -1,0 +1,142 @@
+{
+  "id": "symbols",
+  "title": "Adler, Wappen, Landkarten: Flaggen mit Symbolen",
+  "intro": "Du lernst Flaggen kennen, die ein Wappen, einen Adler, eine Landkarte oder mehrere Kreuze zeigen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Flaggen mit Wappen",
+      "text": "Manche Flaggen tragen ein Wappen, wie ein Vereinswappen auf dem Trikot.\n\nSpanien: Rot, Gelb, Rot quer, der gelbe Streifen ist doppelt so breit. Links darauf sitzt das Wappen.\n\nPortugal: Grün und Rot längs, mit dem Wappen auf der Grenze zwischen beiden Farben.\n\nKroatien: Rot, Weiß, Blau quer, in der Mitte ein Wappen mit rot-weißem Schachbrettmuster.",
+      "tip": "Spanien: Rot-Gelb-Rot. Portugal: Grün-Rot. Kroatien: Schachbrett-Wappen."
+    },
+    {
+      "id": "e1",
+      "type": "match",
+      "prompt": "Welche Flagge gehört zu welchem Land?",
+      "pairs": [
+        {
+          "left": "Rot, Gelb, Rot quer mit Wappen",
+          "right": "Spanien"
+        },
+        {
+          "left": "Grün und Rot längs mit Wappen",
+          "right": "Portugal"
+        },
+        {
+          "left": "Rot, Weiß, Blau mit Schachbrett-Wappen",
+          "right": "Kroatien"
+        }
+      ],
+      "explanation": "Das rot-weiße Schachbrett ist das Erkennungszeichen Kroatiens, auch auf den Trikots seiner Fußballmannschaft."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Bei der spanischen Flagge ist der gelbe Streifen breiter als die roten.",
+      "answer": true,
+      "explanation": "Der gelbe Mittelstreifen ist doppelt so breit wie jeder der roten Streifen. Auf ihm sitzt das Wappen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Der Doppeladler",
+      "text": "Die Flagge Albaniens ist rot. In der Mitte sitzt ein schwarzer Adler mit zwei Köpfen, ein Doppeladler. Ein Kopf schaut nach links, der andere nach rechts.\n\nDer Doppeladler ist ein sehr altes Zeichen auf dem Balkan.",
+      "tip": "Albanien: schwarzer Doppeladler auf Rot."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Welches Land hat einen schwarzen Doppeladler auf roter Flagge?",
+      "options": [
+        "Albanien",
+        "Kroatien",
+        "Portugal",
+        "Spanien"
+      ],
+      "answer": 0,
+      "explanation": "Albaniens Flagge zeigt einen schwarzen Adler mit zwei Köpfen auf Rot."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Flaggen mit Landkarte",
+      "text": "Nur zwei Länder der Welt zeigen ihre eigene Landkarte auf der Flagge, und beide liegen in Europa.\n\nZypern: eine weiße Flagge mit der Insel Zypern in Kupferorange, darunter zwei grüne Olivenzweige als Zeichen für Frieden.\n\nKosovo: eine blaue Flagge mit der Landkarte in Gold, darüber sechs weiße Sterne.",
+      "tip": "Landkarte auf der Flagge: Zypern (weiß) und Kosovo (blau)."
+    },
+    {
+      "id": "e4",
+      "type": "multi",
+      "prompt": "Welche Länder zeigen ihre Landkarte auf der Flagge? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Zypern",
+        "Kosovo",
+        "Albanien",
+        "Island"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "explanation": "Zypern und Kosovo zeigen den Umriss ihres Landes. Albanien zeigt einen Doppeladler, Island ein Kreuz."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Die Flagge Zyperns zeigt die Insel und zwei grüne ___. Die Flagge des Kosovo ist ___ mit sechs weißen Sternen.",
+      "answers": [
+        "Olivenzweige",
+        "blau"
+      ],
+      "distractors": [
+        "Adler",
+        "rot",
+        "Kreuze"
+      ],
+      "explanation": "Olivenzweige stehen für Frieden. Der Kosovo hat eine blaue Flagge mit goldener Landkarte."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Griechenland und der Union Jack",
+      "text": "Griechenland: neun blaue und weiße Querstreifen, oben links ein weißes Kreuz auf Blau.\n\nDer Union Jack ist die Flagge des Vereinigten Königreichs. Er besteht aus drei Kreuzen übereinander: dem roten Kreuz Englands, dem weißen schrägen Kreuz Schottlands und dem roten schrägen Kreuz Irlands. Wales ist darin nicht zu sehen.",
+      "tip": "Union Jack: Kreuze von England, Schottland und Irland übereinander.",
+      "image": {
+        "sprite": "ill-europa-union-jack",
+        "alt": "Der Union Jack: rotes Kreuz mit weißem Rand und schräge weiße und rote Kreuze auf Blau"
+      }
+    },
+    {
+      "id": "e6",
+      "type": "multi",
+      "prompt": "Wessen Kreuze stecken im Union Jack? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "England",
+        "Schottland",
+        "Irland",
+        "Wales",
+        "Dänemark"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Im Union Jack liegen die Kreuze Englands, Schottlands und Irlands übereinander. Wales ist nicht darin."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Welches Land hat neun blaue und weiße Querstreifen und ein weißes Kreuz oben links?",
+      "answers": [
+        "Griechenland"
+      ],
+      "explanation": "Die griechische Flagge ist blau-weiß gestreift, mit einem Kreuz in der Ecke an der Fahnenstange."
+    }
+  ]
+}

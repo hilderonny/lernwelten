@@ -287,3 +287,6 @@ The curriculum of an area lives in `areas/<area>/outline.json` (schema `Outline`
   | Rotterdam | the entrance gate to Europe |
   | European cooperation (EU) | teams joining one club with common rules |
   | Schengen area | moving from room to room in the same flat |
+  | Area vs. depth of a lake | paddling pool (large, shallow) vs. diving pool (small, deep) |
+  | Flag | a team jersey (Trikot): colours and pattern show who it belongs to |
+  | Coat of arms on a flag | the club badge on the jersey |

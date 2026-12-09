@@ -1,0 +1,134 @@
+{
+  "id": "nordic-cross",
+  "title": "Das nordische Kreuz",
+  "intro": "Du lernst das nordische Kreuz kennen und unterscheidest die Flaggen der fünf nordischen Länder.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Ein verschobenes Kreuz",
+      "text": "Alle fünf nordischen Länder haben ein Kreuz in der Flagge: Dänemark, Schweden, Norwegen, Finnland und Island.\n\nDas Besondere: Das Kreuz sitzt nicht in der Mitte, sondern ist zur Fahnenstange hin verschoben. Seine Arme reichen bis an die Ränder. So ein Kreuz heißt nordisches Kreuz oder Skandinavisches Kreuz.",
+      "tip": "Nordisches Kreuz: zur Fahnenstange verschoben, Arme bis an den Rand.",
+      "image": {
+        "sprite": "ill-europa-nordic-flags",
+        "alt": "Die fünf Flaggen mit nordischem Kreuz: Dänemark, Schweden, Norwegen, Finnland und Island"
+      }
+    },
+    {
+      "id": "e1",
+      "type": "truefalse",
+      "statement": "Beim nordischen Kreuz sitzt das Kreuz genau in der Mitte der Flagge.",
+      "answer": false,
+      "explanation": "Das nordische Kreuz ist zur Fahnenstange hin verschoben. Ein kurzes Kreuz genau in der Mitte hat die Schweiz."
+    },
+    {
+      "id": "e2",
+      "type": "multi",
+      "prompt": "Welche Länder haben ein nordisches Kreuz in der Flagge? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Schweden",
+        "Finnland",
+        "Island",
+        "Schweiz",
+        "Estland"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Die fünf nordischen Länder haben das nordische Kreuz. Die Schweiz hat ein Kreuz in der Mitte, Estland Streifen."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Das Vorbild: Dänemark",
+      "text": "Die dänische Flagge heißt Dannebrog: ein weißes Kreuz auf Rot. Sie gilt als älteste Staatsflagge der Welt, die heute noch benutzt wird. Sie ist über 500 Jahre alt.\n\nDänemark herrschte lange auch über Norwegen und Island. Später übernahmen die anderen nordischen Länder später die Form des Kreuzes, jedes mit eigenen Farben.",
+      "tip": "Dänemarks Flagge (Dannebrog) ist das Vorbild aller nordischen Kreuze."
+    },
+    {
+      "id": "e3",
+      "type": "choice",
+      "prompt": "Welche Flagge war das Vorbild für das nordische Kreuz?",
+      "options": [
+        "Die Flagge Dänemarks",
+        "Die Flagge Schwedens",
+        "Die Flagge der Schweiz",
+        "Die Flagge Islands"
+      ],
+      "answer": 0,
+      "explanation": "Der Dannebrog ist die älteste der fünf Flaggen. Die anderen nordischen Länder übernahmen seine Kreuzform."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Fünf Länder, fünf Farben",
+      "text": "Dänemark: weißes Kreuz auf Rot.\n\nSchweden: gelbes Kreuz auf Blau.\n\nFinnland: blaues Kreuz auf Weiß.\n\nNorwegen und Island haben ein Kreuz mit weißem Rand. Norwegen: blaues Kreuz auf Rot. Island: rotes Kreuz auf Blau. Die beiden sind wie vertauscht.",
+      "tip": "Norwegen: Blau auf Rot. Island: Rot auf Blau. Beide mit weißem Rand ums Kreuz."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Welche Flagge gehört zu welchem Land?",
+      "pairs": [
+        {
+          "left": "Weißes Kreuz auf Rot",
+          "right": "Dänemark"
+        },
+        {
+          "left": "Gelbes Kreuz auf Blau",
+          "right": "Schweden"
+        },
+        {
+          "left": "Blaues Kreuz auf Weiß",
+          "right": "Finnland"
+        },
+        {
+          "left": "Blaues Kreuz mit weißem Rand auf Rot",
+          "right": "Norwegen"
+        },
+        {
+          "left": "Rotes Kreuz mit weißem Rand auf Blau",
+          "right": "Island"
+        }
+      ],
+      "explanation": "Merke dir zuerst Dänemark, Schweden und Finnland. Norwegen und Island sind vertauscht: Rot mit blauem Kreuz ist Norwegen."
+    },
+    {
+      "id": "e5",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Die Flagge Schwedens zeigt ein ___ Kreuz auf Blau. Die Flagge Finnlands zeigt ein blaues Kreuz auf ___.",
+      "answers": [
+        "gelbes",
+        "Weiß"
+      ],
+      "distractors": [
+        "weißes",
+        "Rot",
+        "rotes"
+      ],
+      "explanation": "Schweden: Gelb auf Blau. Finnland: Blau auf Weiß."
+    },
+    {
+      "id": "e6",
+      "type": "truefalse",
+      "statement": "Die Flagge Islands hat ein rotes Kreuz mit weißem Rand auf blauem Grund.",
+      "answer": true,
+      "explanation": "Island hat Rot auf Blau. Bei Norwegen ist es umgekehrt: ein blaues Kreuz auf Rot."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Welches Land hat ein blaues Kreuz mit weißem Rand auf roter Flagge?",
+      "answers": [
+        "Norwegen"
+      ],
+      "explanation": "Norwegen hat Rot als Grund und ein blaues Kreuz. Island hat dieselben Farben, aber vertauscht."
+    }
+  ]
+}

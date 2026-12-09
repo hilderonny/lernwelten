@@ -1,0 +1,147 @@
+{
+  "id": "giant-tiny",
+  "title": "Riesig und winzig: Länder und Menschen",
+  "intro": "Du lernst die größten und kleinsten Länder Europas und die Rekorde bei den Einwohnern kennen.",
+  "audience": {
+    "minAge": 11,
+    "maxAge": 14
+  },
+  "steps": [
+    {
+      "id": "l1",
+      "type": "learn",
+      "title": "Das größte Land",
+      "text": "Russland ist das größte Land der Welt. Nur sein westlicher Teil mit Moskau gehört zu Europa, der viel größere Teil östlich des Urals zu Asien. Doch schon der europäische Teil ist größer als jedes andere Land Europas.\n\nDas größte Land, das ganz in Europa liegt, ist die Ukraine. Sie ist etwa 600 000 Quadratkilometer groß, fast doppelt so groß wie Deutschland.",
+      "tip": "Größtes Land: Russland. Größtes Land ganz in Europa: die Ukraine."
+    },
+    {
+      "id": "e1",
+      "type": "choice",
+      "prompt": "Welches ist das größte Land, das ganz in Europa liegt?",
+      "options": [
+        "Die Ukraine",
+        "Russland",
+        "Frankreich",
+        "Deutschland"
+      ],
+      "answer": 0,
+      "explanation": "Russland ist größer, liegt aber zum größten Teil in Asien. Die Ukraine liegt ganz in Europa."
+    },
+    {
+      "id": "e2",
+      "type": "truefalse",
+      "statement": "Russland liegt ganz in Europa.",
+      "answer": false,
+      "explanation": "Nur der westliche Teil Russlands bis zum Ural gehört zu Europa. Der größere Teil liegt in Asien."
+    },
+    {
+      "id": "l2",
+      "type": "learn",
+      "title": "Das kleinste Land",
+      "text": "Die Vatikanstadt mitten in Rom ist das kleinste Land der Welt: etwa so groß wie 60 Fußballfelder. Dort leben nur einige Hundert Menschen.\n\nAuf Platz zwei der kleinsten Länder folgt Monaco am Mittelmeer mit etwa 2 Quadratkilometern.",
+      "tip": "Die Vatikanstadt ist das kleinste Land der Welt, Monaco folgt auf Platz zwei.",
+      "image": {
+        "sprite": "ill-europa-dome",
+        "alt": "Eine große Kirche mit Kuppel und Säulen"
+      }
+    },
+    {
+      "id": "e3",
+      "type": "order",
+      "prompt": "Ordne die Länder nach ihrer Fläche, vom kleinsten zum größten.",
+      "items": [
+        "Vatikanstadt",
+        "Monaco",
+        "Deutschland",
+        "Ukraine",
+        "Russland"
+      ],
+      "explanation": "Die Ukraine ist fast doppelt so groß wie Deutschland, Russland ist das größte Land der Welt."
+    },
+    {
+      "id": "l3",
+      "type": "learn",
+      "title": "Die meisten Menschen",
+      "text": "Ein Land kann groß sein und trotzdem wenige Einwohner haben. Fläche und Einwohner sind zwei verschiedene Rekorde.\n\nDie meisten Einwohner in Europa hat Russland mit etwa 145 Millionen. In der EU hat Deutschland die meisten: etwa 84 Millionen.\n\nDie größten Städte sind Istanbul (liegt zum Teil in Asien), Moskau mit etwa 13 Millionen und London mit etwa 9 Millionen Einwohnern.",
+      "tip": "Die meisten Einwohner: Russland, in der EU Deutschland."
+    },
+    {
+      "id": "e4",
+      "type": "match",
+      "prompt": "Welcher Rekord gehört zu welchem Land?",
+      "pairs": [
+        {
+          "left": "Größtes Land der Welt",
+          "right": "Russland"
+        },
+        {
+          "left": "Kleinstes Land der Welt",
+          "right": "Vatikanstadt"
+        },
+        {
+          "left": "Meiste Einwohner in der EU",
+          "right": "Deutschland"
+        },
+        {
+          "left": "Größtes Land ganz in Europa",
+          "right": "Ukraine"
+        }
+      ],
+      "explanation": "Achte darauf, ob nach Fläche oder nach Einwohnern gefragt ist – das sind verschiedene Rekorde."
+    },
+    {
+      "id": "e5",
+      "type": "multi",
+      "prompt": "Welche sind die größten Städte Europas? (Mehrere Antworten sind richtig.)",
+      "options": [
+        "Moskau",
+        "London",
+        "Istanbul",
+        "Wien",
+        "Lissabon"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Istanbul, Moskau und London sind die größten Städte. Wien und Lissabon sind deutlich kleiner."
+    },
+    {
+      "id": "l4",
+      "type": "learn",
+      "title": "Am engsten: Monaco",
+      "text": "Stell dir zwei Pausenhöfe mit gleich vielen Kindern vor. Auf dem kleinen Hof ist es viel enger. Das misst die Bevölkerungsdichte: Menschen pro Quadratkilometer.\n\nAm dichtesten besiedelt ist Monaco. Dort leben etwa 38 000 Menschen auf nur 2 Quadratkilometern, also fast 20 000 pro Quadratkilometer. In Deutschland sind es etwa 235.",
+      "tip": "Monaco ist das am dichtesten besiedelte Land Europas.",
+      "image": {
+        "sprite": "ill-europa-density",
+        "alt": "Links stehen viele Häuser dicht an dicht, rechts stehen nur ein Baum und ein Haus"
+      }
+    },
+    {
+      "id": "e6",
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Am dichtesten besiedelt ist ___. Dort leben fast 20 000 Menschen auf einem ___.",
+      "answers": [
+        "Monaco",
+        "Quadratkilometer"
+      ],
+      "distractors": [
+        "Russland",
+        "Island",
+        "Fußballfeld"
+      ],
+      "explanation": "Monaco ist winzig, aber voller Menschen. In Russland und Island leben dagegen nur wenige Menschen pro Quadratkilometer."
+    },
+    {
+      "id": "e7",
+      "type": "input",
+      "prompt": "Welches Land der EU hat die meisten Einwohner?",
+      "answers": [
+        "Deutschland"
+      ],
+      "explanation": "Deutschland hat etwa 84 Millionen Einwohner, mehr als jedes andere Land der EU."
+    }
+  ]
+}
