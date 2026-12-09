@@ -3,102 +3,102 @@
   "areaId": "records",
   "lessons": [
     {
-      "id": "highest-mountains",
-      "title": "Ganz oben: die höchsten Berge",
-      "topic": "Elbrus (5642 m) und Mont Blanc (4806 m) als höchste Berge Europas, je nachdem wo man die Grenze zieht, dazu die Zugspitze als höchster Berg Deutschlands.",
+      "id": "heights-depths",
+      "title": "Höher und tiefer: Berge und Seen",
+      "topic": "Elbrus (5642 m) oder Mont Blanc (4806 m) als höchster Berg Europas, je nach Grenzziehung, dazu Zugspitze und Ätna als höchster aktiver Vulkan; Ladogasee als größter und Hornindalsvatnet als tiefster See.",
       "goals": [
-        "Du kannst Elbrus, Mont Blanc und Zugspitze ihren Gebirgen und Ländern zuordnen.",
         "Du kannst erklären, warum mal der Elbrus und mal der Mont Blanc als höchster Berg Europas gilt.",
-        "Du kannst die drei Berge nach ihrer Höhe ordnen."
+        "Du kannst Elbrus, Mont Blanc, Zugspitze und Ätna ihren Ländern zuordnen und nach Höhe ordnen.",
+        "Du kannst den größten und den tiefsten See Europas nennen und den Unterschied zwischen „größter“ und „tiefster“ erklären."
       ]
     },
     {
-      "id": "longest-rivers",
-      "title": "Lange Wege: die längsten Flüsse",
-      "topic": "Wolga als längster und Donau als zweitlängster Fluss Europas; die Donau fließt durch mehr Länder als jeder andere Fluss der Welt; Rhein zum Vergleich.",
+      "id": "longer-bigger",
+      "title": "Länger und größer: Flüsse und Inseln",
+      "topic": "Wolga als längster und Donau als zweitlängster Fluss Europas, der Weltrekord der Donau (durch die meisten Länder); Großbritannien als größte Insel, die Skandinavische als größte Halbinsel und warum Grönland nicht mitzählt.",
       "goals": [
-        "Du kannst die Wolga als längsten Fluss Europas nennen und ihr Land und Meer zuordnen.",
+        "Du kannst Wolga, Donau und Rhein nach ihrer Länge ordnen.",
         "Du kannst erklären, welchen Weltrekord die Donau hält.",
-        "Du kannst Wolga, Donau und Rhein nach ihrer Länge ordnen."
+        "Du kannst die größte Insel und die größte Halbinsel Europas nennen und erklären, warum Grönland nicht mitzählt."
       ]
     },
     {
-      "id": "lakes",
-      "title": "Wasser satt: Rekord-Seen",
-      "topic": "Ladogasee als größter See Europas, Hornindalsvatnet in Norwegen als tiefster, Genfersee und Bodensee als große Seen Mitteleuropas; warum das Kaspische Meer ein Sonderfall ist.",
-      "goals": [
-        "Du kannst den größten und den tiefsten See Europas nennen und ihren Ländern zuordnen.",
-        "Du kannst den Unterschied zwischen „größter“ und „tiefster“ See erklären.",
-        "Du kannst begründen, warum das Kaspische Meer oft nicht als See Europas mitgezählt wird."
-      ]
-    },
-    {
-      "id": "islands-peninsulas",
-      "title": "Land im Meer: Inseln und Halbinseln",
-      "topic": "Großbritannien als größte Insel Europas, Island als größte Vulkaninsel; die Skandinavische Halbinsel als größte Halbinsel, Iberische und Apenninhalbinsel zum Vergleich; warum Grönland nicht mitzählt.",
-      "goals": [
-        "Du kannst die größte Insel und die größte Halbinsel Europas nennen.",
-        "Du kannst den Unterschied zwischen Insel und Halbinsel erklären.",
-        "Du kannst erklären, warum Grönland geographisch zu Nordamerika gezählt wird."
-      ]
-    },
-    {
-      "id": "biggest-smallest-countries",
-      "title": "Riesig und winzig: Länder-Rekorde",
-      "topic": "Russland als größtes Land, die Ukraine als größtes Land ganz in Europa, Frankreich als größtes EU-Land; Vatikanstadt als kleinstes Land der Welt, dazu Monaco, San Marino und Liechtenstein.",
+      "id": "giant-tiny",
+      "title": "Riesig und winzig: Länder und Menschen",
+      "topic": "Russland als größtes Land, die Ukraine als größtes Land ganz in Europa, Vatikanstadt als kleinstes Land der Welt; Russland und Deutschland als einwohnerreichste Länder, Istanbul und Moskau als größte Städte, Monaco als am dichtesten besiedeltes Land.",
       "goals": [
         "Du kannst das größte und das kleinste Land Europas nennen.",
-        "Du kannst erklären, warum Russland nur zum Teil in Europa liegt.",
-        "Du kannst die Zwergstaaten Vatikanstadt, Monaco, San Marino und Liechtenstein ihren Nachbarländern zuordnen."
+        "Du kannst erklären, warum die Ukraine das größte Land ist, das ganz in Europa liegt.",
+        "Du kannst Rekorde nach Fläche und nach Einwohnern unterscheiden."
       ]
     },
     {
-      "id": "people-cities",
-      "title": "Volles Haus: Menschen-Rekorde",
-      "topic": "Bevölkerungsreichste Länder (Russland, Deutschland als größtes EU-Land nach Einwohnern), größte Städte (Istanbul, Moskau, London), Monaco als am dichtesten besiedeltes Land und Reykjavík als nördlichste Hauptstadt.",
-      "goals": [
-        "Du kannst die einwohnerreichsten Länder und Städte Europas nennen.",
-        "Du kannst erklären, was „dicht besiedelt“ bedeutet, am Beispiel Monaco.",
-        "Du kannst die nördlichste Hauptstadt Europas nennen."
-      ]
-    },
-    {
-      "id": "extreme-points",
-      "title": "Bis ans Ende: die äußersten Punkte",
-      "topic": "Nordkap als bekanntester Nordpunkt, Tarifa als Südspitze des Festlands, Cabo da Roca als westlichster Punkt des Festlands und der Ural als Ostgrenze; Festland gegen Inseln.",
+      "id": "extremes",
+      "title": "Ganz außen, ganz extrem",
+      "topic": "Die äußersten Festlandpunkte Nordkap, Tarifa und Cabo da Roca, Reykjavík als nördlichste Hauptstadt, dazu die Temperatur-Rekorde 48,8 °C auf Sizilien (2021) und −58,1 °C im Norden Russlands (1978).",
       "goals": [
         "Du kannst den nördlichsten, südlichsten und westlichsten Festlandpunkt Europas ihren Ländern zuordnen.",
         "Du kannst erklären, warum es einen Unterschied macht, ob Inseln mitzählen.",
-        "Du kannst die äußersten Punkte den Himmelsrichtungen zuordnen."
+        "Du kannst den Hitze- und den Kälterekord Europas den richtigen Orten zuordnen."
       ]
     },
     {
-      "id": "fire-ice",
-      "title": "Feuer und Eis: Natur-Extreme",
-      "topic": "Ätna als höchster aktiver Vulkan Europas, Vatnajökull auf Island als größter Gletscher, Temperatur-Rekorde: 48,8 °C auf Sizilien (2021) und −58,1 °C im Norden Russlands (1978).",
+      "id": "flags-neighbors",
+      "title": "Flaggen lesen: Deutschland und seine Nachbarn",
+      "topic": "Wie man Flaggen beschreibt (Streifen quer oder längs, Farben in Reihenfolge, Kreuz, Symbol) an den Flaggen Deutschlands und seiner neun Nachbarländer.",
       "goals": [
-        "Du kannst Ätna und Vatnajökull ihren Inseln und Ländern zuordnen.",
-        "Du kannst den Hitze- und den Kälterekord Europas den richtigen Orten zuordnen.",
-        "Du kannst erklären, warum es auf Island Vulkane und Gletscher gleichzeitig gibt."
+        "Du kannst eine Flagge mit Streifenrichtung, Farbreihenfolge und Symbol beschreiben.",
+        "Du kannst die Flaggen Deutschlands und seiner neun Nachbarn erkennen.",
+        "Du kannst zu einer Beschreibung die passende Nachbarflagge finden."
       ]
     },
     {
-      "id": "built-records",
-      "title": "Gebaut für die Ewigkeit: Bauwerk-Rekorde",
-      "topic": "Von Menschen gebaute Rekorde: Gotthard-Basistunnel (57 km, längster Eisenbahntunnel der Welt), Viadukt von Millau (höchste Brücke Europas), Lachta-Zentrum in Sankt Petersburg (höchstes Gebäude Europas).",
+      "id": "tricolors",
+      "title": "Drei Streifen: Trikoloren",
+      "topic": "Längs gestreifte Trikoloren (Italien, Irland, Rumänien) und quer gestreifte (Ungarn, Bulgarien, Litauen, Estland, Russland); warum so viele Länder drei Streifen wählten.",
       "goals": [
-        "Du kannst die drei Bauwerke ihren Ländern zuordnen.",
-        "Du kannst erklären, warum der Gotthard-Basistunnel durch die Alpen gebaut wurde.",
-        "Du kannst Natur-Rekorde von Bauwerk-Rekorden unterscheiden."
+        "Du kannst längs und quer gestreifte Trikoloren unterscheiden.",
+        "Du kannst die Trikoloren der Lektion ihren Ländern zuordnen.",
+        "Du kannst die Farben einer Trikolore in der richtigen Reihenfolge nennen."
       ]
     },
     {
-      "id": "record-quiz",
-      "title": "Das große Rekord-Quiz",
-      "topic": "Wiederholung aller Rekorde des Gebiets: Berge, Flüsse, Seen, Inseln, Länder, Städte, äußerste Punkte, Natur-Extreme und Bauwerke.",
+      "id": "nordic-cross",
+      "title": "Das nordische Kreuz",
+      "topic": "Die Flaggen von Dänemark, Schweden, Norwegen, Finnland und Island: das verschobene Kreuz, der Dannebrog als Vorbild und wie man die fünf an ihren Farben unterscheidet.",
+      "goals": [
+        "Du kannst erklären, was ein nordisches Kreuz ist.",
+        "Du kannst die fünf nordischen Flaggen ihren Ländern zuordnen.",
+        "Du kannst erklären, warum die dänische Flagge das Vorbild der anderen ist."
+      ]
+    },
+    {
+      "id": "symbols",
+      "title": "Adler, Wappen, Landkarten: Flaggen mit Symbolen",
+      "topic": "Flaggen mit Wappen oder Symbolen: Spanien, Portugal, Kroatien, Albanien mit dem Doppeladler, Zypern und Kosovo mit ihrer Landkarte, Griechenland mit Kreuz und Streifen und der Union Jack des Vereinigten Königreichs.",
+      "goals": [
+        "Du kannst die Flaggen der Lektion an ihrem Symbol erkennen.",
+        "Du kannst die zwei Flaggen nennen, die eine Landkarte zeigen.",
+        "Du kannst erklären, aus welchen Kreuzen der Union Jack besteht."
+      ]
+    },
+    {
+      "id": "look-alikes",
+      "title": "Zum Verwechseln ähnlich",
+      "topic": "Flaggen, die sich fast gleichen, und woran man sie unterscheidet: Italien/Irland, Niederlande/Luxemburg, Rumänien/Moldau/Andorra, Slowenien/Slowakei/Russland, Polen/Monaco.",
+      "goals": [
+        "Du kannst ähnliche Flaggen an Farbe, Reihenfolge oder Wappen unterscheiden.",
+        "Du kannst zu jedem Paar das Merkmal nennen, das die beiden trennt.",
+        "Du kannst eine Flagge auch dann richtig zuordnen, wenn ihr Doppelgänger zur Auswahl steht."
+      ]
+    },
+    {
+      "id": "final-quiz",
+      "title": "Das große Rekord- und Flaggen-Quiz",
+      "topic": "Wiederholung des ganzen Gebiets: Rekorde bei Bergen, Seen, Flüssen, Inseln, Ländern und Extremen sowie alle Flaggen der Lektionen gemischt.",
       "goals": [
         "Du kannst zu jedem Rekord des Gebiets den richtigen Ort nennen.",
-        "Du kannst Rekorde nach Größe oder Länge ordnen.",
+        "Du kannst alle Flaggen des Gebiets ihren Ländern zuordnen.",
         "Du kannst erklären, warum bei manchen Rekorden die Grenzziehung entscheidet."
       ]
     }
