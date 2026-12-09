@@ -20,12 +20,16 @@
     },
     {
       "id": "e1",
-      "type": "order",
-      "prompt": "Ordne die Flüsse nach ihrer Länge, vom längsten zum kürzesten.",
-      "items": [
+      "type": "gap",
+      "prompt": "Ergänze den Satz.",
+      "text": "Der längste Fluss Europas ist die ___. Auf Platz zwei folgt die ___.",
+      "answers": [
         "Wolga",
-        "Donau",
-        "Rhein"
+        "Donau"
+      ],
+      "distractors": [
+        "Rhein",
+        "Elbe"
       ],
       "explanation": "Wolga etwa 3500 km, Donau etwa 2850 km, Rhein etwa 1200 km."
     },
@@ -58,41 +62,35 @@
     },
     {
       "id": "e4",
-      "type": "multi",
-      "prompt": "Durch welche Hauptstädte fließt die Donau? (Mehrere Antworten sind richtig.)",
+      "type": "choice",
+      "prompt": "Durch wie viele Länder fließt die Donau?",
       "options": [
-        "Wien",
-        "Budapest",
-        "Belgrad",
-        "Prag",
-        "Berlin"
+        "Zehn",
+        "Vier",
+        "Sechs",
+        "Zwei"
       ],
-      "answers": [
-        0,
-        1,
-        2
-      ],
-      "explanation": "Die Donau fließt durch Wien, Bratislava, Budapest und Belgrad. Durch Prag fließt die Moldau, durch Berlin die Spree."
+      "answer": 0,
+      "explanation": "Die Donau fließt durch zehn Länder – von Deutschland bis zur Ukraine. Vier ist die Zahl der Hauptstädte an der Donau."
     },
     {
       "id": "l3",
       "type": "learn",
       "title": "Die größte Insel",
-      "text": "Die größte Insel Europas ist Großbritannien. Dort liegen England, Schottland und Wales. Auf Platz zwei folgt Island.\n\nUnd Grönland? Grönland ist viel größer und gehört zu Dänemark. Es liegt aber viel näher an Nordamerika und zählt geographisch zu diesem Kontinent. Darum zählt es bei den Rekorden Europas nicht mit.",
+      "text": "Die größte Insel Europas ist Großbritannien. Dort liegen England, Schottland und Wales. Auf Platz zwei folgt Island, auf Platz drei Irland. Sizilien ist die größte Insel im Mittelmeer, aber viel kleiner.\n\nUnd Grönland? Grönland ist viel größer und gehört zu Dänemark. Es liegt aber viel näher an Nordamerika und zählt geographisch zu diesem Kontinent. Darum zählt es bei den Rekorden Europas nicht mit.",
       "tip": "Größte Insel Europas: Großbritannien. Grönland zählt zu Nordamerika."
     },
     {
       "id": "e5",
-      "type": "choice",
-      "prompt": "Welche ist die größte Insel Europas?",
-      "options": [
+      "type": "order",
+      "prompt": "Ordne die Inseln nach ihrer Größe, die größte zuerst.",
+      "items": [
         "Großbritannien",
         "Island",
-        "Sizilien",
-        "Irland"
+        "Irland",
+        "Sizilien"
       ],
-      "answer": 0,
-      "explanation": "Großbritannien ist die größte Insel Europas, Island folgt auf Platz zwei."
+      "explanation": "Großbritannien ist die größte Insel Europas, dann folgen Island und Irland. Sizilien, die größte Insel im Mittelmeer, ist viel kleiner."
     },
     {
       "id": "e6",
