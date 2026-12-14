@@ -12,7 +12,7 @@ Status: **source material, world not created yet.** Start with `/welt-gliedern b
 ### Milestones (roadmap)
 | # | Milestone | State |
 |---|---|---|
-| M1 | Boot on real hardware, text console, CI | done, explained (section 3) |
+| M1 | Boot on real hardware, text console, CI | done, fully explained (section 3) |
 | M2 | GDT, TSS, IDT, panic screen, self-tests | done, explanation pending (facts in section 4) |
 | M3 | Physical page allocator, paging, kernel heap | being planned |
 | M4 | ACPI, LAPIC/IOAPIC, timer, PCIe enumeration | open |
@@ -38,11 +38,12 @@ World `betriebssystem`, title „Betriebssystem bauen“, category `programming`
 | 4 | `modules` | M5, M11 | | | later |
 | 5 | `devices` | M6, M7 | | | later |
 | 6 | `crypto` | M8–M10 | | | later |
-M12–M14 do not fit; decide with the owner when they come (e.g. a second world). Area `boot`: about 8 lessons along the parts of section 3; the build/CI lesson (part 3) only after the owner has heard that explanation.
+M12–M14 do not fit; decide with the owner when they come (e.g. a second world). Area `boot`: about 8 lessons along the parts of section 3 (all parts explained).
 
 Analogy candidates (add to `docs/content-guide.md` → Subject rules when the world is created): firmware = caretaker who switches on the lights and opens the door; Limine request = note left in the kernel file that the bootloader fills in; framebuffer = a wall of light bulbs, one memory cell per bulb; bitmap font = stencil of 8×8 squares.
 
-## 3. M1 explained (parts 1–2 told to the owner; part 3 still open)
+## 3. M1 explained (parts 1–3 told to the owner)
+Code excerpts follow the kernel's naming rule (owner decision D16): full, self-explanatory names and comments a human can follow, because the owner learns from the code.
 
 ### Part 1: What happens when you switch on the PC
 1. **Firmware starts.** The CPU begins with a program stored on the mainboard: formerly BIOS, today UEFI. It tests memory, finds graphics, USB and drives, then looks for something bootable.
@@ -75,14 +76,14 @@ Using Limine instead of an own bootloader was a deliberate shortcut: a lot of wo
 ### Part 2: How the kernel talks to Limine and how pixels become text
 1. **Requests to Limine.** The kernel cannot call the bootloader: when `kmain()` runs, Limine is gone. So the kernel leaves „notes“ in its file, in section `.limine_requests`. Each note has a fixed ID number:
    ```c
-   static volatile struct limine_framebuffer_request fb_req = {
+   static volatile struct limine_framebuffer_request framebuffer_request = {
        .id = LIMINE_FRAMEBUFFER_REQUEST, .revision = 0 };
    ```
-   While loading, Limine searches the file for these IDs and writes the answer into the note (a pointer to the result). `kmain()` then just reads `fb_req.response->framebuffers[0]`. The kernel requests the framebuffer, the memory map („which RAM is free?“), the bootloader name and the firmware type (BIOS, UEFI 32-bit, UEFI 64-bit). `volatile` tells the compiler: this value changes from outside, do not optimise it away.
+   While loading, Limine searches the file for these IDs and writes the answer into the note (a pointer to the result). `kmain()` then just reads `framebuffer_request.response->framebuffers[0]`. The kernel requests the framebuffer, the memory map („which RAM is free?“), the bootloader name and the firmware type (BIOS, UEFI 32-bit, UEFI 64-bit). `volatile` tells the compiler: this value changes from outside, do not optimise it away.
 2. **Framebuffer.** Memory that the graphics card continuously transfers to the screen. Each pixel has 4 bytes: blue, green, red, one unused byte. At 1920×1080 that is about 8 MB. Writing there shows up on the monitor immediately:
    ```c
-   uint8_t *row = (uint8_t *)fb->address + y * fb->pitch;
-   ((uint32_t *)row)[x] = colour;
+   uint8_t *line_start = (uint8_t *)screen->address + y * screen->pitch;
+   ((uint32_t *)line_start)[x] = pixel_value;
    ```
    `pitch` is the length of one screen line in bytes. It can be larger than width × 4 because some graphics cards pad lines, so always calculate with `pitch`, never with the width.
 3. **Font.** A screen knows no letters, only pixels. The kernel uses a public-domain 8×8 bitmap font: each character is 8 bytes, each byte one pixel row, a set bit is a bright pixel (bit 0 = left pixel). The „A“:
@@ -96,22 +97,32 @@ Using Limine instead of an own bootloader was a deliberate shortcut: a lot of wo
    0x33  ##..##..
    0x00  ........
    ```
-   `draw_char()` walks these bits and paints each bit as a 2×2 block, because 8 pixels are tiny on a Full-HD monitor (hence the blocky look). Only ASCII, so the screen shows „laeuft“ instead of „läuft“; a better font with umlauts is on the roadmap.
-4. **Console on top.** `console.c` remembers the cursor (column, row), moves to the next line on `\n` and scrolls everything up at the bottom. `kprintf()` is a mini `printf` for text, decimal and hex numbers. There is no standard library, so even this is written by hand (also `memcpy`, `memset`, `memmove`, `memcmp` in `lib.c`, because the compiler may emit calls to them).
+   `draw_character()` walks these bits and paints each bit as a 2×2 block, because 8 pixels are tiny on a Full-HD monitor (hence the blocky look). Only ASCII, so the screen shows „laeuft“ instead of „läuft“; a better font with umlauts is on the roadmap.
+4. **Console on top.** `console.c` remembers the cursor (column, row), moves to the next line on `\n` and scrolls everything up at the bottom. `kernel_print()` is a mini `printf` for text, decimal and hex numbers. There is no standard library, so even this is written by hand (also `memcpy`, `memset`, `memmove`, `memcmp` in `lib.c`, because the compiler may emit calls to them).
 5. **Serial port (COM1).** Every character also goes to COM1 (115200 baud, 8N1), an ancient serial interface. The owner's PC probably lacks it, which does no harm. QEMU writes it to a file, so the automatic test checks for „BOOT OK“ without looking at the screen.
 
-### Part 3: Build and CI (facts; not yet explained to the owner)
-- Compiler clang with `-target x86_64-unknown-none`, `-ffreestanding` (no operating system below), `-mcmodel=kernel` (code in the top 2 GB), no SSE/MMX/x87 and `-mno-red-zone` (interrupts may arrive at any moment and must not overwrite the stack area below the stack pointer). Linker `ld.lld` with `linker.ld`, entry point `kmain`.
-- `make` builds `kernel.elf`, fetches Limine (binary release, cloned from GitHub), copies kernel, `limine.conf` and the Limine files into an ISO folder and creates a hybrid ISO with `xorriso` (bootable from CD and USB stick, BIOS and UEFI); `limine bios-install` adds the BIOS boot code.
-- `make run` starts the ISO in the emulator QEMU with UEFI firmware (OVMF); `make run-bios` with legacy BIOS.
-- `make check`: meta tests of the docs, then the boot test: QEMU boots the ISO headless with UEFI and with BIOS; the COM1 log must contain `BOOT OK` and no `PANIC` or `TEST … FAIL`.
-- GitHub Actions runs the same on every push (Ubuntu runner: install clang, lld, xorriso, QEMU, OVMF; build; check) and offers the ISO as a download artifact. About 3 minutes per run; the free tier has 2,000 minutes a month for private repos.
+### Part 3: How the source code becomes a bootable USB stick
+1. **Compile.** `clang` translates each `.c` file into machine code. Normally it builds programs for an existing operating system; switches tell it there is none:
+   - `-ffreestanding`: no standard library, so no `printf` or `malloc`; hence the self-written `kernel_print` and `memcpy`.
+   - `-mno-sse -mno-mmx -mno-80387`: no floating-point or vector instructions; otherwise every interrupt would have to save hundreds of extra bytes of processor state.
+   - `-mno-red-zone`: switches off an optimisation where functions use memory below the stack pointer; an interrupt would overwrite exactly that area.
+   - `-mcmodel=kernel`: the code lives in the top 2 GB of the address space, the compiler generates matching addresses.
+   Also `-target x86_64-unknown-none` (no OS as target).
+2. **Link.** The linker `ld.lld` joins all parts into `kernel.elf`. `kernel/linker.ld` decides what goes where: Limine requests first, then code, constants and variables (the table of part 1b). Entry point `kmain`.
+3. **Build the ISO.** `xorriso` packs kernel, `limine.conf` and Limine's start files for BIOS and UEFI into an ISO file; then `limine bios-install` writes the BIOS start code into the first sectors. The result is „hybrid“: boots from CD and USB stick, with UEFI and BIOS. All steps are in the `Makefile`, so a single `make` is enough (it also fetches Limine's binary release from GitHub).
+4. **Test automatically.** `make check` does three things:
+   - **Meta tests** (from the owner's project template) check that the docs keep their word limits and have no dangling references.
+   - The **boot test** starts the ISO twice in the emulator QEMU, once with UEFI firmware (OVMF), once with BIOS; it reads the serial output and requires `BOOT OK` without `FAIL` or `PANIC`.
+   - The kernel's **self-tests** run along automatically.
+   A git hook (pre-commit) runs `make check` before every commit, so nothing red reaches the repository. `make run` / `make run-bios` start QEMU interactively.
+5. **GitHub Actions.** On every push GitHub starts a fresh Linux machine and follows `.github/workflows/build.yml`: install tools (clang, lld, xorriso, QEMU, OVMF), run `make check`, build and check the panic test, offer the ISOs as downloads (artifacts). About 3 minutes per run; with 2,000 free minutes a month for private repos that is about 600 runs.
+- **Why the effort?** In an operating system bugs often show up days later, and there is no debugger to help. If every push boots automatically in two firmware variants, you know at once which change broke something.
 - The owner writes the ISO to a USB stick (Etcher or Rufus in DD mode) and boots the PC from it, Secure Boot off if needed.
 
 ## 4. M2 facts (built; explanation to the owner pending, extend after it)
 - **GDT** (Global Descriptor Table): segment table the CPU still requires in 64-bit mode. Entries: null, kernel code 0x08, kernel data 0x10, user data 0x18, user code 0x20 (both privilege level 3), TSS 0x28. User data before user code because `sysret` derives both from one base.
 - **TSS** (Task State Segment): in 64-bit mode mainly a list of emergency stacks. IST1 = 16 KiB stack for double fault, NMI and machine check, so these work even if the normal stack is broken.
-- **IDT** (Interrupt Descriptor Table): 256 entries saying which function handles which interrupt or exception. Vectors 0–31 are CPU exceptions (0 division by zero, 3 breakpoint, 8 double fault, 13 general protection, 14 page fault …), 32–255 are free for hardware interrupts (M4). Assembly stubs save all registers into a uniform frame and call a C dispatcher.
-- Policy: breakpoint (`int3`) is counted and returns; every other exception shows the **panic screen**: red background, title „PANIK“, German exception name, vector, error code and all registers (RIP = where it crashed, RSP, CR2 = faulting address on page faults, CR3, RFLAGS …), also written to COM1 with the word `PANIC`, then the CPU halts. Before M2 an exception caused a silent reboot (triple fault).
-- **Self-tests** before `BOOT OK`, each printing `TEST <name> OK|FAIL`: `gdt_loaded` (CS = 0x08), `idt_breakpoint` (`int3` returns, counter increments), `kprintf_format`.
+- **IDT** (Interrupt Descriptor Table): 256 entries saying which function handles which interrupt or exception. Vectors 0–31 are CPU exceptions (0 division by zero, 3 breakpoint, 8 double fault, 13 general protection, 14 page fault …), 32–255 are free for hardware interrupts (M4). Assembly stubs (`exception_stub_<n>`, `common_exception_entry`) save all registers into `struct interrupted_cpu_state` and call the C function `handle_exception`.
+- Policy: breakpoint (`int3`) is counted and returns; every other exception calls `panic_with_cpu_state` and shows the **panic screen**: red background, title „PANIK“, German exception name, vector, error code and all registers (RIP = where it crashed, RSP, CR2 = faulting address on page faults, CR3, RFLAGS …), also written to COM1 with the word `PANIC`, then the CPU halts. Before M2 an exception caused a silent reboot (triple fault).
+- **Self-tests** before `BOOT OK` (`selftest_run_all`), each printing `TEST <name> OK|FAIL`: `gdt_loaded` (CS = 0x08), `idt_breakpoint` (`int3` returns, counter increments), `kprintf_format` (formatting of `kernel_print`).
 - A special build (`make PANIC_TEST=1`) divides by zero on purpose; CI checks that its log contains `PANIC` and „Division durch Null“. The owner saw both ISOs work on the ROG G20.
