@@ -1,6 +1,8 @@
 // Loads worlds, areas and lessons from src/content/worlds/<world>/areas/<area>/.
 // Lessons are lazy-loaded (code splitting per lesson file).
-import { World, Area, Lesson } from './schema.js'
+import { World, Area, Lesson, Instance } from './schema.js'
+import instanceFile from '../instance.json'
+import { selectWorlds } from './instance.js'
 
 const worldFiles = import.meta.glob('./worlds/*/world.json', { eager: true, import: 'default' })
 const areaFiles = import.meta.glob('./worlds/*/areas/*/area.json', { eager: true, import: 'default' })
@@ -8,7 +10,14 @@ const lessonFiles = import.meta.glob('./worlds/*/areas/*/lessons/*.json', { impo
 // Only the titles are bundled eagerly (for the map); the lessons stay lazy.
 const lessonTitles = import.meta.glob('./worlds/*/areas/*/lessons/*.json', { eager: true, import: 'title', query: '?title' })
 
-export const worlds = Object.values(worldFiles).map((w) => World.parse(w))
+export const instance = Instance.parse(instanceFile)
+/** All world folders (also hidden ones; used by the review page only via `worlds`). */
+const allWorlds = Object.values(worldFiles).map((w) => World.parse(w))
+/** Worlds of this instance (src/instance.json), in display order. */
+export const worlds = selectWorlds(allWorlds, instance)
+const activeWorldIds = new Set(worlds.map((w) => w.id))
+/** True if the area ref "world/area" belongs to an active world. */
+export const isActiveRef = (ref) => activeWorldIds.has(ref.split('/')[0])
 
 // "world/area" -> Area
 const areas = Object.fromEntries(

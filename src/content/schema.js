@@ -123,6 +123,13 @@ export const World = z.object({
   areas: z.array(z.string()).describe('Area ids in display order'),
 })
 
+// Instance config of a deployment (src/instance.json): which worlds a fork
+// shows and an optional tagline under the brand. Upstream: { "worlds": "all" }.
+export const Instance = z.object({
+  worlds: z.union([z.literal('all'), z.array(z.string()).min(1)]).describe('"all" or world ids in display order'),
+  tagline: z.string().max(60).optional().describe('Shown under "Lernwelten" in the header, e.g. "Klasse 7b – Biologie"'),
+}).strict()
+
 // An area is one learning path inside a world (e.g. "Einsteiger").
 export const Area = z.object({
   id: z.string(),

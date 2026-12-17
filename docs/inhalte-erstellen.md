@@ -2,6 +2,8 @@
 
 Diese Anleitung richtet sich an dich als Owner (deshalb auf Deutsch). Alle Inhalte schreibt eine Claude-Code-Sitzung direkt ins Repository. Du brauchst keinen API-Key; es läuft über dein Claude-Abo.
 
+> Du arbeitest in einer eigenen Kopie (Fork) für deine Klasse? Dann beginne mit [`eigene-instanz.md`](eigene-instanz.md) und vergiss nicht, neue Welten in `src/instance.json` einzutragen.
+
 > Einmalig für die Veröffentlichung: Im GitHub-Repository unter **Settings → Pages → Source** „GitHub Actions“ auswählen.
 
 ## Begriffe

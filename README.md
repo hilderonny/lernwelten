@@ -130,6 +130,14 @@ unter `#/review?world=<id>&area=<id>`. Optional erzeugt
 (benötigt `ANTHROPIC_API_KEY`). Pixel-Art (Biome, Gegenstände, Icons, Illustrationen) entsteht
 mit `/pixel-art`, Vorschau unter `#/styleguide`. Anleitung: [`docs/inhalte-erstellen.md`](docs/inhalte-erstellen.md).
 
+## Eigene Lernwelten für deine Klasse
+
+Lehrkräfte können Lernwelten **forken** und mit Claude Code eigene Welten zu ihrem Lehrplan schreiben lassen, ganz ohne Programmierkenntnisse. Die Kopie läuft kostenlos auf GitHub Pages; für Claude Code braucht man einen kostenpflichtigen Claude-Tarif.
+
+- Schritt für Schritt: [`docs/eigene-instanz.md`](docs/eigene-instanz.md) (GitHub-Konto, Fork, Veröffentlichung, Claude, erste eigene Welt)
+- In der Kopie: Skill `/instanz-einrichten` wählt die angezeigten Welten, eine Zeile unter dem Namen (z. B. „Klasse 7b – Biologie“) und den QR-Code für die eigene Adresse (`src/instance.json`).
+- Ausgeblendete Welten bleiben im Repository, damit „Sync fork“ Neuerungen ohne Konflikte übernimmt.
+
 ## Dokumentation
 
 - [`docs/architecture.md`](docs/architecture.md) – Module, Mechanismen, Entscheidungen, Fortschritt

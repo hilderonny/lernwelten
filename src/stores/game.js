@@ -7,7 +7,7 @@ import {
   maxHearts, levelUpHearts, ageFit,
 } from '../lib/progression.js'
 import { items, SLOTS, skinTones, hairColors, itemById, defaultAvatar } from '../content/items.js'
-import { getArea, allAreaRefs, worlds, areasOf } from '../content/index.js'
+import { getArea, allAreaRefs, worlds, areasOf, isActiveRef } from '../content/index.js'
 import { achievements as achievementDefs, achievementById } from '../content/achievements.js'
 
 const STORAGE_KEY = 'lernwelten.save'
@@ -137,11 +137,14 @@ export const useGameStore = defineStore('game', {
     /**
      * Unlocked items plus the next level's rewards (`locked: true`), and all
      * achievement and area items (locked until earned, never a surprise).
+     * Locked area items of worlds hidden by src/instance.json are left out.
      */
     visibleItems() {
       return [
         ...visibleRewards(items, this.level),
-        ...items.filter((i) => i.achievement || i.area).map((i) => ({ ...i, locked: !this.isItemUnlocked(i) })),
+        ...items.filter((i) => i.achievement || i.area)
+          .map((i) => ({ ...i, locked: !this.isItemUnlocked(i) }))
+          .filter((i) => !i.area || !i.locked || isActiveRef(i.area)),
       ]
     },
     isItemUnlocked() {

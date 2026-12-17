@@ -51,6 +51,7 @@ body:has(.bottom-nav) .page { min-height: calc(100dvh - 60px - var(--nav-space))
 .topbar { display: flex; justify-content: space-between; align-items: center; padding: .25rem 1rem; background: var(--paper);
   box-shadow: 0 var(--px) 0 0 var(--line); position: sticky; top: 0; z-index: 3; }
 .brand { font-size: 1.6rem; color: var(--c-b); min-height: 44px; display: flex; align-items: center; }
+.tagline { display: block; font-family: var(--font); font-size: 1rem; line-height: 1.1; }
 .stats { display: flex; gap: 1rem; align-items: center; font-weight: 700; }
 .level { display: flex; align-items: center; gap: .5rem; }
 .bottom-nav-spacer { height: var(--nav-space); }

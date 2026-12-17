@@ -6,6 +6,7 @@ import { levelProgress } from './lib/progression.js'
 import PixelAvatar from './components/pixel/PixelAvatar.vue'
 import RewardDialog from './components/RewardDialog.vue'
 import BottomNav from './components/BottomNav.vue'
+import { instance } from './content/index.js'
 
 const game = useGameStore()
 const route = useRoute()
@@ -15,7 +16,9 @@ const inLesson = computed(() => route.name === 'lesson')
 
 <template>
   <header v-if="!inLesson" class="topbar">
-    <RouterLink to="/" class="brand">Lernwelten</RouterLink>
+    <RouterLink to="/" class="brand">
+      <span>Lernwelten<small v-if="instance.tagline" class="tagline">{{ instance.tagline }}</small></span>
+    </RouterLink>
     <div class="stats">
       <span class="level">
         Lv {{ lp.level }}

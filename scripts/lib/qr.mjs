@@ -1,8 +1,8 @@
-// QR matrix of APP_URL as sprite rows (shared by make-qr.mjs and the test).
+// QR matrix of a URL as sprite rows (shared by make-qr.mjs and the test).
 import QRCode from 'qrcode'
-import { APP_URL } from '../../src/lib/share.js'
+import { UPSTREAM_URL } from '../../src/lib/share.js'
 
-export function qrRows(text = APP_URL, quiet = 4) {
+export function qrRows(text = UPSTREAM_URL, quiet = 4) {
   const { size, data } = QRCode.create(text, { errorCorrectionLevel: 'M' }).modules
   const rows = []
   for (let y = -quiet; y < size + quiet; y++) {

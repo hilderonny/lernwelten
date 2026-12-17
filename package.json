@@ -10,6 +10,7 @@
     "preview": "vite preview",
     "validate": "node scripts/validate-content.mjs",
     "generate": "node scripts/generate-lesson.mjs",
+    "qr": "node scripts/make-qr.mjs",
     "test": "vitest run",
     "test:watch": "vitest"
   },
