@@ -12,6 +12,10 @@ begehbare Pixel-Karte – vom Dschungel bis zur Wüstenpyramide.
 Die App läuft komplett im Browser, auch offline, ohne Anmeldung und ohne
 Server. Dein Spielstand bleibt auf deinem Gerät.
 
+🤖 **Mit KI erstellt:** Lektionen, Pixel-Art und Code entstehen mit KI
+(Claude Code) und werden vom Autor geprüft, bevor sie veröffentlicht werden
+(mehr dazu unter [Inhalte erstellen](#inhalte-erstellen)).
+
 <table>
   <tr>
     <td><img src="docs/screenshots/home.png" width="240" alt="Startseite mit den Welten"></td>
